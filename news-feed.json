@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-11-28T20:06:09.355525Z",
+  "updatedAt": "2026-11-29T01:18:07.258983Z",
   "health": [
     {
       "title": "Aulas em contexto hospitalar. Docentes procuram dar continuidade ao ensino",
@@ -18,14 +18,6 @@
       "image": "https://cdn-images.rtp.pt/icm/images/30/30856090b4eaa55af4cb0b96d4565540_N.jpg?"
     },
     {
-      "title": "Despesa do SNS dispara. Ministra justifica com aumento da inflação",
-      "url": "https://www.rtp.pt/noticias/economia/despesa-do-sns-dispara-ministra-justifica-com-aumento-da-inflacao_v1782242",
-      "source": "RTP Notícias",
-      "publishedAt": "2026-11-28T13:55:47Z",
-      "description": "Notícia de RTP Notícias. Consulte o artigo na fonte original.",
-      "image": "https://cdn-images.rtp.pt/noticias/images/default_rtpnoticias.png?w=350&q=50&auto=format"
-    },
-    {
       "title": "Adolescente hospitalizado após agressão em escola no Barreiro",
       "url": "https://www.rtp.pt/noticias/pais/adolescente-hospitalizado-apos-agressao-em-escola-no-barreiro_n1782223",
       "source": "RTP Notícias",
@@ -34,12 +26,68 @@
       "image": "https://cdn-images.rtp.pt/icm/noticias/images/e6/e64561120c7af8a02514e7b9497de9b9.jpg?w=350&q=50&auto=format"
     },
     {
-      "title": "Exército israelita matou dois trabalhadores dos Médicos Sem Fronteiras alegadamente ligados ao Hamas",
-      "url": "https://www.rtp.pt/noticias/mundo/exercito-israelita-matou-dois-trabalhadores-dos-medicos-sem-fronteiras-alegadamente-ligados-ao-hamas_n1782178",
-      "source": "RTP Notícias",
-      "publishedAt": "2026-11-28T10:29:46Z",
-      "description": "O exército israelita afirmou ter matado, na sexta-feira, na Faixa de Gaza, dois \"terroristas que se faziam passar por trabalhadores humanitários\" da organização Médicos Sem Fronteiras (MSF), organização que se declarou \"chocada e indignada\".",
-      "image": "https://cdn-images.rtp.pt/icm/noticias/images/ce/ced402b28d1084bb892ce230ccb66410.JPG?w=350&q=50&auto=format"
+      "title": "Rangel leva a trégua dos cereais ao Conselho de Segurança",
+      "url": "https://healthnews.pt/2026/11/28/rangel-leva-a-tregua-dos-cereais-ao-conselho-de-seguranca/",
+      "source": "HealthNews",
+      "publishedAt": "2026-11-28T06:17:50Z",
+      "description": "O ministro dos Negócios Estrangeiros afirmou hoje, em Paris, que Portugal vai usar a presidência do Conselho de Segurança da ONU, em janeiro de 2027, para procurar tréguas em passagens marítimas estratégicas que permitam a livre circulação de bens alimentares, face aos ataques no estreito de Ormuz, no mar Vermelho, no canal do Suez e no estreito de Bab-el-Mandeb",
+      "image": ""
+    },
+    {
+      "title": "Cirurgia geral chega ao centro de saúde de Mogadouro uma manhã por mês",
+      "url": "https://healthnews.pt/2026/11/28/cirurgia-geral-chega-ao-centro-de-saude-de-mogadouro-uma-manha-por-mes/",
+      "source": "HealthNews",
+      "publishedAt": "2026-11-28T06:16:47Z",
+      "description": "O Centro de Saúde de Mogadouro passa a ter consulta descentralizada de cirurgia geral, com primeiras consultas e subsequentes uma manhã por mês e pequenas cirurgias à tarde, após referenciação pelos médicos de família, anunciou a ULS do Nordeste",
+      "image": ""
+    },
+    {
+      "title": "Dezembro à porta: DGS quer vulneráveis vacinados antes dos convívios",
+      "url": "https://healthnews.pt/2026/11/28/dezembro-a-porta-dgs-quer-vulneraveis-vacinados-antes-dos-convivios/",
+      "source": "HealthNews",
+      "publishedAt": "2026-11-28T06:15:33Z",
+      "description": "Rita Sá Machado diz que os indicadores ainda não apontam para a fase epidémica da gripe, mas a Direção-Geral da Saúde quer adiantar a vacinação dos grupos mais vulneráveis antes de dezembro, mês de convívios. Sobre a nova variante da covid-19 PJ.2.1, garante que não há motivos de alerta",
+      "image": ""
+    },
+    {
+      "title": "Pinhal Interior ganha laboratório de plantas para reflorestar o território",
+      "url": "https://healthnews.pt/2026/11/28/pinhal-interior-ganha-laboratorio-de-plantas-para-reflorestar-o-territorio/",
+      "source": "HealthNews",
+      "publishedAt": "2026-11-28T06:14:02Z",
+      "description": "A ADXTUR, a Fundação Aga Khan Portugal e o Município de Miranda do Corvo assinaram um acordo para instalar, em Miranda do Corvo, uma unidade-piloto de biotecnologia vegetal financiada com 500 mil euros, destinada a produzir plantas autóctones para reflorestação e a reduzir a dependência nacional de material vegetal importado.",
+      "image": ""
+    },
+    {
+      "title": "Fisioterapeutas passam a poder diagnosticar sem receita médica ao abrigo da nova diretiva europeia",
+      "url": "https://healthnews.pt/2026/11/28/fisioterapeutas-passam-a-poder-diagnosticar-sem-receita-medica-ao-abrigo-da-nova-diretiva-europeia/",
+      "source": "HealthNews",
+      "publishedAt": "2026-11-28T06:13:13Z",
+      "description": "A Diretiva Delegada (UE) 2026/2055, adotada pela Comissão a 15 de setembro e publicada no Jornal Oficial da União Europeia a 26 de novembro, consagra o reconhecimento automático dos títulos e a autonomia do fisioterapeuta, exigindo 240 ECTS e mil horas de educação clínica. A transposição nacional tem prazo até 26 de maio de 2028",
+      "image": "https://www.google.com/s2/favicons?domain=data.europa.eu&sz=64"
+    },
+    {
+      "title": "Lisboa e INSA assinam protocolo sobre ambiente e saúde urbana",
+      "url": "https://healthnews.pt/2026/11/28/lisboa-e-insa-assinam-protocolo-sobre-ambiente-e-saude-urbana/",
+      "source": "HealthNews",
+      "publishedAt": "2026-11-28T06:12:59Z",
+      "description": "A Câmara Municipal de Lisboa e o Instituto Nacional de Saúde Doutor Ricardo Jorge vão cooperar em vigilância de vetores, qualidade do ar interior, temperaturas extremas, saúde ocupacional e nutrição, ao abrigo de um protocolo assinado na quinta-feira",
+      "image": ""
+    },
+    {
+      "title": "DGS soma 21 metas cumpridas, mas cancro do pulmão nas mulheres preocupa",
+      "url": "https://healthnews.pt/2026/11/28/dgs-soma-21-metas-cumpridas-mas-cancro-do-pulmao-nas-mulheres-preocupa/",
+      "source": "HealthNews",
+      "publishedAt": "2026-11-28T06:11:53Z",
+      "description": "Portugal já cumpriu 21 dos 37 objetivos de saúde do PNS 2030, mas a DGS assinala um aumento da mortalidade por tumor maligno do pulmão entre as mulheres, a par da tuberculose e do VIH acima das metas e de assimetrias regionais no saneamento",
+      "image": ""
+    },
+    {
+      "title": "Recomendação do médico pesa tanto como a decisão própria na vacina da gripe",
+      "url": "https://healthnews.pt/2026/11/28/recomendacao-do-medico-pesa-tanto-como-a-decisao-propria-na-vacina-da-gripe/",
+      "source": "HealthNews",
+      "publishedAt": "2026-11-28T06:10:13Z",
+      "description": "Cerca de 70% dos inquiridos que já receberam a vacina contra a gripe nesta campanha fizeram-no por iniciativa própria ou por recomendação médica, segundo o Vacinómetro, que ouviu 4.301 pessoas e estima em 47,5% a taxa de vacinados entre os grupos prioritários. A covid-19 continua muito atrás, com 21,6%",
+      "image": "https://www.google.com/s2/favicons?domain=dgs.pt&sz=64"
     },
     {
       "title": "DGS identifica progressos, mas alerta para desafios que persistem na saúde em Portugal",
@@ -48,36 +96,44 @@
       "publishedAt": "2026-11-27T17:45:08Z",
       "description": "Portugal regista uma evolução favorável na maioria dos indicadores, mas mantêm-se os desafios no cancro do pulmão nas mulheres, na tuberculose, no VIH e nas desigualdades regionais no acesso ao saneamento. Os dados foram divulgados esta sexta-feira pela Direção-Geral da Saúde.",
       "image": "https://cdn-images.rtp.pt/icm/noticias/images/65/65d0c0cdbceef7137afa2b7888400e1b?w=350&q=50&rect=0,0,1499,822&auto=format"
-    },
-    {
-      "title": "Médicos usaram óculos com IA na prova de acesso à especialidade",
-      "url": "https://www.rtp.pt/noticias/pais/medicos-usaram-oculos-com-ia-na-prova-de-acesso-a-especialidade_v1781928",
-      "source": "RTP Notícias",
-      "publishedAt": "2026-11-26T21:44:47Z",
-      "description": "Dois médicos foram apanhados a usar óculos com Inteligência Artificial na Prova Nacional de Acesso à formação especializada.",
-      "image": "https://cdn-images.rtp.pt/icm/images/ee/eedafda4b5825b2232464a76e523f6d6_N.jpg?"
-    },
-    {
-      "title": "Hospital de Santarém. Idoso esperou 13 dias por cirurgia num corredor",
-      "url": "https://www.rtp.pt/noticias/pais/hospital-de-santarem-idoso-esperou-13-dias-por-cirurgia-num-corredor_v1781905",
-      "source": "RTP Notícias",
-      "publishedAt": "2026-11-26T21:13:47Z",
-      "description": "Um idoso de 84 anos esperou 13 dias por uma cirurgia no corredor do hospital de Santarém.",
-      "image": "https://cdn-images.rtp.pt/icm/noticias/images/e0/e001c538b45669bfa5aad96a320d428c?w=350&q=50&rect=0,7,980,537&auto=format"
-    },
-    {
-      "title": "Ordem dos Médicos quer esclarecimentos sobre casos detetados na prova de acesso",
-      "url": "https://www.rtp.pt/noticias/pais/ordem-dos-medicos-quer-esclarecimentos-sobre-casos-detetados-na-prova-de-acesso_n1781826",
-      "source": "RTP Notícias",
-      "publishedAt": "2026-11-26T17:14:13Z",
-      "description": "A Ordem dos Médicos (OM) pediu esclarecimentos formais sobre dois candidatos apanhados com dispositivos eletrónicos durante a realização da Prova Nacional de Acesso, defendendo que devem ser \"cabalmente investigados\".",
-      "image": "https://cdn-images.rtp.pt/noticias/images/default_rtpnoticias.png?w=350&q=50&auto=format"
     }
   ],
   "world": [
     {
+      "title": "Natal deu à costa na Bulgária",
+      "url": "https://www.rtp.pt/noticias/mundo/natal-deu-a-costa-na-bulgaria_v1782294",
+      "source": "RTP Notícias",
+      "publishedAt": "2026-11-28T21:42:47Z",
+      "description": "O Natal chegou mais cedo às praias banhadas pelo Mar Negro. Com temperaturas abaixo de zero, o mar não convida a banhos mas há um bom motivo para uma visita à praia: um contentor com centenas de figuras de Natal.",
+      "image": "https://cdn-images.rtp.pt/icm/images/05/051cd7435a3bf2dcb3b14157ebd5733b_N.jpg?"
+    },
+    {
+      "title": "Itália avisa Zelensky para não levar guerra para o Mediterrâneo",
+      "url": "https://www.rtp.pt/noticias/mundo/italia-avisa-zelensky-para-nao-levar-guerra-para-o-mediterraneo_v1782289",
+      "source": "RTP Notícias",
+      "publishedAt": "2026-11-28T21:15:47Z",
+      "description": "O presidente ucraniano insiste na legitimidade do ataque a navios russos na Líbia mas admite que a operação não foi coordenada com os parceiros europeus. A primeira-ministra de Itália condena o ataque e diz que não aceita que o conflito alastre para o mar Mediterrâneo.",
+      "image": "https://cdn-images.rtp.pt/icm/images/76/76b95c13f46ed7d7e9adabc063ac8f50_N.jpg?"
+    },
+    {
+      "title": "Belém aguarda turistas e já celebra a chegada da época natalícia",
+      "url": "https://www.rtp.pt/noticias/mundo/belem-aguarda-turistas-e-ja-celebra-a-chegada-da-epoca-natalicia_v1782286",
+      "source": "RTP Notícias",
+      "publishedAt": "2026-11-28T20:57:48Z",
+      "description": "A cidade da Cisjordânia está decorada para o Natal e espera recuperar a afluência de turistas. O turismo é essencial para a criação de emprego e receita.",
+      "image": "https://cdn-images.rtp.pt/icm/images/3e/3e8cd52a1d94125ded156c15ed43133b_N.jpg?"
+    },
+    {
+      "title": "Milhares na rua em Tirana para exigir demissão do primeiro-ministro albanês",
+      "url": "https://www.rtp.pt/noticias/mundo/milhares-na-rua-em-tirana-para-exigir-demissao-do-primeiro-ministro-albanes_v1782285",
+      "source": "RTP Notícias",
+      "publishedAt": "2026-11-28T20:55:47Z",
+      "description": "O protesto em Tirana ficou marcado por confrontos com a polícia. Os manifestantes lançaram pedras e atacaram edifícios públicos depois de terem sido impedidos de chegar à residência oficial do chefe do Governo.",
+      "image": "https://cdn-images.rtp.pt/icm/images/c4/c4ad58785c884db804b588a695e768d0_N.jpg?"
+    },
+    {
       "title": "Situação \"catastrófica\" de fome afeta milhões no Iémen controlado pelos Houthis",
-      "url": "https://www.rtp.pt/noticias/guerra-no-medio-oriente/situacao-catastrofica-de-fome-afeta-milhoes-no-iemen-controlado-pelos-houthis_n1782260",
+      "url": "https://www.rtp.pt/noticias/mundo/situacao-catastrofica-de-fome-afeta-milhoes-no-iemen-controlado-pelos-houthis_n1782260",
       "source": "RTP Notícias",
       "publishedAt": "2026-11-28T19:53:51Z",
       "description": "Milhões de pessoas passam fome no norte do Iémen controlado pelos rebeldes Houthis, onde as organizações humanitárias enfrentam restrições e falta de financiamento, segundo o Conselho Norueguês para os Refugiados (NRC, sigla inglesa), que classifica a situação de \"catastrófica\".",
@@ -90,14 +146,6 @@
       "publishedAt": "2026-11-28T18:17:04Z",
       "description": "Oito países, entre os quais a França e o Reino Unido, apelaram à Autoridade Palestiniana para que realize eleições presidenciais e legislativas \"no primeiro trimestre de 2027\", de acordo com uma declaração conjunta hoje divulgada.",
       "image": "https://cdn-images.rtp.pt/noticias/images/default_rtpnoticias.png?w=350&q=50&auto=format"
-    },
-    {
-      "title": "Rotação no cargo de primeiro-ministro. Netanyahu propõe que Eisenkot seja o primeiro a exercer o poder",
-      "url": "https://www.rtp.pt/noticias/mundo/rotacao-no-cargo-de-primeiro-ministro-netanyahu-propoe-que-eisenkot-seja-o-primeiro-a-exercer-o-poder_n1782269",
-      "source": "RTP Notícias",
-      "publishedAt": "2026-11-28T17:47:30Z",
-      "description": "Depois de avançar com a fórmula de rotação no poder com o líder do partido Yashar, o primeiro-ministro cessante Bibi Netanyahu admite que seja Gadi Eisenkot a exercer em primeiro lugar as funções de primeiro-ministro de Israel.",
-      "image": "https://cdn-images.rtp.pt/icm/noticias/images/b0/b0df074f7d777b0d7260bde9a243f08e?w=350&q=50&rect=0,137,1500,822&auto=format"
     },
     {
       "title": "Greve global na Amazon une trabalhadores de 20 países na Black Friday",
@@ -116,14 +164,6 @@
       "image": "https://images.euronews.com/articles/stories/10/01/26/58/1200x675_cmsv2_1cd0ea77-16e6-54ec-8184-f499c6d46b4a-10012658.jpg"
     },
     {
-      "title": "Oposição política rejeita proposta dos militares para prolongar transição por mais dois anos",
-      "url": "https://www.rtp.pt/noticias/mundo/oposicao-politica-rejeita-proposta-dos-militares-para-prolongar-transicao-por-mais-dois-anos_n1782258",
-      "source": "RTP Notícias",
-      "publishedAt": "2026-11-28T16:17:35Z",
-      "description": "As coligações políticas guineenses Plataforma da Aliança Inclusiva (PAI-TR) e Aliança Patriótica Inclusiva - Cabas Garandi (API-CG) rejeitam o prolongamento do período de transição por mais dois anos, alertando para o \"risco de institucionalização de uma tutela militar\" no país.",
-      "image": "https://cdn-images.rtp.pt/noticias/images/default_rtpnoticias.png?w=350&q=50&auto=format"
-    },
-    {
       "title": "Confrontos em Tirana entre polícia e manifestantes que exigem demissão de Edi Rama",
       "url": "https://pt.euronews.com/2026/11/28/confrontos-em-tirana-entre-policia-e-manifestantes-que-exigem-demissao-de-edi-rama",
       "source": "Euronews",
@@ -132,28 +172,12 @@
       "image": "https://images.euronews.com/articles/stories/10/01/24/67/1200x675_cmsv2_3e3ff771-9f4a-5579-947f-d292b4dec155-10012467.jpg"
     },
     {
-      "title": "Meningite em Gaza. Autoridades alertam para risco de surto epidémico",
-      "url": "https://www.rtp.pt/noticias/mundo/meningite-em-gaza-autoridades-alertam-para-risco-de-surto-epidemico_v1782249",
-      "source": "RTP Notícias",
-      "publishedAt": "2026-11-28T14:37:47Z",
-      "description": "As autoridades de saúde alertam para o risco de um surto epidémico de meningite na Faixa de Gaza. Em apenas um mês registaram-se mais de 400 casos, principalmente entre crianças.",
-      "image": "https://cdn-images.rtp.pt/icm/images/58/58549bf9d4aef56c203006f7875ea550_N.jpg?"
-    },
-    {
       "title": "Espanha enfrenta eleições decisivas: Feijóo viaja a Ceuta e Sánchez passa dia em família",
       "url": "https://pt.euronews.com/2026/11/28/espanha-enfrenta-eleicoes-decisivas-feijoo-viaja-a-ceuta-e-sanchez-passa-dia-em-familia",
       "source": "Euronews",
       "publishedAt": "2026-11-28T14:24:47Z",
       "description": "Mais de 38,6 milhões de espanhóis votam este domingo nas eleições que podem mudar o governo ou manter Pedro Sánchez no cargo. Até lá, o dia em Espanha é de reflexão.",
       "image": "https://images.euronews.com/articles/stories/10/01/22/63/1200x675_cmsv2_c79e9881-588e-5736-b626-925190a11488-10012263.jpg"
-    },
-    {
-      "title": "Eleições em Espanha. Direita fechou campanha fora de Madrid",
-      "url": "https://www.rtp.pt/noticias/mundo/eleicoes-em-espanha-direita-fechou-campanha-fora-de-madrid_v1782241",
-      "source": "RTP Notícias",
-      "publishedAt": "2026-11-28T13:53:48Z",
-      "description": "Espanha vive hoje o dia de reflexão antes das eleições legislativas deste domingo. Estão em jogo os 350 lugares no Congresso, o Senado e o Governo do país. Os dois partidos da direita escolheram praças estratégicas fora de Madrid para o último grande apelo às urnas.",
-      "image": "https://cdn-images.rtp.pt/icm/images/25/25c0ebb419a4888898f396fad40167f2_N.jpg?"
     },
     {
       "title": "Polícia faz buscas a casa do antigo braço-direito de Marine Le Pen",
