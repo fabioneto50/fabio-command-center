@@ -1,6 +1,94 @@
 {
-  "updatedAt": "2026-11-30T01:24:43.347816Z",
+  "updatedAt": "2026-11-30T11:38:11.560332Z",
   "health": [
+    {
+      "title": "Greve na Saúde e de não docentes. Sindicato alerta para \"boicote das entidades empregadoras\"",
+      "url": "https://www.rtp.pt/noticias/politica/greve-na-saude-e-de-nao-docentes-sindicato-alerta-para-boicote-das-entidades-empregadoras_n1782501",
+      "source": "RTP Notícias",
+      "publishedAt": "2026-11-30T11:00:35Z",
+      "description": "A adesão à greve dos trabalhadores da Administração Pública ronda os 80 por cento no sector da Saúde e 70 por cento na Educação. Balanço feito pelo Sindicato Nacional dos Trabalhadores dos Serviços e Entidades com Fins Públicos, que alerta para algumas entidades que estarão a obrigar os trabalhadores a apresentarem-se ao serviço.",
+      "image": "https://cdn-images.rtp.pt/icm/noticias/images/42/425eefaae269845376ff7170ec78aac7.JPG?w=350&q=50&auto=format"
+    },
+    {
+      "title": "Sindicato denuncia falta de anestesiologistas no hospital pediátrico Dona Estefânia",
+      "url": "https://www.rtp.pt/noticias/pais/sindicato-denuncia-falta-de-anestesiologistas-no-hospital-pediatrico-dona-estefania_n1782489",
+      "source": "RTP Notícias",
+      "publishedAt": "2026-11-30T09:50:38Z",
+      "description": "O Sindicato dos Médicos da Zona Sul relata um cenário de falta de médicos anestesiologistas e tempos de espera que podem chegar aos quatro anos para cirurgias pediátricas. O sindicato exige que o Ministério da Saúde mobilize com urgência o recrutamento de profissionais e assuma a responsabilidade política pela decadência do hospital pediátrico.",
+      "image": "https://cdn-images.rtp.pt/icm/noticias/images/e6/e69f8eb1b3327f50c200324e17ac9dab?w=350&q=50&rect=0,0,1560,855&auto=format"
+    },
+    {
+      "title": "Ébola já matou mais de 6.000 pessoas no leste da República Democrática do Congo",
+      "url": "https://healthnews.pt/2026/11/30/ebola-ja-matou-mais-de-6-000-pessoas-no-leste-da-republica-democratica-do-congo/",
+      "source": "HealthNews",
+      "publishedAt": "2026-11-30T09:30:48Z",
+      "description": "Pelo menos 6.025 pessoas morreram devido ao surto de ébola que atinge o leste da República Democrática do Congo, onde foram registados 12.254 casos desde que a epidemia foi declarada, em meados de maio, segundo os dados mais recentes do Ministério da Saúde, divulgados no domingo.",
+      "image": ""
+    },
+    {
+      "title": "Diretor-geral da OMS diz que crianças cubanas não devem pagar o preço das sanções",
+      "url": "https://healthnews.pt/2026/11/30/diretor-geral-da-oms-diz-que-criancas-cubanas-nao-devem-pagar-o-preco-das-sancoes/",
+      "source": "HealthNews",
+      "publishedAt": "2026-11-30T07:34:55Z",
+      "description": "O diretor-geral da Organização Mundial da Saúde (OMS), Tedros Adhanom Ghebreyesus, apelou aos Estados Unidos para que levantem as sanções económicas impostas a Cuba, depois de visitar a ilha.",
+      "image": ""
+    },
+    {
+      "title": "Aviso de tsunami cancelado após sismo de magnitude 7,4 no Alasca",
+      "url": "https://healthnews.pt/2026/11/30/aviso-de-tsunami-cancelado-apos-sismo-de-magnitude-74-no-alasca/",
+      "source": "HealthNews",
+      "publishedAt": "2026-11-30T07:02:21Z",
+      "description": "Um aviso de tsunami para as ilhas Aleutas e as ilhas Pribilof, no Alasca, foi cancelado na segunda-feira, depois de um sismo de magnitude 7,4 ter atingido uma zona remota do arquipélago.",
+      "image": ""
+    },
+    {
+      "title": "Novo Nordisk traz nova opção oral para a gestão do peso a Portugal",
+      "url": "https://healthnews.pt/2026/11/30/novo-nordisk-traz-nova-opcao-oral-para-a-gestao-do-peso-a-portugal/",
+      "source": "HealthNews",
+      "publishedAt": "2026-11-30T07:00:07Z",
+      "description": "Artigo acessível apenas a profissionais de saúde. Registe-se",
+      "image": ""
+    },
+    {
+      "title": "Mais de metade dos diagnósticos de VIH na Europa foram tardios em 2025",
+      "url": "https://healthnews.pt/2026/11/30/mais-de-metade-dos-diagnosticos-de-vih-na-europa-foram-tardios-em-2025/",
+      "source": "HealthNews",
+      "publishedAt": "2026-11-30T06:41:52Z",
+      "description": "Quase 97 mil pessoas foram diagnosticadas com VIH em 2025, em 50 dos 53 países da Região Europeia da Organização Mundial da Saúde (OMS). Mais de metade dos diagnósticos foi tardia, segundo um relatório hoje divulgado pela OMS/Europa e pelo Centro Europeu de Prevenção e Controlo das Doenças (ECDC).",
+      "image": ""
+    },
+    {
+      "title": "Greve de 24 horas abrange saúde e trabalhadores não docentes",
+      "url": "https://healthnews.pt/2026/11/30/greve-de-24-horas-abrange-saude-e-trabalhadores-nao-docentes/",
+      "source": "HealthNews",
+      "publishedAt": "2026-11-30T06:38:16Z",
+      "description": "Os trabalhadores da saúde e os profissionais não docentes realizam hoje uma greve nacional de 24 horas, convocada pelo Sindicato Nacional dos Trabalhadores dos Serviços e de Entidades com Fins Públicos (STTS) e pelo Sindicato Nacional dos Trabalhadores do Estado, das Autarquias e de Entidades com Fins Públicos e Sociais (STMO), respetivamente.",
+      "image": ""
+    },
+    {
+      "title": "\"É o instrumento que resta\". Trabalhadores da Saúde e não docentes em greve",
+      "url": "https://www.rtp.pt/noticias/pais/e-o-instrumento-que-resta-trabalhadores-da-saude-e-nao-docentes-em-greve_n1782454",
+      "source": "RTP Notícias",
+      "publishedAt": "2026-11-30T06:13:22Z",
+      "description": "No domínio da Saúde, os profissionais reivindicam a valorização da carreira e mais recursos humanos. Na Educação, os trabalhadores não docentes exigem carreiras próprias, com tabelas remuneratórias específicas, e melhores condições laborais.",
+      "image": "https://cdn-images.rtp.pt/icm/noticias/images/c4/c444211e84f2d880ed141dbdaa9067b7?w=350&q=50&rect=0,52,1024,561&auto=format"
+    },
+    {
+      "title": "Ébola já matou mais de 6.000 pessoas na RDC",
+      "url": "https://healthnews.pt/2026/11/30/ebola-ja-matou-mais-de-6-000-pessoas-na-rdc/",
+      "source": "HealthNews",
+      "publishedAt": "2026-11-30T06:07:14Z",
+      "description": "O surto de ébola na República Democrática do Congo (RDC) provocou 6.025 mortes e 12.254 casos confirmados, segundo dados do Instituto Nacional de Saúde Pública (INSP) congolês relativos a 27 de novembro.",
+      "image": ""
+    },
+    {
+      "title": "OMS quer reforçar produção de vacinas e medicamentos na Venezuela",
+      "url": "https://healthnews.pt/2026/11/30/oms-quer-reforcar-producao-de-vacinas-e-medicamentos-na-venezuela/",
+      "source": "HealthNews",
+      "publishedAt": "2026-11-30T06:03:21Z",
+      "description": "O diretor-geral da Organização Mundial da Saúde (OMS), Tedros Adhanom Ghebreyesus, reafirmou o compromisso da agência das Nações Unidas de apoiar a Venezuela no reforço do sistema de saúde e na expansão da produção local de vacinas e medicamentos essenciais.",
+      "image": ""
+    },
     {
       "title": "Aulas em contexto hospitalar. Docentes procuram dar continuidade ao ensino",
       "url": "https://www.rtp.pt/noticias/pais/aulas-em-contexto-hospitalar-docentes-procuram-dar-continuidade-ao-ensino_v1782248",
@@ -8,192 +96,104 @@
       "publishedAt": "2026-11-28T14:32:47Z",
       "description": "Este ano letivo há 42 professores em mobilidade em instituições da área da Saúde. Entre outras funções, uma grande parte tenta dar continuidade ao ensino de crianças e jovens que passam longos períodos em unidades hospitalares, internados ou em tratamentos.",
       "image": "https://cdn-images.rtp.pt/icm/images/ea/ea012520ec7fe8e81b34017a5c80278a_N.jpg?"
-    },
-    {
-      "title": "Plano Nacional de Saúde 2030. Sífilis congénita e mortalidade infantil preocupam",
-      "url": "https://www.rtp.pt/noticias/pais/plano-nacional-de-saude-2030-sifilis-congenita-e-mortalidade-infantil-preocupam_v1782243",
-      "source": "RTP Notícias",
-      "publishedAt": "2026-11-28T13:57:47Z",
-      "description": "Notícia de RTP Notícias. Consulte o artigo na fonte original.",
-      "image": "https://cdn-images.rtp.pt/noticias/images/default_rtpnoticias.png?w=350&q=50&auto=format"
-    },
-    {
-      "title": "Adolescente hospitalizado após agressão em escola no Barreiro",
-      "url": "https://www.rtp.pt/noticias/pais/adolescente-hospitalizado-apos-agressao-em-escola-no-barreiro_n1782223",
-      "source": "RTP Notícias",
-      "publishedAt": "2026-11-28T11:01:08Z",
-      "description": "Um adolescente de 14 anos foi hospitalizado na sequência de agressões por parte de outro jovem. A informação foi confirmada este sábado à RTP pela GNR.",
-      "image": "https://cdn-images.rtp.pt/icm/noticias/images/e6/e64561120c7af8a02514e7b9497de9b9.jpg?w=350&q=50&auto=format"
-    },
-    {
-      "title": "Rangel leva a trégua dos cereais ao Conselho de Segurança",
-      "url": "https://healthnews.pt/2026/11/28/rangel-leva-a-tregua-dos-cereais-ao-conselho-de-seguranca/",
-      "source": "HealthNews",
-      "publishedAt": "2026-11-28T06:17:50Z",
-      "description": "O ministro dos Negócios Estrangeiros afirmou hoje, em Paris, que Portugal vai usar a presidência do Conselho de Segurança da ONU, em janeiro de 2027, para procurar tréguas em passagens marítimas estratégicas que permitam a livre circulação de bens alimentares, face aos ataques no estreito de Ormuz, no mar Vermelho, no canal do Suez e no estreito de Bab-el-Mandeb",
-      "image": ""
-    },
-    {
-      "title": "Cirurgia geral chega ao centro de saúde de Mogadouro uma manhã por mês",
-      "url": "https://healthnews.pt/2026/11/28/cirurgia-geral-chega-ao-centro-de-saude-de-mogadouro-uma-manha-por-mes/",
-      "source": "HealthNews",
-      "publishedAt": "2026-11-28T06:16:47Z",
-      "description": "O Centro de Saúde de Mogadouro passa a ter consulta descentralizada de cirurgia geral, com primeiras consultas e subsequentes uma manhã por mês e pequenas cirurgias à tarde, após referenciação pelos médicos de família, anunciou a ULS do Nordeste",
-      "image": ""
-    },
-    {
-      "title": "Dezembro à porta: DGS quer vulneráveis vacinados antes dos convívios",
-      "url": "https://healthnews.pt/2026/11/28/dezembro-a-porta-dgs-quer-vulneraveis-vacinados-antes-dos-convivios/",
-      "source": "HealthNews",
-      "publishedAt": "2026-11-28T06:15:33Z",
-      "description": "Rita Sá Machado diz que os indicadores ainda não apontam para a fase epidémica da gripe, mas a Direção-Geral da Saúde quer adiantar a vacinação dos grupos mais vulneráveis antes de dezembro, mês de convívios. Sobre a nova variante da covid-19 PJ.2.1, garante que não há motivos de alerta",
-      "image": ""
-    },
-    {
-      "title": "Pinhal Interior ganha laboratório de plantas para reflorestar o território",
-      "url": "https://healthnews.pt/2026/11/28/pinhal-interior-ganha-laboratorio-de-plantas-para-reflorestar-o-territorio/",
-      "source": "HealthNews",
-      "publishedAt": "2026-11-28T06:14:02Z",
-      "description": "A ADXTUR, a Fundação Aga Khan Portugal e o Município de Miranda do Corvo assinaram um acordo para instalar, em Miranda do Corvo, uma unidade-piloto de biotecnologia vegetal financiada com 500 mil euros, destinada a produzir plantas autóctones para reflorestação e a reduzir a dependência nacional de material vegetal importado.",
-      "image": ""
-    },
-    {
-      "title": "Fisioterapeutas passam a poder diagnosticar sem receita médica ao abrigo da nova diretiva europeia",
-      "url": "https://healthnews.pt/2026/11/28/fisioterapeutas-passam-a-poder-diagnosticar-sem-receita-medica-ao-abrigo-da-nova-diretiva-europeia/",
-      "source": "HealthNews",
-      "publishedAt": "2026-11-28T06:13:13Z",
-      "description": "A Diretiva Delegada (UE) 2026/2055, adotada pela Comissão a 15 de setembro e publicada no Jornal Oficial da União Europeia a 26 de novembro, consagra o reconhecimento automático dos títulos e a autonomia do fisioterapeuta, exigindo 240 ECTS e mil horas de educação clínica. A transposição nacional tem prazo até 26 de maio de 2028",
-      "image": "https://www.google.com/s2/favicons?domain=data.europa.eu&sz=64"
-    },
-    {
-      "title": "Lisboa e INSA assinam protocolo sobre ambiente e saúde urbana",
-      "url": "https://healthnews.pt/2026/11/28/lisboa-e-insa-assinam-protocolo-sobre-ambiente-e-saude-urbana/",
-      "source": "HealthNews",
-      "publishedAt": "2026-11-28T06:12:59Z",
-      "description": "A Câmara Municipal de Lisboa e o Instituto Nacional de Saúde Doutor Ricardo Jorge vão cooperar em vigilância de vetores, qualidade do ar interior, temperaturas extremas, saúde ocupacional e nutrição, ao abrigo de um protocolo assinado na quinta-feira",
-      "image": ""
-    },
-    {
-      "title": "DGS soma 21 metas cumpridas, mas cancro do pulmão nas mulheres preocupa",
-      "url": "https://healthnews.pt/2026/11/28/dgs-soma-21-metas-cumpridas-mas-cancro-do-pulmao-nas-mulheres-preocupa/",
-      "source": "HealthNews",
-      "publishedAt": "2026-11-28T06:11:53Z",
-      "description": "Portugal já cumpriu 21 dos 37 objetivos de saúde do PNS 2030, mas a DGS assinala um aumento da mortalidade por tumor maligno do pulmão entre as mulheres, a par da tuberculose e do VIH acima das metas e de assimetrias regionais no saneamento",
-      "image": ""
-    },
-    {
-      "title": "Recomendação do médico pesa tanto como a decisão própria na vacina da gripe",
-      "url": "https://healthnews.pt/2026/11/28/recomendacao-do-medico-pesa-tanto-como-a-decisao-propria-na-vacina-da-gripe/",
-      "source": "HealthNews",
-      "publishedAt": "2026-11-28T06:10:13Z",
-      "description": "Cerca de 70% dos inquiridos que já receberam a vacina contra a gripe nesta campanha fizeram-no por iniciativa própria ou por recomendação médica, segundo o Vacinómetro, que ouviu 4.301 pessoas e estima em 47,5% a taxa de vacinados entre os grupos prioritários. A covid-19 continua muito atrás, com 21,6%",
-      "image": "https://www.google.com/s2/favicons?domain=dgs.pt&sz=64"
-    },
-    {
-      "title": "DGS identifica progressos, mas alerta para desafios que persistem na saúde em Portugal",
-      "url": "https://www.rtp.pt/noticias/pais/dgs-identifica-progressos-mas-alerta-para-desafios-que-persistem-na-saude-em-portugal_n1782114",
-      "source": "RTP Notícias",
-      "publishedAt": "2026-11-27T17:45:08Z",
-      "description": "Portugal regista uma evolução favorável na maioria dos indicadores, mas mantêm-se os desafios no cancro do pulmão nas mulheres, na tuberculose, no VIH e nas desigualdades regionais no acesso ao saneamento. Os dados foram divulgados esta sexta-feira pela Direção-Geral da Saúde.",
-      "image": "https://cdn-images.rtp.pt/icm/noticias/images/65/65d0c0cdbceef7137afa2b7888400e1b?w=350&q=50&rect=0,0,1499,822&auto=format"
     }
   ],
   "world": [
     {
-      "title": "Direita garante maioria nas eleições espanholas e PP apresenta Feijóo como novo primeiro-ministro",
-      "url": "https://www.rtp.pt/noticias/mundo/direita-garante-maioria-nas-eleicoes-espanholas-e-pp-apresenta-feijoo-como-novo-primeiro-ministro_e1782338",
-      "source": "RTP Notícias",
-      "publishedAt": "2026-11-29T23:26:18Z",
-      "description": "Este domingo foi dia de legislativas antecipadas em Espanha. A direita garantiu a maioria dos lugares no parlamento e Pedro Sánchez deixa a governação.",
-      "image": "https://cdn-images.rtp.pt/icm/noticias/images/60/60e96ab933227d53d5f2def12053570a?w=350&q=50&rect=0,89,1500,822&auto=format"
-    },
-    {
-      "title": "Pedro Sánchez despede-se do governo no que diz ser \"uma noite triste para o país\"",
-      "url": "https://www.rtp.pt/noticias/mundo/pedro-sanchez-despede-se-do-governo-no-que-diz-ser-uma-noite-triste-para-o-pais_v1782436",
-      "source": "RTP Notícias",
-      "publishedAt": "2026-11-29T23:22:48Z",
-      "description": "O presidente do Partido Socialista espanhol (PSOE) e primeiro-ministro cessante, Pedro Sánchez, reconheceu a vitória do Partido Popular (PP) nas legislativas mas deixou a certeza de que os socialistas voltarão a governar, sublinhando uma mensagem de esperança.",
-      "image": "https://cdn-images.rtp.pt/icm/images/7a/7a5f19cab08dd085c59b759084f60d17_N.jpg?"
-    },
-    {
-      "title": "\"Missão cumprida\". Assim começou o discurso de Santiago Abascal aos seus apoiantes",
-      "url": "https://www.rtp.pt/noticias/mundo/missao-cumprida-assim-comecou-o-discurso-de-santiago-abascal-aos-seus-apoiantes_v1782434",
-      "source": "RTP Notícias",
-      "publishedAt": "2026-11-29T23:13:53Z",
-      "description": "Notícia de RTP Notícias. Consulte o artigo na fonte original.",
-      "image": "https://cdn-images.rtp.pt/icm/images/26/268329b228b906f783adfd92e2f626ad_N.jpg?"
-    },
-    {
-      "title": "Núñez Feijóo falou aos apoiantes: \"O PP voltou a ganhar as eleições\"",
-      "url": "https://www.rtp.pt/noticias/mundo/nunez-feijoo-falou-aos-apoiantes-o-pp-voltou-a-ganhar-as-eleicoes_v1782433",
-      "source": "RTP Notícias",
-      "publishedAt": "2026-11-29T23:13:47Z",
-      "description": "O presidente do Partido Popular espanhol (PP, direita), Alberto Núñez Feijóo, disse hoje que Espanha votou por uma \"mudança contundente\" nas eleições deste domingo e deu como certo que será primeiro-ministro: \"Espanha pediu mudança e uma mudança contundente\".",
-      "image": "https://cdn-images.rtp.pt/icm/images/aa/aae9033c7f81a566a9b970f4c1255786_N.jpg?"
-    },
-    {
-      "title": "Montenegro felicita Feijóo pela sua vitória e espera trabalho conjunto",
-      "url": "https://www.rtp.pt/noticias/mundo/montenegro-felicita-feijoo-pela-sua-vitoria-e-espera-trabalho-conjunto_n1782428",
-      "source": "RTP Notícias",
-      "publishedAt": "2026-11-29T22:28:43Z",
-      "description": "O primeiro-ministro português felicitou hoje o líder do Partido Popular (PP), Alberto Núñez Feijóo, pela sua vitória nas eleições legislativas em Espanha, salientando o seu profundo conhecimento de Portugal e a expectativa de um trabalho conjunto.",
-      "image": "https://cdn-images.rtp.pt/noticias/images/default_rtpnoticias.png?w=350&q=50&auto=format"
-    },
-    {
-      "title": "PP e Vox com maioria absoluta com 60% dos votos contados",
-      "url": "https://www.rtp.pt/noticias/mundo/pp-e-vox-com-maioria-absoluta-com-60-dos-votos-contados_n1782417",
-      "source": "RTP Notícias",
-      "publishedAt": "2026-11-29T21:47:24Z",
-      "description": "O Partido Popular (direita) e o Vox (extrema-direita) atingiram maioria absoluta nas eleições legislativas realizadas hoje em Espanha, segundo o número estimado de lugares alcançados no parlamento quando estavam contados cerca de 60% dos votos.",
-      "image": "https://cdn-images.rtp.pt/noticias/images/default_rtpnoticias.png?w=350&q=50&auto=format"
-    },
-    {
-      "title": "Albânia: confrontos pelo segundo dia enquanto manifestantes exigem demissão do primeiro-ministro",
-      "url": "https://pt.euronews.com/video/2026/11/29/albania-confrontos-pelo-segundo-dia-enquanto-manifestantes-exigem-demissao-do-primeiro-min",
+      "title": "Europa consegue produzir materiais especializados para produtos mais seguros? Pergunte ao chatbot IA Euronews",
+      "url": "https://pt.euronews.com/2026/11/30/europa-consegue-produzir-materiais-especializados-para-produtos-mais-seguros-pergunte-ao-c",
       "source": "Euronews",
-      "publishedAt": "2026-11-29T21:26:22Z",
-      "description": "Confrontos entre polícia e manifestantes antigovernamentais voltaram a registar‑se em Tirana, domingo, 29 de novembro de 2026. Exigem a demissão do primeiro‑ministro Edi Rama",
-      "image": "https://images.euronews.com/articles/stories/10/01/32/62/1200x675_cmsv2_0b4f5986-1ce3-5285-87e2-ddaf87894533-10013262.jpg"
+      "publishedAt": "2026-11-30T11:35:36Z",
+      "description": "Na UE, o setor de materiais avançados reúne 15.000 empresas e gera cerca de 750 mil milhões de euros. Até 2035, o bloco quer liderar em materiais seguros e sustentáveis; pergunte ao chatbot de IA da Euronews.",
+      "image": "https://images.euronews.com/articles/stories/10/00/58/52/1200x675_cmsv2_5dba8042-b10f-5ba5-b3cd-d284b500d928-10005852.jpg"
     },
     {
-      "title": "Ucrânia: ataques russos em Zaporizhzhia e Odessa matam duas mulheres e ferem pelo menos 10 pessoas",
-      "url": "https://pt.euronews.com/video/2026/11/29/ucrania-ataques-russos-em-zaporizhzhia-e-odessa-matam-duas-mulheres-e-ferem-pelo-menos-10",
+      "title": "Notícias do dia | 30 de novembro 2026 - Tarde",
+      "url": "https://pt.euronews.com/video/2026/11/30/noticias-do-dia-30-de-novembro-2026-tarde",
       "source": "Euronews",
-      "publishedAt": "2026-11-29T20:20:05Z",
-      "description": "Dois mortos e oito feridos em ataques russos noturnos contra as regiões ucranianas de Zaporizhzhia e Odessa; entre os feridos está uma menina de 14 anos, resgatada dos escombros em Zaporizhzhia, cuja mãe morreu.",
-      "image": "https://images.euronews.com/articles/stories/10/01/32/49/1200x675_cmsv2_05a6d6da-cdec-59f8-8de8-fa0ef0334220-10013249.jpg"
+      "publishedAt": "2026-11-30T11:00:07Z",
+      "description": "Fique a par das notícias mais importantes de toda a Europa e não só, a 30 de novembro de 2026 - últimas notícias, notícias de última hora, mundo, negócios, entretenimento, política, cultura, viagens.",
+      "image": "https://images.euronews.com/articles/stories/10/01/40/30/1200x675_cmsv2_7f3d9b84-c624-520b-a2fe-3b8d543182ec-10014030.jpg"
     },
     {
-      "title": "Sondagens após o fecho das urnas apontam para uma maioria do PP e do Vox para governar",
-      "url": "https://pt.euronews.com/2026/11/29/pp-e-vox-podem-alcancar-maioria-indicam-sondagens-a-boca-das-urnas",
+      "title": "Espanha: Pedro Sánchez demite-se do cargo de secretário-geral do PSOE",
+      "url": "https://pt.euronews.com/2026/11/30/espanha-pedro-sanchez-demite-se-do-cargo-de-secretario-geral-do-psoe",
       "source": "Euronews",
-      "publishedAt": "2026-11-29T20:04:20Z",
-      "description": "O bloco conservador poderá obter entre 175 e 184 lugares, incluindo dois deputados da União do Povo Navarro. O PSOE poderá manter ou melhorar o resultado de 2023, com 119 a 124 lugares, enquanto a Frente Amplio deverá eleger cerca de dez deputados, insuficientes para garantir uma maioria à esquerda.",
-      "image": "https://images.euronews.com/articles/stories/10/01/31/88/1200x675_cmsv2_a35902db-0889-57ea-8db6-0af00a48d13a-10013188.jpg"
+      "publishedAt": "2026-11-30T10:54:46Z",
+      "description": "Pedro Sánchez abandona a secretaria-geral do PSOE após o recuo eleitoral. Uma comissão de gestão conduzirá o partido até maio, enquanto o PP mantém abertas as opções para uma eventual investidura de Feijóo.",
+      "image": "https://images.euronews.com/articles/stories/10/01/38/88/1200x675_cmsv2_896ab6c9-9f82-529c-a60d-335e3fb5ac7f-10013888.jpg"
     },
     {
-      "title": "Suíça deverá aliviar regras de exportação de armas em referendo renhido",
-      "url": "https://pt.euronews.com/2026/11/29/suica-devera-aliviar-regras-de-exportacao-de-armas-em-referendo-renhido",
+      "title": "Bulgária enfrenta vaga de frio: falhas de energia e transportes afetados, centenas de pessoas retidas",
+      "url": "https://pt.euronews.com/2026/11/30/bulgaria-enfrenta-vaga-de-frio-falhas-de-energia-e-transportes-afetados-centenas-de-pessoa",
       "source": "Euronews",
-      "publishedAt": "2026-11-29T17:07:32Z",
-      "description": "Projeções iniciais indicam que 54% dos eleitores suíços aprovaram, em referendo, facilitar a exportação de armas, após várias decisões que flexibilizaram as regras.",
-      "image": "https://images.euronews.com/articles/stories/10/01/30/73/1200x675_cmsv2_3a232d3b-83da-5bae-a776-c876f3c356b1-10013073.jpg"
+      "publishedAt": "2026-11-30T10:52:06Z",
+      "description": "Cortes de eletricidade afetaram centenas de locais em várias regiões. Em alguns pontos, árvores e ramos caídos danificaram linhas aéreas.",
+      "image": "https://images.euronews.com/articles/stories/10/01/38/86/1200x675_cmsv2_4e84a9fc-a698-507c-8317-071033f06764-10013886.jpg"
     },
     {
-      "title": "Notícias do dia | 29 de novembro 2026 - Noite",
-      "url": "https://pt.euronews.com/video/2026/11/29/noticias-do-dia-29-de-novembro-2026-noite",
+      "title": "Nicolas Sarkozy aguarda veredito após recurso no caso de financiamento líbio",
+      "url": "https://pt.euronews.com/2026/11/30/nicolas-sarkozy-aguarda-veredito-apos-recurso-no-caso-de-financiamento-libio",
       "source": "Euronews",
-      "publishedAt": "2026-11-29T17:00:35Z",
-      "description": "Fique a par das notícias mais importantes de toda a Europa e não só, a 29 de novembro de 2026 - últimas notícias, notícias de última hora, mundo, negócios, entretenimento, política, cultura, viagens.",
-      "image": "https://images.euronews.com/articles/stories/10/01/32/04/1200x675_cmsv2_737a768a-f8be-5653-9cdb-6a33c44e3605-10013204.jpg"
+      "publishedAt": "2026-11-30T10:43:35Z",
+      "description": "Em primeira instância, Nicolas Sarkozy foi condenado a cinco anos de prisão por associação criminosa no caso das suspeitas de financiamento líbio da sua campanha, tornando-se o primeiro antigo presidente da República a ser encarcerado.",
+      "image": "https://images.euronews.com/articles/stories/10/01/32/85/1200x675_cmsv2_d57a66e1-ff75-5a7a-8163-aa606d1c03c0-10013285.jpg"
     },
     {
-      "title": "Ex-presidente das Filipinas enfrenta TPI por homicídios relacionados com a guerra contra a droga",
-      "url": "https://pt.euronews.com/2026/11/29/ex-presidente-das-filipinas-enfrenta-tpi-por-homicidios-relacionados-com-a-guerra-contra-a",
+      "title": "China faz regressar à Terra nave Shenzhou-23 com primeiro astronauta estrangeiro",
+      "url": "https://pt.euronews.com/2026/11/30/china-faz-regressar-a-terra-nave-shenzhou-23-com-primeiro-astronauta-estrangeiro",
       "source": "Euronews",
-      "publishedAt": "2026-11-29T16:57:38Z",
-      "description": "Rodrigo Duterte vai a julgamento esta segunda-feira no Tribunal Penal Internacional, acusado de ter supervisionado uma campanha de execuções extrajudiciais no âmbito das suas medidas de repressão ao tráfico de droga, que, segundo os procuradores, constituem crimes contra a humanidade.",
-      "image": "https://images.euronews.com/articles/stories/10/01/29/24/1200x675_cmsv2_3301bdfc-cd50-5b2d-8202-a9efde04b370-10012924.jpg"
+      "publishedAt": "2026-11-30T10:40:33Z",
+      "description": "Paquistão e China mantêm estreita parceria diplomática e estratégica e, em fevereiro de 2025, acordaram um programa de formação governamental chinês para astronautas paquistaneses.",
+      "image": "https://images.euronews.com/articles/stories/10/01/37/85/1200x675_cmsv2_618526dc-c29c-5825-859f-8a8898dffd18-10013785.jpg"
+    },
+    {
+      "title": "Sánchez demite-se do cargo de secretário-geral do PSOE após derrota eleitoral",
+      "url": "https://www.rtp.pt/noticias/mundo/sanchez-demite-se-do-cargo-de-secretario-geral-do-psoe-apos-derrota-eleitoral_n1782496",
+      "source": "RTP Notícias",
+      "publishedAt": "2026-11-30T10:37:31Z",
+      "description": "A decisão foi tomada numa reunião da Comissão Executiva do PSOE, que se juntou para analisar os resultados eleitorais, prestar esclarecimentos e indicar o que se segue a partir de agora.",
+      "image": "https://cdn-images.rtp.pt/icm/noticias/images/6e/6e6dd69045d42bf81478ea14ee80dcb0.JPG?w=350&q=50&auto=format"
+    },
+    {
+      "title": "Espanha vira à direita. O que falta para se consumar a aliança entre PP e Vox?",
+      "url": "https://www.rtp.pt/noticias/mundo/espanha-vira-a-direita-o-que-falta-para-se-consumar-a-alianca-entre-pp-e-vox_n1782492",
+      "source": "RTP Notícias",
+      "publishedAt": "2026-11-30T10:30:47Z",
+      "description": "Oito anos e meio depois de perder o poder devido a uma moção de censura, o PP deverá voltar a governar a Espanha através de uma coligação com a extrema-direita. Para isso, precisa de levar a cabo negociações e Feijóo terá de conquistar a confiança do Congresso.",
+      "image": "https://cdn-images.rtp.pt/icm/noticias/images/f2/f2f3f069bc001a3e7933213fd65be749.JPG?w=350&q=50&auto=format"
+    },
+    {
+      "title": "Fecho de fronteira. Rússia acusa Estónia de política hostil",
+      "url": "https://www.rtp.pt/noticias/mundo/fecho-de-fronteira-russia-acusa-estonia-de-politica-hostil_n1782491",
+      "source": "RTP Notícias",
+      "publishedAt": "2026-11-30T10:11:49Z",
+      "description": "A Estónia, membro da União Europeia e da NATO, prepara-se para fechar por seis meses a fronteira com a Rússia. O encerramento foi anunciado há duas semanas, depois de uma tentativa de incêndio numa fábrica de drones que, no entender do Governo estónio, partiu de Moscovo.",
+      "image": "https://cdn-images.rtp.pt/icm/noticias/images/2d/2d05698217f65bd73db67ee9327e50f1.JPG?w=350&q=50&auto=format"
+    },
+    {
+      "title": "\"Sr. Nvidia\" vai ao Congresso. Algumas perguntas para Jensen Huang",
+      "url": "https://www.rtp.pt/noticias/mundo/sr-nvidia-vai-ao-congresso-algumas-perguntas-para-jensen-huang_n1782486",
+      "source": "RTP Notícias",
+      "publishedAt": "2026-11-30T10:10:22Z",
+      "description": "O Congresso norte-americano prepara-se para \"cilindrar\" o fundador da Nvidia e perceber se a segurança nacional dos Estados Unidos foi ou não posta em causa devido a um caso extraconjugal com uma alegada espiã chinesa. A BBC escreve que \"é provável\" que os congressistas queiram saber quando começou a relação, quanto tempo durou, sobre o que conversaram e outras questões de…",
+      "image": "https://cdn-images.rtp.pt/icm/noticias/images/0a/0afd6a3aea38f484bb4eb8f2868444ad?w=350&q=50&rect=0,36,1500,822&auto=format"
+    },
+    {
+      "title": "Seis mil mortos devido ao surto de ébola no Congo",
+      "url": "https://www.rtp.pt/noticias/mundo/seis-mil-mortos-devido-ao-surto-de-ebola-no-congo_n1782487",
+      "source": "RTP Notícias",
+      "publishedAt": "2026-11-30T09:16:22Z",
+      "description": "Pelo menos 6.000 pessoas morreram devido ao surto de ébola que se propaga rapidamente no leste do Congo, enquanto os profissionais de saúde sofrem ataques e desinformação, segundo dados mais recentes do Governo divulgados no domingo.",
+      "image": "https://cdn-images.rtp.pt/icm/noticias/images/36/36995382ac0704cfe4016c74d5579619?w=350&q=50&rect=0,0,1499,822&auto=format"
+    },
+    {
+      "title": "ONU alerta para a chegada à América Latina de centros de burla online",
+      "url": "https://www.rtp.pt/noticias/mundo/onu-alerta-para-a-chegada-a-america-latina-de-centros-de-burla-online_n1782484",
+      "source": "RTP Notícias",
+      "publishedAt": "2026-11-30T09:10:50Z",
+      "description": "A Organização das Nações Unidas alertou hoje para a chegada à América Latina de organizações criminosas asiáticas que estão a criar centros de burla online, nos quais forçam as vítimas de tráfico humano a cometer fraudes.",
+      "image": "https://cdn-images.rtp.pt/icm/noticias/images/1a/1a0efcc6b3564b41f29f60a2afb19cae?w=350&q=50&rect=0,0,1499,822&auto=format"
     }
   ]
 }
