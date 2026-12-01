@@ -1,6 +1,78 @@
 {
-  "updatedAt": "2026-12-01T02:08:10.032195Z",
+  "updatedAt": "2026-12-01T19:20:06.920611Z",
   "health": [
+    {
+      "title": "Serviço de radioterapia no Hospital de Évora só reabre daqui a seis meses",
+      "url": "https://www.rtp.pt/noticias/pais/servico-de-radioterapia-no-hospital-de-evora-so-reabre-daqui-a-seis-meses_v1782738",
+      "source": "RTP Notícias",
+      "publishedAt": "2026-12-01T13:33:47Z",
+      "description": "O serviço de radioterapia do Hospital de Évora encerrou em junho para a instalação de novos equipamentos. A previsão era que reabrisse passado três meses, mas continua fechado e os doentes desesperam com as longas viagens para cumprirem os tratamentos.",
+      "image": "https://cdn-images.rtp.pt/icm/images/d1/d1bde41db6319d3cf122d25ddb645642_N.jpg?"
+    },
+    {
+      "title": "Desenvolvimento humano mundial não atinge nível “muito elevado” até 2060",
+      "url": "https://healthnews.pt/2026/12/01/desenvolvimento-humano-mundial-nao-atinge-nivel-muito-elevado-ate-2060/",
+      "source": "HealthNews",
+      "publishedAt": "2026-12-01T12:32:42Z",
+      "description": "O desenvolvimento humano avança ao ritmo mais lento desde 1990, excluindo os anos mais críticos da pandemia, e a meta de atingir um nível \"muito elevado\" passou de 2030 para 2060, segundo a ONU",
+      "image": ""
+    },
+    {
+      "title": "SPMI cria núcleo para preparar internistas para a saúde digital e a IA",
+      "url": "https://healthnews.pt/2026/12/01/spmi-cria-nucleo-para-preparar-internistas-para-a-saude-digital-e-a-ia/",
+      "source": "HealthNews",
+      "publishedAt": "2026-12-01T12:09:21Z",
+      "description": "A Sociedade Portuguesa de Medicina Interna criou o Núcleo de Estudos de Saúde Digital e Inteligência Artificial, coordenado por Marli Cruz, para capacitar os médicos internistas na utilização segura e eficaz de ferramentas digitais e de inteligência artificial na prática clínica",
+      "image": ""
+    },
+    {
+      "title": "Informar sem Dramatizar: mais de 8.000 alunos já falaram de doenças raras nas escolas",
+      "url": "https://healthnews.pt/2026/12/01/informar-sem-dramatizar-mais-de-8-000-alunos-ja-falaram-de-doencas-raras-nas-escolas/",
+      "source": "HealthNews",
+      "publishedAt": "2026-12-01T12:02:51Z",
+      "description": "O projeto ‘Informar Sem Dramatizar’, da RD - Portugal, prepara a edição de 2026-2027 com mais de 8.000 alunos alcançados do pré-escolar ao secundário. Materiais adaptados e partilha em casa sustentam uma iniciativa que aposta nas crianças como motor de informação e sensibilização",
+      "image": ""
+    },
+    {
+      "title": "Portugal assinala pela primeira vez o Dia da Genética e Saúde com a atrofia muscular espinhal no centro do debate",
+      "url": "https://healthnews.pt/2026/12/01/portugal-assinala-pela-primeira-vez-o-dia-da-genetica-e-saude-com-a-atrofia-muscular-espinhal-no-centro-do-debate/",
+      "source": "HealthNews",
+      "publishedAt": "2026-12-01T11:49:34Z",
+      "description": "A Sociedade Portuguesa de Genética Humana e a APN promovem a 6 de dezembro a primeira edição do Dia da Genética e Saúde, dedicada à atrofia muscular espinhal. A iniciativa coincide com os 30 anos da SPGH e procura aproximar a genética da população",
+      "image": ""
+    },
+    {
+      "title": "ULSBE realiza primeiras cirurgias ao queratocone e cria consulta de Córnea",
+      "url": "https://healthnews.pt/2026/12/01/ulsbe-realiza-primeiras-cirurgias-ao-queratocone-e-cria-consulta-de-cornea/",
+      "source": "HealthNews",
+      "publishedAt": "2026-12-01T11:43:30Z",
+      "description": "A Unidade Local de Saúde de Barcelos/Esposende realizou as duas primeiras cirurgias de implante de anéis intraestromais corneanos, alargando a resposta em Córnea e Segmento Anterior a cerca de 400 a 500 utentes dos dois concelhos",
+      "image": ""
+    },
+    {
+      "title": "Liderança transformacional na saúde",
+      "url": "https://healthnews.pt/2026/12/01/lideranca-transformacional-na-saude/",
+      "source": "HealthNews",
+      "publishedAt": "2026-12-01T11:33:31Z",
+      "description": "Humberto Domingues: Enf. Espec. Enfermagem Comunitária e Saúde Pública; Mestre em Sociologia da Saúde",
+      "image": ""
+    },
+    {
+      "title": "A doença não espera pelos primeiros sintomas",
+      "url": "https://healthnews.pt/2026/12/01/423909/",
+      "source": "HealthNews",
+      "publishedAt": "2026-12-01T10:56:56Z",
+      "description": "Nuno Marques: Diretor-Geral da Associação Nacional dos Laboratórios Clínicos (ANL)",
+      "image": ""
+    },
+    {
+      "title": "Açores vão avaliar alargamento do rastreio de H. pylori a outras ilhas",
+      "url": "https://healthnews.pt/2026/12/01/acores-vao-avaliar-alargamento-do-rastreio-de-h-pylori-a-outras-ilhas/",
+      "source": "HealthNews",
+      "publishedAt": "2026-12-01T08:27:06Z",
+      "description": "O Programa de Rastreio Oportunístico de Helicobacter pylori, desenvolvido na ilha Terceira, registou uma taxa de erradicação da infeção superior a 95% após o tratamento de primeira linha, entre os participantes que completaram o protocolo de avaliação. Os resultados do projeto-piloto, coordenado pelo Centro de Oncologia dos Açores, foram apresentados em Lisboa.",
+      "image": ""
+    },
     {
       "title": "Greve afetou serviços de saúde e encerra escolas em todo o país",
       "url": "https://www.rtp.pt/noticias/economia/greve-afetou-servicos-de-saude-e-encerra-escolas-em-todo-o-pais_v1782624",
@@ -24,176 +96,104 @@
       "publishedAt": "2026-11-30T14:19:47Z",
       "description": "A Liga Portuguesa uniu-se à Liga Italiana Contra o Cancro e desafiou alunos da Escola de Hotelaria do Porto a criar receitas mais saudáveis.",
       "image": "https://cdn-images.rtp.pt/icm/noticias/images/bb/bb9443f3308ad5f83a2eec98ac7d7c4f.jpg?w=350&q=50&auto=format"
-    },
-    {
-      "title": "Brokerslink junta 480 profissionais de 96 países em Istambul e prepara pool multinacional de seguros de pessoas",
-      "url": "https://healthnews.pt/2026/11/30/brokerslink-junta-480-profissionais-de-96-paises-em-istambul-e-prepara-pool-multinacional-de-seguros-de-pessoas/",
-      "source": "HealthNews",
-      "publishedAt": "2026-11-30T12:30:58Z",
-      "description": "A rede internacional fundada pela MDS reuniu 480 profissionais de 96 países em Istambul e anunciou para 2027 uma pool multinacional de seguros de pessoas com a Insurope. Os seguros de pessoas já valem 27 mil milhões de dólares na rede, quase um terço do volume total gerido",
-      "image": ""
-    },
-    {
-      "title": "Greve na Saúde e de não docentes. Sindicato alerta para \"boicote das entidades empregadoras\"",
-      "url": "https://www.rtp.pt/noticias/politica/greve-na-saude-e-de-nao-docentes-sindicato-alerta-para-boicote-das-entidades-empregadoras_n1782501",
-      "source": "RTP Notícias",
-      "publishedAt": "2026-11-30T11:00:35Z",
-      "description": "A adesão à greve dos trabalhadores da Administração Pública ronda os 80 por cento no sector da Saúde e 70 por cento na Educação. Balanço feito pelo Sindicato Nacional dos Trabalhadores dos Serviços e Entidades com Fins Públicos, que alerta para algumas entidades que estarão a obrigar os trabalhadores a apresentarem-se ao serviço.",
-      "image": "https://cdn-images.rtp.pt/icm/noticias/images/42/425eefaae269845376ff7170ec78aac7.JPG?w=350&q=50&auto=format"
-    },
-    {
-      "title": "Estudo identifica relação entre batimento cardíaco e regeneração",
-      "url": "https://healthnews.pt/2026/11/30/estudo-identifica-relacao-entre-batimento-cardiaco-e-regeneracao/",
-      "source": "HealthNews",
-      "publishedAt": "2026-11-30T09:40:15Z",
-      "description": "As contrações contínuas do coração, essenciais para bombear o sangue, limitam a capacidade das células musculares cardíacas de se dividirem e regenerarem o tecido danificado, concluiu um estudo liderado por investigadores do Centro Nacional de Investigação Cardiovascular Carlos III (CNIC), em Espanha.",
-      "image": ""
-    },
-    {
-      "title": "Ébola já matou mais de 6.000 pessoas no leste da República Democrática do Congo",
-      "url": "https://healthnews.pt/2026/11/30/ebola-ja-matou-mais-de-6-000-pessoas-no-leste-da-republica-democratica-do-congo/",
-      "source": "HealthNews",
-      "publishedAt": "2026-11-30T09:30:48Z",
-      "description": "Pelo menos 6.025 pessoas morreram devido ao surto de ébola que atinge o leste da República Democrática do Congo, onde foram registados 12.254 casos desde que a epidemia foi declarada, em meados de maio, segundo os dados mais recentes do Ministério da Saúde, divulgados no domingo.",
-      "image": ""
-    },
-    {
-      "title": "Diretor-geral da OMS diz que crianças cubanas não devem pagar o preço das sanções",
-      "url": "https://healthnews.pt/2026/11/30/diretor-geral-da-oms-diz-que-criancas-cubanas-nao-devem-pagar-o-preco-das-sancoes/",
-      "source": "HealthNews",
-      "publishedAt": "2026-11-30T07:34:55Z",
-      "description": "O diretor-geral da Organização Mundial da Saúde (OMS), Tedros Adhanom Ghebreyesus, apelou aos Estados Unidos para que levantem as sanções económicas impostas a Cuba, depois de visitar a ilha.",
-      "image": ""
-    },
-    {
-      "title": "Aviso de tsunami cancelado após sismo de magnitude 7,4 no Alasca",
-      "url": "https://healthnews.pt/2026/11/30/aviso-de-tsunami-cancelado-apos-sismo-de-magnitude-74-no-alasca/",
-      "source": "HealthNews",
-      "publishedAt": "2026-11-30T07:02:21Z",
-      "description": "Um aviso de tsunami para as ilhas Aleutas e as ilhas Pribilof, no Alasca, foi cancelado na segunda-feira, depois de um sismo de magnitude 7,4 ter atingido uma zona remota do arquipélago.",
-      "image": ""
-    },
-    {
-      "title": "Novo Nordisk traz nova opção oral para a gestão do peso a Portugal",
-      "url": "https://healthnews.pt/2026/11/30/novo-nordisk-traz-nova-opcao-oral-para-a-gestao-do-peso-a-portugal/",
-      "source": "HealthNews",
-      "publishedAt": "2026-11-30T07:00:07Z",
-      "description": "Artigo acessível apenas a profissionais de saúde. Registe-se",
-      "image": ""
-    },
-    {
-      "title": "Mais de metade dos diagnósticos de VIH na Europa foram tardios em 2025",
-      "url": "https://healthnews.pt/2026/11/30/mais-de-metade-dos-diagnosticos-de-vih-na-europa-foram-tardios-em-2025/",
-      "source": "HealthNews",
-      "publishedAt": "2026-11-30T06:41:52Z",
-      "description": "Quase 97 mil pessoas foram diagnosticadas com VIH em 2025, em 50 dos 53 países da Região Europeia da Organização Mundial da Saúde (OMS). Mais de metade dos diagnósticos foi tardia, segundo um relatório hoje divulgado pela OMS/Europa e pelo Centro Europeu de Prevenção e Controlo das Doenças (ECDC).",
-      "image": ""
-    },
-    {
-      "title": "Greve de 24 horas abrange saúde e trabalhadores não docentes",
-      "url": "https://healthnews.pt/2026/11/30/greve-de-24-horas-abrange-saude-e-trabalhadores-nao-docentes/",
-      "source": "HealthNews",
-      "publishedAt": "2026-11-30T06:38:16Z",
-      "description": "Os trabalhadores da saúde e os profissionais não docentes realizam hoje uma greve nacional de 24 horas, convocada pelo Sindicato Nacional dos Trabalhadores dos Serviços e de Entidades com Fins Públicos (STTS) e pelo Sindicato Nacional dos Trabalhadores do Estado, das Autarquias e de Entidades com Fins Públicos e Sociais (STMO), respetivamente.",
-      "image": ""
     }
   ],
   "world": [
     {
-      "title": "Anthropic adia treino do seu mais recente modelo de IA por preocupações com segurança",
-      "url": "https://www.rtp.pt/noticias/mundo/anthropic-adia-treino-do-seu-mais-recente-modelo-de-ia-por-preocupacoes-com-seguranca_n1782647",
+      "title": "Polónia promete apoio imediato aos aliados da NATO na frente leste",
+      "url": "https://pt.euronews.com/2026/12/01/polonia-promete-apoio-imediato-aos-aliados-da-nato-na-frente-leste",
+      "source": "Euronews",
+      "publishedAt": "2026-12-01T19:19:36Z",
+      "description": "A Polónia não tenciona esperar por uma decisão de toda a NATO se algum país do flanco leste for atacado. Władysław Kosiniak-Kamysz anunciou apoio imediato aos aliados, numa declaração recebida com entusiasmo pela Lituânia.",
+      "image": "https://images.euronews.com/articles/stories/10/01/62/36/1200x675_cmsv2_cee6579b-ced2-527a-807f-42417527c4f7-10016236.jpg"
+    },
+    {
+      "title": "Itália: Kremlin acolhe abertura de Meloni para negociar com Moscovo sobre Ucrânia",
+      "url": "https://pt.euronews.com/2026/12/01/italia-kremlin-acolhe-abertura-de-meloni-para-negociar-com-moscovo-sobre-ucrania",
+      "source": "Euronews",
+      "publishedAt": "2026-12-01T19:15:41Z",
+      "description": "Peskov valoriza a disponibilidade italiana para negociar, mas Roma exige sinais concretos de Putin, num contexto de tensão com Kiev após o ataque a navios russos em Bengasi",
+      "image": "https://images.euronews.com/articles/stories/10/01/60/16/1200x675_cmsv2_55c92122-130a-5031-b112-472ae69b8eed-10016016.jpg"
+    },
+    {
+      "title": "Bulgaria enfrenta vaga de frio com neve e -14°C em Sofia",
+      "url": "https://pt.euronews.com/video/2026/12/01/bulgaria-enfrenta-vaga-de-frio-com-neve-e-14c-em-sofia",
+      "source": "Euronews",
+      "publishedAt": "2026-12-01T17:58:43Z",
+      "description": "Moradores divertem-se em descidas de trenó e passeios na neve em Sofia, numa altura em que a Bulgária enfrenta uma vaga de frio extrema",
+      "image": "https://images.euronews.com/articles/stories/10/01/61/64/1200x675_cmsv2_8777814b-f0c9-55fb-9c21-253a65d8e5c8-10016164.jpg"
+    },
+    {
+      "title": "França: Émilie König, \"musa da jihad\", condenada a 16 anos de prisão",
+      "url": "https://pt.euronews.com/2026/12/01/franca-emilie-konig-musa-da-jihad-condenada-a-16-anos-de-prisao",
+      "source": "Euronews",
+      "publishedAt": "2026-12-01T17:53:03Z",
+      "description": "A mãe de cinco filhos foi julgada por associação terrorista, depois de se ter juntado ao Estado Islâmico. Detida na Síria por forças curdas em 2017, foi repatriada para França em 2022.",
+      "image": "https://images.euronews.com/articles/stories/10/01/48/15/1200x675_cmsv2_8216aede-88d5-5bf2-bcaf-7ba2849dd916-10014815.jpg"
+    },
+    {
+      "title": "Estados Unidos agravam tarifas ao aço da UE e ameaçam acordo comercial",
+      "url": "https://pt.euronews.com/2026/12/01/estados-unidos-agravam-tarifas-ao-aco-da-ue-e-ameacam-acordo-comercial",
+      "source": "Euronews",
+      "publishedAt": "2026-12-01T17:35:08Z",
+      "description": "Um ano depois do acordo comercial UE‑EUA, Trump ameaça tarifas de até 50% sobre aço e alumínio europeus. Quão exposta está a indústria e irá a UE retaliar?",
+      "image": "https://images.euronews.com/articles/stories/10/01/12/64/1200x675_cmsv2_88593dcd-55de-5388-a78b-d54fa278d15b-10011264.jpg"
+    },
+    {
+      "title": "Bruxelas diz que Chipre tem agora condições para plena adesão",
+      "url": "https://www.rtp.pt/noticias/economia/bruxelas-diz-que-chipre-tem-agora-condicoes-para-plena-adesao_n1782771",
       "source": "RTP Notícias",
-      "publishedAt": "2026-12-01T00:50:52Z",
-      "description": "A Anthropic abrandou deliberadamente o ritmo de desenvolvimento do seu novo modelo de inteligência artificial (IA) para verificar, de forma mais minuciosa, a sua segurança e o cumprimento das salvaguardas, revelou segunda-feira Dario Amodei, responsável da startup.",
+      "publishedAt": "2026-12-01T17:23:37Z",
+      "description": "A Comissão Europeia concluiu que o Chipre tomou todas as medidas necessárias para a plena adesão.",
+      "image": "https://cdn-images.rtp.pt/icm/noticias/images/e0/e0a97b13ffeb20e696c9e68366cef3a4?w=350&q=50&rect=0,0,1499,822&auto=format"
+    },
+    {
+      "title": "Morreu o ator britânico Michael Caine",
+      "url": "https://www.rtp.pt/noticias/cultura/morreu-o-ator-britanico-michael-caine_n1782770",
+      "source": "RTP Notícias",
+      "publishedAt": "2026-12-01T17:11:07Z",
+      "description": "Morreu Michael Caine. O ator britânico tinha 93 anos.",
+      "image": "https://cdn-images.rtp.pt/icm/noticias/images/e6/e634b5328c6d3eeed41449320f188fb4?w=350&q=50&rect=0,39,1500,822&auto=format"
+    },
+    {
+      "title": "Polícia brasileira desmantela rede de tráfico de droga com atuação nos aeroportos de Lisboa e Fortaleza",
+      "url": "https://www.rtp.pt/noticias/mundo/policia-brasileira-desmantela-rede-de-trafico-de-droga-com-atuacao-nos-aeroportos-de-lisboa-e-fortaleza_n1782769",
+      "source": "RTP Notícias",
+      "publishedAt": "2026-12-01T17:09:13Z",
+      "description": "As investigações começaram após a detenção de duas pessoas e a apreensão de 110 quilogramas de cocaína no aeroporto de Lisboa a 11 de setembro.",
+      "image": "https://cdn-images.rtp.pt/icm/noticias/images/c6/c6efd0813058794d6f950c45c6d76312?w=350&q=50&rect=0,90,1388,761&auto=format"
+    },
+    {
+      "title": "Notícias do dia | 1 de dezembro 2026 - Noite",
+      "url": "https://pt.euronews.com/video/2026/12/01/noticias-do-dia-1-de-dezembro-2026-noite",
+      "source": "Euronews",
+      "publishedAt": "2026-12-01T17:00:35Z",
+      "description": "Fique a par das notícias mais importantes de toda a Europa e não só, a 1 de dezembro de 2026 - últimas notícias, notícias de última hora, mundo, negócios, entretenimento, política, cultura, viagens.",
+      "image": "https://images.euronews.com/articles/stories/10/01/61/89/1200x675_cmsv2_f9056955-e1be-569f-8db4-b023528cb3ba-10016189.jpg"
+    },
+    {
+      "title": "Eleições na Gâmbia a 5 de dezembro. Adama Barrow procura 3º mandato.",
+      "url": "https://www.rtp.pt/noticias/mundo/eleicoes-na-gambia-a-5-de-dezembro-adama-barrow-procura-3o-mandato_v1782768",
+      "source": "RTP Notícias",
+      "publishedAt": "2026-12-01T16:58:47Z",
+      "description": "A 5 de dezembro realizam-se eleições presidenciais na Gâmbia, país africano e membro da Commonwealth.<br />Adama Barrow tenta o terceiro mandato mas enfrenta uma oposição que exige eleições justas e que capitaliza o descontentamento da população.",
+      "image": "https://cdn-images.rtp.pt/icm/images/fa/fa51d98901f5fcbca70332ac25890393_N.jpg?"
+    },
+    {
+      "title": "Paulo Rangel culpa Rússia por ataques híbridos contra países europeus",
+      "url": "https://www.rtp.pt/noticias/mundo/paulo-rangel-culpa-russia-por-ataques-hibridos-contra-paises-europeus_n1782761",
+      "source": "RTP Notícias",
+      "publishedAt": "2026-12-01T15:43:38Z",
+      "description": "O ministro dos Negócios Estrangeiros afirmou que o regime do presidente russo, Vladimir Putin, \"é uma ameaça\".",
+      "image": "https://cdn-images.rtp.pt/icm/noticias/images/9b/9b83a995edb29bebcf3ab7ba117036fc.JPG?w=350&q=50&auto=format"
+    },
+    {
+      "title": "Tribunal dos Direitos Humanos condena Rússia pelo desaparecimento de crianças na Crimeia",
+      "url": "https://www.rtp.pt/noticias/mundo/tribunal-dos-direitos-humanos-condena-russia-pelo-desaparecimento-de-criancas-na-crimeia_n1782702",
+      "source": "RTP Notícias",
+      "publishedAt": "2026-12-01T15:39:30Z",
+      "description": "O Tribunal Europeu dos Direitos Humanos (TEDH) condenou hoje a Rússia pelo desaparecimento de várias crianças ucranianas institucionalizadas na Crimeia após a anexação desta península em 2014 pelo Estado russo.",
       "image": "https://cdn-images.rtp.pt/noticias/images/default_rtpnoticias.png?w=350&q=50&auto=format"
-    },
-    {
-      "title": "Artex. A ferramenta de IA usada em ciberataques que está a gerar preocupação",
-      "url": "https://www.rtp.pt/noticias/mundo/artex-a-ferramenta-de-ia-usada-em-ciberataques-que-esta-a-gerar-preocupacao_n1782643",
-      "source": "RTP Notícias",
-      "publishedAt": "2026-11-30T22:33:47Z",
-      "description": "Nas últimas semanas, têm ecoado alertas em relação ao Artex, a ferramenta de Inteligência Artificial cada vez mais utilizada para automatizar ataques informáticos.",
-      "image": "https://cdn-images.rtp.pt/icm/noticias/images/60/6069780e1d8e47f2eff48d11373b36a0.jpg?w=350&q=50&auto=format"
-    },
-    {
-      "title": "Parlamento israelita dá passo decisivo para desmantelar reforma judicial de Netanyahu",
-      "url": "https://www.rtp.pt/noticias/mundo/parlamento-israelita-da-passo-decisivo-para-desmantelar-reforma-judicial-de-netanyahu_n1782640",
-      "source": "RTP Notícias",
-      "publishedAt": "2026-11-30T22:28:19Z",
-      "description": "O Parlamento israelita (Knesset) aprovou hoje, em primeira leitura, um projeto de lei que visa revogar uma medida, aprovada durante a anterior governação de Benjamin Netanyahu, que politiza a nomeação de juízes, incluindo os do Supremo Tribunal.",
-      "image": "https://cdn-images.rtp.pt/noticias/images/default_rtpnoticias.png?w=350&q=50&auto=format"
-    },
-    {
-      "title": "Zelensky discute garantias de segurança com UE e comandante da NATO",
-      "url": "https://www.rtp.pt/noticias/mundo/zelensky-discute-garantias-de-seguranca-com-ue-e-comandante-da-nato_n1782630",
-      "source": "RTP Notícias",
-      "publishedAt": "2026-11-30T22:22:29Z",
-      "description": "O Presidente ucraniano, Volodymyr Zelensky, discutiu hoje garantias de segurança que previnam uma nova agressão russa com representantes da União Europeia (UE) e o comandante da NATO na Europa, Alexus Grynkewich, na primeira visita deste general norte-americano a Kiev.",
-      "image": "https://cdn-images.rtp.pt/icm/noticias/images/22/22db4b1807ee8b954466f4a041388333.JPG?w=350&q=50&auto=format"
-    },
-    {
-      "title": "Décima votação para selecionar sucessor de Guterres termina sem consenso",
-      "url": "https://www.rtp.pt/noticias/mundo/decima-votacao-para-selecionar-sucessor-de-guterres-termina-sem-consenso_n1782638",
-      "source": "RTP Notícias",
-      "publishedAt": "2026-11-30T22:02:56Z",
-      "description": "A décima votação informal no Conselho de Segurança para a sucessão de António Guterres na liderança da ONU terminou hoje novamente sem consenso, embora a costa-riquenha Rebeca Grynspan tenha voltado a ser a candidata com mais apoio.",
-      "image": "https://cdn-images.rtp.pt/icm/noticias/images/8c/8cd351c0542d1bfcba52bfdbd73beb70.JPG?w=350&q=50&auto=format"
-    },
-    {
-      "title": "Duterte no TPI. Ex-presidente das Filipinas está a ser julgado por crimes contra a humanidade",
-      "url": "https://www.rtp.pt/noticias/mundo/duterte-no-tpi-ex-presidente-das-filipinas-esta-a-ser-julgado-por-crimes-contra-a-humanidade_v1782636",
-      "source": "RTP Notícias",
-      "publishedAt": "2026-11-30T21:21:47Z",
-      "description": "O ex-presidente das Filipinas, Rodrigo Duterte, declarou-se inocente das acusações de crimes contra a humanidade, entre 2011 e 2019. O antigo chefe de estado está a ser julgado no Tribunal Penal Internacional.",
-      "image": "https://cdn-images.rtp.pt/icm/images/16/161d81fb2702633e16d5833b9d620d04_N.jpg?"
-    },
-    {
-      "title": "Venezuela: desfile em Caracas reúne 13 919 músicos na maior banda de marcha do mundo",
-      "url": "https://pt.euronews.com/video/2026/11/30/venezuela-desfile-em-caracas-reune-13-919-musicos-na-maior-banda-de-marcha-do-mundo",
-      "source": "Euronews",
-      "publishedAt": "2026-11-30T20:10:14Z",
-      "description": "Venezuela entra para o Guinness com a maior banda marcial: 13 919 músicos e bailarinos atuam juntos em Caracas",
-      "image": "https://images.euronews.com/articles/stories/10/01/38/71/1200x675_cmsv2_84ea0d00-c7e8-53f0-a8bb-c82d18e36dd8-10013871.jpg"
-    },
-    {
-      "title": "Macau procura retomar ligações aéreas a Portugal, mas há obstáculos económicos e técnicos",
-      "url": "https://pt.euronews.com/2026/11/30/macau-procura-retomar-ligacoes-aereas-a-portugal-mas-ha-obstaculos-economicos-e-tecnicos",
-      "source": "Euronews",
-      "publishedAt": "2026-11-30T20:00:55Z",
-      "description": "António José Seguro defendeu em abril que se estudasse a viabilidade de uma ligação direta entre os dois territórios. Futura integração da TAP no grupo Lufthansa poderia desbloquear o processo. Disponibilidade de aviões, procura e rentabilidade são fatores a considerar.",
-      "image": "https://images.euronews.com/articles/stories/10/01/46/07/1200x675_cmsv2_3181af28-ea0d-5779-8553-3b5b408f4a3c-10014607.jpg"
-    },
-    {
-      "title": "Espanha: eventual entrada da extrema-direita no governo não assusta Bruxelas",
-      "url": "https://pt.euronews.com/2026/11/30/espanha-eventual-entrada-da-extrema-direita-no-governo-nao-assusta-bruxelas",
-      "source": "Euronews",
-      "publishedAt": "2026-11-30T18:41:57Z",
-      "description": "A eventual entrada do Vox no governo de Espanha poderá causar menos fricção em Bruxelas do que se esperava, já que a viragem à direita da UE na migração e nas políticas verdes aproxima o seu centro político das posições do partido de extrema-direita.",
-      "image": "https://images.euronews.com/articles/stories/10/01/39/55/1200x675_cmsv2_be8fed2f-153f-5c5f-aae1-9b8b86c2c05e-10013955.jpg"
-    },
-    {
-      "title": "Rússia poderá lançar satélite nuclear; Europa reforça defesa espacial",
-      "url": "https://pt.euronews.com/2026/11/30/russia-podera-lancar-satelite-nuclear-europa-reforca-defesa-espacial",
-      "source": "Euronews",
-      "publishedAt": "2026-11-30T17:35:36Z",
-      "description": "Segurança europeia em risco: terá a Rússia capacidade nuclear em satélites e quão preparada está a Europa para enfrentar ameaças vindas do espaço?",
-      "image": "https://images.euronews.com/articles/stories/10/01/06/62/1200x675_cmsv2_94fbc84e-f1f4-5257-bd0b-74f16e47ed3b-10010662.jpg"
-    },
-    {
-      "title": "Notícias do dia | 30 de novembro 2026 - Noite",
-      "url": "https://pt.euronews.com/video/2026/11/30/noticias-do-dia-30-de-novembro-2026-noite",
-      "source": "Euronews",
-      "publishedAt": "2026-11-30T17:00:35Z",
-      "description": "Fique a par das notícias mais importantes de toda a Europa e não só, a 30 de novembro de 2026 - últimas notícias, notícias de última hora, mundo, negócios, entretenimento, política, cultura, viagens.",
-      "image": "https://images.euronews.com/articles/stories/10/01/45/73/1200x675_cmsv2_d73c3ecb-e664-5941-ad42-d9b04e6c77fe-10014573.jpg"
-    },
-    {
-      "title": "Socialistas lamentam derrota de Pedro Sánchez nas eleições espanholas",
-      "url": "https://pt.euronews.com/2026/11/30/socialistas-lamentam-derrota-de-pedro-sanchez-nas-eleicoes-espanholas",
-      "source": "Euronews",
-      "publishedAt": "2026-11-30T15:50:49Z",
-      "description": "A derrota eleitoral do primeiro-ministro espanhol priva a centro-esquerda europeia do seu principal líder e deixa os socialistas marginalizados em Bruxelas, a enfrentar dúvidas sobre como recuperar o poder.",
-      "image": "https://images.euronews.com/articles/stories/10/01/37/47/1200x675_cmsv2_d4ffd179-fc7e-57bd-8f25-40b702a9ab88-10013747.jpg"
     }
   ]
 }
