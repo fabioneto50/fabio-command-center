@@ -1,199 +1,199 @@
 {
-  "updatedAt": "2026-12-01T19:20:06.920611Z",
+  "updatedAt": "2026-12-02T16:08:02.546144Z",
   "health": [
     {
-      "title": "Serviço de radioterapia no Hospital de Évora só reabre daqui a seis meses",
-      "url": "https://www.rtp.pt/noticias/pais/servico-de-radioterapia-no-hospital-de-evora-so-reabre-daqui-a-seis-meses_v1782738",
+      "title": "Metade da população de Alcanena não tem médico de família",
+      "url": "https://www.rtp.pt/noticias/pais/metade-da-populacao-de-alcanena-nao-tem-medico-de-familia_n1782945",
       "source": "RTP Notícias",
-      "publishedAt": "2026-12-01T13:33:47Z",
-      "description": "O serviço de radioterapia do Hospital de Évora encerrou em junho para a instalação de novos equipamentos. A previsão era que reabrisse passado três meses, mas continua fechado e os doentes desesperam com as longas viagens para cumprirem os tratamentos.",
-      "image": "https://cdn-images.rtp.pt/icm/images/d1/d1bde41db6319d3cf122d25ddb645642_N.jpg?"
+      "publishedAt": "2026-12-02T14:31:45Z",
+      "description": "Em Alcanena, distrito de Santarém, metade da população residente neste município ainda não tem médico de família. Perante a falta de respostas do SNS, a autarquia quer avançar com um seguro de saúde aberto a todos os habitantes do concelho.",
+      "image": "https://cdn-images.rtp.pt/icm/noticias/images/cf/cfbe380bc57be7a03fe8cd6bd83020c2.jpg?w=350&q=50&auto=format"
     },
     {
-      "title": "Desenvolvimento humano mundial não atinge nível “muito elevado” até 2060",
-      "url": "https://healthnews.pt/2026/12/01/desenvolvimento-humano-mundial-nao-atinge-nivel-muito-elevado-ate-2060/",
-      "source": "HealthNews",
-      "publishedAt": "2026-12-01T12:32:42Z",
-      "description": "O desenvolvimento humano avança ao ritmo mais lento desde 1990, excluindo os anos mais críticos da pandemia, e a meta de atingir um nível \"muito elevado\" passou de 2030 para 2060, segundo a ONU",
-      "image": ""
-    },
-    {
-      "title": "SPMI cria núcleo para preparar internistas para a saúde digital e a IA",
-      "url": "https://healthnews.pt/2026/12/01/spmi-cria-nucleo-para-preparar-internistas-para-a-saude-digital-e-a-ia/",
-      "source": "HealthNews",
-      "publishedAt": "2026-12-01T12:09:21Z",
-      "description": "A Sociedade Portuguesa de Medicina Interna criou o Núcleo de Estudos de Saúde Digital e Inteligência Artificial, coordenado por Marli Cruz, para capacitar os médicos internistas na utilização segura e eficaz de ferramentas digitais e de inteligência artificial na prática clínica",
-      "image": ""
-    },
-    {
-      "title": "Informar sem Dramatizar: mais de 8.000 alunos já falaram de doenças raras nas escolas",
-      "url": "https://healthnews.pt/2026/12/01/informar-sem-dramatizar-mais-de-8-000-alunos-ja-falaram-de-doencas-raras-nas-escolas/",
-      "source": "HealthNews",
-      "publishedAt": "2026-12-01T12:02:51Z",
-      "description": "O projeto ‘Informar Sem Dramatizar’, da RD - Portugal, prepara a edição de 2026-2027 com mais de 8.000 alunos alcançados do pré-escolar ao secundário. Materiais adaptados e partilha em casa sustentam uma iniciativa que aposta nas crianças como motor de informação e sensibilização",
-      "image": ""
-    },
-    {
-      "title": "Portugal assinala pela primeira vez o Dia da Genética e Saúde com a atrofia muscular espinhal no centro do debate",
-      "url": "https://healthnews.pt/2026/12/01/portugal-assinala-pela-primeira-vez-o-dia-da-genetica-e-saude-com-a-atrofia-muscular-espinhal-no-centro-do-debate/",
-      "source": "HealthNews",
-      "publishedAt": "2026-12-01T11:49:34Z",
-      "description": "A Sociedade Portuguesa de Genética Humana e a APN promovem a 6 de dezembro a primeira edição do Dia da Genética e Saúde, dedicada à atrofia muscular espinhal. A iniciativa coincide com os 30 anos da SPGH e procura aproximar a genética da população",
-      "image": ""
-    },
-    {
-      "title": "ULSBE realiza primeiras cirurgias ao queratocone e cria consulta de Córnea",
-      "url": "https://healthnews.pt/2026/12/01/ulsbe-realiza-primeiras-cirurgias-ao-queratocone-e-cria-consulta-de-cornea/",
-      "source": "HealthNews",
-      "publishedAt": "2026-12-01T11:43:30Z",
-      "description": "A Unidade Local de Saúde de Barcelos/Esposende realizou as duas primeiras cirurgias de implante de anéis intraestromais corneanos, alargando a resposta em Córnea e Segmento Anterior a cerca de 400 a 500 utentes dos dois concelhos",
-      "image": ""
-    },
-    {
-      "title": "Liderança transformacional na saúde",
-      "url": "https://healthnews.pt/2026/12/01/lideranca-transformacional-na-saude/",
-      "source": "HealthNews",
-      "publishedAt": "2026-12-01T11:33:31Z",
-      "description": "Humberto Domingues: Enf. Espec. Enfermagem Comunitária e Saúde Pública; Mestre em Sociologia da Saúde",
-      "image": ""
-    },
-    {
-      "title": "A doença não espera pelos primeiros sintomas",
-      "url": "https://healthnews.pt/2026/12/01/423909/",
-      "source": "HealthNews",
-      "publishedAt": "2026-12-01T10:56:56Z",
-      "description": "Nuno Marques: Diretor-Geral da Associação Nacional dos Laboratórios Clínicos (ANL)",
-      "image": ""
-    },
-    {
-      "title": "Açores vão avaliar alargamento do rastreio de H. pylori a outras ilhas",
-      "url": "https://healthnews.pt/2026/12/01/acores-vao-avaliar-alargamento-do-rastreio-de-h-pylori-a-outras-ilhas/",
-      "source": "HealthNews",
-      "publishedAt": "2026-12-01T08:27:06Z",
-      "description": "O Programa de Rastreio Oportunístico de Helicobacter pylori, desenvolvido na ilha Terceira, registou uma taxa de erradicação da infeção superior a 95% após o tratamento de primeira linha, entre os participantes que completaram o protocolo de avaliação. Os resultados do projeto-piloto, coordenado pelo Centro de Oncologia dos Açores, foram apresentados em Lisboa.",
-      "image": ""
-    },
-    {
-      "title": "Greve afetou serviços de saúde e encerra escolas em todo o país",
-      "url": "https://www.rtp.pt/noticias/economia/greve-afetou-servicos-de-saude-e-encerra-escolas-em-todo-o-pais_v1782624",
+      "title": "Tratamento de lamas de ETAR. Solução pode passar por Espanha",
+      "url": "https://www.rtp.pt/noticias/pais/tratamento-de-lamas-de-etar-solucao-pode-passar-por-espanha_v1782933",
       "source": "RTP Notícias",
-      "publishedAt": "2026-11-30T20:34:53Z",
-      "description": "Os trabalhadores do setor da saúde e os profissionais não docentes estiveram, esta segunda-feira, em greve, por melhores condições de trabalho e valorização das carreiras.",
-      "image": "https://cdn-images.rtp.pt/icm/images/d3/d3e2baf06c36f1ca8329dca2dbaea7c7_N.jpg?"
+      "publishedAt": "2026-12-02T14:11:47Z",
+      "description": "A ministra do Ambiente diz que o tratamento das lamas de ETAR e de indústrias pode passar por unidades de resíduos perigosos, incineração ou até o envio para Espanha.",
+      "image": "https://cdn-images.rtp.pt/icm/noticias/images/29/2961f403ad1659a6ac84ce7ca930cadb?w=350&q=50&rect=0,0,1499,822&auto=format"
     },
     {
-      "title": "Vila do Conde avança com obras no Centro de Saúde de Modivas",
-      "url": "https://www.rtp.pt/noticias/pais/vila-do-conde-avanca-com-obras-no-centro-de-saude-de-modivas_n1782565",
-      "source": "RTP Notícias",
-      "publishedAt": "2026-11-30T14:45:53Z",
-      "description": "A câmara de Vila do Conde vai avançar com as obras na cobertura do Centro de Saúde de Modivas onde chove num gabinete e num corredor.",
-      "image": "https://cdn-images.rtp.pt/icm/noticias/images/44/447ddcdfc7f57afb1081aabdbfb078ff.png?w=350&q=50&auto=format"
+      "title": "Um pacto para a Saúde? como? com quem?",
+      "url": "https://healthnews.pt/2026/12/02/um-pacto-para-a-saude-como-com-quem/",
+      "source": "HealthNews",
+      "publishedAt": "2026-12-02T14:02:23Z",
+      "description": "Mário Jorge Neves, médico",
+      "image": ""
     },
     {
-      "title": "Alimentação na prevenção do cancro",
-      "url": "https://www.rtp.pt/noticias/pais/alimentacao-na-prevencao-do-cancro_v1782552",
+      "title": "Medicina Interna reclama reorganização dos hospitais do SNS",
+      "url": "https://healthnews.pt/2026/12/02/medicina-interna-reclama-reorganizacao-dos-hospitais-do-sns/",
+      "source": "HealthNews",
+      "publishedAt": "2026-12-02T13:53:00Z",
+      "description": "A Sociedade Portuguesa de Medicina Interna volta a assinalar dezembro como Mês da Medicina Interna e aproveita o contexto de pressão sobre os serviços hospitalares para insistir na necessidade de transformar os modelos de organização e gestão do SNS",
+      "image": ""
+    },
+    {
+      "title": "Greve na Administração Pública volta a afetar saúde e educação",
+      "url": "https://www.rtp.pt/noticias/pais/greve-na-administracao-publica-volta-a-afetar-saude-e-educacao_v1782908",
       "source": "RTP Notícias",
-      "publishedAt": "2026-11-30T14:19:47Z",
-      "description": "A Liga Portuguesa uniu-se à Liga Italiana Contra o Cancro e desafiou alunos da Escola de Hotelaria do Porto a criar receitas mais saudáveis.",
-      "image": "https://cdn-images.rtp.pt/icm/noticias/images/bb/bb9443f3308ad5f83a2eec98ac7d7c4f.jpg?w=350&q=50&auto=format"
+      "publishedAt": "2026-12-02T13:16:47Z",
+      "description": "Os trabalhadores da Administração Pública voltaram esta quarta-feira à greve. O sindicato que a convocou fala numa adesão de 80 por cento na saúde e de 75 por cento na educação.",
+      "image": "https://cdn-images.rtp.pt/icm/noticias/images/b2/b2d13f210397284cb4546ac14d899f2a.jpg?w=350&q=50&auto=format"
+    },
+    {
+      "title": "“Agora TU” aposta na literacia, no autocuidado e no bem-estar de pessoas com VIH",
+      "url": "https://healthnews.pt/2026/12/02/agora-tu-aposta-na-literacia-no-autocuidado-e-no-bem-estar-de-pessoas-com-vih/",
+      "source": "HealthNews",
+      "publishedAt": "2026-12-02T11:04:06Z",
+      "description": "A Gilead Sciences lançou em Portugal o “Agora TU”, uma iniciativa dirigida a pessoas que vivem com VIH e integrada no projeto Pensa Positivo. A proposta pretende reforçar a literacia em saúde e incentivar cada pessoa a participar ativamente nas decisões relacionadas com a sua saúde, o acompanhamento a longo prazo e a qualidade de vida.",
+      "image": ""
+    },
+    {
+      "title": "Nanopartículas de ouro e luz verde. Investigadores melhoram ação da quimioterapia no cancro do pâncreas",
+      "url": "https://www.rtp.pt/noticias/pais/nanoparticulas-de-ouro-e-luz-verde-investigadores-melhoram-acao-da-quimioterapia-no-cancro-do-pancreas_n1782866",
+      "source": "RTP Notícias",
+      "publishedAt": "2026-12-02T10:16:25Z",
+      "description": "O cancro do pâncreas continua a ser um dos maiores desafios na área da oncologia. Agora, o seu tratamento poderá ser facilitado, com os fármacos da quimioterapia a alcançarem zonas mais profundas.",
+      "image": "https://cdn-images.rtp.pt/icm/noticias/images/26/26c8ae139ef61bcfe757507e19fe60bf.jpg?w=350&q=50&auto=format"
+    },
+    {
+      "title": "Associação Portuguesa de Suporte ao Autismo é a nova designação da APSA",
+      "url": "https://healthnews.pt/2026/12/02/associacao-portuguesa-de-suporte-ao-autismo-e-a-nova-designacao-da-apsa/",
+      "source": "HealthNews",
+      "publishedAt": "2026-12-02T09:59:29Z",
+      "description": "A Associação Portuguesa de Síndrome de Asperger passa a chamar-se Associação Portuguesa de Suporte ao Autismo, mantendo a sigla APSA. A mudança é acompanhada por uma nova identidade visual e, segundo a associação, assinala uma nova etapa do seu percurso. A designação atual também consta do site oficial da instituição.",
+      "image": ""
+    },
+    {
+      "title": "Greve na administração pública adia consultas e cirurgias programadas",
+      "url": "https://healthnews.pt/2026/12/02/greve-na-administracao-publica-adia-consultas-e-cirurgias-programadas/",
+      "source": "HealthNews",
+      "publishedAt": "2026-12-02T09:09:52Z",
+      "description": "A greve dos trabalhadores da administração pública adiou hoje consultas e cirurgias programadas em vários pontos do país. No setor da saúde, a adesão situa-se entre 75% e 80%, segundo uma estimativa do Sindicato Nacional dos Trabalhadores dos Serviços e de Entidades com Fins Públicos (STTS).",
+      "image": ""
+    },
+    {
+      "title": "Consumo de álcool e drogas baixa entre jovens no Algarve, mas canábis continua a preocupar",
+      "url": "https://healthnews.pt/2026/12/02/consumo-de-alcool-e-drogas-baixa-entre-jovens-no-algarve-mas-canabis-continua-a-preocupar/",
+      "source": "HealthNews",
+      "publishedAt": "2026-12-02T08:32:19Z",
+      "description": "A prevalência do consumo de álcool e de substâncias ilícitas entre os jovens algarvios de 18 anos diminuiu desde 2022. O consumo de canábis, porém, continua a preocupar o Instituto para os Comportamentos Aditivos e as Dependências (ICAD): o Algarve permanece a região do país com a maior prevalência desta substância entre jovens daquela idade.",
+      "image": ""
+    },
+    {
+      "title": "Cancelamentos de colheitas preocupam dadores de sangue",
+      "url": "https://healthnews.pt/2026/12/02/cancelamentos-de-colheitas-preocupam-dadores-de-sangue/",
+      "source": "HealthNews",
+      "publishedAt": "2026-12-02T08:21:48Z",
+      "description": "As associações de dadores de sangue acusaram o Estado de não resolver os problemas no sistema de colheitas, que, segundo afirmam, têm levado à perda de milhares de dádivas por falta de meios. A Federação das Associações de Dadores de Sangue — Portugal (FAS-Portugal) propõe uma estratégia nacional para recuperar a capacidade de recolha.",
+      "image": ""
+    },
+    {
+      "title": "Empresa aponta tecnologia não invasiva para ajudar amputados e pessoas com doenças neurológicas",
+      "url": "https://healthnews.pt/2026/12/02/empresa-aponta-tecnologia-nao-invasiva-para-ajudar-amputados-e-pessoas-com-doencas-neurologicas/",
+      "source": "HealthNews",
+      "publishedAt": "2026-12-02T08:13:23Z",
+      "description": "A BrainCo quer ajudar, na próxima década, 10 milhões de pessoas com condições neurológicas e um milhão de amputados, através de tecnologia que permite controlar próteses com sinais captados no corpo. O objetivo a longo prazo da empresa sino-americana é chegar a 100 milhões de pessoas em todo o mundo.",
+      "image": ""
     }
   ],
   "world": [
     {
-      "title": "Polónia promete apoio imediato aos aliados da NATO na frente leste",
-      "url": "https://pt.euronews.com/2026/12/01/polonia-promete-apoio-imediato-aos-aliados-da-nato-na-frente-leste",
-      "source": "Euronews",
-      "publishedAt": "2026-12-01T19:19:36Z",
-      "description": "A Polónia não tenciona esperar por uma decisão de toda a NATO se algum país do flanco leste for atacado. Władysław Kosiniak-Kamysz anunciou apoio imediato aos aliados, numa declaração recebida com entusiasmo pela Lituânia.",
-      "image": "https://images.euronews.com/articles/stories/10/01/62/36/1200x675_cmsv2_cee6579b-ced2-527a-807f-42417527c4f7-10016236.jpg"
-    },
-    {
-      "title": "Itália: Kremlin acolhe abertura de Meloni para negociar com Moscovo sobre Ucrânia",
-      "url": "https://pt.euronews.com/2026/12/01/italia-kremlin-acolhe-abertura-de-meloni-para-negociar-com-moscovo-sobre-ucrania",
-      "source": "Euronews",
-      "publishedAt": "2026-12-01T19:15:41Z",
-      "description": "Peskov valoriza a disponibilidade italiana para negociar, mas Roma exige sinais concretos de Putin, num contexto de tensão com Kiev após o ataque a navios russos em Bengasi",
-      "image": "https://images.euronews.com/articles/stories/10/01/60/16/1200x675_cmsv2_55c92122-130a-5031-b112-472ae69b8eed-10016016.jpg"
-    },
-    {
-      "title": "Bulgaria enfrenta vaga de frio com neve e -14°C em Sofia",
-      "url": "https://pt.euronews.com/video/2026/12/01/bulgaria-enfrenta-vaga-de-frio-com-neve-e-14c-em-sofia",
-      "source": "Euronews",
-      "publishedAt": "2026-12-01T17:58:43Z",
-      "description": "Moradores divertem-se em descidas de trenó e passeios na neve em Sofia, numa altura em que a Bulgária enfrenta uma vaga de frio extrema",
-      "image": "https://images.euronews.com/articles/stories/10/01/61/64/1200x675_cmsv2_8777814b-f0c9-55fb-9c21-253a65d8e5c8-10016164.jpg"
-    },
-    {
-      "title": "França: Émilie König, \"musa da jihad\", condenada a 16 anos de prisão",
-      "url": "https://pt.euronews.com/2026/12/01/franca-emilie-konig-musa-da-jihad-condenada-a-16-anos-de-prisao",
-      "source": "Euronews",
-      "publishedAt": "2026-12-01T17:53:03Z",
-      "description": "A mãe de cinco filhos foi julgada por associação terrorista, depois de se ter juntado ao Estado Islâmico. Detida na Síria por forças curdas em 2017, foi repatriada para França em 2022.",
-      "image": "https://images.euronews.com/articles/stories/10/01/48/15/1200x675_cmsv2_8216aede-88d5-5bf2-bcaf-7ba2849dd916-10014815.jpg"
-    },
-    {
-      "title": "Estados Unidos agravam tarifas ao aço da UE e ameaçam acordo comercial",
-      "url": "https://pt.euronews.com/2026/12/01/estados-unidos-agravam-tarifas-ao-aco-da-ue-e-ameacam-acordo-comercial",
-      "source": "Euronews",
-      "publishedAt": "2026-12-01T17:35:08Z",
-      "description": "Um ano depois do acordo comercial UE‑EUA, Trump ameaça tarifas de até 50% sobre aço e alumínio europeus. Quão exposta está a indústria e irá a UE retaliar?",
-      "image": "https://images.euronews.com/articles/stories/10/01/12/64/1200x675_cmsv2_88593dcd-55de-5388-a78b-d54fa278d15b-10011264.jpg"
-    },
-    {
-      "title": "Bruxelas diz que Chipre tem agora condições para plena adesão",
-      "url": "https://www.rtp.pt/noticias/economia/bruxelas-diz-que-chipre-tem-agora-condicoes-para-plena-adesao_n1782771",
+      "title": "Rússia lança ataque contra Kiev. Há pelo menos oito mortos e a embaixada alemã foi atingida",
+      "url": "https://www.rtp.pt/noticias/mundo/russia-lanca-ataque-contra-kiev-ha-pelo-menos-oito-mortos-e-a-embaixada-alema-foi-atingida_n1782958",
       "source": "RTP Notícias",
-      "publishedAt": "2026-12-01T17:23:37Z",
-      "description": "A Comissão Europeia concluiu que o Chipre tomou todas as medidas necessárias para a plena adesão.",
-      "image": "https://cdn-images.rtp.pt/icm/noticias/images/e0/e0a97b13ffeb20e696c9e68366cef3a4?w=350&q=50&rect=0,0,1499,822&auto=format"
+      "publishedAt": "2026-12-02T15:48:13Z",
+      "description": "Um ataque com drones contra a capital da Ucrânia fez ao início da tarde (hora portuguesa) oito mortos, segundo o último balanço do presidente Volodymyr Zelensky.",
+      "image": "https://cdn-images.rtp.pt/icm/noticias/images/76/7638d16def453e856bc367df3f1d79b5?w=350&q=50&rect=0,54,1500,822&auto=format"
     },
     {
-      "title": "Morreu o ator britânico Michael Caine",
-      "url": "https://www.rtp.pt/noticias/cultura/morreu-o-ator-britanico-michael-caine_n1782770",
+      "title": "RD Congo.Nova vaga de deslocados com avanço das forças de Joseph Kabila",
+      "url": "https://www.rtp.pt/noticias/mundo/rd-congonova-vaga-de-deslocados-com-avanco-das-forcas-de-joseph-kabila_v1782957",
       "source": "RTP Notícias",
-      "publishedAt": "2026-12-01T17:11:07Z",
-      "description": "Morreu Michael Caine. O ator britânico tinha 93 anos.",
-      "image": "https://cdn-images.rtp.pt/icm/noticias/images/e6/e634b5328c6d3eeed41449320f188fb4?w=350&q=50&rect=0,39,1500,822&auto=format"
-    },
-    {
-      "title": "Polícia brasileira desmantela rede de tráfico de droga com atuação nos aeroportos de Lisboa e Fortaleza",
-      "url": "https://www.rtp.pt/noticias/mundo/policia-brasileira-desmantela-rede-de-trafico-de-droga-com-atuacao-nos-aeroportos-de-lisboa-e-fortaleza_n1782769",
-      "source": "RTP Notícias",
-      "publishedAt": "2026-12-01T17:09:13Z",
-      "description": "As investigações começaram após a detenção de duas pessoas e a apreensão de 110 quilogramas de cocaína no aeroporto de Lisboa a 11 de setembro.",
-      "image": "https://cdn-images.rtp.pt/icm/noticias/images/c6/c6efd0813058794d6f950c45c6d76312?w=350&q=50&rect=0,90,1388,761&auto=format"
-    },
-    {
-      "title": "Notícias do dia | 1 de dezembro 2026 - Noite",
-      "url": "https://pt.euronews.com/video/2026/12/01/noticias-do-dia-1-de-dezembro-2026-noite",
-      "source": "Euronews",
-      "publishedAt": "2026-12-01T17:00:35Z",
-      "description": "Fique a par das notícias mais importantes de toda a Europa e não só, a 1 de dezembro de 2026 - últimas notícias, notícias de última hora, mundo, negócios, entretenimento, política, cultura, viagens.",
-      "image": "https://images.euronews.com/articles/stories/10/01/61/89/1200x675_cmsv2_f9056955-e1be-569f-8db4-b023528cb3ba-10016189.jpg"
-    },
-    {
-      "title": "Eleições na Gâmbia a 5 de dezembro. Adama Barrow procura 3º mandato.",
-      "url": "https://www.rtp.pt/noticias/mundo/eleicoes-na-gambia-a-5-de-dezembro-adama-barrow-procura-3o-mandato_v1782768",
-      "source": "RTP Notícias",
-      "publishedAt": "2026-12-01T16:58:47Z",
-      "description": "A 5 de dezembro realizam-se eleições presidenciais na Gâmbia, país africano e membro da Commonwealth.<br />Adama Barrow tenta o terceiro mandato mas enfrenta uma oposição que exige eleições justas e que capitaliza o descontentamento da população.",
-      "image": "https://cdn-images.rtp.pt/icm/images/fa/fa51d98901f5fcbca70332ac25890393_N.jpg?"
-    },
-    {
-      "title": "Paulo Rangel culpa Rússia por ataques híbridos contra países europeus",
-      "url": "https://www.rtp.pt/noticias/mundo/paulo-rangel-culpa-russia-por-ataques-hibridos-contra-paises-europeus_n1782761",
-      "source": "RTP Notícias",
-      "publishedAt": "2026-12-01T15:43:38Z",
-      "description": "O ministro dos Negócios Estrangeiros afirmou que o regime do presidente russo, Vladimir Putin, \"é uma ameaça\".",
-      "image": "https://cdn-images.rtp.pt/icm/noticias/images/9b/9b83a995edb29bebcf3ab7ba117036fc.JPG?w=350&q=50&auto=format"
-    },
-    {
-      "title": "Tribunal dos Direitos Humanos condena Rússia pelo desaparecimento de crianças na Crimeia",
-      "url": "https://www.rtp.pt/noticias/mundo/tribunal-dos-direitos-humanos-condena-russia-pelo-desaparecimento-de-criancas-na-crimeia_n1782702",
-      "source": "RTP Notícias",
-      "publishedAt": "2026-12-01T15:39:30Z",
-      "description": "O Tribunal Europeu dos Direitos Humanos (TEDH) condenou hoje a Rússia pelo desaparecimento de várias crianças ucranianas institucionalizadas na Crimeia após a anexação desta península em 2014 pelo Estado russo.",
+      "publishedAt": "2026-12-02T15:37:47Z",
+      "description": "Notícia de RTP Notícias. Consulte o artigo na fonte original.",
       "image": "https://cdn-images.rtp.pt/noticias/images/default_rtpnoticias.png?w=350&q=50&auto=format"
+    },
+    {
+      "title": "Húngria: carrinha de ONG religiosa salva 30 sem-abrigo a cada inverno e apela por mais ajuda",
+      "url": "https://pt.euronews.com/2026/12/02/hungria-carrinha-de-ong-religiosa-salva-30-sem-abrigo-a-cada-inverno-e-apela-por-mais-ajud",
+      "source": "Euronews",
+      "publishedAt": "2026-12-02T14:18:57Z",
+      "description": "A organização húngara Baptista Szeretetszolgálat (Serviço de Caridade Batista) quer alertar que, com temperaturas abaixo dos 5 graus, se pode morrer de frio na via pública, sobretudo se a roupa estiver molhada pela chuva.",
+      "image": "https://images.euronews.com/articles/stories/10/01/50/38/1200x675_cmsv2_fb6bffaa-853f-5946-8b40-92abc07237d9-10015038.jpg"
+    },
+    {
+      "title": "Vox faz da ‘remigração’ o seu plano de expulsões massivas em Espanha",
+      "url": "https://pt.euronews.com/2026/12/02/vox-faz-da-remigracao-o-seu-plano-de-expulsoes-massivas-em-espanha",
+      "source": "Euronews",
+      "publishedAt": "2026-12-02T14:04:21Z",
+      "description": "Vox prevê no programa um plano de “remigração” para estrangeiros que não trabalhem ou vivam de apoios públicos, defendido pela extrema-direita na Alemanha, Áustria e Itália.",
+      "image": "https://images.euronews.com/articles/stories/10/01/67/37/1200x675_cmsv2_7f8026a8-4f0c-5f39-8f40-984ad1830d9d-10016737.jpg"
+    },
+    {
+      "title": "Caso Leire. Autoridades espanholas pedem investigação a Pedro Sánchez",
+      "url": "https://www.rtp.pt/noticias/mundo/caso-leire-autoridades-espanholas-pedem-investigacao-a-pedro-sanchez_n1782928",
+      "source": "RTP Notícias",
+      "publishedAt": "2026-12-02T14:03:50Z",
+      "description": "A Unidad Central Operativa (UCO), órgão da Polícia Judicial da Guardia Civil de Espanha, pediu esta quarta-feira uma investigação ao presidente do Governo espanhol ainda em funções.",
+      "image": "https://cdn-images.rtp.pt/icm/noticias/images/dd/dd89980f64f732749c99456307f35b91.JPG?w=350&q=50&auto=format"
+    },
+    {
+      "title": "Croácia transforma arena romana de Pula em pista de gelo de Natal",
+      "url": "https://pt.euronews.com/video/2026/12/02/croacia-transforma-arena-romana-de-pula-em-pista-de-gelo-de-natal",
+      "source": "Euronews",
+      "publishedAt": "2026-12-02T12:52:38Z",
+      "description": "Arena de Pula, na Croácia, transforma-se em pista de gelo festiva, com luzes de Natal a iluminar arcos romanos enquanto visitantes patinam e celebram a época",
+      "image": "https://images.euronews.com/articles/stories/10/01/73/02/1200x675_cmsv2_acb2cf27-6df9-5b8a-8b6b-d214d6afdbd9-10017302.jpg"
+    },
+    {
+      "title": "Estados Unidos esperam que futuro governo de Espanha aumente gastos com a Defesa até 5% do PIB",
+      "url": "https://pt.euronews.com/2026/12/02/estados-unidos-esperam-que-futuro-governo-de-espanha-aumente-gastos-com-a-defesa-ate-5-do-",
+      "source": "Euronews",
+      "publishedAt": "2026-12-02T12:26:32Z",
+      "description": "Alto responsável do Departamento de Estado espera que o próximo governo espanhol continue a aumentar a despesa em Defesa e avance para a meta de 5% do PIB acordada pelos aliados da NATO para 2035.",
+      "image": "https://images.euronews.com/articles/stories/10/01/66/51/1200x675_cmsv2_5efac00f-3e84-5528-849c-2a58ac9904b2-10016651.jpg"
+    },
+    {
+      "title": "Suíça: engenheiros deslocam edifício histórico de 510 toneladas em Berna",
+      "url": "https://pt.euronews.com/2026/12/02/suica-engenheiros-deslocam-edificio-historico-de-510-toneladas-em-berna",
+      "source": "Euronews",
+      "publishedAt": "2026-12-02T12:25:02Z",
+      "description": "Um edifício histórico de 510 toneladas em Berna, na Suíça, foi elevado, rodado e deslocado 50 metros para dar lugar a um novo projeto. A operação de seis horas seguiu quatro semanas de preparativos técnicos e terminou sem danos na estrutura",
+      "image": "https://images.euronews.com/articles/stories/10/01/72/22/1200x675_cmsv2_db474a24-f4d4-53f4-b729-ae58ac761cfe-10017222.jpg"
+    },
+    {
+      "title": "China e Coreia do Norte aproximam-se e prometem cooperação mais profunda",
+      "url": "https://pt.euronews.com/2026/12/02/china-e-coreia-do-norte-aproximam-se-e-prometem-cooperacao-mais-profunda",
+      "source": "Euronews",
+      "publishedAt": "2026-12-02T12:10:38Z",
+      "description": "China e Coreia do Norte procuram reforçar laços comerciais e políticos durante a rara visita de Estado de Kim Jong-un a Pequim. Seul espera que estes contactos favoreçam a paz e a estabilidade, mas nenhum dos relatos da cimeira de terça-feira mencionou o programa nuclear norte-coreano.",
+      "image": "https://images.euronews.com/articles/stories/10/01/70/30/1200x675_cmsv2_12d2ad03-9b9d-5463-b4d2-2076acf8ad86-10017030.jpg"
+    },
+    {
+      "title": "EUA alertam para perigo de guerra na Ucrânia se \"metastizar\" e alastrar a outros países",
+      "url": "https://www.rtp.pt/noticias/mundo/eua-alertam-para-perigo-de-guerra-na-ucrania-se-metastizar-e-alastrar-a-outros-paises_n1782872",
+      "source": "RTP Notícias",
+      "publishedAt": "2026-12-02T10:26:08Z",
+      "description": "O secretário de Estado norte-americano alertou para o risco crescente de a guerra de agressão russa contra a Ucrânia se “alastrar” e chegar a outros países. Após a reunião de ministros dos Negócios Estrangeiros da NATO, em Bruxelas, Marco Rubio vincou que o perigo de um conflito alargado aumentou forma \"alarmante\".",
+      "image": "https://cdn-images.rtp.pt/icm/noticias/images/49/4902b0fbbf0f5c598e2ac0b4bf9f40dd.JPG?w=350&q=50&auto=format"
+    },
+    {
+      "title": "Seis mortos em ataque aéreo russo à estação rodoviária de Kharkiv",
+      "url": "https://www.rtp.pt/noticias/mundo/seis-mortos-em-ataque-aereo-russo-a-estacao-rodoviaria-de-kharkiv_n1782863",
+      "source": "RTP Notícias",
+      "publishedAt": "2026-12-02T09:42:47Z",
+      "description": "Pelo menos seis pessoas morreram num ataque aéreo russo à estação rodoviária da cidade de Kharkiv, no leste da Ucrânia, segundo um comunicado divulgado hoje pelo presidente da Câmara da cidade no seu canal de Telegram.",
+      "image": "https://cdn-images.rtp.pt/icm/noticias/images/2d/2d08e570ea594adfb7dc97d26454133c?w=350&q=50&rect=0,0,1499,822&auto=format"
+    },
+    {
+      "title": "\"O importante é a estabilidade\". Barões do PP defendem inclusão do Vox no Governo",
+      "url": "https://www.rtp.pt/noticias/mundo/o-importante-e-a-estabilidade-baroes-do-pp-defendem-inclusao-do-vox-no-governo_n1782859",
+      "source": "RTP Notícias",
+      "publishedAt": "2026-12-02T09:29:13Z",
+      "description": "Três dias após a vitória nas eleições legislativas em Espanha, o líder do PP, Alberto Nuñez Feijóo, estuda as possibilidades de uma coligação com a extrema-direita e os primeiros passos do futuro Governo. A opinião dos antigos líderes e das figuras regionais do partido poderá ter um peso decisivo.",
+      "image": "https://cdn-images.rtp.pt/icm/noticias/images/57/57568a0a8f667fcfdcb77a69f34002eb.JPG?w=350&q=50&auto=format"
     }
   ]
 }
