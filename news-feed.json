@@ -1,6 +1,38 @@
 {
-  "updatedAt": "2026-12-03T18:11:20.188000Z",
+  "updatedAt": "2026-12-04T09:41:55.384452Z",
   "health": [
+    {
+      "title": "Pessoas com Alzheimer esperam em média 210 dias por primeira consulta de memória no SNS",
+      "url": "https://www.rtp.pt/noticias/pais/pessoas-com-alzheimer-esperam-em-media-210-dias-por-primeira-consulta-de-memoria-no-sns_n1783287",
+      "source": "RTP Notícias",
+      "publishedAt": "2026-12-04T07:15:43Z",
+      "description": "Um estudo nacional sobre a capacidade dos centros especializados em demência em Portugal revelou que apenas 17 centros do SNS têm consulta organizada de neurologia de memória e a espera média até à primeira consulta é de 210 dias.",
+      "image": "https://cdn-images.rtp.pt/icm/noticias/images/4c/4c4aa36bf1e30edb8883e8eb70da311f?w=350&q=50&rect=0,20,960,526&auto=format"
+    },
+    {
+      "title": "Seguro pede que não se perca \"sentido de urgência\" na área da saúde",
+      "url": "https://www.rtp.pt/noticias/pais/seguro-pede-que-nao-se-perca-sentido-de-urgencia-na-area-da-saude_n1783215",
+      "source": "RTP Notícias",
+      "publishedAt": "2026-12-03T21:34:53Z",
+      "description": "O Presidente da República pediu hoje que não se perca \"o sentido de urgência\" por parte dos serviços públicos na área da saúde, apontando a necessidade do novo hospital e retoma dos tratamentos de radioterapia em Évora.",
+      "image": "https://cdn-images.rtp.pt/icm/noticias/images/ba/ba314ead45d04966697d46ff8998a8c4.JPG?w=350&q=50&auto=format"
+    },
+    {
+      "title": "Presidência Aberta. Seguro critica \"políticas de curto prazo\" na Saúde",
+      "url": "https://www.rtp.pt/noticias/pais/presidencia-aberta-seguro-critica-politicas-de-curto-prazo-na-saude_v1783225",
+      "source": "RTP Notícias",
+      "publishedAt": "2026-12-03T20:44:48Z",
+      "description": "No terceiro dia da Presidência Aberta, António José Seguro ouviu queixas sobre a falta de investimento na linha ferroviária do Alentejo e reforçou as preocupações com a saúde e o SNS na região.",
+      "image": "https://cdn-images.rtp.pt/icm/images/f9/f9535cf3331c23c9d669d6dba65a6f34_N.jpg?"
+    },
+    {
+      "title": "Transporte de doentes e medicamentos abrangido em novo apoio do Governo",
+      "url": "https://www.rtp.pt/noticias/economia/transporte-de-doentes-e-medicamentos-abrangido-em-novo-apoio-do-governo_v1783224",
+      "source": "RTP Notícias",
+      "publishedAt": "2026-12-03T20:36:47Z",
+      "description": "O Governo alargou o apoio extraordinário ao preço dos combustíveis a 120 euros por viatura de transporte de doentes não urgentes, à semelhança do que já acontece nos setores agrícola, florestal e das pescas.",
+      "image": "https://cdn-images.rtp.pt/icm/noticias/images/f4/f4ba20fc7e23ff8f0def33613e32f1db.jpg?w=350&q=50&auto=format"
+    },
     {
       "title": "Enfermeiros da ULS Coimbra em greve por retroativos em falta e valorização profissional",
       "url": "https://healthnews.pt/2026/12/03/enfermeiros-da-uls-coimbra-em-greve-por-retroativos-em-falta-e-valorizacao-profissional/",
@@ -50,14 +82,6 @@
       "image": ""
     },
     {
-      "title": "IPO do Porto está a marcar biópsias a doentes com suspeitas de cancro da mama para fevereiro",
-      "url": "https://www.rtp.pt/noticias/pais/ipo-do-porto-esta-a-marcar-biopsias-a-doentes-com-suspeitas-de-cancro-da-mama-para-fevereiro_n1783098",
-      "source": "RTP Notícias",
-      "publishedAt": "2026-12-03T09:37:29Z",
-      "description": "Biópsias a doentes com suspeitas de cancro da mama no Instituto Português de Oncologia do Porto com vaga só em fevereiro. O atraso deve-se à saída de quatro radiologistas em novembro.",
-      "image": "https://cdn-images.rtp.pt/icm/noticias/images/9c/9c5659d3b9b6b5933b914610b5e9135a.jpg?w=350&q=50&auto=format"
-    },
-    {
       "title": "Marta Temido promove debate sobre obstáculos aos cuidados de saúde transfronteiriços na UE",
       "url": "https://healthnews.pt/2026/12/03/marta-temido-promove-debate-sobre-obstaculos-aos-cuidados-de-saude-transfronteiricos-na-ue/",
       "source": "HealthNews",
@@ -72,128 +96,104 @@
       "publishedAt": "2026-12-03T09:03:53Z",
       "description": "O novo diretor da Faculdade de Medicina da Universidade do Porto (FMUP), Roberto Roncon, considera que o pensamento crítico da academia será essencial para a sobrevivência das instituições democráticas, num período que descreve como de «charneira geopolítica».",
       "image": ""
-    },
-    {
-      "title": "Urgência de S. José. Novo serviço criado para aumentar vagas nas enfermarias",
-      "url": "https://www.rtp.pt/noticias/pais/urgencia-de-s-jose-novo-servico-criado-para-aumentar-vagas-nas-enfermarias_v1783015",
-      "source": "RTP Notícias",
-      "publishedAt": "2026-12-02T21:50:47Z",
-      "description": "A ULS de São José abriu uma nova unidade com mais 30 camas, para aliviar a pressão dos internamentos na urgência.",
-      "image": "https://cdn-images.rtp.pt/icm/images/cc/cca870965a978d24ee6f4542a4b8e4f2_N.jpg?"
-    },
-    {
-      "title": "Ministra não abre inquérito sobre morte no Hospital de São João",
-      "url": "https://www.rtp.pt/noticias/politica/ministra-nao-abre-inquerito-sobre-morte-no-hospital-de-sao-joao_v1783014",
-      "source": "RTP Notícias",
-      "publishedAt": "2026-12-02T21:40:47Z",
-      "description": "O Ministério da Saúde não vai abrir inquérito ao caso da mulher de 67 anos que morreu no Hospital de São João. Ana Paula Martins garante que está a ser feita uma investigação interna.",
-      "image": "https://cdn-images.rtp.pt/icm/images/24/249aad36d2dc8ee5fb72cad62218d8e2_N.jpg?"
-    },
-    {
-      "title": "\"Temos de tomar medidas que restrinjam a capacidade de liberdade individual do consumo\", recomendam Médicos de Saúde Pública",
-      "url": "https://www.rtp.pt/noticias/pais/temos-de-tomar-medidas-que-restrinjam-a-capacidade-de-liberdade-individual-do-consumo-recomendam-medicos-de-saude-publica_a1782906",
-      "source": "RTP Notícias",
-      "publishedAt": "2026-12-02T20:47:09Z",
-      "description": "O vice-presidente da Associação Nacional dos Médicos de Saúde Pública não tem dúvidas de que é preciso reduzir o acesso ao álcool bem como os locais de venda.",
-      "image": "https://cdn-images.rtp.pt/icm/noticias/images/2f/2f3ccb49780facaea60d7f3d7628f48f?w=350&q=50&rect=0,81,5712,3132&auto=format"
     }
   ],
   "world": [
     {
-      "title": "Jensen Huang diz não acreditar que Alice Huang seja espia chinesa",
-      "url": "https://www.rtp.pt/noticias/mundo/jensen-huang-diz-nao-acreditar-que-alice-huang-seja-espia-chinesa_n1783202",
+      "title": "Rússia: 5 pessoas morreram num incidente numa instalação nuclear",
+      "url": "https://pt.euronews.com/2026/12/04/russia-5-pessoas-morreram-num-incidente-numa-instalacao-nuclear",
+      "source": "Euronews",
+      "publishedAt": "2026-12-04T09:16:28Z",
+      "description": "Na quinta-feira à noite, no Centro Nuclear Federal Russo, em Sarov, na região de Nizhny Novgorod, ocorreu uma “situação anormal” “durante trabalhos programados”, tendo-se registado “consequências graves”. A direção do centro garante que “não há qualquer ameaça para a população nem para o ambiente”.",
+      "image": "https://images.euronews.com/articles/stories/10/00/97/17/1200x675_cmsv2_a1376993-9322-5765-b025-ee0fe5445e90-10009717.jpg"
+    },
+    {
+      "title": "Rússia. Incêndio em centro de investigação nuclear faz pelo menos cinco mortos",
+      "url": "https://www.rtp.pt/noticias/mundo/russia-incendio-em-centro-de-investigacao-nuclear-faz-pelo-menos-cinco-mortos_n1783319",
       "source": "RTP Notícias",
-      "publishedAt": "2026-12-03T18:03:47Z",
-      "description": "\"Não creio que ela seja uma agente dos serviços secretos chineses\", afirmou Huang perante a Comissão Bancária do Senado dos EUA.",
-      "image": "https://cdn-images.rtp.pt/icm/noticias/images/a7/a77fb8f833479d45bf6dac781f10a830?w=350&q=50&rect=0,2,1500,822&auto=format"
-    },
-    {
-      "title": "União Europeia reduz realojamento de requerentes de asilo e corta apoio a países da linha da frente",
-      "url": "https://pt.euronews.com/2026/12/03/uniao-europeia-reduz-realojamento-de-requerentes-de-asilo-e-corta-apoio-a-paises-da-linha-",
-      "source": "Euronews",
-      "publishedAt": "2026-12-03T17:55:56Z",
-      "description": "Itália, Espanha, Grécia e Chipre vão receber menos apoio do que a Comissão Europeia propusera inicialmente, enquanto cinco Estados-membros obtiveram derrogações às suas quotas.",
-      "image": "https://images.euronews.com/articles/stories/10/01/85/37/1200x675_cmsv2_a8c0bd02-9381-51cc-a178-1f8ea6be8869-10018537.jpg"
-    },
-    {
-      "title": "Itália: acidente em cadeia envolve 50 veículos em autoestrada perto de Verona",
-      "url": "https://pt.euronews.com/video/2026/12/03/italia-acidente-em-cadeia-envolve-50-veiculos-em-autoestrada-perto-de-verona",
-      "source": "Euronews",
-      "publishedAt": "2026-12-03T17:36:19Z",
-      "description": "Pelo menos 12 pessoas ficaram feridas, uma em estado grave, numa colisão em cadeia envolvendo cerca de 50 veículos na autoestrada SS434 Transpolesana, perto de Verona, no norte de Itália, a 3 de dezembro de 2026",
-      "image": "https://images.euronews.com/articles/stories/10/01/95/29/1200x675_cmsv2_83fe0762-51b1-58a7-9736-156a47d0859c-10019529.jpg"
-    },
-    {
-      "title": "União Europeia: milhares de milhões anulados todos os anos no orçamento",
-      "url": "https://pt.euronews.com/2026/12/03/uniao-europeia-milhares-de-milhoes-anulados-todos-os-anos-no-orcamento",
-      "source": "Euronews",
-      "publishedAt": "2026-12-03T17:35:42Z",
-      "description": "Todos os anos prometem-se e depois cancelam-se milhares de milhões de euros do orçamento da UE. Para onde vai esse dinheiro não gasto? Pode ser reutilizado e que impacto tem nas negociações orçamentais em curso?",
-      "image": "https://images.euronews.com/articles/stories/10/01/42/63/1200x675_cmsv2_9f9d4682-0aa0-5e0e-a52e-93158e8c3431-10014263.jpg"
-    },
-    {
-      "title": "Marine Le Pen afirma que, se for eleita, criará minoria de bloqueio na UE",
-      "url": "https://pt.euronews.com/2026/12/03/marine-le-pen-afirma-que-se-for-eleita-criara-minoria-de-bloqueio-na-ue",
-      "source": "Euronews",
-      "publishedAt": "2026-12-03T17:17:06Z",
-      "description": "À medida que se aproximam as eleições presidenciais de 2027, Marine Le Pen pondera apoiar‑se em vários governos europeus de direita e extrema-direita para influenciar decisões da UE, procurando bloquear algumas delas através de um mecanismo previsto pelos tratados: a minoria de bloqueio.",
-      "image": "https://images.euronews.com/articles/stories/10/01/93/08/1200x675_cmsv2_5b261dc9-a5c7-5b03-b3a4-c4e6be073eff-10019308.jpg"
-    },
-    {
-      "title": "Alemanha convoca embaixador russo após ataque em Kiev; Hungria taxa ricos",
-      "url": "https://pt.euronews.com/2026/12/03/alemanha-convoca-embaixador-russo-apos-ataque-em-kiev-hungria-taxa-ricos",
-      "source": "Euronews",
-      "publishedAt": "2026-12-03T17:03:08Z",
-      "description": "Capitais europeias enfrentam pressões diplomáticas, fronteiriças e fiscais: ataques russos perto de embaixadas em Kiev geram protestos formais, ministros da UE disputam regras de migração em Bruxelas e Budapeste prepara um novo imposto sobre os super-ricos.",
-      "image": "https://images.euronews.com/articles/stories/10/01/06/39/1200x675_cmsv2_6b915821-2322-58dc-974f-49de1031cc9b-10010639.jpg"
-    },
-    {
-      "title": "Notícias do dia | 3 de dezembro 2026 - Noite",
-      "url": "https://pt.euronews.com/video/2026/12/03/noticias-do-dia-3-de-dezembro-2026-noite",
-      "source": "Euronews",
-      "publishedAt": "2026-12-03T17:00:35Z",
-      "description": "Fique a par das notícias mais importantes de toda a Europa e não só, a 3 de dezembro de 2026 - últimas notícias, notícias de última hora, mundo, negócios, entretenimento, política, cultura, viagens.",
-      "image": "https://images.euronews.com/articles/stories/10/01/95/80/1200x675_cmsv2_77d646a2-4bb4-5af9-915f-36c82f4c91ec-10019580.jpg"
-    },
-    {
-      "title": "Bispo de Pemba denuncia decapitação de cristãos",
-      "url": "https://www.rtp.pt/noticias/mundo/bispo-de-pemba-denuncia-decapitacao-de-cristaos_n1783184",
-      "source": "RTP Notícias",
-      "publishedAt": "2026-12-03T15:49:33Z",
-      "description": "O bispo de Pemba denunciou a decapitação de dois cristãos e rapto de um outro por insurgentes em Cabo Delgado, norte de Moçambique, após assumirem a sua religião, num relato feito hoje à Fundação Ajuda à Igreja que Sofre.",
+      "publishedAt": "2026-12-04T09:10:09Z",
+      "description": "Um incêndio num centro russo de investigação de armamento nuclear provocou pelo menos cinco vítimas mortais, adiantaram as autoridades russas. O instituto onde ocorreu o incidente assegura que não há qualquer perigo para a população.",
       "image": "https://cdn-images.rtp.pt/noticias/images/default_rtpnoticias.png?w=350&q=50&auto=format"
     },
     {
-      "title": "Portugal opta por não receber requerentes de asilo e prefere contribuir com dinheiro",
-      "url": "https://www.rtp.pt/noticias/mundo/portugal-opta-por-nao-receber-requerentes-de-asilo-e-prefere-contribuir-com-dinheiro_v1783162",
+      "title": "Huang teve autorização para aceder a segredos nucleares dos Estados Unidos",
+      "url": "https://www.rtp.pt/noticias/mundo/huang-teve-autorizacao-para-aceder-a-segredos-nucleares-dos-estados-unidos_n1783306",
       "source": "RTP Notícias",
-      "publishedAt": "2026-12-03T14:19:47Z",
-      "description": "Portugal prefere pagar do que receber migrantes. Deverá ter de disponibilizar 12 milhões de euros para o mecanismo de solidariedade para as migrações.",
-      "image": "https://cdn-images.rtp.pt/icm/images/a1/a1030d8e0d266c307a58fdc9c3be874d_N.jpg?"
+      "publishedAt": "2026-12-04T08:36:26Z",
+      "description": "O Governo dos EUA concedeu em 2019 ao líder da Nvidia, Jensen Huang, uma autorização de segurança de acesso altamente restrito, o que lhe daria acesso aos segredos nucleares do país, noticiou a CNN.",
+      "image": "https://cdn-images.rtp.pt/icm/noticias/images/9b/9b3107d1c9020669b9c6cb1d0a319953.jpg?w=350&q=50&auto=format"
     },
     {
-      "title": "El Niño. Espera-se o fenómeno mais poderoso desde que há registo",
-      "url": "https://www.rtp.pt/noticias/mundo/el-nino-espera-se-o-fenomeno-mais-poderoso-desde-que-ha-registo_v1783154",
+      "title": "Porto celebra 30 anos que é património mundial da UNESCO",
+      "url": "https://www.rtp.pt/noticias/pais/porto-celebra-30-anos-que-e-patrimonio-mundial-da-unesco_n1783307",
       "source": "RTP Notícias",
-      "publishedAt": "2026-12-03T14:09:47Z",
-      "description": "O mundo vai enfrentar o El Niño mais poderoso desde 1950. De acordo com a Organização Meteorológica Mundial (OMM), o pico acontece este mês.",
-      "image": "https://cdn-images.rtp.pt/icm/images/3c/3c370570299414cfcb9c64b9b71244eb_N.jpg?"
+      "publishedAt": "2026-12-04T08:15:37Z",
+      "description": "A cidade do Porto celebra este sábado 30 anos que passou a fazer parte do património mundial da UNESCO. Uma data redonda na história da cidade “invicta” que vai ser marcada com os sinos de 12 igrejas no centro histórico a repicar em simultâneo para marcar o momento.",
+      "image": "https://cdn-images.rtp.pt/icm/noticias/images/36/36e09c2c8d96c9fd8b25cf577cd402b9.jpg?w=350&q=50&auto=format"
     },
     {
-      "title": "EUA omitem agravamento da situação no Estreito de Ormuz",
-      "url": "https://www.rtp.pt/noticias/mundo/eua-omitem-agravamento-da-situacao-no-estreito-de-ormuz_n1783133",
-      "source": "RTP Notícias",
-      "publishedAt": "2026-12-03T13:13:16Z",
-      "description": "Apesar de a administração americana garantir que o conflito com o Irão na região do Estreito de Ormuz está sob controlo, uma investigação do jornal The New York Times dá conta de que a realidade atual é bem diferente.",
-      "image": "https://cdn-images.rtp.pt/icm/noticias/images/14/14debdeac10efa24b9a466d61c7c85a6?w=350&q=50&rect=0,0,1499,822&auto=format"
+      "title": "Estados Unidos: robô humanoide dança e tira selfies com nova-iorquinos",
+      "url": "https://pt.euronews.com/video/2026/12/04/estados-unidos-robo-humanoide-danca-e-tira-selfies-com-nova-iorquinos",
+      "source": "Euronews",
+      "publishedAt": "2026-12-04T08:11:03Z",
+      "description": "Um robô humanoide com IA causou sensação na Quinta Avenida, em Nova Iorque. Chamado Futurist, a máquina de 89 000 dólares percorreu passeios cheios, dançou e posou para fotografias.",
+      "image": "https://images.euronews.com/articles/stories/10/02/01/56/1200x675_cmsv2_79404d27-fcc8-55e7-8fef-4434d8bed3d8-10020156.jpg"
     },
     {
-      "title": "Feijóo e Abascal iniciaram negociações para formar Governo em Espanha",
-      "url": "https://www.rtp.pt/noticias/mundo/feijoo-e-abascal-iniciaram-negociacoes-para-formar-governo-em-espanha_n1783118",
+      "title": "Portugal assina com a Finlândia acordo de cooperação na área da defesa",
+      "url": "https://www.rtp.pt/noticias/politica/portugal-assina-com-a-finlandia-acordo-de-cooperacao-na-area-da-defesa_n1783302",
       "source": "RTP Notícias",
-      "publishedAt": "2026-12-03T11:56:06Z",
-      "description": "Está dado o primeiro passo nas negociações para a formação de um Governo da direita e extrema-direita em Espanha.",
-      "image": "https://cdn-images.rtp.pt/icm/noticias/images/ef/efdde9c1d30f39428a7145c92a7955ef.JPG?w=350&q=50&auto=format"
+      "publishedAt": "2026-12-04T07:59:26Z",
+      "description": "Portugal vai assinar esta quinta-feira com a Finlândia um acordo de cooperação na área da defesa. Um acordo ao abrigo do programa SAFE - Security Action for Europe - que abre caminho a compras conjuntas de armamento e de equipamento militar assim como a futuras parcerias entre as indústrias dos dois países.",
+      "image": "https://cdn-images.rtp.pt/icm/noticias/images/33/3345cf8463c221e859173dc810ae8f52.jpg?w=350&q=50&auto=format"
+    },
+    {
+      "title": "Sérvia: partido de Vučić boicota presidenciais e abre caminho à Lista de Estudantes",
+      "url": "https://pt.euronews.com/2026/12/04/servia-partido-de-vucic-boicota-presidenciais-e-abre-caminho-a-lista-de-estudantes",
+      "source": "Euronews",
+      "publishedAt": "2026-12-04T07:57:43Z",
+      "description": "Vučić, que liderou a Sérvia quase sem oposição durante 14 anos antes da derrota eleitoral há dois meses, acusou a Lista dos Estudantes de “terror revolucionário” após uma vaga de detenções, processos e demissões de aliados fiéis desde que perdeu o poder",
+      "image": "https://images.euronews.com/articles/stories/10/01/98/56/1200x675_cmsv2_9e6199a4-0545-5d3c-913f-f65610e2a86b-10019856.jpg"
+    },
+    {
+      "title": "\"Não é bem-vindo\": alvo de vaias durante visita a Guadalupe, Jordan Bardella apresenta queixa",
+      "url": "https://pt.euronews.com/2026/12/04/nao-e-bem-vindo-alvo-de-vaias-durante-visita-a-guadalupe-jordan-bardella-apresenta-queixa",
+      "source": "Euronews",
+      "publishedAt": "2026-12-04T07:55:20Z",
+      "description": "Criticos do Rassemblement National denunciam a falta de empenho do partido em várias questões locais, como o acesso à água, o custo de vida, a juventude e a insegurança.",
+      "image": "https://images.euronews.com/articles/stories/10/01/99/39/1200x675_cmsv2_cc5193cc-9364-54db-9c1b-b57b68eefa86-10019939.jpg"
+    },
+    {
+      "title": "Rússia convoca embaixadores de França e Reino Unido após divulgação de transcrição polémica",
+      "url": "https://www.rtp.pt/noticias/mundo/russia-convoca-embaixadores-de-franca-e-reino-unido-apos-divulgacao-de-transcricao-polemica_n1783297",
+      "source": "RTP Notícias",
+      "publishedAt": "2026-12-04T07:47:34Z",
+      "description": "Moscovo convocou esta sexta-feira os representantes diplomáticos de Paris e Londres após a divulgação, nas últimas horas, de uma alegada conversa entre o presidente francês e o primeiro-ministro britânico com afirmações polémicas sobre o futuro da guerra da Ucrânia.",
+      "image": "https://cdn-images.rtp.pt/icm/noticias/images/b0/b026d4fb003ea18e14683f9e20b2242e.jpg?w=350&q=50&auto=format"
+    },
+    {
+      "title": "Argentina: incêndio em armazém da PECOM devasta complexo petroquímico na Patagónia",
+      "url": "https://pt.euronews.com/video/2026/12/04/argentina-incendio-em-armazem-da-pecom-devasta-complexo-petroquimico-na-patagonia",
+      "source": "Euronews",
+      "publishedAt": "2026-12-04T07:39:45Z",
+      "description": "Incêndio de grandes proporções, com explosões, atingiu uma fábrica química em Comodoro Rivadavia, na província de Chubut, destruindo cerca de 40 veículos e mobilizando cerca de 70 bombeiros.",
+      "image": "https://images.euronews.com/articles/stories/10/02/01/06/1200x675_cmsv2_9b4ea419-2124-52e5-b2a7-72d0725c899c-10020106.jpg"
+    },
+    {
+      "title": "Europa quer monitorizar petroleiros, direcionar mísseis e reforçar as fronteiras",
+      "url": "https://pt.euronews.com/2026/12/04/uniao-europeia-vigia-petroleiros-discute-abater-misseis-e-apertar-fronteiras",
+      "source": "Euronews",
+      "publishedAt": "2026-12-04T07:31:56Z",
+      "description": "Bom dia. Angela Skujins assina a última newsletter da semana de trabalho. No alinhamento de hoje, decididamente ilícito: localizar petroleiros da frota sombra russa, abater mísseis inimigos e reforçar o combate à migração irregular. Vamos a isso.",
+      "image": "https://images.euronews.com/articles/stories/10/02/00/57/1200x675_cmsv2_77553611-ec7c-52f5-b6cb-7fc15fc53860-10020057.jpg"
+    },
+    {
+      "title": "Inverno Gaza. Guterres exige novos corredores humanitários",
+      "url": "https://www.rtp.pt/noticias/mundo/inverno-gaza-guterres-exige-novos-corredores-humanitarios_v1783291",
+      "source": "RTP Notícias",
+      "publishedAt": "2026-12-04T07:31:47Z",
+      "description": "O Secretário-Geral das Nações Unidas está alarmado com os efeitos devastadores do inverno rigoroso em Gaza.",
+      "image": "https://cdn-images.rtp.pt/icm/images/f3/f3725159d04634cce19da3a420ae168e_N.jpg?"
     }
   ]
 }
