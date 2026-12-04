@@ -1,6 +1,86 @@
 {
-  "updatedAt": "2026-12-04T09:41:55.384452Z",
+  "updatedAt": "2026-12-04T19:05:23.177523Z",
   "health": [
+    {
+      "title": "Ministra da Saúde garante que o Governo está a trabalhar em soluções para o SNS",
+      "url": "https://www.rtp.pt/noticias/pais/ministra-da-saude-garante-que-o-governo-esta-a-trabalhar-em-solucoes-para-o-sns_v1783398",
+      "source": "RTP Notícias",
+      "publishedAt": "2026-12-04T14:53:47Z",
+      "description": "Ana Paula Martins diz que não se sentiu criticada pelo presidente da República, que defendeu que o SNS precisa de soluções estruturais e duradouras.",
+      "image": "https://cdn-images.rtp.pt/icm/noticias/images/63/63a8c248be83d8119d152410a65e81e5?w=350&q=50&rect=0,123,1500,822&auto=format"
+    },
+    {
+      "title": "Da Diáspora ao Futuro da Saúde: O Talento Português e a Conexão com o Mundo",
+      "url": "https://healthnews.pt/2026/12/04/da-diaspora-ao-futuro-da-saude-o-talento-portugues-e-a-conexao-com-o-mundo/",
+      "source": "HealthNews",
+      "publishedAt": "2026-12-04T12:58:10Z",
+      "description": "Simão Paiva: Mestre em Ciências Farmacêuticas pela Faculdade de Farmácia da Universidade de Coimbra e Farmacêutico pela Ordem dos Farmacêuticos (2013). Atualmente a residir em Londres, é Diretor de Estratégia Regulamentar Global na área da Oncologia",
+      "image": ""
+    },
+    {
+      "title": "Sociedade Portuguesa de Literacia em Saúde faz da literacia em saúde um verdadeiro foco dos direitos humanos",
+      "url": "https://healthnews.pt/2026/12/04/sociedade-portuguesa-de-literacia-em-saude-faz-da-literacia-em-saude-um-verdadeiro-foco-dos-direitos-humanos/",
+      "source": "HealthNews",
+      "publishedAt": "2026-12-04T12:40:39Z",
+      "description": "Cristina Vaz de Almeida: Presidente da Sociedade Portuguesa de Literacia em Saúde",
+      "image": ""
+    },
+    {
+      "title": "Quando a genética chega primeiro do que a doença",
+      "url": "https://healthnews.pt/2026/12/04/quando-a-genetica-chega-primeiro-do-que-a-doenca/",
+      "source": "HealthNews",
+      "publishedAt": "2026-12-04T12:10:00Z",
+      "description": "Joaquim Brites, Presidente da Associação Portuguesa de Neuromusculares (APN)",
+      "image": ""
+    },
+    {
+      "title": "Estudo alerta para atrasos no diagnóstico de Alzheimer e falta de consultas especializadas no SNS",
+      "url": "https://www.rtp.pt/noticias/pais/estudo-alerta-para-atrasos-no-diagnostico-de-alzheimer-e-falta-de-consultas-especializadas-no-sns_n1783339",
+      "source": "RTP Notícias",
+      "publishedAt": "2026-12-04T11:32:18Z",
+      "description": "Um estudo nacional desenvolvido pelo grupo de Estudos do Envelhecimento Cerebral e Demências alerta para os atrasos no diagnóstico da doença de Alzheimer e para a falta de consultas especializadas no Serviço Nacional de Saúde.",
+      "image": "https://cdn-images.rtp.pt/icm/noticias/images/2e/2eb62bec7dd63421b88de2f6f6a4f412.jfif?auto=format&q=50&w=350"
+    },
+    {
+      "title": "ERS soma 22 queixas sobre cuidados de saúde transfronteiriços desde 2023",
+      "url": "https://healthnews.pt/2026/12/04/ers-soma-22-queixas-sobre-cuidados-de-saude-transfronteiricos-desde-2023/",
+      "source": "HealthNews",
+      "publishedAt": "2026-12-04T11:24:27Z",
+      "description": "A Entidade Reguladora da Saúde registou 22 reclamações sobre acesso a cuidados de saúde noutros países da União Europeia entre 2023 e 2026, sobretudo por atrasos e recusas na autorização de tratamentos. Lisboa acolhe esta sexta-feira uma conferência sobre o tema",
+      "image": ""
+    },
+    {
+      "title": "Tratamentos transfronteiriços ficam para meia dúzia de portugueses",
+      "url": "https://healthnews.pt/2026/12/04/tratamentos-transfronteiricos-ficam-para-meia-duzia-de-portugueses/",
+      "source": "HealthNews",
+      "publishedAt": "2026-12-04T11:21:45Z",
+      "description": "Em 2016, apenas cinco cidadãos nacionais terão usado o mecanismo que permite tratar-se noutro Estado-Membro da UE com reembolso pelo SNS. Marta Temido aponta o desconhecimento, a autorização prévia e o pagamento antecipado como barreiras a um direito que existe desde 2014",
+      "image": ""
+    },
+    {
+      "title": "Greve no INEM: ex-presidente fala em “dia negro” e admite impacto surpreendente",
+      "url": "https://healthnews.pt/2026/12/04/greve-no-inem-ex-presidente-fala-em-dia-negro-e-admite-impacto-surpreendente/",
+      "source": "HealthNews",
+      "publishedAt": "2026-12-04T11:19:17Z",
+      "description": "Sérgio Janeiro disse aos deputados que a paralisação de 4 de novembro de 2024 superou o que esperava, apontando a falta de recursos humanos, o aumento de chamadas e a desmotivação como fatores que se juntaram. Reconheceu ainda que houve procedimentos que podiam ter sido mais céleres",
+      "image": ""
+    },
+    {
+      "title": "Seguro exige sentido de urgência na saúde e aponta novo hospital de Évora",
+      "url": "https://healthnews.pt/2026/12/04/seguro-exige-sentido-de-urgencia-na-saude-e-aponta-novo-hospital-de-evora/",
+      "source": "HealthNews",
+      "publishedAt": "2026-12-04T11:16:56Z",
+      "description": "Em visita ao hospital de Évora, o Presidente da República pediu celeridade aos serviços públicos de saúde, apontando o novo hospital e a reabertura da radioterapia como casos urgentes a resolver.",
+      "image": ""
+    },
+    {
+      "title": "IGAS reitera falhas de prontidão do INEM nos 12 casos de mortes durante greves de 2024",
+      "url": "https://healthnews.pt/2026/12/04/igas-reitera-falhas-de-prontidao-do-inem-nos-12-casos-de-mortes-durante-greves-de-2024/",
+      "source": "HealthNews",
+      "publishedAt": "2026-12-04T11:12:52Z",
+      "description": "O inspetor-geral das Atividades em Saúde afirmou esta quinta-feira no parlamento que o INEM não assegurou a prontidão nos 12 casos de mortes investigados durante as greves de 2024, independentemente de haver nexo de causalidade com os óbitos, e admitiu desarticulação na circulação dos pré-avisos",
+      "image": ""
+    },
     {
       "title": "Pessoas com Alzheimer esperam em média 210 dias por primeira consulta de memória no SNS",
       "url": "https://www.rtp.pt/noticias/pais/pessoas-com-alzheimer-esperam-em-media-210-dias-por-primeira-consulta-de-memoria-no-sns_n1783287",
@@ -11,189 +91,109 @@
     },
     {
       "title": "Seguro pede que não se perca \"sentido de urgência\" na área da saúde",
-      "url": "https://www.rtp.pt/noticias/pais/seguro-pede-que-nao-se-perca-sentido-de-urgencia-na-area-da-saude_n1783215",
+      "url": "https://www.rtp.pt/noticias/economia/seguro-pede-que-nao-se-perca-sentido-de-urgencia-na-area-da-saude_n1783215",
       "source": "RTP Notícias",
       "publishedAt": "2026-12-03T21:34:53Z",
       "description": "O Presidente da República pediu hoje que não se perca \"o sentido de urgência\" por parte dos serviços públicos na área da saúde, apontando a necessidade do novo hospital e retoma dos tratamentos de radioterapia em Évora.",
       "image": "https://cdn-images.rtp.pt/icm/noticias/images/ba/ba314ead45d04966697d46ff8998a8c4.JPG?w=350&q=50&auto=format"
-    },
-    {
-      "title": "Presidência Aberta. Seguro critica \"políticas de curto prazo\" na Saúde",
-      "url": "https://www.rtp.pt/noticias/pais/presidencia-aberta-seguro-critica-politicas-de-curto-prazo-na-saude_v1783225",
-      "source": "RTP Notícias",
-      "publishedAt": "2026-12-03T20:44:48Z",
-      "description": "No terceiro dia da Presidência Aberta, António José Seguro ouviu queixas sobre a falta de investimento na linha ferroviária do Alentejo e reforçou as preocupações com a saúde e o SNS na região.",
-      "image": "https://cdn-images.rtp.pt/icm/images/f9/f9535cf3331c23c9d669d6dba65a6f34_N.jpg?"
-    },
-    {
-      "title": "Transporte de doentes e medicamentos abrangido em novo apoio do Governo",
-      "url": "https://www.rtp.pt/noticias/economia/transporte-de-doentes-e-medicamentos-abrangido-em-novo-apoio-do-governo_v1783224",
-      "source": "RTP Notícias",
-      "publishedAt": "2026-12-03T20:36:47Z",
-      "description": "O Governo alargou o apoio extraordinário ao preço dos combustíveis a 120 euros por viatura de transporte de doentes não urgentes, à semelhança do que já acontece nos setores agrícola, florestal e das pescas.",
-      "image": "https://cdn-images.rtp.pt/icm/noticias/images/f4/f4ba20fc7e23ff8f0def33613e32f1db.jpg?w=350&q=50&auto=format"
-    },
-    {
-      "title": "Enfermeiros da ULS Coimbra em greve por retroativos em falta e valorização profissional",
-      "url": "https://healthnews.pt/2026/12/03/enfermeiros-da-uls-coimbra-em-greve-por-retroativos-em-falta-e-valorizacao-profissional/",
-      "source": "HealthNews",
-      "publishedAt": "2026-12-03T14:52:10Z",
-      "description": "Enfermeiros da Unidade Local de Saúde de Coimbra estão hoje em greve contra a falta de contagem de pontos e pagamento de retroativos, alterações de posições remuneratórias e valorização profissional",
-      "image": ""
-    },
-    {
-      "title": "Seguro leva coesão social ao Alentejo em dia de comboio, bases e hospitais",
-      "url": "https://healthnews.pt/2026/12/03/seguro-leva-coesao-social-ao-alentejo-em-dia-de-comboio-bases-e-hospitais/",
-      "source": "HealthNews",
-      "publishedAt": "2026-12-03T11:47:06Z",
-      "description": "António José Seguro cumpre esta quinta-feira o terceiro dia de Presidência Aberta dedicada à coesão social, com passagens por Beja, Odemira, Santiago do Cacém, Évora e Arraiolos, num percurso que junta transportes, saúde, ciência e fixação de população",
-      "image": ""
-    },
-    {
-      "title": "Parlamento aprova concurso público para escolher administrações das ULS",
-      "url": "https://healthnews.pt/2026/12/03/parlamento-aprova-concurso-publico-para-escolher-administracoes-das-uls/",
-      "source": "HealthNews",
-      "publishedAt": "2026-12-03T11:25:10Z",
-      "description": "O parlamento aprovou, na generalidade, o projeto de lei da IL que prevê novas regras para a designação das administrações das unidades locais de saúde (ULS). A iniciativa liberal foi a única aprovada entre quatro propostas sobre a mesma matéria. O PSD votou contra e o PCP absteve-se. Na prática, o texto determina que o presidente do conselho de administração das ULS passe a…",
-      "image": ""
-    },
-    {
-      "title": "Enfermeiro de Coimbra distinguido pela APER pelo trabalho na reabilitação",
-      "url": "https://healthnews.pt/2026/12/03/enfermeiro-de-coimbra-distinguido-pela-aper-pelo-trabalho-na-reabilitacao/",
-      "source": "HealthNews",
-      "publishedAt": "2026-12-03T11:05:15Z",
-      "description": "Fernando Henriques, professor da Escola Superior de Enfermagem da Universidade de Coimbra, recebeu o Prémio Maria de Lurdes Sales Luís 2026, atribuído pela Associação Portuguesa de Enfermeiros de Reabilitação, num congresso realizado em Braga",
-      "image": ""
-    },
-    {
-      "title": "Estudo estima mais de 2.000 mortes por cancro evitadas em Portugal entre 2017 e 2024",
-      "url": "https://healthnews.pt/2026/12/03/estudo-estima-mais-de-2-000-mortes-por-cancro-evitadas-em-portugal-entre-2017-e-2024/",
-      "source": "HealthNews",
-      "publishedAt": "2026-12-03T11:01:14Z",
-      "description": "Artigo acessível apenas a profissionais de saúde. Registe-se",
-      "image": ""
-    },
-    {
-      "title": "Ostomia: dos desafios da adaptação à esperança da recuperação",
-      "url": "https://healthnews.pt/2026/12/03/ostomia-dos-desafios-da-adaptacao-a-esperanca-da-recuperacao/",
-      "source": "HealthNews",
-      "publishedAt": "2026-12-03T10:13:59Z",
-      "description": "Ana Azevedo Assistente Hospitalar Graduada de Cirurgia Geral; Cirurgiã Colorretal do Hospital de São João e do Hospital Luz Arrábida; Coordenadora do Capítulo de Coloproctologia da Sociedade Portuguesa de Cirurgia; Vogal da Sociedade Portuguesa de Coloproctologia",
-      "image": ""
-    },
-    {
-      "title": "Marta Temido promove debate sobre obstáculos aos cuidados de saúde transfronteiriços na UE",
-      "url": "https://healthnews.pt/2026/12/03/marta-temido-promove-debate-sobre-obstaculos-aos-cuidados-de-saude-transfronteiricos-na-ue/",
-      "source": "HealthNews",
-      "publishedAt": "2026-12-03T09:15:08Z",
-      "description": "A eurodeputada Marta Temido promove esta sexta-feira, 4 de dezembro, em Lisboa, uma conferência sobre o acesso a cuidados de saúde noutro país da União Europeia. O encontro, integrado no ciclo “Diálogos Europa”, decorre a partir das 14h00, no Centro Europeu Jean Monnet, sob o tema “Direito à saúde: para uma nova Diretiva europeia sobre cuidados de saúde transfronteiriços”.",
-      "image": ""
-    },
-    {
-      "title": "Pensamento crítico da academia é vital em tempo de «charneira geopolítica», diz novo diretor da FMUP",
-      "url": "https://healthnews.pt/2026/12/03/pensamento-critico-da-academia-e-vital-em-tempo-de-charneira-geopolitica-diz-novo-diretor-da-fmup/",
-      "source": "HealthNews",
-      "publishedAt": "2026-12-03T09:03:53Z",
-      "description": "O novo diretor da Faculdade de Medicina da Universidade do Porto (FMUP), Roberto Roncon, considera que o pensamento crítico da academia será essencial para a sobrevivência das instituições democráticas, num período que descreve como de «charneira geopolítica».",
-      "image": ""
     }
   ],
   "world": [
     {
-      "title": "Rússia: 5 pessoas morreram num incidente numa instalação nuclear",
-      "url": "https://pt.euronews.com/2026/12/04/russia-5-pessoas-morreram-num-incidente-numa-instalacao-nuclear",
+      "title": "Trump diz que decisão de abater mísseis russos cabe a Varsóvia",
+      "url": "https://pt.euronews.com/2026/12/04/trump-diz-que-decisao-de-abater-misseis-russos-cabe-a-varsovia",
       "source": "Euronews",
-      "publishedAt": "2026-12-04T09:16:28Z",
-      "description": "Na quinta-feira à noite, no Centro Nuclear Federal Russo, em Sarov, na região de Nizhny Novgorod, ocorreu uma “situação anormal” “durante trabalhos programados”, tendo-se registado “consequências graves”. A direção do centro garante que “não há qualquer ameaça para a população nem para o ambiente”.",
-      "image": "https://images.euronews.com/articles/stories/10/00/97/17/1200x675_cmsv2_a1376993-9322-5765-b025-ee0fe5445e90-10009717.jpg"
+      "publishedAt": "2026-12-04T18:57:24Z",
+      "description": "Donald Trump comentou os esforços da Polónia para poder abater mísseis e drones russos ainda sobre a Ucrânia, antes de entrarem no espaço aéreo polaco. O presidente dos EUA afirmou que a decisão cabe aos países envolvidos.",
+      "image": "https://images.euronews.com/articles/stories/10/02/14/42/1200x675_cmsv2_d35f3192-5fe4-5946-8276-9a0f54e12211-10021442.jpg"
     },
     {
-      "title": "Rússia. Incêndio em centro de investigação nuclear faz pelo menos cinco mortos",
-      "url": "https://www.rtp.pt/noticias/mundo/russia-incendio-em-centro-de-investigacao-nuclear-faz-pelo-menos-cinco-mortos_n1783319",
-      "source": "RTP Notícias",
-      "publishedAt": "2026-12-04T09:10:09Z",
-      "description": "Um incêndio num centro russo de investigação de armamento nuclear provocou pelo menos cinco vítimas mortais, adiantaram as autoridades russas. O instituto onde ocorreu o incidente assegura que não há qualquer perigo para a população.",
-      "image": "https://cdn-images.rtp.pt/noticias/images/default_rtpnoticias.png?w=350&q=50&auto=format"
-    },
-    {
-      "title": "Huang teve autorização para aceder a segredos nucleares dos Estados Unidos",
-      "url": "https://www.rtp.pt/noticias/mundo/huang-teve-autorizacao-para-aceder-a-segredos-nucleares-dos-estados-unidos_n1783306",
-      "source": "RTP Notícias",
-      "publishedAt": "2026-12-04T08:36:26Z",
-      "description": "O Governo dos EUA concedeu em 2019 ao líder da Nvidia, Jensen Huang, uma autorização de segurança de acesso altamente restrito, o que lhe daria acesso aos segredos nucleares do país, noticiou a CNN.",
-      "image": "https://cdn-images.rtp.pt/icm/noticias/images/9b/9b3107d1c9020669b9c6cb1d0a319953.jpg?w=350&q=50&auto=format"
-    },
-    {
-      "title": "Porto celebra 30 anos que é património mundial da UNESCO",
-      "url": "https://www.rtp.pt/noticias/pais/porto-celebra-30-anos-que-e-patrimonio-mundial-da-unesco_n1783307",
-      "source": "RTP Notícias",
-      "publishedAt": "2026-12-04T08:15:37Z",
-      "description": "A cidade do Porto celebra este sábado 30 anos que passou a fazer parte do património mundial da UNESCO. Uma data redonda na história da cidade “invicta” que vai ser marcada com os sinos de 12 igrejas no centro histórico a repicar em simultâneo para marcar o momento.",
-      "image": "https://cdn-images.rtp.pt/icm/noticias/images/36/36e09c2c8d96c9fd8b25cf577cd402b9.jpg?w=350&q=50&auto=format"
-    },
-    {
-      "title": "Estados Unidos: robô humanoide dança e tira selfies com nova-iorquinos",
-      "url": "https://pt.euronews.com/video/2026/12/04/estados-unidos-robo-humanoide-danca-e-tira-selfies-com-nova-iorquinos",
+      "title": "Lula avisa Milei: acordos comerciais unilaterais ultrapassam “linha vermelha” no Mercosul",
+      "url": "https://pt.euronews.com/2026/12/04/lula-avisa-milei-acordos-comerciais-unilaterais-ultrapassam-linha-vermelha-no-mercosul",
       "source": "Euronews",
-      "publishedAt": "2026-12-04T08:11:03Z",
-      "description": "Um robô humanoide com IA causou sensação na Quinta Avenida, em Nova Iorque. Chamado Futurist, a máquina de 89 000 dólares percorreu passeios cheios, dançou e posou para fotografias.",
-      "image": "https://images.euronews.com/articles/stories/10/02/01/56/1200x675_cmsv2_79404d27-fcc8-55e7-8fef-4434d8bed3d8-10020156.jpg"
+      "publishedAt": "2026-12-04T18:27:20Z",
+      "description": "O presidente brasileiro advertiu esta sexta-feira que o Brasil poderá negociar acordos comerciais por conta própria, perante as aspirações de Argentina e Uruguai de firmarem pactos individuais com países terceiros.",
+      "image": "https://images.euronews.com/articles/stories/10/02/13/74/1200x675_cmsv2_e0cd6e61-6d92-5f99-b44b-b02e8a9ff2ef-10021374.jpg"
     },
     {
-      "title": "Portugal assina com a Finlândia acordo de cooperação na área da defesa",
-      "url": "https://www.rtp.pt/noticias/politica/portugal-assina-com-a-finlandia-acordo-de-cooperacao-na-area-da-defesa_n1783302",
+      "title": "Rússia volta a atacar centro de Kiev",
+      "url": "https://www.rtp.pt/noticias/mundo/russia-volta-a-atacar-centro-de-kiev_n1783434",
       "source": "RTP Notícias",
-      "publishedAt": "2026-12-04T07:59:26Z",
-      "description": "Portugal vai assinar esta quinta-feira com a Finlândia um acordo de cooperação na área da defesa. Um acordo ao abrigo do programa SAFE - Security Action for Europe - que abre caminho a compras conjuntas de armamento e de equipamento militar assim como a futuras parcerias entre as indústrias dos dois países.",
-      "image": "https://cdn-images.rtp.pt/icm/noticias/images/33/3345cf8463c221e859173dc810ae8f52.jpg?w=350&q=50&auto=format"
+      "publishedAt": "2026-12-04T18:25:39Z",
+      "description": "Kiev está a ser alvo de um ataque de drones russos. Centro da capital ucraniana foi atingido e há relato de feridos.",
+      "image": "https://cdn-images.rtp.pt/icm/noticias/images/43/4355c877779cdad4e35c44fdd0006081?w=350&q=50&rect=0,156,1500,822&auto=format"
     },
     {
-      "title": "Sérvia: partido de Vučić boicota presidenciais e abre caminho à Lista de Estudantes",
-      "url": "https://pt.euronews.com/2026/12/04/servia-partido-de-vucic-boicota-presidenciais-e-abre-caminho-a-lista-de-estudantes",
+      "title": "Ministério Público espanhol investiga se Partido Popular pagou por informações contra Sánchez",
+      "url": "https://pt.euronews.com/2026/12/04/ministerio-publico-espanhol-investiga-se-partido-popular-pagou-por-informacoes-contra-sanc",
       "source": "Euronews",
-      "publishedAt": "2026-12-04T07:57:43Z",
-      "description": "Vučić, que liderou a Sérvia quase sem oposição durante 14 anos antes da derrota eleitoral há dois meses, acusou a Lista dos Estudantes de “terror revolucionário” após uma vaga de detenções, processos e demissões de aliados fiéis desde que perdeu o poder",
-      "image": "https://images.euronews.com/articles/stories/10/01/98/56/1200x675_cmsv2_9e6199a4-0545-5d3c-913f-f65610e2a86b-10019856.jpg"
+      "publishedAt": "2026-12-04T17:57:46Z",
+      "description": "O Ministério Público espanhol investiga pagamentos de 242 mil euros do “Okdiario” à defesa de Koldo García, antigo assessor do ex-ministro socialista José Luis Ábalos. Líder do PP, Alberto Núñez Feijóo, nega ter oferecido dinheiro por informação comprometedora sobre Sánchez.",
+      "image": "https://images.euronews.com/articles/stories/10/02/13/52/1200x675_cmsv2_57a4fd52-1c93-593c-bce9-e7dd1a74cd22-10021352.jpg"
     },
     {
-      "title": "\"Não é bem-vindo\": alvo de vaias durante visita a Guadalupe, Jordan Bardella apresenta queixa",
-      "url": "https://pt.euronews.com/2026/12/04/nao-e-bem-vindo-alvo-de-vaias-durante-visita-a-guadalupe-jordan-bardella-apresenta-queixa",
-      "source": "Euronews",
-      "publishedAt": "2026-12-04T07:55:20Z",
-      "description": "Criticos do Rassemblement National denunciam a falta de empenho do partido em várias questões locais, como o acesso à água, o custo de vida, a juventude e a insegurança.",
-      "image": "https://images.euronews.com/articles/stories/10/01/99/39/1200x675_cmsv2_cc5193cc-9364-54db-9c1b-b57b68eefa86-10019939.jpg"
-    },
-    {
-      "title": "Rússia convoca embaixadores de França e Reino Unido após divulgação de transcrição polémica",
-      "url": "https://www.rtp.pt/noticias/mundo/russia-convoca-embaixadores-de-franca-e-reino-unido-apos-divulgacao-de-transcricao-polemica_n1783297",
+      "title": "Christine Lagarde eleita à frente do Fórum Económico Mundial",
+      "url": "https://www.rtp.pt/noticias/mundo/christine-lagarde-eleita-a-frente-do-forum-economico-mundial_n1783428",
       "source": "RTP Notícias",
-      "publishedAt": "2026-12-04T07:47:34Z",
-      "description": "Moscovo convocou esta sexta-feira os representantes diplomáticos de Paris e Londres após a divulgação, nas últimas horas, de uma alegada conversa entre o presidente francês e o primeiro-ministro britânico com afirmações polémicas sobre o futuro da guerra da Ucrânia.",
-      "image": "https://cdn-images.rtp.pt/icm/noticias/images/b0/b026d4fb003ea18e14683f9e20b2242e.jpg?w=350&q=50&auto=format"
+      "publishedAt": "2026-12-04T17:44:14Z",
+      "description": "Christine Lagarde acaba de ser eleita presidente do Fórum Económico Mundial, segundo comunicado da própria instituição.",
+      "image": "https://cdn-images.rtp.pt/icm/noticias/images/87/871579f15ca54ed78dfb319c85401875?w=350&q=50&rect=0,84,1500,822&auto=format"
     },
     {
-      "title": "Argentina: incêndio em armazém da PECOM devasta complexo petroquímico na Patagónia",
-      "url": "https://pt.euronews.com/video/2026/12/04/argentina-incendio-em-armazem-da-pecom-devasta-complexo-petroquimico-na-patagonia",
-      "source": "Euronews",
-      "publishedAt": "2026-12-04T07:39:45Z",
-      "description": "Incêndio de grandes proporções, com explosões, atingiu uma fábrica química em Comodoro Rivadavia, na província de Chubut, destruindo cerca de 40 veículos e mobilizando cerca de 70 bombeiros.",
-      "image": "https://images.euronews.com/articles/stories/10/02/01/06/1200x675_cmsv2_9b4ea419-2124-52e5-b2a7-72d0725c899c-10020106.jpg"
-    },
-    {
-      "title": "Europa quer monitorizar petroleiros, direcionar mísseis e reforçar as fronteiras",
-      "url": "https://pt.euronews.com/2026/12/04/uniao-europeia-vigia-petroleiros-discute-abater-misseis-e-apertar-fronteiras",
-      "source": "Euronews",
-      "publishedAt": "2026-12-04T07:31:56Z",
-      "description": "Bom dia. Angela Skujins assina a última newsletter da semana de trabalho. No alinhamento de hoje, decididamente ilícito: localizar petroleiros da frota sombra russa, abater mísseis inimigos e reforçar o combate à migração irregular. Vamos a isso.",
-      "image": "https://images.euronews.com/articles/stories/10/02/00/57/1200x675_cmsv2_77553611-ec7c-52f5-b6cb-7fc15fc53860-10020057.jpg"
-    },
-    {
-      "title": "Inverno Gaza. Guterres exige novos corredores humanitários",
-      "url": "https://www.rtp.pt/noticias/mundo/inverno-gaza-guterres-exige-novos-corredores-humanitarios_v1783291",
+      "title": "Mísseis russos sobre a Polónia foram \"ataque\" e \"sinal claro\" ao Ocidente, diz chefe militar alemão",
+      "url": "https://www.rtp.pt/noticias/mundo/misseis-russos-sobre-a-polonia-foram-ataque-e-sinal-claro-ao-ocidente-diz-chefe-militar-alemao_n1783426",
       "source": "RTP Notícias",
-      "publishedAt": "2026-12-04T07:31:47Z",
-      "description": "O Secretário-Geral das Nações Unidas está alarmado com os efeitos devastadores do inverno rigoroso em Gaza.",
-      "image": "https://cdn-images.rtp.pt/icm/images/f3/f3725159d04634cce19da3a420ae168e_N.jpg?"
+      "publishedAt": "2026-12-04T17:40:49Z",
+      "description": "O chefe das Forças Armadas alemãs classificou como um “ataque” e um “sinal claro” dirigido ao Ocidente o disparo de três mísseis de cruzeiro russos contra a Polónia há duas semanas.",
+      "image": "https://cdn-images.rtp.pt/icm/noticias/images/ec/ecc53842769deb44224c723a4f5885ce.png?w=350&q=50&auto=format"
+    },
+    {
+      "title": "Os atletas russos estão a regressar gradualmente às competições desportivas internacionais?",
+      "url": "https://pt.euronews.com/2026/12/04/uniao-europeia-quer-banir-atletas-russos-e-bielorrussos-de-competicoes-em-solo-europeu",
+      "source": "Euronews",
+      "publishedAt": "2026-12-04T17:35:36Z",
+      "description": "Atletas russos regressam aos Jogos Olímpicos e ao hóquei internacional apesar dos bombardeamentos contínuos de Moscovo na Ucrânia. Porque estão a ser levantadas as proibições e o que faz a UE?",
+      "image": "https://images.euronews.com/articles/stories/10/01/42/84/1200x675_cmsv2_68e0ebae-07b3-542d-9099-92eded63b3f1-10014284.jpg"
+    },
+    {
+      "title": "Cisjordânia prepara Natal após incêndio numa igreja provocado por colonos israelitas",
+      "url": "https://www.rtp.pt/noticias/mundo/cisjordania-prepara-natal-apos-incendio-numa-igreja-provocado-por-colonos-israelitas_n1783425",
+      "source": "RTP Notícias",
+      "publishedAt": "2026-12-04T17:26:13Z",
+      "description": "Em Taybeh, cidade cristã da Cisjordânia ocupada, iniciam-se os preparativos para a época festiva. O ataque de colonos israelitas a uma igreja não abalou a vontade dos fiéis de entoar cânticos natalícios e decorar as árvores.",
+      "image": "https://cdn-images.rtp.pt/icm/noticias/images/88/8839671caa8a87b23e2e70b85b060e4b.jpg?w=350&q=50&auto=format"
+    },
+    {
+      "title": "Portugal e Finlândia assinam acordo de 88 milhões de euros para aquisição e produção de quatro satélites",
+      "url": "https://pt.euronews.com/2026/12/04/portugal-e-finlandia-assinam-acordo-de-88-milhoes-de-euros-para-aquisicao-e-producao-de-qu",
+      "source": "Euronews",
+      "publishedAt": "2026-12-04T17:22:56Z",
+      "description": "Portugal e Finlândia assinaram um memorando de entendimento para a aquisição e produção de quatro satélites, num investimento de 88 milhões de euros financiado pelo programa SAFE. Três dos equipamentos serão construídos em território nacional, reforçando a capacidade industrial portuguesa no setor.",
+      "image": "https://images.euronews.com/articles/stories/10/02/14/02/1200x675_cmsv2_f2bd91df-f1a9-51e0-be3b-140ba9cc3f76-10021402.jpg"
+    },
+    {
+      "title": "Rússia: explosão em instalação secreta de armas nucleares em Sarov faz pelo menos cinco mortos",
+      "url": "https://pt.euronews.com/2026/12/04/russia-explosao-em-instalacao-secreta-de-armas-nucleares-em-sarov-faz-pelo-menos-cinco-mor",
+      "source": "Euronews",
+      "publishedAt": "2026-12-04T17:04:42Z",
+      "description": "Explosão num complexo nuclear russo em Sarov matou cinco pessoas, sem risco público. Marine Le Pen quer revogar o reconhecimento da Palestina e denuncia “chantagem” alemã na UE; Bruxelas prolonga limites de vistos à Geórgia até 2029; o CEO da Nvidia admite tráfico de chips no Senado dos EUA.",
+      "image": "https://images.euronews.com/articles/stories/10/01/06/47/1200x675_cmsv2_1c7f49df-f13a-5e04-bec0-731bac97a5c6-10010647.jpg"
+    },
+    {
+      "title": "Suécia nomeia ministra pró-Israel para a pasta dos Negócios Estrangeiros",
+      "url": "https://www.rtp.pt/noticias/mundo/suecia-nomeia-ministra-pro-israel-para-a-pasta-dos-negocios-estrangeiros_n1783422",
+      "source": "RTP Notícias",
+      "publishedAt": "2026-12-04T17:01:27Z",
+      "description": "O novo Governo sueco tomou posse esta sexta-feira e o nome indicado para a pasta dos Negócios Estrangeiros está a gerar controvérsia.",
+      "image": "https://cdn-images.rtp.pt/icm/noticias/images/50/50dfcfce9adb7c74b34f6faba83c9efe.jpg?w=350&q=75_&auto=format&q=50"
+    },
+    {
+      "title": "Lula critica países que se desviam de acordo do Mercosul e ameaça com resposta semelhante",
+      "url": "https://www.rtp.pt/noticias/mundo/lula-critica-paises-que-se-desviam-de-acordo-do-mercosul-e-ameaca-com-resposta-semelhante_n1783421",
+      "source": "RTP Notícias",
+      "publishedAt": "2026-12-04T16:35:32Z",
+      "description": "Lula da Silva criticou os países que defendem a flexibilização das regras do Mercosul e anunciou que vai avançar com negociações comerciais com outros parceiros se restantes membros do bloco mantiverem a ideia de rutura.",
+      "image": "https://cdn-images.rtp.pt/icm/noticias/images/c2/c21f637bbaf0201e3616e94a2a20ffff.jpg?w=350&q=50&auto=format"
     }
   ]
 }
