@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-05T10:44:13.436150Z",
+  "updatedAt": "2026-12-05T19:15:40.536469Z",
   "health": [
     {
       "title": "Dados da DGS. Cresce proporção de gripe e infeções respiratórias nas urgências",
@@ -100,6 +100,86 @@
   ],
   "world": [
     {
+      "title": "Chuva nos Açores já fez pelo menos 90 desalojados e 13 feridos",
+      "url": "https://pt.euronews.com/2026/12/05/chuva-nos-acores-ja-fez-pelo-menos-90-desalojados-e-13-feridos",
+      "source": "Euronews",
+      "publishedAt": "2026-12-05T18:38:20Z",
+      "description": "O Governo Regional dos Açores deverá pedir o estatuto de calamidade pública regional após as cheias devastadoras deste sábado. Autarca de Lagoa, um dos concelhos mais afetados, fala em \"centenas de milhares de euros\" em danos.",
+      "image": "https://images.euronews.com/articles/stories/10/02/21/94/1200x675_cmsv2_0d214f4d-349f-596c-afd7-1f3b97f70c45-10022194.jpg"
+    },
+    {
+      "title": "Trégua local após ataques russos a Zaporizhzhia com várias vítimas",
+      "url": "https://www.rtp.pt/noticias/mundo/tregua-local-apos-ataques-russos-a-zaporizhzhia-com-varias-vitimas_n1783617",
+      "source": "RTP Notícias",
+      "publishedAt": "2026-12-05T18:31:36Z",
+      "description": "Morreram pelo menos 12 pessoas em ataques russos à Ucrânia nas últimas 24 horas, após mísseis atingirem Kiev, uma barragem estratégica no rio Dnipro e uma praça em Zaporizhzhia. Entretanto, Rússia e Ucrânia entraram numa trégua local, mediada pela Agência Internacional da Energia Atómica (AIEA), para restabelecer a linha elétrica externa.",
+      "image": "https://cdn-images.rtp.pt/icm/noticias/images/e8/e88a24b491c173d6df354c27376be5f6?w=350&q=50&rect=0,0,859,471&auto=format"
+    },
+    {
+      "title": "Notícias do dia | 5 de dezembro 2026 - Noite",
+      "url": "https://pt.euronews.com/video/2026/12/05/noticias-do-dia-5-de-dezembro-2026-noite",
+      "source": "Euronews",
+      "publishedAt": "2026-12-05T17:00:35Z",
+      "description": "Fique a par das notícias mais importantes de toda a Europa e não só, a 5 de dezembro de 2026 - últimas notícias, notícias de última hora, mundo, negócios, entretenimento, política, cultura, viagens.",
+      "image": "https://images.euronews.com/articles/stories/10/02/21/97/1200x675_cmsv2_98fac6e8-410e-514d-9f5b-afa5cfcbd40b-10022197.jpg"
+    },
+    {
+      "title": "Primeiro-ministro canadiano Mark Carney vai receber Prémio Carlos Magno por reforçar laços com a UE",
+      "url": "https://pt.euronews.com/2026/12/05/primeiro-ministro-canadiano-mark-carney-vai-receber-premio-carlos-magno-por-reforcar-lacos",
+      "source": "Euronews",
+      "publishedAt": "2026-12-05T16:58:10Z",
+      "description": "Criado em homenagem ao governante franco Carlos Magno, o galardão anual distingue personalidades que deram contributos relevantes para a unidade e cooperação europeias.",
+      "image": "https://images.euronews.com/articles/stories/10/02/20/58/1200x675_cmsv2_abc6069f-413f-549d-8fb2-53588599805e-10022058.jpg"
+    },
+    {
+      "title": "Estados Unidos: Trump nomeia Mike Waltz porta-voz da Casa Branca",
+      "url": "https://pt.euronews.com/2026/12/05/estados-unidos-trump-nomeia-mike-waltz-porta-voz-da-casa-branca",
+      "source": "Euronews",
+      "publishedAt": "2026-12-05T16:04:24Z",
+      "description": "A nomeação surge numa altura em que Trump enfrenta um novo Congresso controlado pelos democratas, que se prepara para lançar inquéritos à sua administração.",
+      "image": "https://images.euronews.com/articles/stories/10/02/18/20/1200x675_cmsv2_15e65f64-354a-5938-9876-18fef273e1d7-10021820.jpg"
+    },
+    {
+      "title": "Chefe do MI6 alerta para riscos da IA e defende regras mundiais",
+      "url": "https://www.rtp.pt/noticias/mundo/chefe-do-mi6-alerta-para-riscos-da-ia-e-defende-regras-mundiais_n1783566",
+      "source": "RTP Notícias",
+      "publishedAt": "2026-12-05T13:56:42Z",
+      "description": "A chefe dos serviços de informações externas britânicos (MI6), Blaise Metreweli, alertou hoje para o \"perigo real\" da inteligência artificial e defendeu regras comuns a nível mundial para fazer face aos riscos da tecnologia.",
+      "image": "https://cdn-images.rtp.pt/icm/noticias/images/17/17a39700f5a39f4654ffcb59c322475f?w=350&q=50&rect=0,122,1024,561&auto=format"
+    },
+    {
+      "title": "UE diz que recentes ataques russos na Ucrânia podem ser crimes de guerra",
+      "url": "https://pt.euronews.com/2026/12/05/ue-diz-que-recentes-ataques-russos-na-ucrania-podem-ser-crimes-de-guerra",
+      "source": "Euronews",
+      "publishedAt": "2026-12-05T13:55:08Z",
+      "description": "A Rússia intensifica os ataques aéreos contra a Ucrânia com a chegada do inverno, visando repetidamente a rede energética, pontes e outras infraestruturas. Quatro civis morreram nos ataques da noite de sexta para sábado.",
+      "image": "https://images.euronews.com/articles/stories/10/02/19/77/1200x675_cmsv2_3e655342-4e83-579a-bdfa-360ec3a67a55-10021977.jpg"
+    },
+    {
+      "title": "Últimas da Ucrânia",
+      "url": "https://www.rtp.pt/noticias/mundo/ultimas-da-ucrania_v1783569",
+      "source": "RTP Notícias",
+      "publishedAt": "2026-12-05T13:33:48Z",
+      "description": "Notícia de RTP Notícias. Consulte o artigo na fonte original.",
+      "image": "https://cdn-images.rtp.pt/icm/images/07/07182c7b1c5f066050e0c304589ff84c_N.jpg?"
+    },
+    {
+      "title": "ICE protagoniza novo episódio de violência nos EUA",
+      "url": "https://www.rtp.pt/noticias/mundo/ice-protagoniza-novo-episodio-de-violencia-nos-eua_v1783568",
+      "source": "RTP Notícias",
+      "publishedAt": "2026-12-05T13:32:47Z",
+      "description": "Um homem ficou ferido com gravidade depois de ter sido baleado por um agente da polícia de imigração no Texas.",
+      "image": "https://cdn-images.rtp.pt/icm/noticias/images/09/094047513234fa9a49271eb2739c4709?w=350&q=50&rect=0,0,1499,822&auto=format"
+    },
+    {
+      "title": "Incêndio em túnel de autoestrada na China mata pelo menos 26 pessoas",
+      "url": "https://pt.euronews.com/2026/12/05/incendio-em-tunel-de-autoestrada-na-china-mata-pelo-menos-26-pessoas",
+      "source": "Euronews",
+      "publishedAt": "2026-12-05T12:43:28Z",
+      "description": "O incêndio foi o mais mortífero num túnel rodoviário em muitos anos. Grandes incêndios semelhantes já ocorreram na Coreia do Sul, no norte da China e no túnel do Monte Branco, entre França e Itália.",
+      "image": "https://images.euronews.com/articles/stories/10/02/19/25/1200x675_cmsv2_9cb3193c-9fe4-5095-9837-80b5e073a1d9-10021925.jpg"
+    },
+    {
       "title": "Hidroelétricas e poluição dos rios ameaçam modo de vida de indígenas brasileiros",
       "url": "https://www.rtp.pt/noticias/mundo/hidroeletricas-e-poluicao-dos-rios-ameacam-modo-de-vida-de-indigenas-brasileiros_n1783529",
       "source": "RTP Notícias",
@@ -108,92 +188,12 @@
       "image": "https://cdn-images.rtp.pt/icm/noticias/images/d4/d4a35067c2e7761934b818bc0d8c070b?w=350&q=50&rect=0,0,1499,822&auto=format"
     },
     {
-      "title": "Embarcação não tripulada resgata piloto de F-16 dos EUA no Estreito de Ormuz",
-      "url": "https://pt.euronews.com/2026/12/05/embarcacao-nao-tripulada-resgata-piloto-de-f-16-dos-eua-no-estreito-de-ormuz",
-      "source": "Euronews",
-      "publishedAt": "2026-12-05T09:17:06Z",
-      "description": "O presidente dos EUA, Donald Trump, afirmou que o piloto de um F-16 foi resgatado e está “em excelente forma” após o caça se ter perdido perto do Irão. As causas da queda permanecem desconhecidas.",
-      "image": "https://images.euronews.com/articles/stories/10/02/17/74/1200x675_cmsv2_6403de10-13fd-5e4d-b41f-a41f8f99d983-10021774.jpg"
-    },
-    {
       "title": "Irão diz que queda de caça dos EUA foi devido a \"fogo amigo\"",
       "url": "https://www.rtp.pt/noticias/mundo/irao-diz-que-queda-de-caca-dos-eua-foi-devido-a-fogo-amigo_n1783528",
       "source": "RTP Notícias",
       "publishedAt": "2026-12-05T09:05:29Z",
-      "description": "O Irão afirmou hoje que o caça norte-americano F-16 que se despenhou perto do estreito de Ormuz foi abatido por outra aeronave do mesmo modelo dos Estados Unidos.",
+      "description": "O Irão afirmou este sábado que o caça norte-americano F-16 que se despenhou perto do estreito de Ormuz foi abatido por outra aeronave do mesmo modelo dos Estados Unidos.",
       "image": "https://cdn-images.rtp.pt/icm/noticias/images/60/60245b13e8256a9331818af9441b51a5?w=350&q=50&rect=2,0,6045,3314&auto=format"
-    },
-    {
-      "title": "Pelo menos oito mortos em ataque a projeto mineiro no Paquistão",
-      "url": "https://www.rtp.pt/noticias/mundo/pelo-menos-oito-mortos-em-ataque-a-projeto-mineiro-no-paquistao_n1783523",
-      "source": "RTP Notícias",
-      "publishedAt": "2026-12-05T08:29:00Z",
-      "description": "Pelo menos oito pessoas morreram e 14 ficaram feridas após o ataque ao acampamento de um projeto mineiro no Paquistão, onde cerca de duas dezenas de pessoas continuam sequestradas, disseram fontes oficiais citadas pelas agências internacionais.",
-      "image": "https://cdn-images.rtp.pt/noticias/images/default_rtpnoticias.png?w=350&q=50&auto=format"
-    },
-    {
-      "title": "Trump nomeia embaixador na ONU Mike Waltz porta-voz da Casa Branca",
-      "url": "https://www.rtp.pt/noticias/mundo/trump-nomeia-embaixador-na-onu-mike-waltz-porta-voz-da-casa-branca_n1783515",
-      "source": "RTP Notícias",
-      "publishedAt": "2026-12-05T08:28:30Z",
-      "description": "Washington, 05 dez 2026 (Lusa) --- O Presidente norte-americano anunciou que o próximo porta-voz da Casa Branca será o embaixador da ONU Mike Waltz, que deixou em 2025 um cargo na segurança nacional após adicionar inadvertidamente um jornalista a um chat confidencial.",
-      "image": "https://cdn-images.rtp.pt/icm/noticias/images/f9/f937b2bdce6d0955453e4abd54c88019?w=350&q=50&rect=0,0,1499,822&auto=format"
-    },
-    {
-      "title": "Pelo menos 26 mortos em incêndio num túnel rodoviário no leste da China",
-      "url": "https://www.rtp.pt/noticias/mundo/pelo-menos-26-mortos-em-incendio-num-tunel-rodoviario-no-leste-da-china_n1783507",
-      "source": "RTP Notícias",
-      "publishedAt": "2026-12-05T08:26:53Z",
-      "description": "Pelo menos 26 pessoas morreram num incêndio que deflagrou num túnel rodoviário da província de Fujian, no leste da China, de acordo com um novo balanço divulgado hoje pela televisão estatal chinesa.",
-      "image": "https://cdn-images.rtp.pt/noticias/images/default_rtpnoticias.png?w=350&q=50&auto=format"
-    },
-    {
-      "title": "Congresso dos EUA divulga transcrição da audição à porta fechada de Jensen Huang",
-      "url": "https://www.rtp.pt/noticias/mundo/congresso-dos-eua-divulga-transcricao-da-audicao-a-porta-fechada-de-jensen-huang_n1783506",
-      "source": "RTP Notícias",
-      "publishedAt": "2026-12-05T08:26:38Z",
-      "description": "O Congresso norte-americano divulgou na sexta-feira uma transcrição parcial, com 253 páginas, da audição à porta fechada ao presidente executivo da Nvidia, que respondeu mais de duas centenas de vezes \"não me recordo\" e \"não sei\".",
-      "image": "https://cdn-images.rtp.pt/icm/noticias/images/97/97c8d9465a52c66a431366209461e010?w=350&q=50&rect=0,0,1499,822&auto=format"
-    },
-    {
-      "title": "Suécia: festival Nobel Week Lights transforma Estocolmo com 19 instalações",
-      "url": "https://pt.euronews.com/video/2026/12/05/suecia-festival-nobel-week-lights-transforma-estocolmo-com-19-instalacoes",
-      "source": "Euronews",
-      "publishedAt": "2026-12-05T08:16:02Z",
-      "description": "Os marcos mais emblemáticos de Estocolmo transformam‑se numa galeria de arte ao ar livre antes da cerimónia dos Nobel. Dezanove instalações de luz assinalam os 125 anos do prémio, combinando arte, ciência e tecnologia",
-      "image": "https://images.euronews.com/articles/stories/10/02/18/38/1200x675_cmsv2_a3c0a664-01dd-5ed1-b7db-dc9946deb97c-10021838.jpg"
-    },
-    {
-      "title": "República Checa: diabos e ceifeiros juntam-se a São Nicolau em tradição ancestral",
-      "url": "https://pt.euronews.com/video/2026/12/05/republica-checa-diabos-e-ceifeiros-juntam-se-a-sao-nicolau-em-tradicao-ancestral",
-      "source": "Euronews",
-      "publishedAt": "2026-12-05T07:35:50Z",
-      "description": "Diabos e Ceifeiros Sombrios juntaram-se a São Nicolau na aldeia checa oriental de Lidečko. A tradição pré-natalícia centenária terá raízes em rituais pagãos.",
-      "image": "https://images.euronews.com/articles/stories/10/02/17/99/1200x675_cmsv2_0cfc309b-f165-59ed-8cec-b0ed71b47c1a-10021799.jpg"
-    },
-    {
-      "title": "Notícias do dia | 5 de dezembro 2026 - Manhã",
-      "url": "https://pt.euronews.com/video/2026/12/05/noticias-do-dia-5-de-dezembro-2026-manha",
-      "source": "Euronews",
-      "publishedAt": "2026-12-05T06:00:19Z",
-      "description": "Fique a par das notícias mais importantes de toda a Europa e não só, a 5 de dezembro de 2026 - últimas notícias, notícias de última hora, mundo, negócios, entretenimento, política, cultura, viagens.",
-      "image": "https://images.euronews.com/articles/stories/10/02/17/79/1200x675_cmsv2_598cf13a-742f-543e-82b0-53cfc700b451-10021779.jpg"
-    },
-    {
-      "title": "Trump diz que decisão de abater mísseis russos cabe a Varsóvia",
-      "url": "https://pt.euronews.com/2026/12/04/trump-diz-que-decisao-de-abater-misseis-russos-cabe-a-varsovia",
-      "source": "Euronews",
-      "publishedAt": "2026-12-04T18:57:24Z",
-      "description": "Donald Trump comentou os esforços da Polónia para poder abater mísseis e drones russos ainda sobre a Ucrânia, antes de entrarem no espaço aéreo polaco. O presidente dos EUA afirmou que a decisão cabe aos países envolvidos.",
-      "image": "https://images.euronews.com/articles/stories/10/02/14/42/1200x675_cmsv2_d35f3192-5fe4-5946-8276-9a0f54e12211-10021442.jpg"
-    },
-    {
-      "title": "Lula avisa Milei: acordos comerciais unilaterais ultrapassam “linha vermelha” no Mercosul",
-      "url": "https://pt.euronews.com/2026/12/04/lula-avisa-milei-acordos-comerciais-unilaterais-ultrapassam-linha-vermelha-no-mercosul",
-      "source": "Euronews",
-      "publishedAt": "2026-12-04T18:27:20Z",
-      "description": "O presidente brasileiro advertiu esta sexta-feira que o Brasil poderá negociar acordos comerciais por conta própria, perante as aspirações de Argentina e Uruguai de firmarem pactos individuais com países terceiros.",
-      "image": "https://images.euronews.com/articles/stories/10/02/13/74/1200x675_cmsv2_e0cd6e61-6d92-5f99-b44b-b02e8a9ff2ef-10021374.jpg"
     }
   ]
 }
