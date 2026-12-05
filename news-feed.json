@@ -1,6 +1,14 @@
 {
-  "updatedAt": "2026-12-05T01:48:50.594209Z",
+  "updatedAt": "2026-12-05T10:44:13.436150Z",
   "health": [
+    {
+      "title": "Dados da DGS. Cresce proporção de gripe e infeções respiratórias nas urgências",
+      "url": "https://www.rtp.pt/noticias/pais/dados-da-dgs-cresce-proporcao-de-gripe-e-infecoes-respiratorias-nas-urgencias_n1783530",
+      "source": "RTP Notícias",
+      "publishedAt": "2026-12-05T09:55:07Z",
+      "description": "De 23 a 29 de novembro, relativamente à semana anterior, a proporção de episódios em urgências hospitalares por infeções respiratórias agudas aumentou em quatro décimas, para 6%.",
+      "image": "https://cdn-images.rtp.pt/icm/noticias/images/64/64fea8f4b38a267191174a236512cb3e?w=350&q=50&rect=0,0,1500,822&auto=format"
+    },
     {
       "title": "Ministra da Saúde diz que não se sentiu criticada pelo Presidente",
       "url": "https://www.rtp.pt/noticias/pais/ministra-da-saude-diz-que-nao-se-sentiu-criticada-pelo-presidente_v1783462",
@@ -10,12 +18,12 @@
       "image": "https://cdn-images.rtp.pt/icm/images/d7/d7d280affec6cf20e8daa1af53796245_N.jpg?"
     },
     {
-      "title": "Hospital de Évora vai abrir novo concurso para o serviço de radioterapia",
-      "url": "https://www.rtp.pt/noticias/pais/hospital-de-evora-vai-abrir-novo-concurso-para-o-servico-de-radioterapia_v1783461",
+      "title": "Hospital de Évora abre concurso para serviço de radioterapia",
+      "url": "https://www.rtp.pt/noticias/pais/hospital-de-evora-abre-concurso-para-servico-de-radioterapia_v1783461",
       "source": "RTP Notícias",
       "publishedAt": "2026-12-04T21:23:48Z",
       "description": "O hospital de Évora vai ser obrigado a abrir novo concurso para o serviço de radioterapia.",
-      "image": "https://cdn-images.rtp.pt/icm/images/5a/5a2df7c387dce1de297e663ae3959a16_N.jpg?"
+      "image": "https://cdn-images.rtp.pt/icm/noticias/images/ae/ae6ec74b2e2846c1dc0b0402e370f1a0?w=350&q=50&rect=0,153,1236,678&auto=format"
     },
     {
       "title": "Ministra da Saúde garante que o Governo está a trabalhar em soluções para o SNS",
@@ -48,14 +56,6 @@
       "publishedAt": "2026-12-04T12:10:00Z",
       "description": "Joaquim Brites, Presidente da Associação Portuguesa de Neuromusculares (APN)",
       "image": ""
-    },
-    {
-      "title": "Estudo alerta para atrasos no diagnóstico de Alzheimer e falta de consultas especializadas no SNS",
-      "url": "https://www.rtp.pt/noticias/pais/estudo-alerta-para-atrasos-no-diagnostico-de-alzheimer-e-falta-de-consultas-especializadas-no-sns_n1783339",
-      "source": "RTP Notícias",
-      "publishedAt": "2026-12-04T11:32:18Z",
-      "description": "Um estudo nacional desenvolvido pelo grupo de Estudos do Envelhecimento Cerebral e Demências alerta para os atrasos no diagnóstico da doença de Alzheimer e para a falta de consultas especializadas no Serviço Nacional de Saúde.",
-      "image": "https://cdn-images.rtp.pt/icm/noticias/images/2e/2eb62bec7dd63421b88de2f6f6a4f412.jfif?auto=format&q=50&w=350"
     },
     {
       "title": "ERS soma 22 queixas sobre cuidados de saúde transfronteiriços desde 2023",
@@ -100,52 +100,84 @@
   ],
   "world": [
     {
-      "title": "Criança de três anos morre após disparos israelitas em Gaza",
-      "url": "https://www.rtp.pt/noticias/mundo/crianca-de-tres-anos-morre-apos-disparos-israelitas-em-gaza_n1783478",
+      "title": "Hidroelétricas e poluição dos rios ameaçam modo de vida de indígenas brasileiros",
+      "url": "https://www.rtp.pt/noticias/mundo/hidroeletricas-e-poluicao-dos-rios-ameacam-modo-de-vida-de-indigenas-brasileiros_n1783529",
       "source": "RTP Notícias",
-      "publishedAt": "2026-12-04T22:26:38Z",
-      "description": "Uma criança palestiniana de três anos morreu hoje após ser atingida por disparos do Exército israelita, que abriu fogo perto de uma escola da localidade de Deir al-Balah, no centro da Faixa de Gaza.",
+      "publishedAt": "2026-12-05T09:50:06Z",
+      "description": "Barragens de hidroelétricas e poluição dos rios ameaçam o modo de vida do povo indígena Enawenê-Nawê, que espera que o reconhecimento de um dos seus principais rituais pela UNESCO ajude a proteger o território e preservar as tradições.",
+      "image": "https://cdn-images.rtp.pt/icm/noticias/images/d4/d4a35067c2e7761934b818bc0d8c070b?w=350&q=50&rect=0,0,1499,822&auto=format"
+    },
+    {
+      "title": "Embarcação não tripulada resgata piloto de F-16 dos EUA no Estreito de Ormuz",
+      "url": "https://pt.euronews.com/2026/12/05/embarcacao-nao-tripulada-resgata-piloto-de-f-16-dos-eua-no-estreito-de-ormuz",
+      "source": "Euronews",
+      "publishedAt": "2026-12-05T09:17:06Z",
+      "description": "O presidente dos EUA, Donald Trump, afirmou que o piloto de um F-16 foi resgatado e está “em excelente forma” após o caça se ter perdido perto do Irão. As causas da queda permanecem desconhecidas.",
+      "image": "https://images.euronews.com/articles/stories/10/02/17/74/1200x675_cmsv2_6403de10-13fd-5e4d-b41f-a41f8f99d983-10021774.jpg"
+    },
+    {
+      "title": "Irão diz que queda de caça dos EUA foi devido a \"fogo amigo\"",
+      "url": "https://www.rtp.pt/noticias/mundo/irao-diz-que-queda-de-caca-dos-eua-foi-devido-a-fogo-amigo_n1783528",
+      "source": "RTP Notícias",
+      "publishedAt": "2026-12-05T09:05:29Z",
+      "description": "O Irão afirmou hoje que o caça norte-americano F-16 que se despenhou perto do estreito de Ormuz foi abatido por outra aeronave do mesmo modelo dos Estados Unidos.",
+      "image": "https://cdn-images.rtp.pt/icm/noticias/images/60/60245b13e8256a9331818af9441b51a5?w=350&q=50&rect=2,0,6045,3314&auto=format"
+    },
+    {
+      "title": "Pelo menos oito mortos em ataque a projeto mineiro no Paquistão",
+      "url": "https://www.rtp.pt/noticias/mundo/pelo-menos-oito-mortos-em-ataque-a-projeto-mineiro-no-paquistao_n1783523",
+      "source": "RTP Notícias",
+      "publishedAt": "2026-12-05T08:29:00Z",
+      "description": "Pelo menos oito pessoas morreram e 14 ficaram feridas após o ataque ao acampamento de um projeto mineiro no Paquistão, onde cerca de duas dezenas de pessoas continuam sequestradas, disseram fontes oficiais citadas pelas agências internacionais.",
       "image": "https://cdn-images.rtp.pt/noticias/images/default_rtpnoticias.png?w=350&q=50&auto=format"
     },
     {
-      "title": "Brasileiro PCC amplia presença internacional em 36 países e avança em África",
-      "url": "https://www.rtp.pt/noticias/mundo/brasileiro-pcc-amplia-presenca-internacional-em-36-paises-e-avanca-em-africa_n1783450",
+      "title": "Trump nomeia embaixador na ONU Mike Waltz porta-voz da Casa Branca",
+      "url": "https://www.rtp.pt/noticias/mundo/trump-nomeia-embaixador-na-onu-mike-waltz-porta-voz-da-casa-branca_n1783515",
       "source": "RTP Notícias",
-      "publishedAt": "2026-12-04T21:36:15Z",
-      "description": "A fação criminosa brasileira Primeiro Comando da Capital (PCC) ampliou a sua presença internacional e já tem membros identificados em 36 países, incluindo três nações africanas e a Rússia, segundo um levantamento do Ministério Público de São Paulo (MPSP).",
+      "publishedAt": "2026-12-05T08:28:30Z",
+      "description": "Washington, 05 dez 2026 (Lusa) --- O Presidente norte-americano anunciou que o próximo porta-voz da Casa Branca será o embaixador da ONU Mike Waltz, que deixou em 2025 um cargo na segurança nacional após adicionar inadvertidamente um jornalista a um chat confidencial.",
+      "image": "https://cdn-images.rtp.pt/icm/noticias/images/f9/f937b2bdce6d0955453e4abd54c88019?w=350&q=50&rect=0,0,1499,822&auto=format"
+    },
+    {
+      "title": "Pelo menos 26 mortos em incêndio num túnel rodoviário no leste da China",
+      "url": "https://www.rtp.pt/noticias/mundo/pelo-menos-26-mortos-em-incendio-num-tunel-rodoviario-no-leste-da-china_n1783507",
+      "source": "RTP Notícias",
+      "publishedAt": "2026-12-05T08:26:53Z",
+      "description": "Pelo menos 26 pessoas morreram num incêndio que deflagrou num túnel rodoviário da província de Fujian, no leste da China, de acordo com um novo balanço divulgado hoje pela televisão estatal chinesa.",
       "image": "https://cdn-images.rtp.pt/noticias/images/default_rtpnoticias.png?w=350&q=50&auto=format"
     },
     {
-      "title": "Supremo americano autoriza primeira execução pelo exército em mais de 60 anos",
-      "url": "https://www.rtp.pt/noticias/mundo/supremo-americano-autoriza-primeira-execucao-pelo-exercito-em-mais-de-60-anos_n1783448",
+      "title": "Congresso dos EUA divulga transcrição da audição à porta fechada de Jensen Huang",
+      "url": "https://www.rtp.pt/noticias/mundo/congresso-dos-eua-divulga-transcricao-da-audicao-a-porta-fechada-de-jensen-huang_n1783506",
       "source": "RTP Notícias",
-      "publishedAt": "2026-12-04T19:57:38Z",
-      "description": "O Supremo autorizou a execução por fuzilamento de um ex-major do exército americano, condenado pela morte de 13 pessoas.",
-      "image": "https://cdn-images.rtp.pt/icm/noticias/images/c8/c8fdf7b0c03b49dcb8755003213cdc86?w=350&q=50&rect=0,48,1500,822&auto=format"
+      "publishedAt": "2026-12-05T08:26:38Z",
+      "description": "O Congresso norte-americano divulgou na sexta-feira uma transcrição parcial, com 253 páginas, da audição à porta fechada ao presidente executivo da Nvidia, que respondeu mais de duas centenas de vezes \"não me recordo\" e \"não sei\".",
+      "image": "https://cdn-images.rtp.pt/icm/noticias/images/97/97c8d9465a52c66a431366209461e010?w=350&q=50&rect=0,0,1499,822&auto=format"
     },
     {
-      "title": "STF brasileiro analisa lei que pode reduzir penas de Bolsonaro e condenados do 8 janeiro",
-      "url": "https://www.rtp.pt/noticias/mundo/stf-brasileiro-analisa-lei-que-pode-reduzir-penas-de-bolsonaro-e-condenados-do-8-janeiro_n1783441",
-      "source": "RTP Notícias",
-      "publishedAt": "2026-12-04T19:37:33Z",
-      "description": "O Supremo brasileiro começou hoje a julgar a constitucionalidade da lei que pode reduzir as penas do ex-presidente Jair Bolsonaro e de centenas de condenados pela tentativa de golpe e pelos ataques de 08 de janeiro de 2023.",
-      "image": "https://cdn-images.rtp.pt/noticias/images/default_rtpnoticias.png?w=350&q=50&auto=format"
+      "title": "Suécia: festival Nobel Week Lights transforma Estocolmo com 19 instalações",
+      "url": "https://pt.euronews.com/video/2026/12/05/suecia-festival-nobel-week-lights-transforma-estocolmo-com-19-instalacoes",
+      "source": "Euronews",
+      "publishedAt": "2026-12-05T08:16:02Z",
+      "description": "Os marcos mais emblemáticos de Estocolmo transformam‑se numa galeria de arte ao ar livre antes da cerimónia dos Nobel. Dezanove instalações de luz assinalam os 125 anos do prémio, combinando arte, ciência e tecnologia",
+      "image": "https://images.euronews.com/articles/stories/10/02/18/38/1200x675_cmsv2_a3c0a664-01dd-5ed1-b7db-dc9946deb97c-10021838.jpg"
     },
     {
-      "title": "Cabo Verde entrega candidatura do Tarrafal a Património Mundial em janeiro",
-      "url": "https://www.rtp.pt/noticias/mundo/cabo-verde-entrega-candidatura-do-tarrafal-a-patrimonio-mundial-em-janeiro_n1783377",
-      "source": "RTP Notícias",
-      "publishedAt": "2026-12-04T19:36:44Z",
-      "description": "Cabo Verde vai entregar, no final de janeiro de 2027, à Organização das Nações Unidas para a Educação, a Ciência e a Cultura (UNESCO), o dossiê da candidatura do antigo Campo de Concentração do Tarrafal a Património Mundial, foi hoje anunciado.",
-      "image": "https://cdn-images.rtp.pt/noticias/images/default_rtpnoticias.png?w=350&q=50&auto=format"
+      "title": "República Checa: diabos e ceifeiros juntam-se a São Nicolau em tradição ancestral",
+      "url": "https://pt.euronews.com/video/2026/12/05/republica-checa-diabos-e-ceifeiros-juntam-se-a-sao-nicolau-em-tradicao-ancestral",
+      "source": "Euronews",
+      "publishedAt": "2026-12-05T07:35:50Z",
+      "description": "Diabos e Ceifeiros Sombrios juntaram-se a São Nicolau na aldeia checa oriental de Lidečko. A tradição pré-natalícia centenária terá raízes em rituais pagãos.",
+      "image": "https://images.euronews.com/articles/stories/10/02/17/99/1200x675_cmsv2_0cfc309b-f165-59ed-8cec-b0ed71b47c1a-10021799.jpg"
     },
     {
-      "title": "Moçambique e UE reforçam cooperação em Cabo Delgado, governação e corredores logísticos",
-      "url": "https://www.rtp.pt/noticias/mundo/mocambique-e-ue-reforcam-cooperacao-em-cabo-delgado-governacao-e-corredores-logisticos_n1783415",
-      "source": "RTP Notícias",
-      "publishedAt": "2026-12-04T19:33:59Z",
-      "description": "Moçambique e a União Europeia reafirmaram hoje o compromisso de reforçar a cooperação na segurança, em particular em Cabo Delgado, na governação e no desenvolvimento económico, prevendo a participação do Presidente moçambicano no Global Gateway Forum, em Bruxelas, em 2027.",
-      "image": "https://cdn-images.rtp.pt/noticias/images/default_rtpnoticias.png?w=350&q=50&auto=format"
+      "title": "Notícias do dia | 5 de dezembro 2026 - Manhã",
+      "url": "https://pt.euronews.com/video/2026/12/05/noticias-do-dia-5-de-dezembro-2026-manha",
+      "source": "Euronews",
+      "publishedAt": "2026-12-05T06:00:19Z",
+      "description": "Fique a par das notícias mais importantes de toda a Europa e não só, a 5 de dezembro de 2026 - últimas notícias, notícias de última hora, mundo, negócios, entretenimento, política, cultura, viagens.",
+      "image": "https://images.euronews.com/articles/stories/10/02/17/79/1200x675_cmsv2_598cf13a-742f-543e-82b0-53cfc700b451-10021779.jpg"
     },
     {
       "title": "Trump diz que decisão de abater mísseis russos cabe a Varsóvia",
@@ -162,38 +194,6 @@
       "publishedAt": "2026-12-04T18:27:20Z",
       "description": "O presidente brasileiro advertiu esta sexta-feira que o Brasil poderá negociar acordos comerciais por conta própria, perante as aspirações de Argentina e Uruguai de firmarem pactos individuais com países terceiros.",
       "image": "https://images.euronews.com/articles/stories/10/02/13/74/1200x675_cmsv2_e0cd6e61-6d92-5f99-b44b-b02e8a9ff2ef-10021374.jpg"
-    },
-    {
-      "title": "Ministério Público espanhol investiga se Partido Popular pagou por informações contra Sánchez",
-      "url": "https://pt.euronews.com/2026/12/04/ministerio-publico-espanhol-investiga-se-partido-popular-pagou-por-informacoes-contra-sanc",
-      "source": "Euronews",
-      "publishedAt": "2026-12-04T17:57:46Z",
-      "description": "O Ministério Público espanhol investiga pagamentos de 242 mil euros do “Okdiario” à defesa de Koldo García, antigo assessor do ex-ministro socialista José Luis Ábalos. Líder do PP, Alberto Núñez Feijóo, nega ter oferecido dinheiro por informação comprometedora sobre Sánchez.",
-      "image": "https://images.euronews.com/articles/stories/10/02/13/52/1200x675_cmsv2_57a4fd52-1c93-593c-bce9-e7dd1a74cd22-10021352.jpg"
-    },
-    {
-      "title": "Os atletas russos estão a regressar gradualmente às competições desportivas internacionais?",
-      "url": "https://pt.euronews.com/2026/12/04/uniao-europeia-quer-banir-atletas-russos-e-bielorrussos-de-competicoes-em-solo-europeu",
-      "source": "Euronews",
-      "publishedAt": "2026-12-04T17:35:36Z",
-      "description": "Atletas russos regressam aos Jogos Olímpicos e ao hóquei internacional apesar dos bombardeamentos contínuos de Moscovo na Ucrânia. Porque estão a ser levantadas as proibições e o que faz a UE?",
-      "image": "https://images.euronews.com/articles/stories/10/01/42/84/1200x675_cmsv2_68e0ebae-07b3-542d-9099-92eded63b3f1-10014284.jpg"
-    },
-    {
-      "title": "Portugal e Finlândia assinam acordo de 88 milhões de euros para aquisição e produção de quatro satélites",
-      "url": "https://pt.euronews.com/2026/12/04/portugal-e-finlandia-assinam-acordo-de-88-milhoes-de-euros-para-aquisicao-e-producao-de-qu",
-      "source": "Euronews",
-      "publishedAt": "2026-12-04T17:22:56Z",
-      "description": "Portugal e Finlândia assinaram um memorando de entendimento para a aquisição e produção de quatro satélites, num investimento de 88 milhões de euros financiado pelo programa SAFE. Três dos equipamentos serão construídos em território nacional, reforçando a capacidade industrial portuguesa no setor.",
-      "image": "https://images.euronews.com/articles/stories/10/02/14/02/1200x675_cmsv2_f2bd91df-f1a9-51e0-be3b-140ba9cc3f76-10021402.jpg"
-    },
-    {
-      "title": "Rússia: explosão em instalação secreta de armas nucleares em Sarov faz pelo menos cinco mortos",
-      "url": "https://pt.euronews.com/2026/12/04/russia-explosao-em-instalacao-secreta-de-armas-nucleares-em-sarov-faz-pelo-menos-cinco-mor",
-      "source": "Euronews",
-      "publishedAt": "2026-12-04T17:04:42Z",
-      "description": "Explosão num complexo nuclear russo em Sarov matou cinco pessoas, sem risco público. Marine Le Pen quer revogar o reconhecimento da Palestina e denuncia “chantagem” alemã na UE; Bruxelas prolonga limites de vistos à Geórgia até 2029; o CEO da Nvidia admite tráfico de chips no Senado dos EUA.",
-      "image": "https://images.euronews.com/articles/stories/10/01/06/47/1200x675_cmsv2_1c7f49df-f13a-5e04-bec0-731bac97a5c6-10010647.jpg"
     }
   ]
 }
