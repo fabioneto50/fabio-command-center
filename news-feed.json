@@ -1,6 +1,22 @@
 {
-  "updatedAt": "2026-12-04T19:05:23.177523Z",
+  "updatedAt": "2026-12-05T01:48:50.594209Z",
   "health": [
+    {
+      "title": "Ministra da Saúde diz que não se sentiu criticada pelo Presidente",
+      "url": "https://www.rtp.pt/noticias/pais/ministra-da-saude-diz-que-nao-se-sentiu-criticada-pelo-presidente_v1783462",
+      "source": "RTP Notícias",
+      "publishedAt": "2026-12-04T21:25:48Z",
+      "description": "António José Seguro alertou que o Serviço Nacional de Saéde precisa de soluções estruturais e duradouras e não de \"guinadas\".",
+      "image": "https://cdn-images.rtp.pt/icm/images/d7/d7d280affec6cf20e8daa1af53796245_N.jpg?"
+    },
+    {
+      "title": "Hospital de Évora vai abrir novo concurso para o serviço de radioterapia",
+      "url": "https://www.rtp.pt/noticias/pais/hospital-de-evora-vai-abrir-novo-concurso-para-o-servico-de-radioterapia_v1783461",
+      "source": "RTP Notícias",
+      "publishedAt": "2026-12-04T21:23:48Z",
+      "description": "O hospital de Évora vai ser obrigado a abrir novo concurso para o serviço de radioterapia.",
+      "image": "https://cdn-images.rtp.pt/icm/images/5a/5a2df7c387dce1de297e663ae3959a16_N.jpg?"
+    },
     {
       "title": "Ministra da Saúde garante que o Governo está a trabalhar em soluções para o SNS",
       "url": "https://www.rtp.pt/noticias/pais/ministra-da-saude-garante-que-o-governo-esta-a-trabalhar-em-solucoes-para-o-sns_v1783398",
@@ -80,25 +96,57 @@
       "publishedAt": "2026-12-04T11:12:52Z",
       "description": "O inspetor-geral das Atividades em Saúde afirmou esta quinta-feira no parlamento que o INEM não assegurou a prontidão nos 12 casos de mortes investigados durante as greves de 2024, independentemente de haver nexo de causalidade com os óbitos, e admitiu desarticulação na circulação dos pré-avisos",
       "image": ""
-    },
-    {
-      "title": "Pessoas com Alzheimer esperam em média 210 dias por primeira consulta de memória no SNS",
-      "url": "https://www.rtp.pt/noticias/pais/pessoas-com-alzheimer-esperam-em-media-210-dias-por-primeira-consulta-de-memoria-no-sns_n1783287",
-      "source": "RTP Notícias",
-      "publishedAt": "2026-12-04T07:15:43Z",
-      "description": "Um estudo nacional sobre a capacidade dos centros especializados em demência em Portugal revelou que apenas 17 centros do SNS têm consulta organizada de neurologia de memória e a espera média até à primeira consulta é de 210 dias.",
-      "image": "https://cdn-images.rtp.pt/icm/noticias/images/4c/4c4aa36bf1e30edb8883e8eb70da311f?w=350&q=50&rect=0,20,960,526&auto=format"
-    },
-    {
-      "title": "Seguro pede que não se perca \"sentido de urgência\" na área da saúde",
-      "url": "https://www.rtp.pt/noticias/economia/seguro-pede-que-nao-se-perca-sentido-de-urgencia-na-area-da-saude_n1783215",
-      "source": "RTP Notícias",
-      "publishedAt": "2026-12-03T21:34:53Z",
-      "description": "O Presidente da República pediu hoje que não se perca \"o sentido de urgência\" por parte dos serviços públicos na área da saúde, apontando a necessidade do novo hospital e retoma dos tratamentos de radioterapia em Évora.",
-      "image": "https://cdn-images.rtp.pt/icm/noticias/images/ba/ba314ead45d04966697d46ff8998a8c4.JPG?w=350&q=50&auto=format"
     }
   ],
   "world": [
+    {
+      "title": "Criança de três anos morre após disparos israelitas em Gaza",
+      "url": "https://www.rtp.pt/noticias/mundo/crianca-de-tres-anos-morre-apos-disparos-israelitas-em-gaza_n1783478",
+      "source": "RTP Notícias",
+      "publishedAt": "2026-12-04T22:26:38Z",
+      "description": "Uma criança palestiniana de três anos morreu hoje após ser atingida por disparos do Exército israelita, que abriu fogo perto de uma escola da localidade de Deir al-Balah, no centro da Faixa de Gaza.",
+      "image": "https://cdn-images.rtp.pt/noticias/images/default_rtpnoticias.png?w=350&q=50&auto=format"
+    },
+    {
+      "title": "Brasileiro PCC amplia presença internacional em 36 países e avança em África",
+      "url": "https://www.rtp.pt/noticias/mundo/brasileiro-pcc-amplia-presenca-internacional-em-36-paises-e-avanca-em-africa_n1783450",
+      "source": "RTP Notícias",
+      "publishedAt": "2026-12-04T21:36:15Z",
+      "description": "A fação criminosa brasileira Primeiro Comando da Capital (PCC) ampliou a sua presença internacional e já tem membros identificados em 36 países, incluindo três nações africanas e a Rússia, segundo um levantamento do Ministério Público de São Paulo (MPSP).",
+      "image": "https://cdn-images.rtp.pt/noticias/images/default_rtpnoticias.png?w=350&q=50&auto=format"
+    },
+    {
+      "title": "Supremo americano autoriza primeira execução pelo exército em mais de 60 anos",
+      "url": "https://www.rtp.pt/noticias/mundo/supremo-americano-autoriza-primeira-execucao-pelo-exercito-em-mais-de-60-anos_n1783448",
+      "source": "RTP Notícias",
+      "publishedAt": "2026-12-04T19:57:38Z",
+      "description": "O Supremo autorizou a execução por fuzilamento de um ex-major do exército americano, condenado pela morte de 13 pessoas.",
+      "image": "https://cdn-images.rtp.pt/icm/noticias/images/c8/c8fdf7b0c03b49dcb8755003213cdc86?w=350&q=50&rect=0,48,1500,822&auto=format"
+    },
+    {
+      "title": "STF brasileiro analisa lei que pode reduzir penas de Bolsonaro e condenados do 8 janeiro",
+      "url": "https://www.rtp.pt/noticias/mundo/stf-brasileiro-analisa-lei-que-pode-reduzir-penas-de-bolsonaro-e-condenados-do-8-janeiro_n1783441",
+      "source": "RTP Notícias",
+      "publishedAt": "2026-12-04T19:37:33Z",
+      "description": "O Supremo brasileiro começou hoje a julgar a constitucionalidade da lei que pode reduzir as penas do ex-presidente Jair Bolsonaro e de centenas de condenados pela tentativa de golpe e pelos ataques de 08 de janeiro de 2023.",
+      "image": "https://cdn-images.rtp.pt/noticias/images/default_rtpnoticias.png?w=350&q=50&auto=format"
+    },
+    {
+      "title": "Cabo Verde entrega candidatura do Tarrafal a Património Mundial em janeiro",
+      "url": "https://www.rtp.pt/noticias/mundo/cabo-verde-entrega-candidatura-do-tarrafal-a-patrimonio-mundial-em-janeiro_n1783377",
+      "source": "RTP Notícias",
+      "publishedAt": "2026-12-04T19:36:44Z",
+      "description": "Cabo Verde vai entregar, no final de janeiro de 2027, à Organização das Nações Unidas para a Educação, a Ciência e a Cultura (UNESCO), o dossiê da candidatura do antigo Campo de Concentração do Tarrafal a Património Mundial, foi hoje anunciado.",
+      "image": "https://cdn-images.rtp.pt/noticias/images/default_rtpnoticias.png?w=350&q=50&auto=format"
+    },
+    {
+      "title": "Moçambique e UE reforçam cooperação em Cabo Delgado, governação e corredores logísticos",
+      "url": "https://www.rtp.pt/noticias/mundo/mocambique-e-ue-reforcam-cooperacao-em-cabo-delgado-governacao-e-corredores-logisticos_n1783415",
+      "source": "RTP Notícias",
+      "publishedAt": "2026-12-04T19:33:59Z",
+      "description": "Moçambique e a União Europeia reafirmaram hoje o compromisso de reforçar a cooperação na segurança, em particular em Cabo Delgado, na governação e no desenvolvimento económico, prevendo a participação do Presidente moçambicano no Global Gateway Forum, em Bruxelas, em 2027.",
+      "image": "https://cdn-images.rtp.pt/noticias/images/default_rtpnoticias.png?w=350&q=50&auto=format"
+    },
     {
       "title": "Trump diz que decisão de abater mísseis russos cabe a Varsóvia",
       "url": "https://pt.euronews.com/2026/12/04/trump-diz-que-decisao-de-abater-misseis-russos-cabe-a-varsovia",
@@ -116,14 +164,6 @@
       "image": "https://images.euronews.com/articles/stories/10/02/13/74/1200x675_cmsv2_e0cd6e61-6d92-5f99-b44b-b02e8a9ff2ef-10021374.jpg"
     },
     {
-      "title": "Rússia volta a atacar centro de Kiev",
-      "url": "https://www.rtp.pt/noticias/mundo/russia-volta-a-atacar-centro-de-kiev_n1783434",
-      "source": "RTP Notícias",
-      "publishedAt": "2026-12-04T18:25:39Z",
-      "description": "Kiev está a ser alvo de um ataque de drones russos. Centro da capital ucraniana foi atingido e há relato de feridos.",
-      "image": "https://cdn-images.rtp.pt/icm/noticias/images/43/4355c877779cdad4e35c44fdd0006081?w=350&q=50&rect=0,156,1500,822&auto=format"
-    },
-    {
       "title": "Ministério Público espanhol investiga se Partido Popular pagou por informações contra Sánchez",
       "url": "https://pt.euronews.com/2026/12/04/ministerio-publico-espanhol-investiga-se-partido-popular-pagou-por-informacoes-contra-sanc",
       "source": "Euronews",
@@ -132,36 +172,12 @@
       "image": "https://images.euronews.com/articles/stories/10/02/13/52/1200x675_cmsv2_57a4fd52-1c93-593c-bce9-e7dd1a74cd22-10021352.jpg"
     },
     {
-      "title": "Christine Lagarde eleita à frente do Fórum Económico Mundial",
-      "url": "https://www.rtp.pt/noticias/mundo/christine-lagarde-eleita-a-frente-do-forum-economico-mundial_n1783428",
-      "source": "RTP Notícias",
-      "publishedAt": "2026-12-04T17:44:14Z",
-      "description": "Christine Lagarde acaba de ser eleita presidente do Fórum Económico Mundial, segundo comunicado da própria instituição.",
-      "image": "https://cdn-images.rtp.pt/icm/noticias/images/87/871579f15ca54ed78dfb319c85401875?w=350&q=50&rect=0,84,1500,822&auto=format"
-    },
-    {
-      "title": "Mísseis russos sobre a Polónia foram \"ataque\" e \"sinal claro\" ao Ocidente, diz chefe militar alemão",
-      "url": "https://www.rtp.pt/noticias/mundo/misseis-russos-sobre-a-polonia-foram-ataque-e-sinal-claro-ao-ocidente-diz-chefe-militar-alemao_n1783426",
-      "source": "RTP Notícias",
-      "publishedAt": "2026-12-04T17:40:49Z",
-      "description": "O chefe das Forças Armadas alemãs classificou como um “ataque” e um “sinal claro” dirigido ao Ocidente o disparo de três mísseis de cruzeiro russos contra a Polónia há duas semanas.",
-      "image": "https://cdn-images.rtp.pt/icm/noticias/images/ec/ecc53842769deb44224c723a4f5885ce.png?w=350&q=50&auto=format"
-    },
-    {
       "title": "Os atletas russos estão a regressar gradualmente às competições desportivas internacionais?",
       "url": "https://pt.euronews.com/2026/12/04/uniao-europeia-quer-banir-atletas-russos-e-bielorrussos-de-competicoes-em-solo-europeu",
       "source": "Euronews",
       "publishedAt": "2026-12-04T17:35:36Z",
       "description": "Atletas russos regressam aos Jogos Olímpicos e ao hóquei internacional apesar dos bombardeamentos contínuos de Moscovo na Ucrânia. Porque estão a ser levantadas as proibições e o que faz a UE?",
       "image": "https://images.euronews.com/articles/stories/10/01/42/84/1200x675_cmsv2_68e0ebae-07b3-542d-9099-92eded63b3f1-10014284.jpg"
-    },
-    {
-      "title": "Cisjordânia prepara Natal após incêndio numa igreja provocado por colonos israelitas",
-      "url": "https://www.rtp.pt/noticias/mundo/cisjordania-prepara-natal-apos-incendio-numa-igreja-provocado-por-colonos-israelitas_n1783425",
-      "source": "RTP Notícias",
-      "publishedAt": "2026-12-04T17:26:13Z",
-      "description": "Em Taybeh, cidade cristã da Cisjordânia ocupada, iniciam-se os preparativos para a época festiva. O ataque de colonos israelitas a uma igreja não abalou a vontade dos fiéis de entoar cânticos natalícios e decorar as árvores.",
-      "image": "https://cdn-images.rtp.pt/icm/noticias/images/88/8839671caa8a87b23e2e70b85b060e4b.jpg?w=350&q=50&auto=format"
     },
     {
       "title": "Portugal e Finlândia assinam acordo de 88 milhões de euros para aquisição e produção de quatro satélites",
@@ -178,22 +194,6 @@
       "publishedAt": "2026-12-04T17:04:42Z",
       "description": "Explosão num complexo nuclear russo em Sarov matou cinco pessoas, sem risco público. Marine Le Pen quer revogar o reconhecimento da Palestina e denuncia “chantagem” alemã na UE; Bruxelas prolonga limites de vistos à Geórgia até 2029; o CEO da Nvidia admite tráfico de chips no Senado dos EUA.",
       "image": "https://images.euronews.com/articles/stories/10/01/06/47/1200x675_cmsv2_1c7f49df-f13a-5e04-bec0-731bac97a5c6-10010647.jpg"
-    },
-    {
-      "title": "Suécia nomeia ministra pró-Israel para a pasta dos Negócios Estrangeiros",
-      "url": "https://www.rtp.pt/noticias/mundo/suecia-nomeia-ministra-pro-israel-para-a-pasta-dos-negocios-estrangeiros_n1783422",
-      "source": "RTP Notícias",
-      "publishedAt": "2026-12-04T17:01:27Z",
-      "description": "O novo Governo sueco tomou posse esta sexta-feira e o nome indicado para a pasta dos Negócios Estrangeiros está a gerar controvérsia.",
-      "image": "https://cdn-images.rtp.pt/icm/noticias/images/50/50dfcfce9adb7c74b34f6faba83c9efe.jpg?w=350&q=75_&auto=format&q=50"
-    },
-    {
-      "title": "Lula critica países que se desviam de acordo do Mercosul e ameaça com resposta semelhante",
-      "url": "https://www.rtp.pt/noticias/mundo/lula-critica-paises-que-se-desviam-de-acordo-do-mercosul-e-ameaca-com-resposta-semelhante_n1783421",
-      "source": "RTP Notícias",
-      "publishedAt": "2026-12-04T16:35:32Z",
-      "description": "Lula da Silva criticou os países que defendem a flexibilização das regras do Mercosul e anunciou que vai avançar com negociações comerciais com outros parceiros se restantes membros do bloco mantiverem a ideia de rutura.",
-      "image": "https://cdn-images.rtp.pt/icm/noticias/images/c2/c21f637bbaf0201e3616e94a2a20ffff.jpg?w=350&q=50&auto=format"
     }
   ]
 }
