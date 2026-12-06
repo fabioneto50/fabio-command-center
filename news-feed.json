@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-06T00:59:54.315045Z",
+  "updatedAt": "2026-12-06T08:53:22.582443Z",
   "health": [
     {
       "title": "Dados da DGS. Cresce proporção de gripe e infeções respiratórias nas urgências",
@@ -100,28 +100,68 @@
   ],
   "world": [
     {
-      "title": "Cheias em Gaza. ONU apela a Israel que permita entrada de ajuda",
-      "url": "https://www.rtp.pt/noticias/mundo/cheias-em-gaza-onu-apela-a-israel-que-permita-entrada-de-ajuda_v1783649",
-      "source": "RTP Notícias",
-      "publishedAt": "2026-12-05T22:23:47Z",
-      "description": "António Guterres lançou um novo apelo às autoridades israelitas para deixarem entrar mais ajuda humanitária em Gaza.",
-      "image": "https://cdn-images.rtp.pt/icm/images/23/23790fa6f8b796ff066f4977b57a82e1_N.jpg?"
+      "title": "Israel diz ter morto líder da ala militar do Hamas em Gaza",
+      "url": "https://pt.euronews.com/2026/12/06/israel-diz-ter-morto-lider-da-ala-militar-do-hamas-em-gaza",
+      "source": "Euronews",
+      "publishedAt": "2026-12-06T08:52:06Z",
+      "description": "Nafez Sabih é o quinto chefe da ala militar do Hamas a ser alvo de ataque desde o início da guerra em Gaza, em outubro de 2023.",
+      "image": "https://images.euronews.com/articles/stories/10/02/24/14/1200x675_cmsv2_08b63ea5-5773-5fd7-ab8e-df743714a3ef-10022414.jpg"
     },
     {
-      "title": "Irão está preparado tanto para a guerra como para a paz",
-      "url": "https://www.rtp.pt/noticias/mundo/irao-esta-preparado-tanto-para-a-guerra-como-para-a-paz_v1783648",
+      "title": "Crime organizado perto de consolidar domínio na Amazónia, alerta investigador brasileiro",
+      "url": "https://www.rtp.pt/noticias/mundo/crime-organizado-perto-de-consolidar-dominio-na-amazonia-alerta-investigador-brasileiro_n1783688",
       "source": "RTP Notícias",
-      "publishedAt": "2026-12-05T22:20:48Z",
-      "description": "O ministro dos Negócios Estrangeiros do Irão diz que o país está preparado tanto para a guerra quanto para a paz e afirma que os Estados Unidos têm de decidir os próximos passos.",
-      "image": "https://cdn-images.rtp.pt/icm/images/e4/e49e635b6c4e0d8fd37dcc5bb1c1c761_N.jpg?"
+      "publishedAt": "2026-12-06T08:39:21Z",
+      "description": "O geógrafo e investigador Aiala Colares Couto alertou hoje que o crime organizado está próximo de consolidar o seu domínio territorial na Amazónia brasileira, onde as fações criminosas já exercem formas de governação sobre comunidades, economias e instituições.",
+      "image": "https://cdn-images.rtp.pt/icm/noticias/images/fa/faa40d814438a98f912b07ea548b781b?w=350&q=50&rect=1,0,3998,2192&auto=format"
     },
     {
-      "title": "Guerra híbrida. Rússia intensifica operações de sabotagem",
-      "url": "https://www.rtp.pt/noticias/mundo/guerra-hibrida-russia-intensifica-operacoes-de-sabotagem_v1783647",
+      "title": "Jair Bolsonaro. Ex-presidente brasileiro teve alta e regressou à prisão domiciliária",
+      "url": "https://www.rtp.pt/noticias/mundo/jair-bolsonaro-ex-presidente-brasileiro-teve-alta-e-regressou-a-prisao-domiciliaria_n1783669",
       "source": "RTP Notícias",
-      "publishedAt": "2026-12-05T22:18:54Z",
-      "description": "A chefe dos serviços secretos britânicos acredita que a Rússia vai intensificar a guerra híbrida na Europa e acusa a Rússia de sabotagem, homicídios e ciberataques. Moscovo continua a atacar a Ucrânia incluindo alvos civis.",
-      "image": "https://cdn-images.rtp.pt/icm/images/2a/2a3f5422c9169b74344bd083b7a4b9db_N.jpg?"
+      "publishedAt": "2026-12-06T08:05:30Z",
+      "description": "O ex-presidente brasileiro Jair Bolsonaro recebeu alta no sábado, após duas semanas de internamento devido a uma obstrução intestinal e a uma pneumonia, e regressou à prisão domiciliária, informaram fontes médicas.",
+      "image": "https://cdn-images.rtp.pt/icm/noticias/images/6b/6bcdc3e5314b5a0f8f1bf56b53382717.jpg?w=350&q=50&auto=format"
+    },
+    {
+      "title": "Banco Alimentar da Venezuela apela a mais voluntários para ampliar apoio social",
+      "url": "https://www.rtp.pt/noticias/mundo/banco-alimentar-da-venezuela-apela-a-mais-voluntarios-para-ampliar-apoio-social_n1783675",
+      "source": "RTP Notícias",
+      "publishedAt": "2026-12-06T08:04:23Z",
+      "description": "O Banco Alimentar da Venezuela, um projeto inspirado no congénere português, lançou um apelo à mobilização de mais apoio, sublinhando que poucas horas semanais de trabalho coletivo são decisivas para alargar a ajuda a dezenas de milhares de pessoas.",
+      "image": "https://cdn-images.rtp.pt/icm/noticias/images/53/534375078728348c07e6e41df3d953b0?w=350&q=50&rect=0,0,1236,678&auto=format"
+    },
+    {
+      "title": "Comitiva de líder da oposição venezuelana atacada, Delcy Rodríguez apela à calma",
+      "url": "https://www.rtp.pt/noticias/mundo/comitiva-de-lider-da-oposicao-venezuelana-atacada-delcy-rodriguez-apela-a-calma_n1783677",
+      "source": "RTP Notícias",
+      "publishedAt": "2026-12-06T08:03:48Z",
+      "description": "A presidente interina da Venezuela, Delcy Rodríguez, apelou ao fim da \"violência política\", após ataques à comitiva da dirigente da oposição venezuelana, Maria Corina Machado, durante uma deslocação ao oeste do país para pedir eleições livres em 2027.",
+      "image": "https://cdn-images.rtp.pt/icm/noticias/images/9d/9dd161ea9fae038d811752ec5bdfe596?w=350&q=50&rect=0,0,1499,822&auto=format"
+    },
+    {
+      "title": "Cinco detidos após incêndio em túnel na China que causou 26 mortos",
+      "url": "https://www.rtp.pt/noticias/mundo/cinco-detidos-apos-incendio-em-tunel-na-china-que-causou-26-mortos_n1783680",
+      "source": "RTP Notícias",
+      "publishedAt": "2026-12-06T08:00:03Z",
+      "description": "A polícia chinesa deteve no sábado cinco pessoas, incluindo os condutores de um autocarro e de um camião, na sequência de um incêndio num túnel rodoviário da província de Fujian, no sudeste da China, que provocou 26 mortos.",
+      "image": "https://cdn-images.rtp.pt/icm/noticias/images/97/974a151e0862c0829a40c503f4031f58?w=350&q=50&rect=0,0,1499,822&auto=format"
+    },
+    {
+      "title": "Homem detido na praia de Bondi antes de cerimónia em memória de ataque mortal",
+      "url": "https://www.rtp.pt/noticias/mundo/homem-detido-na-praia-de-bondi-antes-de-cerimonia-em-memoria-de-ataque-mortal_n1783683",
+      "source": "RTP Notícias",
+      "publishedAt": "2026-12-06T07:59:45Z",
+      "description": "Um homem foi detido hoje na praia de Bondi, em Sydney, na Austrália, antes de uma cerimónia de homenagem às vítimas do ataque contra uma celebração judaica naquele local há um ano, de acordo com a polícia.",
+      "image": "https://cdn-images.rtp.pt/icm/noticias/images/46/461d8875fe8a71cf976a89382a7befa0?w=350&q=50&rect=0,0,1499,822&auto=format"
+    },
+    {
+      "title": "Notícias do dia | 6 de dezembro 2026 - Manhã",
+      "url": "https://pt.euronews.com/video/2026/12/06/noticias-do-dia-6-de-dezembro-2026-manha",
+      "source": "Euronews",
+      "publishedAt": "2026-12-06T06:00:20Z",
+      "description": "Fique a par das notícias mais importantes de toda a Europa e não só, a 6 de dezembro de 2026 - últimas notícias, notícias de última hora, mundo, negócios, entretenimento, política, cultura, viagens.",
+      "image": "https://images.euronews.com/articles/stories/10/02/24/01/1200x675_cmsv2_077692bd-07d5-571e-afa0-e85ac6d4f347-10022401.jpg"
     },
     {
       "title": "Chuva nos Açores já fez pelo menos 90 desalojados e 13 feridos",
@@ -130,14 +170,6 @@
       "publishedAt": "2026-12-05T18:38:20Z",
       "description": "O Governo Regional dos Açores deverá pedir o estatuto de calamidade pública regional após as cheias devastadoras deste sábado. Autarca de Lagoa, um dos concelhos mais afetados, fala em \"centenas de milhares de euros\" em danos.",
       "image": "https://images.euronews.com/articles/stories/10/02/21/94/1200x675_cmsv2_0d214f4d-349f-596c-afd7-1f3b97f70c45-10022194.jpg"
-    },
-    {
-      "title": "Trégua local após ataques russos a Zaporizhzhia com várias vítimas",
-      "url": "https://www.rtp.pt/noticias/mundo/tregua-local-apos-ataques-russos-a-zaporizhzhia-com-varias-vitimas_n1783617",
-      "source": "RTP Notícias",
-      "publishedAt": "2026-12-05T18:31:36Z",
-      "description": "Morreram pelo menos 12 pessoas em ataques russos à Ucrânia nas últimas 24 horas, após mísseis atingirem Kiev, uma barragem estratégica no rio Dnipro e uma praça em Zaporizhzhia. Entretanto, Rússia e Ucrânia entraram numa trégua local, mediada pela Agência Internacional da Energia Atómica (AIEA), para restabelecer a linha elétrica externa.",
-      "image": "https://cdn-images.rtp.pt/icm/noticias/images/e8/e88a24b491c173d6df354c27376be5f6?w=350&q=50&rect=0,0,859,471&auto=format"
     },
     {
       "title": "Notícias do dia | 5 de dezembro 2026 - Noite",
@@ -162,38 +194,6 @@
       "publishedAt": "2026-12-05T16:04:24Z",
       "description": "A nomeação surge numa altura em que Trump enfrenta um novo Congresso controlado pelos democratas, que se prepara para lançar inquéritos à sua administração.",
       "image": "https://images.euronews.com/articles/stories/10/02/18/20/1200x675_cmsv2_15e65f64-354a-5938-9876-18fef273e1d7-10021820.jpg"
-    },
-    {
-      "title": "Chefe do MI6 alerta para riscos da IA e defende regras mundiais",
-      "url": "https://www.rtp.pt/noticias/mundo/chefe-do-mi6-alerta-para-riscos-da-ia-e-defende-regras-mundiais_n1783566",
-      "source": "RTP Notícias",
-      "publishedAt": "2026-12-05T13:56:42Z",
-      "description": "A chefe dos serviços de informações externas britânicos (MI6), Blaise Metreweli, alertou hoje para o \"perigo real\" da inteligência artificial e defendeu regras comuns a nível mundial para fazer face aos riscos da tecnologia.",
-      "image": "https://cdn-images.rtp.pt/icm/noticias/images/17/17a39700f5a39f4654ffcb59c322475f?w=350&q=50&rect=0,122,1024,561&auto=format"
-    },
-    {
-      "title": "UE diz que recentes ataques russos na Ucrânia podem ser crimes de guerra",
-      "url": "https://pt.euronews.com/2026/12/05/ue-diz-que-recentes-ataques-russos-na-ucrania-podem-ser-crimes-de-guerra",
-      "source": "Euronews",
-      "publishedAt": "2026-12-05T13:55:08Z",
-      "description": "A Rússia intensifica os ataques aéreos contra a Ucrânia com a chegada do inverno, visando repetidamente a rede energética, pontes e outras infraestruturas. Quatro civis morreram nos ataques da noite de sexta para sábado.",
-      "image": "https://images.euronews.com/articles/stories/10/02/19/77/1200x675_cmsv2_3e655342-4e83-579a-bdfa-360ec3a67a55-10021977.jpg"
-    },
-    {
-      "title": "Últimas da Ucrânia",
-      "url": "https://www.rtp.pt/noticias/mundo/ultimas-da-ucrania_v1783569",
-      "source": "RTP Notícias",
-      "publishedAt": "2026-12-05T13:33:48Z",
-      "description": "Notícia de RTP Notícias. Consulte o artigo na fonte original.",
-      "image": "https://cdn-images.rtp.pt/icm/images/07/07182c7b1c5f066050e0c304589ff84c_N.jpg?"
-    },
-    {
-      "title": "Incêndio em túnel de autoestrada na China mata pelo menos 26 pessoas",
-      "url": "https://pt.euronews.com/2026/12/05/incendio-em-tunel-de-autoestrada-na-china-mata-pelo-menos-26-pessoas",
-      "source": "Euronews",
-      "publishedAt": "2026-12-05T12:43:28Z",
-      "description": "O incêndio foi o mais mortífero num túnel rodoviário em muitos anos. Grandes incêndios semelhantes já ocorreram na Coreia do Sul, no norte da China e no túnel do Monte Branco, entre França e Itália.",
-      "image": "https://images.euronews.com/articles/stories/10/02/19/25/1200x675_cmsv2_9cb3193c-9fe4-5095-9837-80b5e073a1d9-10021925.jpg"
     }
   ]
 }
