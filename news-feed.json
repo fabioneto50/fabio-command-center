@@ -1,6 +1,78 @@
 {
-  "updatedAt": "2026-12-06T08:53:22.582443Z",
+  "updatedAt": "2026-12-06T17:54:06.845082Z",
   "health": [
+    {
+      "title": "Hospital de Portalegre abre portas a alunos e recém-formados",
+      "url": "https://www.rtp.pt/noticias/pais/hospital-de-portalegre-abre-portas-a-alunos-e-recem-formados_v1783733",
+      "source": "RTP Notícias",
+      "publishedAt": "2026-12-06T13:30:47Z",
+      "description": "O Hospital de Portalegre abriu as portas a alunos de medicina e a médicos recentemente formados em todo o país.",
+      "image": "https://cdn-images.rtp.pt/icm/noticias/images/5e/5ea525f0c19c8c818df8e1e747bf9a46.jpg?w=350&q=50&auto=format"
+    },
+    {
+      "title": "História da Psiquiatria Portuguesa — 1 Um psiquiatra na preparação da República",
+      "url": "https://healthnews.pt/2026/12/06/historia-da-psiquiatria-portuguesa-1-um-psiquiatra-na-preparacao-da-republica/",
+      "source": "HealthNews",
+      "publishedAt": "2026-12-06T12:01:44Z",
+      "description": "Susana Pinto Almeida: Psiquiatra Forense; Assistente Hospitalar Graduada, Hospital Prisional São João de Deus (HPSJD); Consultora de Psiquiatria Forense, Instituto Nacional de Medicinal Legal e Ciências Forenses (INMLCF); Fundadora da Cognosjure, Lda",
+      "image": ""
+    },
+    {
+      "title": "Médio Tejo sem médicos: autarcas pressionam Governo e reconhecem que ULS não resolveu tudo",
+      "url": "https://healthnews.pt/2026/12/06/medio-tejo-sem-medicos-autarcas-pressionam-governo-e-reconhecem-que-uls-nao-resolveu-tudo/",
+      "source": "HealthNews",
+      "publishedAt": "2026-12-06T07:18:13Z",
+      "description": "Manuel Jorge Valamatos defende medidas governamentais para captar clínicos, admitindo que a integração de cuidados não colmatou carências. Cerca de 60% dos utentes da região continuam sem médico de família atribuído, apesar de uma cobertura assistencial que ronda os 92% através de prestadores de serviços",
+      "image": ""
+    },
+    {
+      "title": "Esclerose múltipla: a casa como ferramenta terapêutica",
+      "url": "https://healthnews.pt/2026/12/06/esclerose-multipla-a-casa-como-ferramenta-terapeutica/",
+      "source": "HealthNews",
+      "publishedAt": "2026-12-06T07:17:36Z",
+      "description": "A casa de quem vive com esclerose múltipla deve ser funcional e adaptada a cada caso, defende a terapeuta ocupacional Telma Rei, da Associação Nacional de Esclerose Múltipla, que sábado leva o tema a debate no Hospital de Santo António, no Porto. A especialista lembra que a doença é progressiva e incurável e que adaptar o lar é ganhar autonomia",
+      "image": ""
+    },
+    {
+      "title": "Enfermeiros reivindicam mais competências para salvar o SNS",
+      "url": "https://healthnews.pt/2026/12/06/enfermeiros-reivindicam-mais-competencias-para-salvar-o-sns/",
+      "source": "HealthNews",
+      "publishedAt": "2026-12-06T07:16:49Z",
+      "description": "O bastonário da Ordem dos Enfermeiros defende que o Serviço Nacional de Saúde só será sustentável se aproveitar as competências diferenciadas dos enfermeiros, sobretudo na gestão da doença crónica e nas urgências. Luís Filipe Barreira falava no encontro REACENDER 2026, em Fátima",
+      "image": ""
+    },
+    {
+      "title": "Cuidados transfronteiriços: SNS defende manutenção de barreiras e alerta para “pecado original” da diretiva europeia",
+      "url": "https://healthnews.pt/2026/12/06/cuidados-transfronteiricos-sns-defende-manutencao-de-barreiras-e-alerta-para-pecado-original-da-diretiva-europeia/",
+      "source": "HealthNews",
+      "publishedAt": "2026-12-06T07:15:33Z",
+      "description": "O diretor executivo do SNS defende a manutenção da autorização prévia e das regras de reembolso nos cuidados de saúde transfronteiriços, considerando que têm função reguladora, e propôs condições de concorrência iguais entre prestadores de diferentes países",
+      "image": ""
+    },
+    {
+      "title": "Genéricos contra o VIH chegam a África lusófona, mas Brasil fica de fora",
+      "url": "https://healthnews.pt/2026/12/06/genericos-contra-o-vih-chegam-a-africa-lusofona-mas-brasil-fica-de-fora/",
+      "source": "HealthNews",
+      "publishedAt": "2026-12-06T07:14:39Z",
+      "description": "Angola, Cabo Verde, Guiné-Bissau, Moçambique, São Tomé e Príncipe, Timor-Leste e Guiné Equatorial estão abrangidos pela licença de genéricos injetáveis contra o VIH. O Brasil ficou excluído do contrato da Gilead, decisão contestada pelas autoridades brasileiras",
+      "image": ""
+    },
+    {
+      "title": "Consórcio liderado pela Teixeira Duarte constrói terceira fase do hospital do Funchal por 354 milhões",
+      "url": "https://healthnews.pt/2026/12/06/consorcio-liderado-pela-teixeira-duarte-constroi-terceira-fase-do-hospital-do-funchal-por-354-milhoes/",
+      "source": "HealthNews",
+      "publishedAt": "2026-12-06T07:13:45Z",
+      "description": "Um consórcio liderado pela Teixeira Duarte venceu o concurso para a terceira fase do Hospital Central e Universitário da Madeira, no Funchal, com uma proposta de 354 milhões de euros. A empreitada, com 42 meses de execução, arranca em 2027 e deverá estar concluída no final de 2030.",
+      "image": ""
+    },
+    {
+      "title": "Bruxelas reforça apoio a Kiev e pressiona por corredores seguros no mar Negro",
+      "url": "https://healthnews.pt/2026/12/06/bruxelas-reforca-apoio-a-kiev-e-pressiona-por-corredores-seguros-no-mar-negro/",
+      "source": "HealthNews",
+      "publishedAt": "2026-12-06T07:12:54Z",
+      "description": "Von der Leyen e Zelensky discutiram medidas para proteger a navegação no mar Negro e a Comissão Europeia disponibilizou 1,79 mil milhões de euros para drones, defesa antiaérea e munições, no âmbito do empréstimo de 90 mil milhões para 2026-2027",
+      "image": ""
+    },
     {
       "title": "Dados da DGS. Cresce proporção de gripe e infeções respiratórias nas urgências",
       "url": "https://www.rtp.pt/noticias/pais/dados-da-dgs-cresce-proporcao-de-gripe-e-infecoes-respiratorias-nas-urgencias_n1783530",
@@ -24,176 +96,104 @@
       "publishedAt": "2026-12-04T21:23:48Z",
       "description": "O hospital de Évora vai ser obrigado a abrir novo concurso para o serviço de radioterapia.",
       "image": "https://cdn-images.rtp.pt/icm/noticias/images/ae/ae6ec74b2e2846c1dc0b0402e370f1a0?w=350&q=50&rect=0,153,1236,678&auto=format"
-    },
-    {
-      "title": "Ministra da Saúde garante que o Governo está a trabalhar em soluções para o SNS",
-      "url": "https://www.rtp.pt/noticias/pais/ministra-da-saude-garante-que-o-governo-esta-a-trabalhar-em-solucoes-para-o-sns_v1783398",
-      "source": "RTP Notícias",
-      "publishedAt": "2026-12-04T14:53:47Z",
-      "description": "Ana Paula Martins diz que não se sentiu criticada pelo presidente da República, que defendeu que o SNS precisa de soluções estruturais e duradouras.",
-      "image": "https://cdn-images.rtp.pt/icm/noticias/images/63/63a8c248be83d8119d152410a65e81e5?w=350&q=50&rect=0,123,1500,822&auto=format"
-    },
-    {
-      "title": "Da Diáspora ao Futuro da Saúde: O Talento Português e a Conexão com o Mundo",
-      "url": "https://healthnews.pt/2026/12/04/da-diaspora-ao-futuro-da-saude-o-talento-portugues-e-a-conexao-com-o-mundo/",
-      "source": "HealthNews",
-      "publishedAt": "2026-12-04T12:58:10Z",
-      "description": "Simão Paiva: Mestre em Ciências Farmacêuticas pela Faculdade de Farmácia da Universidade de Coimbra e Farmacêutico pela Ordem dos Farmacêuticos (2013). Atualmente a residir em Londres, é Diretor de Estratégia Regulamentar Global na área da Oncologia",
-      "image": ""
-    },
-    {
-      "title": "Sociedade Portuguesa de Literacia em Saúde faz da literacia em saúde um verdadeiro foco dos direitos humanos",
-      "url": "https://healthnews.pt/2026/12/04/sociedade-portuguesa-de-literacia-em-saude-faz-da-literacia-em-saude-um-verdadeiro-foco-dos-direitos-humanos/",
-      "source": "HealthNews",
-      "publishedAt": "2026-12-04T12:40:39Z",
-      "description": "Cristina Vaz de Almeida: Presidente da Sociedade Portuguesa de Literacia em Saúde",
-      "image": ""
-    },
-    {
-      "title": "Quando a genética chega primeiro do que a doença",
-      "url": "https://healthnews.pt/2026/12/04/quando-a-genetica-chega-primeiro-do-que-a-doenca/",
-      "source": "HealthNews",
-      "publishedAt": "2026-12-04T12:10:00Z",
-      "description": "Joaquim Brites, Presidente da Associação Portuguesa de Neuromusculares (APN)",
-      "image": ""
-    },
-    {
-      "title": "ERS soma 22 queixas sobre cuidados de saúde transfronteiriços desde 2023",
-      "url": "https://healthnews.pt/2026/12/04/ers-soma-22-queixas-sobre-cuidados-de-saude-transfronteiricos-desde-2023/",
-      "source": "HealthNews",
-      "publishedAt": "2026-12-04T11:24:27Z",
-      "description": "A Entidade Reguladora da Saúde registou 22 reclamações sobre acesso a cuidados de saúde noutros países da União Europeia entre 2023 e 2026, sobretudo por atrasos e recusas na autorização de tratamentos. Lisboa acolhe esta sexta-feira uma conferência sobre o tema",
-      "image": ""
-    },
-    {
-      "title": "Tratamentos transfronteiriços ficam para meia dúzia de portugueses",
-      "url": "https://healthnews.pt/2026/12/04/tratamentos-transfronteiricos-ficam-para-meia-duzia-de-portugueses/",
-      "source": "HealthNews",
-      "publishedAt": "2026-12-04T11:21:45Z",
-      "description": "Em 2016, apenas cinco cidadãos nacionais terão usado o mecanismo que permite tratar-se noutro Estado-Membro da UE com reembolso pelo SNS. Marta Temido aponta o desconhecimento, a autorização prévia e o pagamento antecipado como barreiras a um direito que existe desde 2014",
-      "image": ""
-    },
-    {
-      "title": "Greve no INEM: ex-presidente fala em “dia negro” e admite impacto surpreendente",
-      "url": "https://healthnews.pt/2026/12/04/greve-no-inem-ex-presidente-fala-em-dia-negro-e-admite-impacto-surpreendente/",
-      "source": "HealthNews",
-      "publishedAt": "2026-12-04T11:19:17Z",
-      "description": "Sérgio Janeiro disse aos deputados que a paralisação de 4 de novembro de 2024 superou o que esperava, apontando a falta de recursos humanos, o aumento de chamadas e a desmotivação como fatores que se juntaram. Reconheceu ainda que houve procedimentos que podiam ter sido mais céleres",
-      "image": ""
-    },
-    {
-      "title": "Seguro exige sentido de urgência na saúde e aponta novo hospital de Évora",
-      "url": "https://healthnews.pt/2026/12/04/seguro-exige-sentido-de-urgencia-na-saude-e-aponta-novo-hospital-de-evora/",
-      "source": "HealthNews",
-      "publishedAt": "2026-12-04T11:16:56Z",
-      "description": "Em visita ao hospital de Évora, o Presidente da República pediu celeridade aos serviços públicos de saúde, apontando o novo hospital e a reabertura da radioterapia como casos urgentes a resolver.",
-      "image": ""
-    },
-    {
-      "title": "IGAS reitera falhas de prontidão do INEM nos 12 casos de mortes durante greves de 2024",
-      "url": "https://healthnews.pt/2026/12/04/igas-reitera-falhas-de-prontidao-do-inem-nos-12-casos-de-mortes-durante-greves-de-2024/",
-      "source": "HealthNews",
-      "publishedAt": "2026-12-04T11:12:52Z",
-      "description": "O inspetor-geral das Atividades em Saúde afirmou esta quinta-feira no parlamento que o INEM não assegurou a prontidão nos 12 casos de mortes investigados durante as greves de 2024, independentemente de haver nexo de causalidade com os óbitos, e admitiu desarticulação na circulação dos pré-avisos",
-      "image": ""
     }
   ],
   "world": [
     {
-      "title": "Israel diz ter morto líder da ala militar do Hamas em Gaza",
-      "url": "https://pt.euronews.com/2026/12/06/israel-diz-ter-morto-lider-da-ala-militar-do-hamas-em-gaza",
+      "title": "França e países bálticos reafirmam apoio à Ucrânia",
+      "url": "https://www.rtp.pt/noticias/guerra-na-ucrania/franca-e-paises-balticos-reafirmam-apoio-a-ucrania_n1783760",
+      "source": "RTP Notícias",
+      "publishedAt": "2026-12-06T17:46:22Z",
+      "description": "O ministro francês dos Negócios Estrangeiros reafirmou hoje, no final de uma visita à Lituânia, o apoio de França e dos países bálticos à Ucrânia e condenou a Bielorrússia por \"ataques híbridos a países europeus\".",
+      "image": "https://cdn-images.rtp.pt/icm/noticias/images/e0/e0fa09c678d8aae4601e26dfe2f86698?w=350&q=50&rect=0,45,1024,561&auto=format"
+    },
+    {
+      "title": "UNRWA espera ajuda dos países do Golfo para colmatar défice de financiamento",
+      "url": "https://www.rtp.pt/noticias/mundo/unrwa-espera-ajuda-dos-paises-do-golfo-para-colmatar-defice-de-financiamento_n1783743",
+      "source": "RTP Notícias",
+      "publishedAt": "2026-12-06T17:43:55Z",
+      "description": "O responsável pela Agência das Nações Unidas de Assistência aos Refugiados Palestinianos (UNRWA) disse hoje esperar ajuda dos países do Golfo, numa altura em que um défice de financiamento ameaça a continuidade das atividades da organização.",
+      "image": "https://cdn-images.rtp.pt/noticias/images/default_rtpnoticias.png?w=350&q=50&auto=format"
+    },
+    {
+      "title": "Líbano: Hezbollah promete manter protestos contra governo por tempo indeterminado",
+      "url": "https://pt.euronews.com/2026/12/06/libano-hezbollah-promete-manter-protestos-contra-governo-por-tempo-indeterminado",
       "source": "Euronews",
-      "publishedAt": "2026-12-06T08:52:06Z",
-      "description": "Nafez Sabih é o quinto chefe da ala militar do Hamas a ser alvo de ataque desde o início da guerra em Gaza, em outubro de 2023.",
-      "image": "https://images.euronews.com/articles/stories/10/02/24/14/1200x675_cmsv2_08b63ea5-5773-5fd7-ab8e-df743714a3ef-10022414.jpg"
+      "publishedAt": "2026-12-06T17:12:23Z",
+      "description": "Hezbollah recusa desarmar até Israel retirar tropas das zonas que ocupa no sul do Líbano, algumas já arrasadas por explosões",
+      "image": "https://images.euronews.com/articles/stories/10/02/22/49/1200x675_cmsv2_747b1709-b97c-58d2-a921-8abed8b67a74-10022249.jpg"
     },
     {
-      "title": "Crime organizado perto de consolidar domínio na Amazónia, alerta investigador brasileiro",
-      "url": "https://www.rtp.pt/noticias/mundo/crime-organizado-perto-de-consolidar-dominio-na-amazonia-alerta-investigador-brasileiro_n1783688",
-      "source": "RTP Notícias",
-      "publishedAt": "2026-12-06T08:39:21Z",
-      "description": "O geógrafo e investigador Aiala Colares Couto alertou hoje que o crime organizado está próximo de consolidar o seu domínio territorial na Amazónia brasileira, onde as fações criminosas já exercem formas de governação sobre comunidades, economias e instituições.",
-      "image": "https://cdn-images.rtp.pt/icm/noticias/images/fa/faa40d814438a98f912b07ea548b781b?w=350&q=50&rect=1,0,3998,2192&auto=format"
-    },
-    {
-      "title": "Jair Bolsonaro. Ex-presidente brasileiro teve alta e regressou à prisão domiciliária",
-      "url": "https://www.rtp.pt/noticias/mundo/jair-bolsonaro-ex-presidente-brasileiro-teve-alta-e-regressou-a-prisao-domiciliaria_n1783669",
-      "source": "RTP Notícias",
-      "publishedAt": "2026-12-06T08:05:30Z",
-      "description": "O ex-presidente brasileiro Jair Bolsonaro recebeu alta no sábado, após duas semanas de internamento devido a uma obstrução intestinal e a uma pneumonia, e regressou à prisão domiciliária, informaram fontes médicas.",
-      "image": "https://cdn-images.rtp.pt/icm/noticias/images/6b/6bcdc3e5314b5a0f8f1bf56b53382717.jpg?w=350&q=50&auto=format"
-    },
-    {
-      "title": "Banco Alimentar da Venezuela apela a mais voluntários para ampliar apoio social",
-      "url": "https://www.rtp.pt/noticias/mundo/banco-alimentar-da-venezuela-apela-a-mais-voluntarios-para-ampliar-apoio-social_n1783675",
-      "source": "RTP Notícias",
-      "publishedAt": "2026-12-06T08:04:23Z",
-      "description": "O Banco Alimentar da Venezuela, um projeto inspirado no congénere português, lançou um apelo à mobilização de mais apoio, sublinhando que poucas horas semanais de trabalho coletivo são decisivas para alargar a ajuda a dezenas de milhares de pessoas.",
-      "image": "https://cdn-images.rtp.pt/icm/noticias/images/53/534375078728348c07e6e41df3d953b0?w=350&q=50&rect=0,0,1236,678&auto=format"
-    },
-    {
-      "title": "Comitiva de líder da oposição venezuelana atacada, Delcy Rodríguez apela à calma",
-      "url": "https://www.rtp.pt/noticias/mundo/comitiva-de-lider-da-oposicao-venezuelana-atacada-delcy-rodriguez-apela-a-calma_n1783677",
-      "source": "RTP Notícias",
-      "publishedAt": "2026-12-06T08:03:48Z",
-      "description": "A presidente interina da Venezuela, Delcy Rodríguez, apelou ao fim da \"violência política\", após ataques à comitiva da dirigente da oposição venezuelana, Maria Corina Machado, durante uma deslocação ao oeste do país para pedir eleições livres em 2027.",
-      "image": "https://cdn-images.rtp.pt/icm/noticias/images/9d/9dd161ea9fae038d811752ec5bdfe596?w=350&q=50&rect=0,0,1499,822&auto=format"
-    },
-    {
-      "title": "Cinco detidos após incêndio em túnel na China que causou 26 mortos",
-      "url": "https://www.rtp.pt/noticias/mundo/cinco-detidos-apos-incendio-em-tunel-na-china-que-causou-26-mortos_n1783680",
-      "source": "RTP Notícias",
-      "publishedAt": "2026-12-06T08:00:03Z",
-      "description": "A polícia chinesa deteve no sábado cinco pessoas, incluindo os condutores de um autocarro e de um camião, na sequência de um incêndio num túnel rodoviário da província de Fujian, no sudeste da China, que provocou 26 mortos.",
-      "image": "https://cdn-images.rtp.pt/icm/noticias/images/97/974a151e0862c0829a40c503f4031f58?w=350&q=50&rect=0,0,1499,822&auto=format"
-    },
-    {
-      "title": "Homem detido na praia de Bondi antes de cerimónia em memória de ataque mortal",
-      "url": "https://www.rtp.pt/noticias/mundo/homem-detido-na-praia-de-bondi-antes-de-cerimonia-em-memoria-de-ataque-mortal_n1783683",
-      "source": "RTP Notícias",
-      "publishedAt": "2026-12-06T07:59:45Z",
-      "description": "Um homem foi detido hoje na praia de Bondi, em Sydney, na Austrália, antes de uma cerimónia de homenagem às vítimas do ataque contra uma celebração judaica naquele local há um ano, de acordo com a polícia.",
-      "image": "https://cdn-images.rtp.pt/icm/noticias/images/46/461d8875fe8a71cf976a89382a7befa0?w=350&q=50&rect=0,0,1499,822&auto=format"
-    },
-    {
-      "title": "Notícias do dia | 6 de dezembro 2026 - Manhã",
-      "url": "https://pt.euronews.com/video/2026/12/06/noticias-do-dia-6-de-dezembro-2026-manha",
+      "title": "Notícias do dia | 6 de dezembro 2026 - Noite",
+      "url": "https://pt.euronews.com/video/2026/12/06/noticias-do-dia-6-de-dezembro-2026-noite",
       "source": "Euronews",
-      "publishedAt": "2026-12-06T06:00:20Z",
+      "publishedAt": "2026-12-06T17:00:35Z",
       "description": "Fique a par das notícias mais importantes de toda a Europa e não só, a 6 de dezembro de 2026 - últimas notícias, notícias de última hora, mundo, negócios, entretenimento, política, cultura, viagens.",
-      "image": "https://images.euronews.com/articles/stories/10/02/24/01/1200x675_cmsv2_077692bd-07d5-571e-afa0-e85ac6d4f347-10022401.jpg"
+      "image": "https://images.euronews.com/articles/stories/10/02/27/82/1200x675_cmsv2_f5d9c356-50f0-58b8-9598-09a9d1775982-10022782.jpg"
     },
     {
-      "title": "Chuva nos Açores já fez pelo menos 90 desalojados e 13 feridos",
-      "url": "https://pt.euronews.com/2026/12/05/chuva-nos-acores-ja-fez-pelo-menos-90-desalojados-e-13-feridos",
+      "title": "Reino Unido regista recorde de 823 migrantes num só dia ao cruzar Canal da Mancha",
+      "url": "https://pt.euronews.com/2026/12/06/reino-unido-regista-recorde-de-823-migrantes-num-so-dia-ao-cruzar-canal-da-mancha",
       "source": "Euronews",
-      "publishedAt": "2026-12-05T18:38:20Z",
-      "description": "O Governo Regional dos Açores deverá pedir o estatuto de calamidade pública regional após as cheias devastadoras deste sábado. Autarca de Lagoa, um dos concelhos mais afetados, fala em \"centenas de milhares de euros\" em danos.",
-      "image": "https://images.euronews.com/articles/stories/10/02/21/94/1200x675_cmsv2_0d214f4d-349f-596c-afd7-1f3b97f70c45-10022194.jpg"
+      "publishedAt": "2026-12-06T16:56:00Z",
+      "description": "Número total de chegadas de migrantes caiu mais de um terço face ao ano passado",
+      "image": "https://images.euronews.com/articles/stories/09/93/07/76/1200x675_cmsv2_21cfbbe9-b2db-5958-8ea2-88672aebd1fd-9930776.jpg"
     },
     {
-      "title": "Notícias do dia | 5 de dezembro 2026 - Noite",
-      "url": "https://pt.euronews.com/video/2026/12/05/noticias-do-dia-5-de-dezembro-2026-noite",
-      "source": "Euronews",
-      "publishedAt": "2026-12-05T17:00:35Z",
-      "description": "Fique a par das notícias mais importantes de toda a Europa e não só, a 5 de dezembro de 2026 - últimas notícias, notícias de última hora, mundo, negócios, entretenimento, política, cultura, viagens.",
-      "image": "https://images.euronews.com/articles/stories/10/02/21/97/1200x675_cmsv2_98fac6e8-410e-514d-9f5b-afa5cfcbd40b-10022197.jpg"
+      "title": "\"Plataforma da Crimeia\". Zelensky em Londres para negociações e \"reforçar cooperação\"",
+      "url": "https://www.rtp.pt/noticias/mundo/plataforma-da-crimeia-zelensky-em-londres-para-negociacoes-e-reforcar-cooperacao_n1783755",
+      "source": "RTP Notícias",
+      "publishedAt": "2026-12-06T16:07:35Z",
+      "description": "O presidente ucraniano chegou ao Reino Unido este domingo para uma visita destinada a \"reforçar a cooperação\" com Londres, um dos principais aliados de Kiev no conflito com a Rússia. Na agenda de Volodymyr Zelensky consta ainda uma visita a pilotos ucranianos em treino e uma reunião da chamada Plataforma da Crimeia.",
+      "image": "https://cdn-images.rtp.pt/icm/noticias/images/d4/d4b41cfb4685204c0802ab3fad3fbbbf?w=350&q=50&rect=0,70,1024,561&auto=format"
     },
     {
-      "title": "Primeiro-ministro canadiano Mark Carney vai receber Prémio Carlos Magno por reforçar laços com a UE",
-      "url": "https://pt.euronews.com/2026/12/05/primeiro-ministro-canadiano-mark-carney-vai-receber-premio-carlos-magno-por-reforcar-lacos",
-      "source": "Euronews",
-      "publishedAt": "2026-12-05T16:58:10Z",
-      "description": "Criado em homenagem ao governante franco Carlos Magno, o galardão anual distingue personalidades que deram contributos relevantes para a unidade e cooperação europeias.",
-      "image": "https://images.euronews.com/articles/stories/10/02/20/58/1200x675_cmsv2_abc6069f-413f-549d-8fb2-53588599805e-10022058.jpg"
+      "title": "Paquistão acusa Índia de estar por detrás de ataque a mina",
+      "url": "https://www.rtp.pt/noticias/mundo/paquistao-acusa-india-de-estar-por-detras-de-ataque-a-mina_n1783737",
+      "source": "RTP Notícias",
+      "publishedAt": "2026-12-06T13:58:52Z",
+      "description": "O Governo do Paquistão acusou hoje diretamente a Índia de estar por detrás do ataque com tomada de reféns perpetrado no sábado por insurgentes contra o projeto mineiro de Reko Diq, no sudoeste do país.",
+      "image": "https://cdn-images.rtp.pt/icm/noticias/images/b9/b9ad5ca8dc98b2b355f29203d3713178?w=350&q=50&rect=0,0,1499,822&auto=format"
     },
     {
-      "title": "Estados Unidos: Trump nomeia Mike Waltz porta-voz da Casa Branca",
-      "url": "https://pt.euronews.com/2026/12/05/estados-unidos-trump-nomeia-mike-waltz-porta-voz-da-casa-branca",
+      "title": "Líder do PP espanhol diz que negoceia uma coligação de Governo com o Vox",
+      "url": "https://www.rtp.pt/noticias/mundo/lider-do-pp-espanhol-diz-que-negoceia-uma-coligacao-de-governo-com-o-vox_n1783732",
+      "source": "RTP Notícias",
+      "publishedAt": "2026-12-06T13:44:49Z",
+      "description": "O presidente do Partido Popular espanhol (PP, direita), vencedor das eleições em Espanha, assumiu este domingo que negoceia uma coligação de Governo com o Vox (extrema-direita) e considerou que seria a fórmula que daria mais estabilidade ao país.",
+      "image": "https://cdn-images.rtp.pt/icm/noticias/images/18/189c4c0661ab6c6faf14bbf13848eeda?w=350&q=50&rect=0,0,1499,822&auto=format"
+    },
+    {
+      "title": "Após ataque a caravana de Corina. Presidente da Venezuela pede fim da \"violência política\"",
+      "url": "https://www.rtp.pt/noticias/mundo/apos-ataque-a-caravana-de-corina-presidente-da-venezuela-pede-fim-da-violencia-politica_v1783734",
+      "source": "RTP Notícias",
+      "publishedAt": "2026-12-06T13:35:47Z",
+      "description": "O apelo da presidente interina Delcy Rodríguez surge depois de a comitiva da líder da oposição, Maria Corina Machado, ter sido atacada.",
+      "image": "https://cdn-images.rtp.pt/icm/noticias/images/ae/ae6f1cb6493d31c5a678754c35c7cb3b.jpg?w=350&q=50&auto=format"
+    },
+    {
+      "title": "Moldova abre mercado de Natal em Chișinău com desfile do Pai Natal",
+      "url": "https://pt.euronews.com/video/2026/12/06/moldova-abre-mercado-de-natal-em-chisinau-com-desfile-do-pai-natal",
       "source": "Euronews",
-      "publishedAt": "2026-12-05T16:04:24Z",
-      "description": "A nomeação surge numa altura em que Trump enfrenta um novo Congresso controlado pelos democratas, que se prepara para lançar inquéritos à sua administração.",
-      "image": "https://images.euronews.com/articles/stories/10/02/18/20/1200x675_cmsv2_15e65f64-354a-5938-9876-18fef273e1d7-10021820.jpg"
+      "publishedAt": "2026-12-06T13:32:54Z",
+      "description": "Cerca de 500 pessoas vestidas de Pai Natal desfilaram pelas ruas de Chișinău no sábado, 5 de dezembro de 2026, assinalando o início da época festiva. As celebrações culminaram com o acender da árvore de Natal da cidade, enquanto começava a cair neve intensa.",
+      "image": "https://images.euronews.com/articles/stories/10/02/23/02/1200x675_cmsv2_fe50a79c-14cf-54cc-8ace-f4b96bf34648-10022302.jpg"
+    },
+    {
+      "title": "Qatar e Europa debatem reforço da cooperação estratégica no Golfo no Doha Forum",
+      "url": "https://pt.euronews.com/2026/12/06/qatar-e-europa-debatem-reforco-da-cooperacao-estrategica-no-golfo-no-doha-forum",
+      "source": "Euronews",
+      "publishedAt": "2026-12-06T13:26:22Z",
+      "description": "Qatar e o Golfo procuram cooperar com a Europa como um só bloco, num esforço conjunto para enfrentar guerras globais e rivalidades geopolíticas. Em reuniões de alto nível no Fórum de Doha, líderes europeus e do Golfo debateram a urgência da diplomacia e da cooperação em defesa, energia e comércio.",
+      "image": "https://images.euronews.com/articles/stories/10/02/24/87/1200x675_cmsv2_a500f9f1-0e45-5646-b31b-9247dd42c508-10022487.jpg"
+    },
+    {
+      "title": "Ucrânia: cinco mortos e 40 feridos em ataques russos na região de Zaporíjia",
+      "url": "https://pt.euronews.com/2026/12/06/ucrania-cinco-mortos-e-40-feridos-em-ataques-russos-na-regiao-de-zaporijia",
+      "source": "Euronews",
+      "publishedAt": "2026-12-06T11:52:38Z",
+      "description": "Isto depois de as forças russas terem lançado o que Zelenskyy descreveu como um “ataque maciço” em toda a Ucrânia na noite de sexta‑feira para sábado, usando 123 drones, 25 mísseis de cruzeiro e mísseis balísticos.",
+      "image": "https://images.euronews.com/articles/stories/10/02/24/57/1200x675_cmsv2_9f867464-56fa-571d-a049-dd38d7e2bd5d-10022457.jpg"
     }
   ]
 }
