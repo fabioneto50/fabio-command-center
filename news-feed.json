@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-05T19:15:40.536469Z",
+  "updatedAt": "2026-12-06T00:59:54.315045Z",
   "health": [
     {
       "title": "Dados da DGS. Cresce proporção de gripe e infeções respiratórias nas urgências",
@@ -100,6 +100,30 @@
   ],
   "world": [
     {
+      "title": "Cheias em Gaza. ONU apela a Israel que permita entrada de ajuda",
+      "url": "https://www.rtp.pt/noticias/mundo/cheias-em-gaza-onu-apela-a-israel-que-permita-entrada-de-ajuda_v1783649",
+      "source": "RTP Notícias",
+      "publishedAt": "2026-12-05T22:23:47Z",
+      "description": "António Guterres lançou um novo apelo às autoridades israelitas para deixarem entrar mais ajuda humanitária em Gaza.",
+      "image": "https://cdn-images.rtp.pt/icm/images/23/23790fa6f8b796ff066f4977b57a82e1_N.jpg?"
+    },
+    {
+      "title": "Irão está preparado tanto para a guerra como para a paz",
+      "url": "https://www.rtp.pt/noticias/mundo/irao-esta-preparado-tanto-para-a-guerra-como-para-a-paz_v1783648",
+      "source": "RTP Notícias",
+      "publishedAt": "2026-12-05T22:20:48Z",
+      "description": "O ministro dos Negócios Estrangeiros do Irão diz que o país está preparado tanto para a guerra quanto para a paz e afirma que os Estados Unidos têm de decidir os próximos passos.",
+      "image": "https://cdn-images.rtp.pt/icm/images/e4/e49e635b6c4e0d8fd37dcc5bb1c1c761_N.jpg?"
+    },
+    {
+      "title": "Guerra híbrida. Rússia intensifica operações de sabotagem",
+      "url": "https://www.rtp.pt/noticias/mundo/guerra-hibrida-russia-intensifica-operacoes-de-sabotagem_v1783647",
+      "source": "RTP Notícias",
+      "publishedAt": "2026-12-05T22:18:54Z",
+      "description": "A chefe dos serviços secretos britânicos acredita que a Rússia vai intensificar a guerra híbrida na Europa e acusa a Rússia de sabotagem, homicídios e ciberataques. Moscovo continua a atacar a Ucrânia incluindo alvos civis.",
+      "image": "https://cdn-images.rtp.pt/icm/images/2a/2a3f5422c9169b74344bd083b7a4b9db_N.jpg?"
+    },
+    {
       "title": "Chuva nos Açores já fez pelo menos 90 desalojados e 13 feridos",
       "url": "https://pt.euronews.com/2026/12/05/chuva-nos-acores-ja-fez-pelo-menos-90-desalojados-e-13-feridos",
       "source": "Euronews",
@@ -164,36 +188,12 @@
       "image": "https://cdn-images.rtp.pt/icm/images/07/07182c7b1c5f066050e0c304589ff84c_N.jpg?"
     },
     {
-      "title": "ICE protagoniza novo episódio de violência nos EUA",
-      "url": "https://www.rtp.pt/noticias/mundo/ice-protagoniza-novo-episodio-de-violencia-nos-eua_v1783568",
-      "source": "RTP Notícias",
-      "publishedAt": "2026-12-05T13:32:47Z",
-      "description": "Um homem ficou ferido com gravidade depois de ter sido baleado por um agente da polícia de imigração no Texas.",
-      "image": "https://cdn-images.rtp.pt/icm/noticias/images/09/094047513234fa9a49271eb2739c4709?w=350&q=50&rect=0,0,1499,822&auto=format"
-    },
-    {
       "title": "Incêndio em túnel de autoestrada na China mata pelo menos 26 pessoas",
       "url": "https://pt.euronews.com/2026/12/05/incendio-em-tunel-de-autoestrada-na-china-mata-pelo-menos-26-pessoas",
       "source": "Euronews",
       "publishedAt": "2026-12-05T12:43:28Z",
       "description": "O incêndio foi o mais mortífero num túnel rodoviário em muitos anos. Grandes incêndios semelhantes já ocorreram na Coreia do Sul, no norte da China e no túnel do Monte Branco, entre França e Itália.",
       "image": "https://images.euronews.com/articles/stories/10/02/19/25/1200x675_cmsv2_9cb3193c-9fe4-5095-9837-80b5e073a1d9-10021925.jpg"
-    },
-    {
-      "title": "Hidroelétricas e poluição dos rios ameaçam modo de vida de indígenas brasileiros",
-      "url": "https://www.rtp.pt/noticias/mundo/hidroeletricas-e-poluicao-dos-rios-ameacam-modo-de-vida-de-indigenas-brasileiros_n1783529",
-      "source": "RTP Notícias",
-      "publishedAt": "2026-12-05T09:50:06Z",
-      "description": "Barragens de hidroelétricas e poluição dos rios ameaçam o modo de vida do povo indígena Enawenê-Nawê, que espera que o reconhecimento de um dos seus principais rituais pela UNESCO ajude a proteger o território e preservar as tradições.",
-      "image": "https://cdn-images.rtp.pt/icm/noticias/images/d4/d4a35067c2e7761934b818bc0d8c070b?w=350&q=50&rect=0,0,1499,822&auto=format"
-    },
-    {
-      "title": "Irão diz que queda de caça dos EUA foi devido a \"fogo amigo\"",
-      "url": "https://www.rtp.pt/noticias/mundo/irao-diz-que-queda-de-caca-dos-eua-foi-devido-a-fogo-amigo_n1783528",
-      "source": "RTP Notícias",
-      "publishedAt": "2026-12-05T09:05:29Z",
-      "description": "O Irão afirmou este sábado que o caça norte-americano F-16 que se despenhou perto do estreito de Ormuz foi abatido por outra aeronave do mesmo modelo dos Estados Unidos.",
-      "image": "https://cdn-images.rtp.pt/icm/noticias/images/60/60245b13e8256a9331818af9441b51a5?w=350&q=50&rect=2,0,6045,3314&auto=format"
     }
   ]
 }
