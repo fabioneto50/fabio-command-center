@@ -1,6 +1,14 @@
 {
-  "updatedAt": "2026-12-06T17:54:06.845082Z",
+  "updatedAt": "2026-12-07T00:15:40.330190Z",
   "health": [
+    {
+      "title": "Morreu médico Joaquim Machado Caetano, pioneiro da imunologia em Portugal",
+      "url": "https://www.rtp.pt/noticias/pais/morreu-medico-joaquim-machado-caetano-pioneiro-da-imunologia-em-portugal_n1783773",
+      "source": "RTP Notícias",
+      "publishedAt": "2026-12-06T18:50:27Z",
+      "description": "O médico e investigador Joaquim Machado Caetano, que introduziu a imunologia moderna e a histocompatibilidade em Portugal, criando as bases para se fazer transplantação de órgãos no país, morreu na sexta-feira, anunciou hoje a família.",
+      "image": "https://cdn-images.rtp.pt/icm/noticias/images/28/28881081c8b91c738dadfcf1771b4f69?w=350&q=50&rect=1,0,389,213&auto=format"
+    },
     {
       "title": "Hospital de Portalegre abre portas a alunos e recém-formados",
       "url": "https://www.rtp.pt/noticias/pais/hospital-de-portalegre-abre-portas-a-alunos-e-recem-formados_v1783733",
@@ -88,32 +96,96 @@
       "publishedAt": "2026-12-04T21:25:48Z",
       "description": "António José Seguro alertou que o Serviço Nacional de Saéde precisa de soluções estruturais e duradouras e não de \"guinadas\".",
       "image": "https://cdn-images.rtp.pt/icm/images/d7/d7d280affec6cf20e8daa1af53796245_N.jpg?"
-    },
-    {
-      "title": "Hospital de Évora abre concurso para serviço de radioterapia",
-      "url": "https://www.rtp.pt/noticias/pais/hospital-de-evora-abre-concurso-para-servico-de-radioterapia_v1783461",
-      "source": "RTP Notícias",
-      "publishedAt": "2026-12-04T21:23:48Z",
-      "description": "O hospital de Évora vai ser obrigado a abrir novo concurso para o serviço de radioterapia.",
-      "image": "https://cdn-images.rtp.pt/icm/noticias/images/ae/ae6ec74b2e2846c1dc0b0402e370f1a0?w=350&q=50&rect=0,153,1236,678&auto=format"
     }
   ],
   "world": [
     {
-      "title": "França e países bálticos reafirmam apoio à Ucrânia",
-      "url": "https://www.rtp.pt/noticias/guerra-na-ucrania/franca-e-paises-balticos-reafirmam-apoio-a-ucrania_n1783760",
-      "source": "RTP Notícias",
-      "publishedAt": "2026-12-06T17:46:22Z",
-      "description": "O ministro francês dos Negócios Estrangeiros reafirmou hoje, no final de uma visita à Lituânia, o apoio de França e dos países bálticos à Ucrânia e condenou a Bielorrússia por \"ataques híbridos a países europeus\".",
-      "image": "https://cdn-images.rtp.pt/icm/noticias/images/e0/e0fa09c678d8aae4601e26dfe2f86698?w=350&q=50&rect=0,45,1024,561&auto=format"
+      "title": "Reino Unido: 13.000 Pais Natal correm pelas ruas de Liverpool na prova festiva",
+      "url": "https://pt.euronews.com/video/2026/12/06/reino-unido-13000-pais-natal-correm-pelas-ruas-de-liverpool-na-prova-festiva",
+      "source": "Euronews",
+      "publishedAt": "2026-12-06T22:50:44Z",
+      "description": "Um mar de 13 000 Pais Natal invadiu Liverpool na 23.ª edição da corrida anual Santa Dash, a 6 de dezembro de 2026; famílias, amigos e cães correram cinco quilómetros festivos",
+      "image": "https://images.euronews.com/articles/stories/10/02/29/24/1200x675_cmsv2_cf193f62-f14b-5bac-ba81-808ad37c5bf3-10022924.jpg"
     },
     {
-      "title": "UNRWA espera ajuda dos países do Golfo para colmatar défice de financiamento",
-      "url": "https://www.rtp.pt/noticias/mundo/unrwa-espera-ajuda-dos-paises-do-golfo-para-colmatar-defice-de-financiamento_n1783743",
+      "title": "Polónia interceta avião russo no mar Báltico pela 4ª vez numa semana",
+      "url": "https://www.rtp.pt/noticias/mundo/polonia-interceta-aviao-russo-no-mar-baltico-pela-4a-vez-numa-semana_n1783779",
       "source": "RTP Notícias",
-      "publishedAt": "2026-12-06T17:43:55Z",
-      "description": "O responsável pela Agência das Nações Unidas de Assistência aos Refugiados Palestinianos (UNRWA) disse hoje esperar ajuda dos países do Golfo, numa altura em que um défice de financiamento ameaça a continuidade das atividades da organização.",
+      "publishedAt": "2026-12-06T22:43:31Z",
+      "description": "Caças polacos intercetaram hoje um avião militar de reconhecimento russo sobre o mar Báltico, pela quarta vez numa semana, avançou o ministro da Defesa polaco, Wladyslav Kosiniak-Kamysz, explicando que constituía uma ameaça para outras aeronaves.",
       "image": "https://cdn-images.rtp.pt/noticias/images/default_rtpnoticias.png?w=350&q=50&auto=format"
+    },
+    {
+      "title": "Centros de dados nos EUA. Impacto negativo na qualidade do ar e no ruído",
+      "url": "https://www.rtp.pt/noticias/mundo/centros-de-dados-nos-eua-impacto-negativo-na-qualidade-do-ar-e-no-ruido_v1783809",
+      "source": "RTP Notícias",
+      "publishedAt": "2026-12-06T22:28:52Z",
+      "description": "Cada vez há mais centros de dados nos Estados Unidos e as populações queixam-se do impacto negativo na qualidade do ar e do ruído. Na Virgínia, pessoas já foram hospitalizadas com complicações pulmonares como contam os correspondentes Cândida Pinto e Ricardo Guerreiro.",
+      "image": "https://cdn-images.rtp.pt/icm/images/38/386df62336a57bb768925385367c2d6a_N.jpg?"
+    },
+    {
+      "title": "Le Pen defende aliança entre França, Itália e Espanha",
+      "url": "https://www.rtp.pt/noticias/mundo/le-pen-defende-alianca-entre-franca-italia-e-espanha_v1783805",
+      "source": "RTP Notícias",
+      "publishedAt": "2026-12-06T22:12:47Z",
+      "description": "Marine Le Pen quer uma aliança entre a França, a Itália e a Espanha para reformar a União Europeia. Em Roma, defendeu um \"segundo Renascimento\" para a Europa baseado nos valores nacionais.",
+      "image": "https://cdn-images.rtp.pt/icm/images/28/286325fc76d56b323726e7a11891aa53_N.jpg?"
+    },
+    {
+      "title": "Guerra na Ucrânia. Intensificam-se ataques a alvos civis",
+      "url": "https://www.rtp.pt/noticias/mundo/guerra-na-ucrania-intensificam-se-ataques-a-alvos-civis_v1783804",
+      "source": "RTP Notícias",
+      "publishedAt": "2026-12-06T22:10:47Z",
+      "description": "Moscovo e Kiev trocam acusações. Zelensky e Putin garantem o reforço dos seus países e a fraqueza do adversário.",
+      "image": "https://cdn-images.rtp.pt/icm/images/61/61de32a2c538fb5b92f459b2b9502b44_N.jpg?"
+    },
+    {
+      "title": "Países Baixos: manifestantes marcham em Haia em apoio ao Tribunal Penal Internacional",
+      "url": "https://pt.euronews.com/video/2026/12/06/paises-baixos-manifestantes-marcham-em-haia-em-apoio-ao-tribunal-penal-internacional",
+      "source": "Euronews",
+      "publishedAt": "2026-12-06T21:53:03Z",
+      "description": "Centenas de manifestantes marcharam por Haia, em 6 de dezembro de 2026, em solidariedade com o Tribunal Penal Internacional perante sanções da administração Trump",
+      "image": "https://images.euronews.com/articles/stories/10/02/29/11/1200x675_cmsv2_c88c5034-237a-5e8f-98c0-15d0b5eb1025-10022911.jpg"
+    },
+    {
+      "title": "Estados Unidos: tornados atingem Texas e Arkansas e destroem casas",
+      "url": "https://pt.euronews.com/2026/12/06/estados-unidos-tornados-atingem-texas-e-arkansas-e-destroem-casas",
+      "source": "Euronews",
+      "publishedAt": "2026-12-06T21:00:56Z",
+      "description": "Tornados varrem o Texas e o Arkansas, com um sistema de tempestades severas a provocar ventos destrutivos, a danificar edifícios e a derrubar linhas elétricas em Siloam Springs",
+      "image": "https://images.euronews.com/articles/stories/10/02/28/64/1200x675_cmsv2_c9dc0c75-51cd-521c-bcc1-d49085f83458-10022864.jpg"
+    },
+    {
+      "title": "Israel: líder da oposição Gadi Eisenkot diz ter apoio para governo minoritário",
+      "url": "https://pt.euronews.com/2026/12/06/israel-lider-da-oposicao-gadi-eisenkot-diz-ter-apoio-para-governo-minoritario",
+      "source": "Euronews",
+      "publishedAt": "2026-12-06T20:32:00Z",
+      "description": "Eisenkot disse ao presidente de Israel, na noite de domingo, que dispõe de votos suficientes para formar governo, que deverá apresentar ao parlamento para aprovação",
+      "image": "https://images.euronews.com/articles/stories/10/00/49/90/1200x675_cmsv2_0db46cb6-6467-5548-accf-97a0bfd4c07e-10004990.jpg"
+    },
+    {
+      "title": "Eisenkot anuncia ter condições para formar novo Governo de Israel",
+      "url": "https://www.rtp.pt/noticias/mundo/eisenkot-anuncia-ter-condicoes-para-formar-novo-governo-de-israel_n1783781",
+      "source": "RTP Notícias",
+      "publishedAt": "2026-12-06T19:56:32Z",
+      "description": "A poucas horas de expirar o prazo, o líder do partido Yashar! (Íntegro!), Gadi Eisenkot, anunciou que está em condições de formar um novo Governo em Israel e sem Benjamin Netanyahu.",
+      "image": "https://cdn-images.rtp.pt/icm/noticias/images/32/32deccd6e28e70823a9e459e4130ca8d?w=350&q=50&rect=0,122,1024,561&auto=format"
+    },
+    {
+      "title": "Arranha-ceús em Riade atingido em ataque dos Houthis do Iémen",
+      "url": "https://www.rtp.pt/noticias/mundo/arranha-ceus-em-riade-atingido-em-ataque-dos-houthis-do-iemen_n1783761",
+      "source": "RTP Notícias",
+      "publishedAt": "2026-12-06T18:35:53Z",
+      "description": "A Torre al-Faisaliah, um edifício icónico em Riade, foi atingida por um ataque de drone levado a cabo pelos Houthis do Iémen, que tinham ameaçado a Arábia Saudita em retaliação pelos ataques aéreos.",
+      "image": "https://cdn-images.rtp.pt/icm/noticias/images/7e/7e8bb5b7b2dd5af93e45bb4d29c80c22?w=350&q=50&rect=0,89,1024,561&auto=format"
+    },
+    {
+      "title": "Judeus da Hungria festejam o Hanukkah, a festa tradicional de fim de ano",
+      "url": "https://pt.euronews.com/2026/12/06/judeus-da-hungria-festejam-o-hanukkah-a-festa-tradicional-de-fim-de-ano",
+      "source": "Euronews",
+      "publishedAt": "2026-12-06T17:55:22Z",
+      "description": "A congregação judaica de Budapeste tem todo um programa para uma das festas mais importantes do calendário religioso, incluindo um evento de patinagem no gelo.",
+      "image": "https://images.euronews.com/articles/stories/10/02/25/14/1200x675_cmsv2_8d0e9665-7343-56ae-8c85-62818cab68f4-10022514.jpg"
     },
     {
       "title": "Líbano: Hezbollah promete manter protestos contra governo por tempo indeterminado",
@@ -122,78 +194,6 @@
       "publishedAt": "2026-12-06T17:12:23Z",
       "description": "Hezbollah recusa desarmar até Israel retirar tropas das zonas que ocupa no sul do Líbano, algumas já arrasadas por explosões",
       "image": "https://images.euronews.com/articles/stories/10/02/22/49/1200x675_cmsv2_747b1709-b97c-58d2-a921-8abed8b67a74-10022249.jpg"
-    },
-    {
-      "title": "Notícias do dia | 6 de dezembro 2026 - Noite",
-      "url": "https://pt.euronews.com/video/2026/12/06/noticias-do-dia-6-de-dezembro-2026-noite",
-      "source": "Euronews",
-      "publishedAt": "2026-12-06T17:00:35Z",
-      "description": "Fique a par das notícias mais importantes de toda a Europa e não só, a 6 de dezembro de 2026 - últimas notícias, notícias de última hora, mundo, negócios, entretenimento, política, cultura, viagens.",
-      "image": "https://images.euronews.com/articles/stories/10/02/27/82/1200x675_cmsv2_f5d9c356-50f0-58b8-9598-09a9d1775982-10022782.jpg"
-    },
-    {
-      "title": "Reino Unido regista recorde de 823 migrantes num só dia ao cruzar Canal da Mancha",
-      "url": "https://pt.euronews.com/2026/12/06/reino-unido-regista-recorde-de-823-migrantes-num-so-dia-ao-cruzar-canal-da-mancha",
-      "source": "Euronews",
-      "publishedAt": "2026-12-06T16:56:00Z",
-      "description": "Número total de chegadas de migrantes caiu mais de um terço face ao ano passado",
-      "image": "https://images.euronews.com/articles/stories/09/93/07/76/1200x675_cmsv2_21cfbbe9-b2db-5958-8ea2-88672aebd1fd-9930776.jpg"
-    },
-    {
-      "title": "\"Plataforma da Crimeia\". Zelensky em Londres para negociações e \"reforçar cooperação\"",
-      "url": "https://www.rtp.pt/noticias/mundo/plataforma-da-crimeia-zelensky-em-londres-para-negociacoes-e-reforcar-cooperacao_n1783755",
-      "source": "RTP Notícias",
-      "publishedAt": "2026-12-06T16:07:35Z",
-      "description": "O presidente ucraniano chegou ao Reino Unido este domingo para uma visita destinada a \"reforçar a cooperação\" com Londres, um dos principais aliados de Kiev no conflito com a Rússia. Na agenda de Volodymyr Zelensky consta ainda uma visita a pilotos ucranianos em treino e uma reunião da chamada Plataforma da Crimeia.",
-      "image": "https://cdn-images.rtp.pt/icm/noticias/images/d4/d4b41cfb4685204c0802ab3fad3fbbbf?w=350&q=50&rect=0,70,1024,561&auto=format"
-    },
-    {
-      "title": "Paquistão acusa Índia de estar por detrás de ataque a mina",
-      "url": "https://www.rtp.pt/noticias/mundo/paquistao-acusa-india-de-estar-por-detras-de-ataque-a-mina_n1783737",
-      "source": "RTP Notícias",
-      "publishedAt": "2026-12-06T13:58:52Z",
-      "description": "O Governo do Paquistão acusou hoje diretamente a Índia de estar por detrás do ataque com tomada de reféns perpetrado no sábado por insurgentes contra o projeto mineiro de Reko Diq, no sudoeste do país.",
-      "image": "https://cdn-images.rtp.pt/icm/noticias/images/b9/b9ad5ca8dc98b2b355f29203d3713178?w=350&q=50&rect=0,0,1499,822&auto=format"
-    },
-    {
-      "title": "Líder do PP espanhol diz que negoceia uma coligação de Governo com o Vox",
-      "url": "https://www.rtp.pt/noticias/mundo/lider-do-pp-espanhol-diz-que-negoceia-uma-coligacao-de-governo-com-o-vox_n1783732",
-      "source": "RTP Notícias",
-      "publishedAt": "2026-12-06T13:44:49Z",
-      "description": "O presidente do Partido Popular espanhol (PP, direita), vencedor das eleições em Espanha, assumiu este domingo que negoceia uma coligação de Governo com o Vox (extrema-direita) e considerou que seria a fórmula que daria mais estabilidade ao país.",
-      "image": "https://cdn-images.rtp.pt/icm/noticias/images/18/189c4c0661ab6c6faf14bbf13848eeda?w=350&q=50&rect=0,0,1499,822&auto=format"
-    },
-    {
-      "title": "Após ataque a caravana de Corina. Presidente da Venezuela pede fim da \"violência política\"",
-      "url": "https://www.rtp.pt/noticias/mundo/apos-ataque-a-caravana-de-corina-presidente-da-venezuela-pede-fim-da-violencia-politica_v1783734",
-      "source": "RTP Notícias",
-      "publishedAt": "2026-12-06T13:35:47Z",
-      "description": "O apelo da presidente interina Delcy Rodríguez surge depois de a comitiva da líder da oposição, Maria Corina Machado, ter sido atacada.",
-      "image": "https://cdn-images.rtp.pt/icm/noticias/images/ae/ae6f1cb6493d31c5a678754c35c7cb3b.jpg?w=350&q=50&auto=format"
-    },
-    {
-      "title": "Moldova abre mercado de Natal em Chișinău com desfile do Pai Natal",
-      "url": "https://pt.euronews.com/video/2026/12/06/moldova-abre-mercado-de-natal-em-chisinau-com-desfile-do-pai-natal",
-      "source": "Euronews",
-      "publishedAt": "2026-12-06T13:32:54Z",
-      "description": "Cerca de 500 pessoas vestidas de Pai Natal desfilaram pelas ruas de Chișinău no sábado, 5 de dezembro de 2026, assinalando o início da época festiva. As celebrações culminaram com o acender da árvore de Natal da cidade, enquanto começava a cair neve intensa.",
-      "image": "https://images.euronews.com/articles/stories/10/02/23/02/1200x675_cmsv2_fe50a79c-14cf-54cc-8ace-f4b96bf34648-10022302.jpg"
-    },
-    {
-      "title": "Qatar e Europa debatem reforço da cooperação estratégica no Golfo no Doha Forum",
-      "url": "https://pt.euronews.com/2026/12/06/qatar-e-europa-debatem-reforco-da-cooperacao-estrategica-no-golfo-no-doha-forum",
-      "source": "Euronews",
-      "publishedAt": "2026-12-06T13:26:22Z",
-      "description": "Qatar e o Golfo procuram cooperar com a Europa como um só bloco, num esforço conjunto para enfrentar guerras globais e rivalidades geopolíticas. Em reuniões de alto nível no Fórum de Doha, líderes europeus e do Golfo debateram a urgência da diplomacia e da cooperação em defesa, energia e comércio.",
-      "image": "https://images.euronews.com/articles/stories/10/02/24/87/1200x675_cmsv2_a500f9f1-0e45-5646-b31b-9247dd42c508-10022487.jpg"
-    },
-    {
-      "title": "Ucrânia: cinco mortos e 40 feridos em ataques russos na região de Zaporíjia",
-      "url": "https://pt.euronews.com/2026/12/06/ucrania-cinco-mortos-e-40-feridos-em-ataques-russos-na-regiao-de-zaporijia",
-      "source": "Euronews",
-      "publishedAt": "2026-12-06T11:52:38Z",
-      "description": "Isto depois de as forças russas terem lançado o que Zelenskyy descreveu como um “ataque maciço” em toda a Ucrânia na noite de sexta‑feira para sábado, usando 123 drones, 25 mísseis de cruzeiro e mísseis balísticos.",
-      "image": "https://images.euronews.com/articles/stories/10/02/24/57/1200x675_cmsv2_9f867464-56fa-571d-a049-dd38d7e2bd5d-10022457.jpg"
     }
   ]
 }
