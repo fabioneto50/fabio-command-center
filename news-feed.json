@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-07T22:54:05.384730Z",
+  "updatedAt": "2026-12-08T08:13:16.443600Z",
   "health": [
     {
       "title": "\"Operação Socorro\". Traficantes iam transportar droga em ambulâncias",
@@ -26,118 +26,174 @@
       "image": "https://cdn-images.rtp.pt/icm/images/58/58d325c2aca39dbfba7cde0b91373d94_N.jpg?"
     },
     {
+      "title": "UBI e Universidade de São José de Macau unem esforços em investigação sobre longevidade saudável",
+      "url": "https://healthnews.pt/2026/12/07/ubi-e-universidade-de-sao-jose-de-macau-unem-esforcos-em-investigacao-sobre-longevidade-saudavel/",
+      "source": "HealthNews",
+      "publishedAt": "2026-12-07T09:48:28Z",
+      "description": "A Universidade da Beira Interior quer desenvolver investigação conjunta com a Universidade de São José, em Macau, sobre longevidade saudável. O protocolo foi assinado durante a primeira cimeira da Aliança para Inovação e Desenvolvimento em Tecnologias da Saúde para a Longevidade entre a China e os Países de Língua Oficial Portuguesa",
+      "image": ""
+    },
+    {
+      "title": "Brasil e Cuba reativam parceria em saúde com foco em vacinas e formação",
+      "url": "https://healthnews.pt/2026/12/07/brasil-e-cuba-reativam-parceria-em-saude-com-foco-em-vacinas-e-formacao/",
+      "source": "HealthNews",
+      "publishedAt": "2026-12-07T09:45:16Z",
+      "description": "O ministro da Saúde do Brasil, Alexandre Padilha, chegou a Havana este domingo para uma visita de três dias destinada a reforçar a cooperação bilateral em tratamentos, vacinas, diagnóstico e formação profissional. A comitiva de 40 pessoas inclui vice-ministros, deputados, dirigentes institucionais e empresários",
+      "image": ""
+    },
+    {
+      "title": "Eslovénia: referendo chumba reforma fiscal e abertura da saúde ao privado",
+      "url": "https://healthnews.pt/2026/12/07/eslovenia-referendo-chumba-reforma-fiscal-e-abertura-da-saude-ao-privado/",
+      "source": "HealthNews",
+      "publishedAt": "2026-12-07T09:38:08Z",
+      "description": "Cerca de 59% dos eleitores eslovenos rejeitaram a lei que previa benefícios fiscais para rendimentos elevados e liberalização parcial da saúde, infligindo uma derrota política ao primeiro-ministro Janez Jansa, que, ainda assim, recusou interpretar o resultado como um revés para a coligação tripartida no poder",
+      "image": ""
+    },
+    {
+      "title": "Morreu Joaquim Machado Caetano, o homem que fez o transplante acontecer em Portugal",
+      "url": "https://healthnews.pt/2026/12/07/morreu-joaquim-machado-caetano-o-homem-que-fez-o-transplante-acontecer-em-portugal/",
+      "source": "HealthNews",
+      "publishedAt": "2026-12-07T07:07:18Z",
+      "description": "O médico e investigador Joaquim Machado Caetano, que introduziu a imunologia moderna e a histocompatibilidade no país e lançou as bases da transplantação de órgãos, morreu na sexta-feira aos 91 anos, anunciou a família. O velório realiza-se quarta-feira a partir das 18:00 e quinta-feira entre as 09:00 e as 14:00, no Centro Funerário de Cascais, seguindo depois para cremação.",
+      "image": ""
+    },
+    {
+      "title": "Violência na RDCongo ameaça resposta ao ébola, alerta OMS",
+      "url": "https://healthnews.pt/2026/12/07/violencia-na-rdcongo-ameaca-resposta-ao-ebola-alerta-oms/",
+      "source": "HealthNews",
+      "publishedAt": "2026-12-07T07:06:54Z",
+      "description": "A escalada de violência no leste da República Democrática do Congo está a comprometer de forma severa o combate ao surto de ébola Bundibugyo, com a Organização Mundial de Saúde a admitir que a contenção do vírus se tornou quase impossível face aos confrontos armados e aos ataques contra profissionais de saúde.",
+      "image": ""
+    },
+    {
+      "title": "Jogos de tabuleiro modernos no treino cognitivo de doentes psiquiátricos em Coimbra",
+      "url": "https://healthnews.pt/2026/12/07/jogos-de-tabuleiro-modernos-no-treino-cognitivo-de-doentes-psiquiatricos-em-coimbra/",
+      "source": "HealthNews",
+      "publishedAt": "2026-12-07T07:05:12Z",
+      "description": "O polo Sobral Cid da Unidade Local de Saúde de Coimbra recorre há sete anos a jogos de tabuleiro modernos para treino cognitivo e socialização de utentes de Psiquiatria com dificuldades de interação social, um projeto coordenado pelo enfermeiro Emanuel Baptista no serviço de psiquiatria forense masculina 2",
+      "image": ""
+    },
+    {
+      "title": "Bolsonaro deixa hospital e volta à prisão domiciliária após 16 dias internado",
+      "url": "https://healthnews.pt/2026/12/07/bolsonaro-deixa-hospital-e-volta-a-prisao-domiciliaria-apos-16-dias-internado/",
+      "source": "HealthNews",
+      "publishedAt": "2026-12-07T07:04:46Z",
+      "description": "Jair Bolsonaro, de 71 anos, recebeu alta no sábado após duas semanas de internamento por obstrução intestinal e pneumonia por aspiração bilateral. Regressou à prisão domiciliária, onde cumpre pena de 27 anos por tentativa de golpe de Estado. O Supremo Tribunal Federal analisa lei que pode reduzir a pena",
+      "image": ""
+    },
+    {
+      "title": "Os RH — o inimigo agora é outro?",
+      "url": "https://healthnews.pt/2026/12/07/os-rh-o-inimigo-agora-e-outro/",
+      "source": "HealthNews",
+      "publishedAt": "2026-12-07T07:03:18Z",
+      "description": "Denis Pizhin: Licenciatura em Medicina — Universidade Estatal da Crimeia, Ucrânia; Equivalência do grau — ICBAS, Universidade do Porto; Internato de Medicina Interna — Centro Hospitalar Universitário do Algarve; Formação em Medicina Intensiva — Hospital de São José, CHULC; Especialista em Medicina Intensiva e Medicina Interna; competência em Medicina de Emergência; INEM:…",
+      "image": ""
+    },
+    {
       "title": "Morreu médico Joaquim Machado Caetano, pioneiro da imunologia em Portugal",
       "url": "https://www.rtp.pt/noticias/pais/morreu-medico-joaquim-machado-caetano-pioneiro-da-imunologia-em-portugal_n1783773",
       "source": "RTP Notícias",
       "publishedAt": "2026-12-06T18:50:27Z",
       "description": "O médico e investigador Joaquim Machado Caetano, que introduziu a imunologia moderna e a histocompatibilidade em Portugal, criando as bases para se fazer transplantação de órgãos no país, morreu na sexta-feira, anunciou hoje a família.",
       "image": "https://cdn-images.rtp.pt/icm/noticias/images/28/28881081c8b91c738dadfcf1771b4f69?w=350&q=50&rect=1,0,389,213&auto=format"
-    },
-    {
-      "title": "Hospital de Portalegre abre portas a alunos e recém-formados",
-      "url": "https://www.rtp.pt/noticias/pais/hospital-de-portalegre-abre-portas-a-alunos-e-recem-formados_v1783733",
-      "source": "RTP Notícias",
-      "publishedAt": "2026-12-06T13:30:47Z",
-      "description": "O Hospital de Portalegre abriu as portas a alunos de medicina e a médicos recentemente formados em todo o país.",
-      "image": "https://cdn-images.rtp.pt/icm/noticias/images/5e/5ea525f0c19c8c818df8e1e747bf9a46.jpg?w=350&q=50&auto=format"
     }
   ],
   "world": [
     {
-      "title": "Vaticano acende árvore de Natal com mensagens de crianças com cancro",
-      "url": "https://pt.euronews.com/video/2026/12/07/vaticano-acende-arvore-de-natal-com-mensagens-de-criancas-com-cancro",
+      "title": "Estados Unidos: manifestantes exigem justiça após ataque mortal no metro de Nova Iorque",
+      "url": "https://pt.euronews.com/video/2026/12/08/estados-unidos-manifestantes-exigem-justica-apos-ataque-mortal-no-metro-de-nova-iorque",
       "source": "Euronews",
-      "publishedAt": "2026-12-07T22:27:13Z",
-      "description": "Milhares de pessoas reuniram-se na Praça de São Pedro, na noite de segunda-feira, 7 de dezembro de 2026, para a iluminação da grande árvore de Natal do Vaticano e a apresentação do tradicional presépio. Crianças hospitalizadas e reclusos contribuíram para as decorações.",
-      "image": "https://images.euronews.com/articles/stories/10/02/44/36/1200x675_cmsv2_8c15e811-f7d8-53b1-aab9-0c4d5887aae3-10024436.jpg"
+      "publishedAt": "2026-12-08T08:03:03Z",
+      "description": "Cerca de 50 manifestantes reuniram-se segunda-feira, 7 de dezembro, diante de um tribunal em Brooklyn, a exigir justiça por Liang Jiecai, imigrante chinês de 42 anos morto após agressão violenta no metro; um suspeito de 17 anos foi acusado de homicídio",
+      "image": "https://images.euronews.com/articles/stories/10/02/47/54/1200x675_cmsv2_9e0b1ebb-a443-5a93-ad16-62a6a8b4c34d-10024754.jpg"
     },
     {
-      "title": "Arábia Saudita afirma ter intercetado míssil dos rebeldes Huthis",
-      "url": "https://www.rtp.pt/noticias/mundo/arabia-saudita-afirma-ter-intercetado-missil-dos-rebeldes-huthis_n1783994",
+      "title": "Site do Ministério da Justiça português alvo de ciberataque",
+      "url": "https://pt.euronews.com/2026/12/08/site-do-ministerio-da-justica-portugues-alvo-de-ciberataque",
+      "source": "Euronews",
+      "publishedAt": "2026-12-08T08:01:46Z",
+      "description": "A página do Ministério da Justiça foi ao final do dia de segunda-feira alvo de um ciberataque, exibindo a mensagem \"Site apreendido\" e uma imagem do Presidente, primeiro-ministro e líder do Chega numa cama.",
+      "image": "https://images.euronews.com/articles/stories/10/02/46/91/1200x675_cmsv2_fd8ce1c0-e7cf-5121-a503-e39f2776325a-10024691.jpg"
+    },
+    {
+      "title": "PJ detém nove suspeitos que planeavam transportar três toneladas de cocaína em ambulâncias para Espanha",
+      "url": "https://pt.euronews.com/2026/12/08/pj-detem-nove-suspeitos-que-planeavam-transportar-tres-toneladas-de-cocaina-em-ambulancias",
+      "source": "Euronews",
+      "publishedAt": "2026-12-08T07:54:35Z",
+      "description": "Nove suspeitos, sete de nacionalidade espanhola e dois brasileiros, foram detidos pela Polícia Judiciária (PJ) em Alcobaça. O grupo planeava transportar a droga para Espanha em duas ambulâncias que tinha adquirido para tentar escapar à fiscalização das autoridades.",
+      "image": "https://images.euronews.com/articles/stories/10/02/46/94/1200x675_cmsv2_cde87c77-6bdf-5caa-9987-c9cbb67495d8-10024694.jpg"
+    },
+    {
+      "title": "Mais de dez mil deslocados em cinco dias em Cabo Delgado",
+      "url": "https://www.rtp.pt/noticias/mundo/mais-de-dez-mil-deslocados-em-cinco-dias-em-cabo-delgado_n1784033",
       "source": "RTP Notícias",
-      "publishedAt": "2026-12-07T22:19:27Z",
-      "description": "Um míssil disparado pelos Huthis do Iémen contra Riade foi hoje intercetado, informou a coligação liderada pela Arábia Saudita que combate os rebeldes pró-Irão.",
+      "publishedAt": "2026-12-08T07:39:44Z",
+      "description": "Mais de dez mil pessoas fugiram e procuraram refúgio nos distritos de Montepuez e Namuno, província moçambicana de Cabo Delgado, em cinco dias, devido a ataques e ao receio de novas incursões de grupos armados, segundo a OIM.",
+      "image": "https://cdn-images.rtp.pt/icm/noticias/images/16/1688fff18fe4755ef7e7e77ab9bb4520?w=350&q=50&rect=0,50,2000,1096&auto=format"
+    },
+    {
+      "title": "Mark Carney reforça maioria nas eleições intercalares do Canadá",
+      "url": "https://www.rtp.pt/noticias/mundo/mark-carney-reforca-maioria-nas-eleicoes-intercalares-do-canada_n1784032",
+      "source": "RTP Notícias",
+      "publishedAt": "2026-12-08T07:39:24Z",
+      "description": "Notícia de RTP Notícias. Consulte o artigo na fonte original.",
       "image": "https://cdn-images.rtp.pt/noticias/images/default_rtpnoticias.png?w=350&q=50&auto=format"
     },
     {
-      "title": "Donald Trump dá sinais de perda de memória recente",
-      "url": "https://www.rtp.pt/noticias/mundo/donald-trump-da-sinais-de-perda-de-memoria-recente_v1783984",
+      "title": "Vice-primeiro-ministro chinês assume liderança de Xangai após queda de Chen Jining",
+      "url": "https://www.rtp.pt/noticias/mundo/vice-primeiro-ministro-chines-assume-lideranca-de-xangai-apos-queda-de-chen-jining_n1784028",
       "source": "RTP Notícias",
-      "publishedAt": "2026-12-07T21:12:47Z",
-      "description": "O presidente norte-americano fez um discurso a falar nas eleições intercalares como se fossem ocorrer no futuro, quando as eleições, na verdade, já ocorreram há mais de um mês.",
-      "image": "https://cdn-images.rtp.pt/icm/images/80/80de8525a40876fb892f610e012d4602_N.jpg?"
+      "publishedAt": "2026-12-08T07:39:04Z",
+      "description": "O vice-primeiro-ministro chinês Zhang Guoqing foi nomeado secretário do Partido Comunista Chinês (PCC) em Xangai, após a queda do antecessor, Chen Jining, informou hoje a imprensa oficial, num momento de movimentações na hierarquia do poder em Pequim.",
+      "image": "https://cdn-images.rtp.pt/icm/noticias/images/31/318fc55a7a9a1b34491835443d5a1dc8?w=350&q=50&rect=0,0,1499,822&auto=format"
     },
     {
-      "title": "Londres promete novos mísseis a Kiev já a partir de janeiro",
-      "url": "https://www.rtp.pt/noticias/mundo/londres-promete-novos-misseis-a-kiev-ja-a-partir-de-janeiro_v1783983",
+      "title": "Congresso do MPLA com atenções centradas no candidato a Presidente de Angola",
+      "url": "https://www.rtp.pt/noticias/mundo/congresso-do-mpla-com-atencoes-centradas-no-candidato-a-presidente-de-angola_n1784026",
       "source": "RTP Notícias",
-      "publishedAt": "2026-12-07T21:06:47Z",
-      "description": "O Reino Unido anunciou a entrega a Kiev de um pacote de mísseis Storm Shadow já no próximo mês.",
-      "image": "https://cdn-images.rtp.pt/icm/noticias/images/a2/a2c28cca6a534cf629131431c2154d61.JPG?w=350&q=50&auto=format"
-    },
-    {
-      "title": "Stellantis reduz produção na fábrica de Mirafiori e dispensa 330 trabalhadores",
-      "url": "https://pt.euronews.com/2026/12/07/stellantis-reduz-producao-na-fabrica-de-mirafiori-e-dispensa-330-trabalhadores",
-      "source": "Euronews",
-      "publishedAt": "2026-12-07T19:48:54Z",
-      "description": "A produção do Fiat 500 elétrico e híbrido passará a ser realizada num único turno a partir de janeiro, levando à redução do número de trabalhadores na fábrica em Turim. Sindicato critica decisão e diz que a fábrica \"está a ser abandonada\".",
-      "image": "https://images.euronews.com/articles/stories/10/02/39/50/1200x675_cmsv2_1e2ddbde-a065-5c29-8d3b-abf58b0366b3-10023950.jpg"
-    },
-    {
-      "title": "Roberta Metsola candidata-se a terceiro mandato: tensões entre PPE, socialistas e liberais complicam eleição",
-      "url": "https://pt.euronews.com/2026/12/07/metsola-procura-terceiro-mandato-tensoes-entre-ppe-socialistas-e-liberais-complicam-eleica",
-      "source": "Euronews",
-      "publishedAt": "2026-12-07T19:41:52Z",
-      "description": "Candidatura histórica de Metsola a terceiro mandato enfrenta incerteza, com divisões na aliança centrista do Parlamento a ameaçarem complicar a sua reeleição.",
-      "image": "https://images.euronews.com/articles/stories/10/02/33/68/1200x675_cmsv2_67a938e9-337b-56f8-b26c-6dbd67659487-10023368.jpg"
-    },
-    {
-      "title": "ONU reforça alertas sobre IA e risco de armas biológicas",
-      "url": "https://pt.euronews.com/2026/12/07/onu-reforca-alertas-sobre-ia-e-risco-de-armas-biologicas",
-      "source": "Euronews",
-      "publishedAt": "2026-12-07T19:34:03Z",
-      "description": "Prevê-se que o próximo secretário-geral da ONU responda às preocupações globais sobre a evolução descontrolada da IA, com apelos à criação de uma convenção mundial da ONU para salvaguardas em IA.",
-      "image": "https://images.euronews.com/articles/stories/10/02/41/75/1200x675_cmsv2_87634b43-6b92-5e23-bdd5-bae4c2f03d32-10024175.jpg"
-    },
-    {
-      "title": "Mais vagas na universidade e mais bolsas de estudo: o plano de Sébastien Lecornu face à indignação dos jovens",
-      "url": "https://pt.euronews.com/2026/12/07/mais-vagas-na-universidade-e-mais-bolsas-de-estudo-o-plano-de-sebastien-lecornu-face-a-ind",
-      "source": "Euronews",
-      "publishedAt": "2026-12-07T19:30:44Z",
-      "description": "Após os anúncios do governo, a Fage, principal organização estudantil francesa, apelou ao fim da mobilização nas ruas, considerando terem alcançado “vitórias importantes”.",
-      "image": "https://images.euronews.com/articles/stories/10/02/37/71/1200x675_cmsv2_1f3738fc-3020-5023-98e1-6a7fd5cb849f-10023771.jpg"
-    },
-    {
-      "title": "Reino Unido: regulador do futebol avalia dirigentes do Manchester City",
-      "url": "https://pt.euronews.com/2026/12/07/reino-unido-regulador-do-futebol-avalia-dirigentes-do-manchester-city",
-      "source": "Euronews",
-      "publishedAt": "2026-12-07T19:04:30Z",
-      "description": "Comissão independente concluiu que quase mil milhões de euros de financiamento do proprietário foram mascarados como patrocínios. O caso reabriu questões sobre um acordo de 2014 com a UEFA e o investimento do City noutros clubes europeus.",
-      "image": "https://images.euronews.com/articles/stories/10/02/42/20/1200x675_cmsv2_02501679-9b30-505a-964d-a0cd41fcce8a-10024220.jpg"
-    },
-    {
-      "title": "ONU Mulheres pede casamento infantil em África tratado como crime e não união",
-      "url": "https://www.rtp.pt/noticias/mundo/onu-mulheres-pede-casamento-infantil-em-africa-tratado-como-crime-e-nao-uniao_n1783876",
-      "source": "RTP Notícias",
-      "publishedAt": "2026-12-07T10:52:46Z",
-      "description": "A diretora-executiva adjunta da ONU Mulheres, defendeu hoje, em Maputo, que o casamento infantil em África deve ser encarado como um crime e não como uma união legítima, considerando a prática uma forma de violação dos direitos das raparigas.",
-      "image": "https://cdn-images.rtp.pt/icm/noticias/images/ad/ad8e8d4a945329cd687fafa4d64f78be?w=350&q=50&rect=0,167,1236,678&auto=format"
-    },
-    {
-      "title": "Metsola candidata-se a terceiro mandato na presidência do Parlamento Europeu",
-      "url": "https://www.rtp.pt/noticias/mundo/metsola-candidata-se-a-terceiro-mandato-na-presidencia-do-parlamento-europeu_n1783873",
-      "source": "RTP Notícias",
-      "publishedAt": "2026-12-07T10:52:11Z",
-      "description": "A presidente do Parlamento Europeu, Roberta Metsola, apresentou formalmente hoje a sua candidatura a um terceiro mandato à frente da instituição, procurando ser novamente escolhida pelo Partido Popular Europeu (PPE) como candidata.",
-      "image": "https://cdn-images.rtp.pt/icm/noticias/images/ae/ae7ab7012b0bd4bf26d39df3d947bab3?w=350&q=50&rect=0,7,1024,561&auto=format"
-    },
-    {
-      "title": "Moçambique registou mais de 3.100 casos de uniões prematuras em três anos",
-      "url": "https://www.rtp.pt/noticias/mundo/mocambique-registou-mais-de-3-100-casos-de-unioes-prematuras-em-tres-anos_n1783869",
-      "source": "RTP Notícias",
-      "publishedAt": "2026-12-07T10:51:47Z",
-      "description": "Moçambique registou 3.121 casos de uniões prematuras entre 2023 e 2025, anunciou hoje o Governo, defendendo uma mobilização nacional para travar um fenómeno que continua a afetar milhares de raparigas.",
+      "publishedAt": "2026-12-08T07:38:18Z",
+      "description": "O IX Congresso Ordinário do MPLA arranca, na quarta-feira com as atenções centradas no anúncio do nome do candidato do partido do poder em Angola a Presidente da República.",
       "image": "https://cdn-images.rtp.pt/noticias/images/default_rtpnoticias.png?w=350&q=50&auto=format"
+    },
+    {
+      "title": "José Maria Neves inicia segundo mandato presidencial em Cabo Verde",
+      "url": "https://www.rtp.pt/noticias/mundo/jose-maria-neves-inicia-segundo-mandato-presidencial-em-cabo-verde_n1784025",
+      "source": "RTP Notícias",
+      "publishedAt": "2026-12-08T07:37:38Z",
+      "description": "José Maria Neves inicia hoje o segundo mandato como Presidente de Cabo Verde, com a tomada de posse marcada para as 10:00 (11:00 em Lisboa), perante a Assembleia Nacional, na cidade da Praia.",
+      "image": "https://cdn-images.rtp.pt/icm/noticias/images/c5/c5dba3e2718966d668ef5cb1740edf11?w=350&q=50&rect=0,85,1500,822&auto=format"
+    },
+    {
+      "title": "Trump chama \"animal\" a menor acusado de matar um imigrante chinês e pede \"retaliações\"",
+      "url": "https://www.rtp.pt/noticias/mundo/trump-chama-animal-a-menor-acusado-de-matar-um-imigrante-chines-e-pede-retaliacoes_n1784021",
+      "source": "RTP Notícias",
+      "publishedAt": "2026-12-08T07:37:05Z",
+      "description": "O Presidente norte-americano, Donald Trump, classificou segunda-feira como \"animal\" um menor de 17 anos acusado de espancar até à morte um imigrante chinês no metro de Nova Iorque, pedindo \"retaliações\", independentemente de ser menor de idade.",
+      "image": "https://cdn-images.rtp.pt/icm/noticias/images/dc/dcf421d82a316eefa5c21615ddad2b54?w=350&q=50&rect=0,0,1499,822&auto=format"
+    },
+    {
+      "title": "Todos os olhares voltados para Magdeburgo, com a AfD a ambicionar a conquista do primeiro estado",
+      "url": "https://pt.euronews.com/2026/12/08/alemanha-afd-pode-conquistar-primeiro-estado-em-votacao-na-saxonia-anhalt",
+      "source": "Euronews",
+      "publishedAt": "2026-12-08T07:30:21Z",
+      "description": "Bom dia. Luca Bertuzzi escreve a newsletter de hoje. Nesta edição: extrema-direita alemã a três votos de governar um estado pela primeira vez, PPE prepara suspensão do SNS e Bruxelas pondera reajustar relações com o novo governo israelita.",
+      "image": "https://images.euronews.com/articles/stories/10/02/35/34/1200x675_cmsv2_76a386af-a100-5d6e-b9bb-6ec201281e6c-10023534.jpg"
+    },
+    {
+      "title": "Zelenskyy na Finlândia para cimeira sobre defesa civil",
+      "url": "https://pt.euronews.com/2026/12/08/zelenskyy-na-finlandia-para-cimeira-sobre-defesa-civil",
+      "source": "Euronews",
+      "publishedAt": "2026-12-08T07:21:49Z",
+      "description": "Zelenskyy procura reforçar o apoio europeu, depois de confirmar que não foi convidado para a cimeira do G20 da próxima semana, nos EUA, onde estará uma delegação russa.",
+      "image": "https://images.euronews.com/articles/stories/10/02/46/15/1200x675_cmsv2_1b1b10ac-9d64-5e89-b90b-d7f2bdc66e24-10024615.jpg"
+    },
+    {
+      "title": "Reino Unido: jogo de ténis de mesa em Downing Street junta Burnham, Zelensky e amputados",
+      "url": "https://pt.euronews.com/video/2026/12/08/reino-unido-jogo-de-tenis-de-mesa-em-downing-street-junta-burnham-zelensky-e-amputados",
+      "source": "Euronews",
+      "publishedAt": "2026-12-08T07:21:29Z",
+      "description": "Primeiro-ministro britânico Andy Burnham e presidente ucraniano Volodymyr Zelensky jogam ténis de mesa em Downing Street, destacando apoio britânico à reabilitação na Ucrânia",
+      "image": "https://images.euronews.com/articles/stories/10/02/47/09/1200x675_cmsv2_63cd26b5-7e70-5b1e-9d81-58485de5ad15-10024709.jpg"
     }
   ]
 }
