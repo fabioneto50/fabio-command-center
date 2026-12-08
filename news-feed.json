@@ -1,29 +1,37 @@
 {
-  "updatedAt": "2026-12-08T08:13:16.443600Z",
+  "updatedAt": "2026-12-08T20:29:48.589666Z",
   "health": [
+    {
+      "title": "Portugal administrou mais de 3,3 milhões de vacinas contra a gripe e a covid-19",
+      "url": "https://www.rtp.pt/noticias/pais/portugal-administrou-mais-de-3-3-milhoes-de-vacinas-contra-a-gripe-e-a-covid-19_n1784089",
+      "source": "RTP Notícias",
+      "publishedAt": "2026-12-08T13:32:12Z",
+      "description": "Portugal administrou mais de 3,3 milhões de vacinas contra a gripe e contra a covid-19 desde o início da campanha de vacinação sazonal em 30 setembro, segundo dados da Direção-Geral da Saúde (DGS) hoje divulgados.",
+      "image": "https://cdn-images.rtp.pt/noticias/images/default_rtpnoticias.png?w=350&q=50&auto=format"
+    },
+    {
+      "title": "Médicos tarefeiros. Bastonário avisa que não vai haver facilitismos",
+      "url": "https://www.rtp.pt/noticias/pais/medicos-tarefeiros-bastonario-avisa-que-nao-vai-haver-facilitismos_v1784088",
+      "source": "RTP Notícias",
+      "publishedAt": "2026-12-08T13:27:48Z",
+      "description": "Nem todos os chamados médicos tarefeiros podem entrar nos quadros do Serviço Nacional de Saúde, mesmo que seja essa a intenção.",
+      "image": "https://cdn-images.rtp.pt/icm/noticias/images/0c/0c6b6a7dfb750c5b6229473c6a487478.jpg?w=350&q=50&auto=format"
+    },
+    {
+      "title": "Ginecologia e obstetrícia. Urgências fechadas em Portalegre e Santarém",
+      "url": "https://www.rtp.pt/noticias/pais/ginecologia-e-obstetricia-urgencias-fechadas-em-portalegre-e-santarem_n1784038",
+      "source": "RTP Notícias",
+      "publishedAt": "2026-12-08T09:24:39Z",
+      "description": "Os constrangimentos nos serviços de urgências, que se devem sobretudo à falta de médicos para garantir as escalas, obrigam ao desvio de utentes para unidades de referência.",
+      "image": "https://cdn-images.rtp.pt/icm/noticias/images/2d/2debf3697ec6a3bad99b0f6a1f4d30ba?w=350&q=50&rect=0,118,1236,678&auto=format"
+    },
     {
       "title": "\"Operação Socorro\". Traficantes iam transportar droga em ambulâncias",
       "url": "https://www.rtp.pt/noticias/pais/operacao-socorro-traficantes-iam-transportar-droga-em-ambulancias_v1783981",
       "source": "RTP Notícias",
       "publishedAt": "2026-12-07T21:04:48Z",
       "description": "A Polícia Judiciária deteve nove homens e apreendeu cerca de três toneladas de cocaína.",
-      "image": "https://cdn-images.rtp.pt/icm/images/5f/5fecdd0d3e32f986c7c366623210ba83_N.jpg?"
-    },
-    {
-      "title": "Urgência de Obstetrícia de Abrantes encerrada até terça-feira por falta de médicos",
-      "url": "https://www.rtp.pt/noticias/pais/urgencia-de-obstetricia-de-abrantes-encerrada-ate-terca-feira-por-falta-de-medicos_n1783934",
-      "source": "RTP Notícias",
-      "publishedAt": "2026-12-07T15:53:57Z",
-      "description": "A Urgência de Ginecologia e Obstetrícia do hospital de Abrantes está hoje encerrada devido à dificuldade em assegurar as escalas médicas, estando prevista a sua reabertura às 9h00 de terça-feira, disse à agência Lusa fonte hospitalar.",
-      "image": "https://cdn-images.rtp.pt/icm/noticias/images/e1/e15ef6398541b277c63f51ba38ea4835.webp?w=350&q=50&auto=format"
-    },
-    {
-      "title": "A cada dia que passa sai um médico do Serviço Nacional de Saúde",
-      "url": "https://www.rtp.pt/noticias/pais/a-cada-dia-que-passa-sai-um-medico-do-servico-nacional-de-saude_v1783903",
-      "source": "RTP Notícias",
-      "publishedAt": "2026-12-07T13:31:47Z",
-      "description": "Só nos primeiro oito meses do ano, quase 500 clínicos rescindiram contrato.",
-      "image": "https://cdn-images.rtp.pt/icm/images/58/58d325c2aca39dbfba7cde0b91373d94_N.jpg?"
+      "image": "https://cdn-images.rtp.pt/icm/noticias/images/3d/3d8c97bdd7518ad6b3fb64e0b4188bb3?w=350&q=50&rect=0,147,1236,678&auto=format"
     },
     {
       "title": "UBI e Universidade de São José de Macau unem esforços em investigação sobre longevidade saudável",
@@ -88,112 +96,104 @@
       "publishedAt": "2026-12-07T07:03:18Z",
       "description": "Denis Pizhin: Licenciatura em Medicina — Universidade Estatal da Crimeia, Ucrânia; Equivalência do grau — ICBAS, Universidade do Porto; Internato de Medicina Interna — Centro Hospitalar Universitário do Algarve; Formação em Medicina Intensiva — Hospital de São José, CHULC; Especialista em Medicina Intensiva e Medicina Interna; competência em Medicina de Emergência; INEM:…",
       "image": ""
-    },
-    {
-      "title": "Morreu médico Joaquim Machado Caetano, pioneiro da imunologia em Portugal",
-      "url": "https://www.rtp.pt/noticias/pais/morreu-medico-joaquim-machado-caetano-pioneiro-da-imunologia-em-portugal_n1783773",
-      "source": "RTP Notícias",
-      "publishedAt": "2026-12-06T18:50:27Z",
-      "description": "O médico e investigador Joaquim Machado Caetano, que introduziu a imunologia moderna e a histocompatibilidade em Portugal, criando as bases para se fazer transplantação de órgãos no país, morreu na sexta-feira, anunciou hoje a família.",
-      "image": "https://cdn-images.rtp.pt/icm/noticias/images/28/28881081c8b91c738dadfcf1771b4f69?w=350&q=50&rect=1,0,389,213&auto=format"
     }
   ],
   "world": [
     {
-      "title": "Estados Unidos: manifestantes exigem justiça após ataque mortal no metro de Nova Iorque",
-      "url": "https://pt.euronews.com/video/2026/12/08/estados-unidos-manifestantes-exigem-justica-apos-ataque-mortal-no-metro-de-nova-iorque",
+      "title": "Espanha: juiz decreta prisão preventiva para narcotraficante Sito Miñanco após recusa em depor",
+      "url": "https://pt.euronews.com/2026/12/08/espanha-juiz-decreta-prisao-preventiva-para-narcotraficante-sito-minanco-apos-recusa-em-de",
       "source": "Euronews",
-      "publishedAt": "2026-12-08T08:03:03Z",
-      "description": "Cerca de 50 manifestantes reuniram-se segunda-feira, 7 de dezembro, diante de um tribunal em Brooklyn, a exigir justiça por Liang Jiecai, imigrante chinês de 42 anos morto após agressão violenta no metro; um suspeito de 17 anos foi acusado de homicídio",
-      "image": "https://images.euronews.com/articles/stories/10/02/47/54/1200x675_cmsv2_9e0b1ebb-a443-5a93-ad16-62a6a8b4c34d-10024754.jpg"
+      "publishedAt": "2026-12-08T19:57:56Z",
+      "description": "Histórico chefe galego da droga foi detido numa operação com mais de cinco toneladas de cocaína apreendidas. A juíza ordenou prisão. O traficante espanhol Laureano Oubiña manifestou apoio ao seu “grande amigo”.",
+      "image": "https://images.euronews.com/articles/stories/10/02/57/30/1200x675_cmsv2_047b8153-f94f-546f-905a-2d0f953bfd69-10025730.jpg"
     },
     {
-      "title": "Site do Ministério da Justiça português alvo de ciberataque",
-      "url": "https://pt.euronews.com/2026/12/08/site-do-ministerio-da-justica-portugues-alvo-de-ciberataque",
+      "title": "Síria: minorias em Homs denunciam ataques contínuos após queda de Bashar al-Assad",
+      "url": "https://pt.euronews.com/2026/12/08/siria-minorias-em-homs-denunciam-ataques-continuos-apos-queda-de-bashar-al-assad",
       "source": "Euronews",
-      "publishedAt": "2026-12-08T08:01:46Z",
-      "description": "A página do Ministério da Justiça foi ao final do dia de segunda-feira alvo de um ciberataque, exibindo a mensagem \"Site apreendido\" e uma imagem do Presidente, primeiro-ministro e líder do Chega numa cama.",
-      "image": "https://images.euronews.com/articles/stories/10/02/46/91/1200x675_cmsv2_fd8ce1c0-e7cf-5121-a503-e39f2776325a-10024691.jpg"
+      "publishedAt": "2026-12-08T19:45:09Z",
+      "description": "Dois anos após a queda do antigo ditador, Homs revela sinais de renascimento, mas habitantes falaram à Euronews de tiroteios, incitação online e mudanças. Um organismo de direitos humanos registou 500 homicídios na província em 18 meses, por motivos identitários.",
+      "image": "https://images.euronews.com/articles/stories/09/99/02/35/1200x675_cmsv2_e68a67b1-6a74-569e-bf43-0e6c6bef6d01-9990235.jpg"
     },
     {
-      "title": "PJ detém nove suspeitos que planeavam transportar três toneladas de cocaína em ambulâncias para Espanha",
-      "url": "https://pt.euronews.com/2026/12/08/pj-detem-nove-suspeitos-que-planeavam-transportar-tres-toneladas-de-cocaina-em-ambulancias",
+      "title": "Rússia mantém exportações de fertilizantes para a UE apesar das tarifas, revelando falhas nas sanções",
+      "url": "https://pt.euronews.com/2026/12/08/russia-mantem-exportacoes-de-fertilizantes-para-a-ue-apesar-das-tarifas-revelando-falhas-n",
       "source": "Euronews",
-      "publishedAt": "2026-12-08T07:54:35Z",
-      "description": "Nove suspeitos, sete de nacionalidade espanhola e dois brasileiros, foram detidos pela Polícia Judiciária (PJ) em Alcobaça. O grupo planeava transportar a droga para Espanha em duas ambulâncias que tinha adquirido para tentar escapar à fiscalização das autoridades.",
-      "image": "https://images.euronews.com/articles/stories/10/02/46/94/1200x675_cmsv2_cde87c77-6bdf-5caa-9987-c9cbb67495d8-10024694.jpg"
+      "publishedAt": "2026-12-08T19:44:24Z",
+      "description": "Desde a introdução das tarifas da UE, em meados de 2025, as entregas de fertilizantes russos caíram 58%, mas as de potássio e fosfatos não taxados subiram 11% e 10%, respetivamente, revela um relatório.",
+      "image": "https://images.euronews.com/articles/stories/10/02/49/88/1200x675_cmsv2_22554937-1db4-505b-b976-018dae7b11c6-10024988.jpg"
     },
     {
-      "title": "Mais de dez mil deslocados em cinco dias em Cabo Delgado",
-      "url": "https://www.rtp.pt/noticias/mundo/mais-de-dez-mil-deslocados-em-cinco-dias-em-cabo-delgado_n1784033",
-      "source": "RTP Notícias",
-      "publishedAt": "2026-12-08T07:39:44Z",
-      "description": "Mais de dez mil pessoas fugiram e procuraram refúgio nos distritos de Montepuez e Namuno, província moçambicana de Cabo Delgado, em cinco dias, devido a ataques e ao receio de novas incursões de grupos armados, segundo a OIM.",
-      "image": "https://cdn-images.rtp.pt/icm/noticias/images/16/1688fff18fe4755ef7e7e77ab9bb4520?w=350&q=50&rect=0,50,2000,1096&auto=format"
-    },
-    {
-      "title": "Mark Carney reforça maioria nas eleições intercalares do Canadá",
-      "url": "https://www.rtp.pt/noticias/mundo/mark-carney-reforca-maioria-nas-eleicoes-intercalares-do-canada_n1784032",
-      "source": "RTP Notícias",
-      "publishedAt": "2026-12-08T07:39:24Z",
-      "description": "Notícia de RTP Notícias. Consulte o artigo na fonte original.",
-      "image": "https://cdn-images.rtp.pt/noticias/images/default_rtpnoticias.png?w=350&q=50&auto=format"
-    },
-    {
-      "title": "Vice-primeiro-ministro chinês assume liderança de Xangai após queda de Chen Jining",
-      "url": "https://www.rtp.pt/noticias/mundo/vice-primeiro-ministro-chines-assume-lideranca-de-xangai-apos-queda-de-chen-jining_n1784028",
-      "source": "RTP Notícias",
-      "publishedAt": "2026-12-08T07:39:04Z",
-      "description": "O vice-primeiro-ministro chinês Zhang Guoqing foi nomeado secretário do Partido Comunista Chinês (PCC) em Xangai, após a queda do antecessor, Chen Jining, informou hoje a imprensa oficial, num momento de movimentações na hierarquia do poder em Pequim.",
-      "image": "https://cdn-images.rtp.pt/icm/noticias/images/31/318fc55a7a9a1b34491835443d5a1dc8?w=350&q=50&rect=0,0,1499,822&auto=format"
-    },
-    {
-      "title": "Congresso do MPLA com atenções centradas no candidato a Presidente de Angola",
-      "url": "https://www.rtp.pt/noticias/mundo/congresso-do-mpla-com-atencoes-centradas-no-candidato-a-presidente-de-angola_n1784026",
-      "source": "RTP Notícias",
-      "publishedAt": "2026-12-08T07:38:18Z",
-      "description": "O IX Congresso Ordinário do MPLA arranca, na quarta-feira com as atenções centradas no anúncio do nome do candidato do partido do poder em Angola a Presidente da República.",
-      "image": "https://cdn-images.rtp.pt/noticias/images/default_rtpnoticias.png?w=350&q=50&auto=format"
-    },
-    {
-      "title": "José Maria Neves inicia segundo mandato presidencial em Cabo Verde",
-      "url": "https://www.rtp.pt/noticias/mundo/jose-maria-neves-inicia-segundo-mandato-presidencial-em-cabo-verde_n1784025",
-      "source": "RTP Notícias",
-      "publishedAt": "2026-12-08T07:37:38Z",
-      "description": "José Maria Neves inicia hoje o segundo mandato como Presidente de Cabo Verde, com a tomada de posse marcada para as 10:00 (11:00 em Lisboa), perante a Assembleia Nacional, na cidade da Praia.",
-      "image": "https://cdn-images.rtp.pt/icm/noticias/images/c5/c5dba3e2718966d668ef5cb1740edf11?w=350&q=50&rect=0,85,1500,822&auto=format"
-    },
-    {
-      "title": "Trump chama \"animal\" a menor acusado de matar um imigrante chinês e pede \"retaliações\"",
-      "url": "https://www.rtp.pt/noticias/mundo/trump-chama-animal-a-menor-acusado-de-matar-um-imigrante-chines-e-pede-retaliacoes_n1784021",
-      "source": "RTP Notícias",
-      "publishedAt": "2026-12-08T07:37:05Z",
-      "description": "O Presidente norte-americano, Donald Trump, classificou segunda-feira como \"animal\" um menor de 17 anos acusado de espancar até à morte um imigrante chinês no metro de Nova Iorque, pedindo \"retaliações\", independentemente de ser menor de idade.",
-      "image": "https://cdn-images.rtp.pt/icm/noticias/images/dc/dcf421d82a316eefa5c21615ddad2b54?w=350&q=50&rect=0,0,1499,822&auto=format"
-    },
-    {
-      "title": "Todos os olhares voltados para Magdeburgo, com a AfD a ambicionar a conquista do primeiro estado",
-      "url": "https://pt.euronews.com/2026/12/08/alemanha-afd-pode-conquistar-primeiro-estado-em-votacao-na-saxonia-anhalt",
+      "title": "Síria redefine alianças externas dois anos após queda de Assad",
+      "url": "https://pt.euronews.com/2026/12/08/siria-redefine-aliancas-externas-dois-anos-apos-queda-de-assad",
       "source": "Euronews",
-      "publishedAt": "2026-12-08T07:30:21Z",
-      "description": "Bom dia. Luca Bertuzzi escreve a newsletter de hoje. Nesta edição: extrema-direita alemã a três votos de governar um estado pela primeira vez, PPE prepara suspensão do SNS e Bruxelas pondera reajustar relações com o novo governo israelita.",
-      "image": "https://images.euronews.com/articles/stories/10/02/35/34/1200x675_cmsv2_76a386af-a100-5d6e-b9bb-6ec201281e6c-10023534.jpg"
+      "publishedAt": "2026-12-08T19:18:04Z",
+      "description": "A 8 de dezembro de 2024, fações armadas da oposição entraram em Damasco, anunciando o fim de mais de meio século de domínio da família Assad e o início de profundas mudanças na política externa síria.",
+      "image": "https://images.euronews.com/articles/stories/10/02/54/73/1200x675_cmsv2_dab241d9-0c57-57ba-af9d-16e0d8a51c1b-10025473.jpg"
     },
     {
-      "title": "Zelenskyy na Finlândia para cimeira sobre defesa civil",
-      "url": "https://pt.euronews.com/2026/12/08/zelenskyy-na-finlandia-para-cimeira-sobre-defesa-civil",
+      "title": "Europe Tonight: extrema-direita alemã consegue avanço enquanto Le Pen perde terreno nas sondagens francesas",
+      "url": "https://pt.euronews.com/2026/12/08/europe-tonight-extrema-direita-alema-consegue-avanco-enquanto-le-pen-perde-terreno-nas-son",
       "source": "Euronews",
-      "publishedAt": "2026-12-08T07:21:49Z",
-      "description": "Zelenskyy procura reforçar o apoio europeu, depois de confirmar que não foi convidado para a cimeira do G20 da próxima semana, nos EUA, onde estará uma delegação russa.",
-      "image": "https://images.euronews.com/articles/stories/10/02/46/15/1200x675_cmsv2_1b1b10ac-9d64-5e89-b90b-d7f2bdc66e24-10024615.jpg"
+      "publishedAt": "2026-12-08T19:05:12Z",
+      "description": "O partido de extrema-direita AfD chega ao poder num estado alemão pela primeira vez desde a II Guerra Mundial. Marine Le Pen desce nas sondagens para as eleições presidenciais francesas. A Europa, por sua vez, compromete-se a conceder mais de 100 milhões de euros em ajuda à defesa civil à Ucrânia.",
+      "image": "https://images.euronews.com/articles/stories/10/01/99/86/1200x675_cmsv2_7b76c17f-41c1-5612-b84a-020b16790409-10019986.jpg"
     },
     {
-      "title": "Reino Unido: jogo de ténis de mesa em Downing Street junta Burnham, Zelensky e amputados",
-      "url": "https://pt.euronews.com/video/2026/12/08/reino-unido-jogo-de-tenis-de-mesa-em-downing-street-junta-burnham-zelensky-e-amputados",
+      "title": "Guarda Civil encontra mais destroços da aeronave despenhada na Galiza",
+      "url": "https://www.rtp.pt/noticias/mundo/guarda-civil-encontra-mais-destrocos-da-aeronave-despenhada-na-galiza_n1784149",
+      "source": "RTP Notícias",
+      "publishedAt": "2026-12-08T18:47:43Z",
+      "description": "Continuam as buscas na Galiza, pelos três jovens portugueses que desapareceram no domingo num acidente aéreo. A Guarda Civil espanhola confirmou esta terça-feira que foram recuperados mais destroços da aeronave.",
+      "image": "https://cdn-images.rtp.pt/icm/noticias/images/20/205b4b095910022230559362a5493618?w=350&q=50&rect=0,11,1024,561&auto=format"
+    },
+    {
+      "title": "Israel proíbe casas móveis para Gaza alegando que são bens de reconstrução",
+      "url": "https://www.rtp.pt/noticias/mundo/israel-proibe-casas-moveis-para-gaza-alegando-que-sao-bens-de-reconstrucao_n1784133",
+      "source": "RTP Notícias",
+      "publishedAt": "2026-12-08T18:36:59Z",
+      "description": "Gaza tem sido atingida por condições climáticas severas, com ventos fortes e chuvas intensas que inundaram ou danificaram as casas de centenas de milhares de palestinos deslocados. Ainda assim, Israel não aceita a entrada de casas móveis na Faixa de Gaza.",
+      "image": "https://cdn-images.rtp.pt/icm/noticias/images/2e/2e26d0c6db8f2f63071b2dd00f83cc70?w=350&q=50&rect=0,122,1024,561&auto=format"
+    },
+    {
+      "title": "Cimeira na Finlândia. Zelensky pede mais abrigos para proteger civis",
+      "url": "https://www.rtp.pt/noticias/mundo/cimeira-na-finlandia-zelensky-pede-mais-abrigos-para-proteger-civis_n1784148",
+      "source": "RTP Notícias",
+      "publishedAt": "2026-12-08T18:23:50Z",
+      "description": "Uma coligação de países europeus prometeu 100 milhões de euros para reforçar a proteção civil na Ucrânia. O anúncio surgiu numa cimeira na Finlândia, com a presença de Volodymyr Zelensky.",
+      "image": "https://cdn-images.rtp.pt/icm/noticias/images/7f/7fb477b6d0437ddf6aa0e1ff0ba4af1c?w=350&q=50&rect=0,92,1024,561&auto=format"
+    },
+    {
+      "title": "Estados Unidos ameaçam Irão com resposta devastadora e sancionam rede petrolífera",
+      "url": "https://pt.euronews.com/2026/12/08/estados-unidos-ameacam-irao-com-resposta-devastadora-e-sancionam-rede-petrolifera",
       "source": "Euronews",
-      "publishedAt": "2026-12-08T07:21:29Z",
-      "description": "Primeiro-ministro britânico Andy Burnham e presidente ucraniano Volodymyr Zelensky jogam ténis de mesa em Downing Street, destacando apoio britânico à reabilitação na Ucrânia",
-      "image": "https://images.euronews.com/articles/stories/10/02/47/09/1200x675_cmsv2_63cd26b5-7e70-5b1e-9d81-58485de5ad15-10024709.jpg"
+      "publishedAt": "2026-12-08T18:00:24Z",
+      "description": "Chefe do Tesouro dos EUA prevê colapso económico que obrigará Teerão a concessões, enquanto responsáveis iranianos fazem troça de Scott Bessent por viver num “esconderijo”",
+      "image": "https://images.euronews.com/articles/stories/10/02/46/29/1200x675_cmsv2_0707b165-2a6e-5f48-a66a-afdfa9e5e771-10024629.jpg"
+    },
+    {
+      "title": "Primeiro-ministro francês avisa que só viabilizando o Orçamento do Estado se sossega os mercados",
+      "url": "https://www.rtp.pt/noticias/mundo/primeiro-ministro-frances-avisa-que-so-viabilizando-o-orcamento-do-estado-se-sossega-os-mercados_n1784145",
+      "source": "RTP Notícias",
+      "publishedAt": "2026-12-08T18:00:10Z",
+      "description": "Sebastien Lecornu, primeiro-ministro francês alerta para a necessidade e a importância de sossegar os mercados financeiros, e isso só acontecerá se for aprovado o Orçamento do Estado em França.",
+      "image": "https://cdn-images.rtp.pt/icm/noticias/images/64/646a29d99efcceb02b4b338d2837244b.jpg?w=350&q=50&auto=format"
+    },
+    {
+      "title": "Tomada de posse Cabo Verde. Presidente promete diálogo, cooperação e aproximação entre forças políticas",
+      "url": "https://www.rtp.pt/noticias/mundo/tomada-de-posse-cabo-verde-presidente-promete-dialogo-cooperacao-e-aproximacao-entre-forcas-politicas_n1784122",
+      "source": "RTP Notícias",
+      "publishedAt": "2026-12-08T17:57:52Z",
+      "description": "José Maria Neves quer fazer do diálogo e da cooperação os principais instrumentos do segundo mandato como presidente da República de Cabo Verde.",
+      "image": "https://cdn-images.rtp.pt/icm/noticias/images/4e/4ec89d0073fedabf367a023ede14e031?w=350&q=50&rect=0,4,1024,561&auto=format"
+    },
+    {
+      "title": "Marcelo em representação de Seguro na tomada de posse de presidente cabo-verdiano",
+      "url": "https://www.rtp.pt/noticias/mundo/marcelo-em-representacao-de-seguro-na-tomada-de-posse-de-presidente-cabo-verdiano_n1784112",
+      "source": "RTP Notícias",
+      "publishedAt": "2026-12-08T17:44:02Z",
+      "description": "O ex-Presidente Marcelo Rebelo de Sousa felicitou hoje Cabo Verde ao representar António José Seguro na posse do Presidente do arquipélago, José Maria Neves.",
+      "image": "https://cdn-images.rtp.pt/icm/noticias/images/be/be6de7ce6a79e3e1b9459b371ba05b6f?w=350&q=50&rect=0,6,1024,561&auto=format"
     }
   ]
 }
