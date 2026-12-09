@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-08T20:29:48.589666Z",
+  "updatedAt": "2026-12-09T05:48:31.762828Z",
   "health": [
     {
       "title": "Portugal administrou mais de 3,3 milhões de vacinas contra a gripe e a covid-19",
@@ -100,6 +100,62 @@
   ],
   "world": [
     {
+      "title": "Democrata Nancy Pelosi despede-se do Congresso dos EUA com defesa das classes populares",
+      "url": "https://www.rtp.pt/noticias/mundo/democrata-nancy-pelosi-despede-se-do-congresso-dos-eua-com-defesa-das-classes-populares_n1784187",
+      "source": "RTP Notícias",
+      "publishedAt": "2026-12-09T05:43:39Z",
+      "description": "Figura emblemática da política norte-americana há quatro décadas e primeira mulher a presidir à Câmara dos Representantes, a democrata Nancy Pelosi despediu-se do Congresso dos EUA com um discurso de defesa das classes populares.",
+      "image": "https://cdn-images.rtp.pt/icm/noticias/images/e6/e6ac13f820eb183221860769a655e394?w=350&q=50&rect=0,0,1499,822&auto=format"
+    },
+    {
+      "title": "Polónia: bombeiros libertam nove bisontes europeus presos na lama espessa",
+      "url": "https://pt.euronews.com/video/2026/12/08/polonia-bombeiros-libertam-nove-bisontes-europeus-presos-na-lama-espessa",
+      "source": "Euronews",
+      "publishedAt": "2026-12-08T21:58:44Z",
+      "description": "Nove bisões-europeus foram resgatados segunda-feira, 7 de dezembro de 2026, após ficarem presos num pântano lamacento perto do lago Gniewosz, junto à cidade noroeste de Mirosławiec. Bombeiros e conservacionistas trabalharam três horas para libertar os animais exaustos",
+      "image": "https://images.euronews.com/articles/stories/10/02/60/65/1200x675_cmsv2_89492046-4803-5aad-9de3-f59b0eb2651e-10026065.jpg"
+    },
+    {
+      "title": "Netanyahu apela a manifestação na quarta-feira para impedir oposição de formar governo",
+      "url": "https://www.rtp.pt/noticias/mundo/netanyahu-apela-a-manifestacao-na-quarta-feira-para-impedir-oposicao-de-formar-governo_n1784157",
+      "source": "RTP Notícias",
+      "publishedAt": "2026-12-08T21:48:57Z",
+      "description": "O primeiro-ministro israelita cessante, Benjamin Netanyahu, apelou hoje aos seus apoiantes para se manifestarem na quarta-feira em frente ao Knesset (parlamento) para tentar travar o Governo que está a ser preparado pelo líder da oposição.",
+      "image": "https://cdn-images.rtp.pt/icm/noticias/images/a9/a9d3cbb38e4d4637dc5b4e6f411c94d0?w=350&q=50&rect=0,13,1024,561&auto=format"
+    },
+    {
+      "title": "Sissoco Embaló anuncia regresso em 2027 e candidatura às presidenciais de 2028",
+      "url": "https://www.rtp.pt/noticias/mundo/sissoco-embalo-anuncia-regresso-em-2027-e-candidatura-as-presidenciais-de-2028_n1784154",
+      "source": "RTP Notícias",
+      "publishedAt": "2026-12-08T21:41:30Z",
+      "description": "O Presidente deposto da Guiné-Bissau, Umaro Sissoco Embaló, anunciou hoje que vai regressar ao país em 2027, num voo comercial, para disputar as eleições presidenciais agendadas para novembro de 2028, assegurando que vencerá o escrutínio \"na primeira volta\".",
+      "image": "https://cdn-images.rtp.pt/noticias/images/default_rtpnoticias.png?w=350&q=50&auto=format"
+    },
+    {
+      "title": "Dinamarca: Kengo Kuma leva cultura de banhos japonesa a Copenhaga",
+      "url": "https://pt.euronews.com/video/2026/12/08/dinamarca-kengo-kuma-leva-cultura-de-banhos-japonesa-a-copenhaga",
+      "source": "Euronews",
+      "publishedAt": "2026-12-08T21:30:22Z",
+      "description": "Inaugurou na zona ribeirinha de Copenhaga um novo complexo de natação e bem‑estar, concebido pelo aclamado arquiteto japonês Kengo Kuma; os 600 bilhetes do dia de abertura esgotaram em menos de um minuto",
+      "image": "https://images.euronews.com/articles/stories/10/02/55/26/1200x675_cmsv2_2e9dc09d-65fd-5cb9-b1b6-9d0e85e86126-10025526.jpg"
+    },
+    {
+      "title": "\"Mega constelação\" de Elon Musk. Cientistas preocupados com um milhão de satélites",
+      "url": "https://www.rtp.pt/noticias/mundo/mega-constelacao-de-elon-musk-cientistas-preocupados-com-um-milhao-de-satelites_v1784165",
+      "source": "RTP Notícias",
+      "publishedAt": "2026-12-08T21:00:47Z",
+      "description": "Os astrónomos estão preocupados com as consequências da \"mega constelação\" da SpaceX. A companhia de Elon Musk quer lançar um milhão de satélites para o espaço, e a comunidade cientifica avisou para os riscos de colisões.",
+      "image": "https://cdn-images.rtp.pt/icm/images/4a/4a6f32701321ed39cc64b6b164ccd9ff_N.jpg?"
+    },
+    {
+      "title": "Eleição histórica na Alemanha. Extrema-direita vai governar Sazónia-anhalt",
+      "url": "https://www.rtp.pt/noticias/mundo/eleicao-historica-na-alemanha-extrema-direita-vai-governar-sazonia-anhalt_v1784163",
+      "source": "RTP Notícias",
+      "publishedAt": "2026-12-08T20:52:47Z",
+      "description": "Os nacionalistas conseguiram uma vitória histórica na Alemanha. O candidato da Alternativa para a Alemanha foi eleito para liderar o Governo regional do estado de Saxónia-Anhalt.",
+      "image": "https://cdn-images.rtp.pt/icm/images/f7/f78b451ae3eba3e2067c2a509a4443ef_N.jpg?"
+    },
+    {
       "title": "Espanha: juiz decreta prisão preventiva para narcotraficante Sito Miñanco após recusa em depor",
       "url": "https://pt.euronews.com/2026/12/08/espanha-juiz-decreta-prisao-preventiva-para-narcotraficante-sito-minanco-apos-recusa-em-de",
       "source": "Euronews",
@@ -132,68 +188,12 @@
       "image": "https://images.euronews.com/articles/stories/10/02/54/73/1200x675_cmsv2_dab241d9-0c57-57ba-af9d-16e0d8a51c1b-10025473.jpg"
     },
     {
-      "title": "Europe Tonight: extrema-direita alemã consegue avanço enquanto Le Pen perde terreno nas sondagens francesas",
-      "url": "https://pt.euronews.com/2026/12/08/europe-tonight-extrema-direita-alema-consegue-avanco-enquanto-le-pen-perde-terreno-nas-son",
-      "source": "Euronews",
-      "publishedAt": "2026-12-08T19:05:12Z",
-      "description": "O partido de extrema-direita AfD chega ao poder num estado alemão pela primeira vez desde a II Guerra Mundial. Marine Le Pen desce nas sondagens para as eleições presidenciais francesas. A Europa, por sua vez, compromete-se a conceder mais de 100 milhões de euros em ajuda à defesa civil à Ucrânia.",
-      "image": "https://images.euronews.com/articles/stories/10/01/99/86/1200x675_cmsv2_7b76c17f-41c1-5612-b84a-020b16790409-10019986.jpg"
-    },
-    {
       "title": "Guarda Civil encontra mais destroços da aeronave despenhada na Galiza",
       "url": "https://www.rtp.pt/noticias/mundo/guarda-civil-encontra-mais-destrocos-da-aeronave-despenhada-na-galiza_n1784149",
       "source": "RTP Notícias",
       "publishedAt": "2026-12-08T18:47:43Z",
       "description": "Continuam as buscas na Galiza, pelos três jovens portugueses que desapareceram no domingo num acidente aéreo. A Guarda Civil espanhola confirmou esta terça-feira que foram recuperados mais destroços da aeronave.",
       "image": "https://cdn-images.rtp.pt/icm/noticias/images/20/205b4b095910022230559362a5493618?w=350&q=50&rect=0,11,1024,561&auto=format"
-    },
-    {
-      "title": "Israel proíbe casas móveis para Gaza alegando que são bens de reconstrução",
-      "url": "https://www.rtp.pt/noticias/mundo/israel-proibe-casas-moveis-para-gaza-alegando-que-sao-bens-de-reconstrucao_n1784133",
-      "source": "RTP Notícias",
-      "publishedAt": "2026-12-08T18:36:59Z",
-      "description": "Gaza tem sido atingida por condições climáticas severas, com ventos fortes e chuvas intensas que inundaram ou danificaram as casas de centenas de milhares de palestinos deslocados. Ainda assim, Israel não aceita a entrada de casas móveis na Faixa de Gaza.",
-      "image": "https://cdn-images.rtp.pt/icm/noticias/images/2e/2e26d0c6db8f2f63071b2dd00f83cc70?w=350&q=50&rect=0,122,1024,561&auto=format"
-    },
-    {
-      "title": "Cimeira na Finlândia. Zelensky pede mais abrigos para proteger civis",
-      "url": "https://www.rtp.pt/noticias/mundo/cimeira-na-finlandia-zelensky-pede-mais-abrigos-para-proteger-civis_n1784148",
-      "source": "RTP Notícias",
-      "publishedAt": "2026-12-08T18:23:50Z",
-      "description": "Uma coligação de países europeus prometeu 100 milhões de euros para reforçar a proteção civil na Ucrânia. O anúncio surgiu numa cimeira na Finlândia, com a presença de Volodymyr Zelensky.",
-      "image": "https://cdn-images.rtp.pt/icm/noticias/images/7f/7fb477b6d0437ddf6aa0e1ff0ba4af1c?w=350&q=50&rect=0,92,1024,561&auto=format"
-    },
-    {
-      "title": "Estados Unidos ameaçam Irão com resposta devastadora e sancionam rede petrolífera",
-      "url": "https://pt.euronews.com/2026/12/08/estados-unidos-ameacam-irao-com-resposta-devastadora-e-sancionam-rede-petrolifera",
-      "source": "Euronews",
-      "publishedAt": "2026-12-08T18:00:24Z",
-      "description": "Chefe do Tesouro dos EUA prevê colapso económico que obrigará Teerão a concessões, enquanto responsáveis iranianos fazem troça de Scott Bessent por viver num “esconderijo”",
-      "image": "https://images.euronews.com/articles/stories/10/02/46/29/1200x675_cmsv2_0707b165-2a6e-5f48-a66a-afdfa9e5e771-10024629.jpg"
-    },
-    {
-      "title": "Primeiro-ministro francês avisa que só viabilizando o Orçamento do Estado se sossega os mercados",
-      "url": "https://www.rtp.pt/noticias/mundo/primeiro-ministro-frances-avisa-que-so-viabilizando-o-orcamento-do-estado-se-sossega-os-mercados_n1784145",
-      "source": "RTP Notícias",
-      "publishedAt": "2026-12-08T18:00:10Z",
-      "description": "Sebastien Lecornu, primeiro-ministro francês alerta para a necessidade e a importância de sossegar os mercados financeiros, e isso só acontecerá se for aprovado o Orçamento do Estado em França.",
-      "image": "https://cdn-images.rtp.pt/icm/noticias/images/64/646a29d99efcceb02b4b338d2837244b.jpg?w=350&q=50&auto=format"
-    },
-    {
-      "title": "Tomada de posse Cabo Verde. Presidente promete diálogo, cooperação e aproximação entre forças políticas",
-      "url": "https://www.rtp.pt/noticias/mundo/tomada-de-posse-cabo-verde-presidente-promete-dialogo-cooperacao-e-aproximacao-entre-forcas-politicas_n1784122",
-      "source": "RTP Notícias",
-      "publishedAt": "2026-12-08T17:57:52Z",
-      "description": "José Maria Neves quer fazer do diálogo e da cooperação os principais instrumentos do segundo mandato como presidente da República de Cabo Verde.",
-      "image": "https://cdn-images.rtp.pt/icm/noticias/images/4e/4ec89d0073fedabf367a023ede14e031?w=350&q=50&rect=0,4,1024,561&auto=format"
-    },
-    {
-      "title": "Marcelo em representação de Seguro na tomada de posse de presidente cabo-verdiano",
-      "url": "https://www.rtp.pt/noticias/mundo/marcelo-em-representacao-de-seguro-na-tomada-de-posse-de-presidente-cabo-verdiano_n1784112",
-      "source": "RTP Notícias",
-      "publishedAt": "2026-12-08T17:44:02Z",
-      "description": "O ex-Presidente Marcelo Rebelo de Sousa felicitou hoje Cabo Verde ao representar António José Seguro na posse do Presidente do arquipélago, José Maria Neves.",
-      "image": "https://cdn-images.rtp.pt/icm/noticias/images/be/be6de7ce6a79e3e1b9459b371ba05b6f?w=350&q=50&rect=0,6,1024,561&auto=format"
     }
   ]
 }
