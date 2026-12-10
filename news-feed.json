@@ -1,6 +1,70 @@
 {
-  "updatedAt": "2026-12-09T21:03:50.986043Z",
+  "updatedAt": "2026-12-10T09:40:36.078712Z",
   "health": [
+    {
+      "title": "Sistema dos CODU do INEM restabelecido após falha de duas horas",
+      "url": "https://healthnews.pt/2026/12/10/sistema-dos-codu-do-inem-restabelecido-apos-falha-de-duas-horas/",
+      "source": "HealthNews",
+      "publishedAt": "2026-12-10T07:41:37Z",
+      "description": "O sistema informático dos Centros de Orientação de Doentes Urgentes (CODU) do INEM voltou a funcionar normalmente cerca das 23h30 de quarta-feira, depois de uma falha que durou cerca de duas horas e obrigou à triagem das chamadas em papel.",
+      "image": ""
+    },
+    {
+      "title": "Menopausa: Governo remete plano nacional para o primeiro trimestre de 2027",
+      "url": "https://healthnews.pt/2026/12/10/menopausa-governo-remete-plano-nacional-para-o-primeiro-trimestre-de-2027/",
+      "source": "HealthNews",
+      "publishedAt": "2026-12-10T07:09:52Z",
+      "description": "O Executivo justifica o atraso com a necessidade de uma abordagem integrada e prepara também uma norma de orientação clínica para a endometriose. Ana Paula Martins diz que muitas medidas já constam dos programas prioritários e que o objetivo é articulá-las sem os desvirtuar",
+      "image": ""
+    },
+    {
+      "title": "Urgências de obstetrícia em rotação e obras atrasadas agravam pressão no SNS",
+      "url": "https://healthnews.pt/2026/12/10/urgencias-de-obstetricia-em-rotacao-e-obras-atrasadas-agravam-pressao-no-sns/",
+      "source": "HealthNews",
+      "publishedAt": "2026-12-10T07:08:41Z",
+      "description": "A ministra da Saúde assegurou que as urgências de obstetrícia de Abrantes, Caldas da Rainha e Santarém funcionam em rotação, admitindo falta de recursos para as manter abertas em simultâneo, e reconheceu constrangimentos provocados por obras atrasadas no hospital de Santarém",
+      "image": ""
+    },
+    {
+      "title": "Urgência de Ginecologia de Coimbra passa para a Maternidade Daniel de Matos a 12 de dezembro",
+      "url": "https://healthnews.pt/2026/12/10/urgencia-de-ginecologia-de-coimbra-passa-para-a-maternidade-daniel-de-matos-a-12-de-dezembro/",
+      "source": "HealthNews",
+      "publishedAt": "2026-12-10T07:07:23Z",
+      "description": "A Urgência de Ginecologia da Unidade Local de Saúde de Coimbra deixa o polo HUC e instala-se na Maternidade Daniel de Matos, em articulação com a Urgência de Obstetrícia, a partir de 12 de dezembro de 2026. O atendimento mantém-se 24 horas por dia",
+      "image": ""
+    },
+    {
+      "title": "Falta de recursos humanos na ULS Almada-Seixal é “problema grave”, diz presidente da IL",
+      "url": "https://healthnews.pt/2026/12/10/falta-de-recursos-humanos-na-uls-almada-seixal-e-problema-grave-diz-presidente-da-il/",
+      "source": "HealthNews",
+      "publishedAt": "2026-12-10T07:06:42Z",
+      "description": "A presidente da Iniciativa Liberal, Mariana Leitão, alertou esta quarta-feira para um quadro persistente de falta de profissionais na Unidade Local de Saúde Almada-Seixal, depois de uma reunião com o conselho de administração daquela estrutura, no Hospital Garcia de Orta, em Almada. A dirigente defendeu maior capacidade de atração e retenção de médicos, enfermeiros e…",
+      "image": ""
+    },
+    {
+      "title": "Gripe das aves detetada em exploração com 175.290 galinhas em Ferreira do Zêzere",
+      "url": "https://healthnews.pt/2026/12/10/gripe-das-aves-detetada-em-exploracao-com-175-290-galinhas-em-ferreira-do-zezere/",
+      "source": "HealthNews",
+      "publishedAt": "2026-12-10T07:05:06Z",
+      "description": "A gripe das aves foi detetada numa exploração comercial com 175.290 galinhas poedeiras no concelho de Ferreira do Zêzere, distrito de Santarém, segundo a Direção-Geral de Alimentação e Veterinária (DGAV). É o nono foco confirmado na atual época, o quinto em Santarém. A DGAV contabiliza 551.404 animais infetados",
+      "image": ""
+    },
+    {
+      "title": "MSF apela a vias migratórias seguras face a tragédias nas Canárias",
+      "url": "https://healthnews.pt/2026/12/10/msf-apela-a-vias-migratorias-seguras-face-a-tragedias-nas-canarias/",
+      "source": "HealthNews",
+      "publishedAt": "2026-12-10T07:03:46Z",
+      "description": "A organização Médicos Sem Fronteiras instou Estados europeus e africanos a criarem alternativas legais à migração, depois de ter assistido mais de 12 mil sobreviventes de embarcações em perigo ao largo do Senegal e da Mauritânia, entre outubro e o final de novembro",
+      "image": ""
+    },
+    {
+      "title": "PS acusa PSD de ceder a “pressão externa” no voto sobre jogo online",
+      "url": "https://healthnews.pt/2026/12/10/ps-acusa-psd-de-ceder-a-pressao-externa-no-voto-sobre-jogo-online/",
+      "source": "HealthNews",
+      "publishedAt": "2026-12-10T07:02:58Z",
+      "description": "Eurico Brilhante Dias sugeriu esta quarta-feira que o PSD mudou de posição em menos de 24 horas sobre o jogo online devido a \"pressão externa\" e classificou como \"particularmente grave\" a suspeita de influência dos casinos junto do primeiro-ministro. O PS quer ouvir os ministros da Economia e da Saúde no Parlamento",
+      "image": ""
+    },
     {
       "title": "Abrantes, Caldas e Santarém. Ministra admite que três urgências de obstetrícia não podem funcionar ao mesmo tempo",
       "url": "https://www.rtp.pt/noticias/pais/abrantes-caldas-e-santarem-ministra-admite-que-tres-urgencias-de-obstetricia-nao-podem-funcionar-ao-mesmo-tempo_n1784323",
@@ -16,70 +80,6 @@
       "publishedAt": "2026-12-09T14:15:47Z",
       "description": "Arrancou esta quarta-feira em mais de 600 farmácias do país, a campanha \"Dê troco a quem precisa\". Pretende ajudar famílias com mais dificuldades a pagar os medicamentos.",
       "image": "https://cdn-images.rtp.pt/icm/noticias/images/14/14b137c288169e3b7305866efd0fcadf.jpeg?w=350&q=50&auto=format"
-    },
-    {
-      "title": "Quando a perícia médico-legal falha a justiça pode ficar em risco",
-      "url": "https://healthnews.pt/2026/12/09/quando-a-pericia-medico-legal-falha-a-justica-pode-ficar-em-risco/",
-      "source": "HealthNews",
-      "publishedAt": "2026-12-09T13:05:18Z",
-      "description": "Pedro Meira e Cruz: Director da Best Medical Opinion - Pareceres Médicos & Perícias Médicas e David Lopes, Perito Médico e Membro da Coordenação Médica da Best Medical Opinion",
-      "image": ""
-    },
-    {
-      "title": "Universidade Católica renova clínica dentária em Viseu e abre portas para mostrar como se formam os médicos dentistas do futuro",
-      "url": "https://healthnews.pt/2026/12/09/universidade-catolica-renova-clinica-dentaria-em-viseu-e-abre-portas-para-mostrar-como-se-formam-os-medicos-dentistas-do-futuro/",
-      "source": "HealthNews",
-      "publishedAt": "2026-12-09T12:50:13Z",
-      "description": "A Faculdade de Medicina Dentária da Universidade Católica Portuguesa celebra 25 anos da Clínica Dentária Universitária, em Viseu, com instalações integralmente requalificadas, novos simuladores e um dia aberto ao público. A inauguração oficial está marcada para as 11h30, com bênção presidida pelo Bispo de Viseu, D. António Luciano",
-      "image": ""
-    },
-    {
-      "title": "Ana Margarida Advinha: “Não basta garantir a entrada no sistema para conseguirmos garantir que ninguém se perde dentro dele”",
-      "url": "https://healthnews.pt/2026/12/09/ana-margarida-advinha-nao-basta-garantir-a-entrada-no-sistema-para-conseguirmos-garantir-que-ninguem-se-perde-dentro-dele/",
-      "source": "HealthNews",
-      "publishedAt": "2026-12-09T12:38:02Z",
-      "description": "Ana Margarida Advinha, coordenadora da Comissão “Acesso e Integração de Cuidados” do Health Parliament Portugal, explica como as 12 propostas apresentadas pela Comissão pretendem tratar o acesso através da integração, combater a fragmentação do Sistema de Saúde e evitar que o cidadão se sinta perdido no sistema, propondo um tracking à semelhança do que habitualmente temos…",
-      "image": ""
-    },
-    {
-      "title": "Enfermeira investigadora da UC testa preparação pré-cirúrgica para acelerar recuperação de doentes com cancro do pulmão",
-      "url": "https://healthnews.pt/2026/12/09/enfermeira-investigadora-da-uc-testa-preparacao-pre-cirurgica-para-acelerar-recuperacao-de-doentes-com-cancro-do-pulmao/",
-      "source": "HealthNews",
-      "publishedAt": "2026-12-09T11:35:21Z",
-      "description": "Um projeto coordenado por Maria Loureiro (na imagem), professora da Escola Superior de Enfermagem da Universidade de Coimbra, vai avaliar durante dois anos o impacto da pré-habilitação na recuperação de 100 pessoas operadas por cancro do pulmão, em parceria com a Unidade Local de Saúde de Coimbra. O estudo acaba de receber a Bolsa de Investigação Maria Manuela Martins,…",
-      "image": ""
-    },
-    {
-      "title": "Dê Troco a Quem Precisa regressa às farmácias para apoiar acesso ao medicamento",
-      "url": "https://healthnews.pt/2026/12/09/de-troco-a-quem-precisa-regressa-as-farmacias-para-apoiar-acesso-ao-medicamento/",
-      "source": "HealthNews",
-      "publishedAt": "2026-12-09T11:17:28Z",
-      "description": "A campanha solidária \"Dê Troco a Quem Precisa\" regressa entre 9 e 23 de dezembro, em cerca de 600 farmácias aderentes. Os donativos reforçam o Fundo Solidário do Programa abem:, que já apoiou mais de 49 100 beneficiários",
-      "image": ""
-    },
-    {
-      "title": "O perigoso exercício do faz de conta na gestão da saúde",
-      "url": "https://healthnews.pt/2026/12/09/o-perigoso-exercicio-do-faz-de-conta-na-gestao-da-saude/",
-      "source": "HealthNews",
-      "publishedAt": "2026-12-09T10:58:04Z",
-      "description": "Tiago Nobre Dias: Enfermeiro Gestor",
-      "image": ""
-    },
-    {
-      "title": "Urgência de Obstetrícia de Portalegre reabre após encerramento de dois dias",
-      "url": "https://healthnews.pt/2026/12/09/urgencia-de-obstetricia-de-portalegre-reabre-apos-encerramento-de-dois-dias/",
-      "source": "HealthNews",
-      "publishedAt": "2026-12-09T10:49:36Z",
-      "description": "A Urgência de Obstetrícia e Ginecologia do hospital de Portalegre reabriu às 08:00 de hoje, após encerramento temporário iniciado à meia-noite de segunda-feira por falta de médicos, segundo a unidade hospitalar. Não houve registo de episódios graves e as situações surgidas durante o período foram respondidas, adiantou a ULS Alto Alentejo",
-      "image": ""
-    },
-    {
-      "title": "Fibrose pulmonar: 37 meses até ao diagnóstico e uma perda que se acumula",
-      "url": "https://healthnews.pt/2026/12/09/fibrose-pulmonar-37-meses-ate-ao-diagnostico-e-uma-perda-que-se-acumula/",
-      "source": "HealthNews",
-      "publishedAt": "2026-12-09T10:44:04Z",
-      "description": "Estudo nacional PROFILING-ILD, com 1.702 doentes de 14 hospitais, confirma prevalência de 31,4 casos por 100 mil habitantes e uma espera média de mais de três anos até à confirmação clínica da fibrose pulmonar em Portugal",
-      "image": ""
     },
     {
       "title": "Portugal administrou mais de 3,3 milhões de vacinas contra a gripe e a covid-19",
@@ -100,100 +100,100 @@
   ],
   "world": [
     {
-      "title": "Guerra na Ucrânia. Putin diz que prioridade é o controlo total de Donetsk",
-      "url": "https://www.rtp.pt/noticias/mundo/guerra-na-ucrania-putin-diz-que-prioridade-e-o-controlo-total-de-donetsk_v1784384",
-      "source": "RTP Notícias",
-      "publishedAt": "2026-12-09T20:54:47Z",
-      "description": "Vladimir Putin anunciou que quer conquistar toda a província de Zaporizhia.",
-      "image": "https://cdn-images.rtp.pt/icm/images/f5/f5771baf00c04c559153c8912901e957_N.jpg?"
-    },
-    {
-      "title": "Lituânia interceta camião com 120 migrantes que saíram da Letónia rumo à Europa",
-      "url": "https://pt.euronews.com/2026/12/09/lituania-interceta-camiao-com-120-migrantes-que-sairam-da-letonia-rumo-a-europa",
+      "title": "Bulgária e Dinamarca travam novo pacote de sanções da UE contra a Rússia",
+      "url": "https://pt.euronews.com/2026/12/10/bulgaria-e-dinamarca-travam-novo-pacote-de-sancoes-da-ue-contra-a-russia",
       "source": "Euronews",
-      "publishedAt": "2026-12-09T19:47:40Z",
-      "description": "Guardas fronteiriços lituanos intercetaram um camião com 120 migrantes vindos da Letónia, face ao aumento da migração secundária para a Europa Ocidental.",
-      "image": "https://images.euronews.com/articles/stories/10/02/74/02/1200x675_cmsv2_3244bc00-64e7-5df4-93ed-d772a91a0200-10027402.jpg"
+      "publishedAt": "2026-12-10T09:28:48Z",
+      "description": "Dois países travam o mais recente pacote de sanções contra a Rússia: a Bulgária contesta limites a atletas russos e a Dinamarca exige medidas mais duras sobre vistos para turistas russos.",
+      "image": "https://images.euronews.com/articles/stories/10/02/70/14/1200x675_cmsv2_94f4f5bb-27f8-5ae5-aa3d-d69ee0b32e7b-10027014.jpg"
     },
     {
-      "title": "Visita de última hora de Volodymyr Zelenskyy a Paris adiada",
-      "url": "https://pt.euronews.com/2026/12/09/visita-de-ultima-hora-de-volodymyr-zelenskyy-a-paris-adiada",
-      "source": "Euronews",
-      "publishedAt": "2026-12-09T19:45:50Z",
-      "description": "A última visita do presidente ucraniano a França aconteceu em julho, quando participou na cimeira da Coligação dos Dispostos e nas comemorações do Dia da Bastilha.",
-      "image": "https://images.euronews.com/articles/stories/10/02/74/70/1200x675_cmsv2_67c8f794-3979-5bab-a345-53c0c46e1cbe-10027470.jpg"
-    },
-    {
-      "title": "Áustria prolonga serviço militar obrigatório em plena guerra Rússia-Ucrânia",
-      "url": "https://pt.euronews.com/2026/12/09/austria-prolonga-servico-militar-obrigatorio-em-plena-guerra-russia-ucrania",
-      "source": "Euronews",
-      "publishedAt": "2026-12-09T19:39:22Z",
-      "description": "O parlamento da Áustria aprovou o aumento do serviço militar obrigatório de seis para nove meses, numa altura de crescentes preocupações com a segurança europeia.",
-      "image": "https://images.euronews.com/articles/stories/10/02/75/52/1200x675_cmsv2_ca850392-126d-54bd-9a7c-8f07f0c55fb0-10027552.jpg"
-    },
-    {
-      "title": "João Lourenço reeleito com 98,5% dos votos líder do partido angolano no poder MPLA",
-      "url": "https://www.rtp.pt/noticias/mundo/joao-lourenco-reeleito-com-98-5-dos-votos-lider-do-partido-angolano-no-poder-mpla_n1784362",
+      "title": "Rússia atinge embarcações com carga militar para a Ucrânia",
+      "url": "https://www.rtp.pt/noticias/mundo/russia-atinge-embarcacoes-com-carga-militar-para-a-ucrania_n1784463",
       "source": "RTP Notícias",
-      "publishedAt": "2026-12-09T19:35:06Z",
-      "description": "O presidente do Movimento Popular de Libertação de Angola (MPLA), João Lourenço, foi hoje reeleito para um terceiro mandato na liderança do partido no poder com 98,5% dos votos do congresso reunido em Luanda.",
-      "image": "https://cdn-images.rtp.pt/icm/noticias/images/14/14c9ce874b90584f8476ca7d178ed6e1.JPG?w=350&q=50&auto=format"
+      "publishedAt": "2026-12-10T09:27:20Z",
+      "description": "O Ministério russo da Defesa diz que os navios estavam no porto ucraniano de Chornomorsk. Para além deste ataque, Moscovo afirma que também atingiu subestações elétricas e uma fábrica de tintas e produtos químicos.",
+      "image": "https://cdn-images.rtp.pt/icm/noticias/images/a0/a0cfc6863b34ad4709a21cf998966f51?w=350&q=50&rect=0,192,1500,822&auto=format"
     },
     {
-      "title": "Reino Unido acusa iraniano-britânico de espiar funcionários do ministério para o Irão",
-      "url": "https://pt.euronews.com/2026/12/09/reino-unido-acusa-iraniano-britanico-de-espiar-funcionarios-do-ministerio-para-o-irao",
+      "title": "\"Passaporte único\". Acordo facilita mobilidade de exércitos entre países-membros da União Europeia",
+      "url": "https://www.rtp.pt/noticias/mundo/passaporte-unico-acordo-facilita-mobilidade-de-exercitos-entre-paises-membros-da-uniao-europeia_n1784458",
+      "source": "RTP Notícias",
+      "publishedAt": "2026-12-10T09:18:06Z",
+      "description": "Nasce um \"passaporte único\" com o intuito de permitir que as Forças Armadas dos 27 países-membros transitem nas fronteiras da União Europeia com autorizações emitidas num prazo máximo de cinco dias.",
+      "image": "https://cdn-images.rtp.pt/icm/noticias/images/04/04bd68b5052b845c12bf8bae2a1ecdf9?w=350&q=50&rect=0,0,1236,678&auto=format"
+    },
+    {
+      "title": "Município italiano concede cidadania honorária a seis jovens iranianos condenados à morte",
+      "url": "https://pt.euronews.com/2026/12/10/municipio-italiano-concede-cidadania-honoraria-a-seis-jovens-iranianos-condenados-a-morte",
       "source": "Euronews",
-      "publishedAt": "2026-12-09T19:25:04Z",
-      "description": "Polícia britânica acusa taxista irano-britânico Siavash Rastinifard de espiar funcionários do Ministério dos Negócios Estrangeiros para o Irão, aumentando tensões diplomáticas.",
-      "image": "https://images.euronews.com/articles/stories/10/02/64/93/1200x675_cmsv2_f7aa9bb3-a3b2-5c0a-b7d5-f994bcf6da03-10026493.jpg"
+      "publishedAt": "2026-12-10T09:10:26Z",
+      "description": "Conselho municipal de Valia, em Itália, concedeu cidadania honorária a seis jovens iranianos condenados à morte. A presidente da câmara, Silvia Catani, pediu ao embaixador iraniano informações sobre a sua saúde e garantia de acesso a advogado e cuidados médicos.",
+      "image": "https://images.euronews.com/articles/stories/10/02/81/75/1200x675_cmsv2_34fe1713-9785-58a1-92e1-bee1366d9c66-10028175.jpg"
     },
     {
-      "title": "\"Vestido da Vingança\" de princesa Diana vendido por 7,2 milhões de dólares",
-      "url": "https://www.rtp.pt/noticias/mundo/vestido-da-vinganca-de-princesa-diana-vendido-por-7-2-milhoes-de-dolares_n1784359",
-      "source": "RTP Notícias",
-      "publishedAt": "2026-12-09T19:09:30Z",
-      "description": "O famoso vestido preto, que Diana usou após a confissão pública de infidelidade do então príncipe Carlos, foi vendido num leilão por 7,2 milhões de dólares.",
-      "image": "https://cdn-images.rtp.pt/icm/noticias/images/3b/3b9347b7d319e8000300674a3fd95dc8?w=350&q=50&rect=0,42,1024,561&auto=format"
-    },
-    {
-      "title": "Rússia: Putin autoriza empresa pouco conhecida a comprar filial russa do ING",
-      "url": "https://pt.euronews.com/2026/12/09/russia-putin-autoriza-empresa-pouco-conhecida-a-comprar-filial-russa-do-ing",
+      "title": "Sobrevivente de Auschwitz Ginette Kolinka morre aos 101 anos",
+      "url": "https://pt.euronews.com/2026/12/10/sobrevivente-de-auschwitz-ginette-kolinka-morre-aos-101-anos",
       "source": "Euronews",
-      "publishedAt": "2026-12-09T18:28:24Z",
-      "description": "O decreto autoriza a Global Development JSC, criada em 2024 com capital mínimo, a comprar o ING Bank (Eurasia) sem aprovação regulatória. O banco rompeu um acordo anterior em abril por falta de autorizações e ainda não divulgou o novo negócio.",
-      "image": "https://images.euronews.com/articles/stories/10/02/67/22/1200x675_cmsv2_a87e2624-f0ff-5a54-94d5-270ba029d0c4-10026722.jpg"
+      "publishedAt": "2026-12-10T09:05:35Z",
+      "description": "Deportada em 1944, sobreviveu e guardou silêncio durante cinquenta anos antes de contar a sua história. Guardiã da memória, deslocava-se incansavelmente a escolas e liceus para testemunhar sobre o Holocausto.",
+      "image": "https://images.euronews.com/articles/stories/10/02/76/47/1200x675_cmsv2_91858a3f-4688-5a23-aa99-503d5e0761ae-10027647.jpg"
     },
     {
-      "title": "Portugal reitera apoio à proposta marroquina de autonomia para o Saara Ocidental",
-      "url": "https://www.rtp.pt/noticias/mundo/portugal-reitera-apoio-a-proposta-marroquina-de-autonomia-para-o-saara-ocidental_n1784347",
-      "source": "RTP Notícias",
-      "publishedAt": "2026-12-09T18:26:05Z",
-      "description": "Portugal reiterou hoje, em Rabat, o apoio à proposta marroquina de atribuir uma autonomia regional ao território do Saara Ocidental, reclamado desde 1975 pela Frente Polisário, considerando-a \"séria, credível e construtiva\".",
-      "image": "https://cdn-images.rtp.pt/icm/noticias/images/ef/ef3c54dc91f144fc61af1dac0b9c4bd5.jpg?w=350&q=50&auto=format"
-    },
-    {
-      "title": "França: incêndio destrói complexo de natação nos arredores de Paris",
-      "url": "https://pt.euronews.com/video/2026/12/09/franca-incendio-destroi-complexo-de-natacao-nos-arredores-de-paris",
+      "title": "União Europeia acerta acordo para acelerar movimento de tropas e material militar",
+      "url": "https://pt.euronews.com/2026/12/10/uniao-europeia-acerta-acordo-para-acelerar-movimento-de-tropas-e-material-militar",
       "source": "Euronews",
-      "publishedAt": "2026-12-09T18:13:49Z",
-      "description": "Um grande incêndio consumiu na quarta-feira, 9 de dezembro de 2026, o Centro Aquático Camille-Muffat, em Rosny-sous-Bois, nos arredores orientais de Paris, provocando o colapso parcial do telhado. Foram mobilizados cerca de 130 bombeiros. Não há feridos.",
-      "image": "https://images.euronews.com/articles/stories/10/02/75/11/1200x675_cmsv2_964b4f65-9660-55cd-9065-943f58aadb81-10027511.jpg"
+      "publishedAt": "2026-12-10T08:49:08Z",
+      "description": "Autorizações para transporte militar terão de ser emitidas no prazo de cinco dias, e as regras simplificadas podem ser alargadas à Ucrânia e à Moldova.",
+      "image": "https://images.euronews.com/articles/stories/10/02/82/47/1200x675_cmsv2_1f69bb3b-c550-52dc-8ebe-3e7a3a2c9ac2-10028247.jpg"
     },
     {
-      "title": "Rubio acusa Zelensky de \"ingratidão\" após declarações sobre envolvimento dos EUA na guerra da Ucrânia",
-      "url": "https://www.rtp.pt/noticias/mundo/rubio-acusa-zelensky-de-ingratidao-apos-declaracoes-sobre-envolvimento-dos-eua-na-guerra-da-ucrania_n1784343",
-      "source": "RTP Notícias",
-      "publishedAt": "2026-12-09T18:12:28Z",
-      "description": "O secretário de Estado norte-americano, Marco Rubio, classificou na quarta-feira como \"ingratas\" as recentes declarações do presidente ucraniano. Zelensky acusou Washington de não querer que Kiev vença a guerra, uma vez que isso representaria a derrota da Rússia.",
-      "image": "https://cdn-images.rtp.pt/icm/noticias/images/bd/bd2fd0beb9da16f1bf14168e1e021958.JPG?w=350&q=50&auto=format"
+      "title": "Espanha: aldeia abandonada nas Astúrias vendida por 28.500 euros",
+      "url": "https://pt.euronews.com/2026/12/10/espanha-aldeia-abandonada-nas-asturias-vendida-por-28500-euros",
+      "source": "Euronews",
+      "publishedAt": "2026-12-10T08:43:57Z",
+      "description": "A propriedade, situada no ocidente das Astúrias e rodeada de um ambiente natural, já foi reservada por um comprador espanhol, segundo confirma a imobiliária.",
+      "image": "https://images.euronews.com/articles/stories/10/02/81/82/1200x675_cmsv2_ed3b2a48-319d-5324-9f3a-820e4739f25a-10028182.jpg"
     },
     {
-      "title": "Emissões poluentes de empresas de combustíveis fósseis em altos históricos",
-      "url": "https://www.rtp.pt/noticias/mundo/emissoes-poluentes-de-empresas-de-combustiveis-fosseis-em-altos-historicos_n1784330",
+      "title": "Gaza enfrenta cheias de inverno nos campos enquanto regressa o cultivo de morangos",
+      "url": "https://pt.euronews.com/video/2026/12/10/gaza-enfrenta-cheias-de-inverno-nos-campos-enquanto-regressa-o-cultivo-de-morangos",
+      "source": "Euronews",
+      "publishedAt": "2026-12-10T08:36:40Z",
+      "description": "Enquanto famílias palestinianas enfrentam tendas inundadas após oito dias seguidos de chuva, um agricultor deslocado em Khan Younis conseguiu relançar o cultivo de morangos apesar da grave escassez de água",
+      "image": "https://images.euronews.com/articles/stories/10/02/84/01/1200x675_cmsv2_b2497d76-045a-54ce-ab06-f25c52dbdd5f-10028401.jpg"
+    },
+    {
+      "title": "Timor-Leste recebe dos EUA nova Rede de Comunicações de Rádio e Emergência",
+      "url": "https://www.rtp.pt/noticias/mundo/timor-leste-recebe-dos-eua-nova-rede-de-comunicacoes-de-radio-e-emergencia_n1784455",
       "source": "RTP Notícias",
-      "publishedAt": "2026-12-09T17:25:12Z",
-      "description": "As emissões de carbono das principais empresas de combustíveis fósseis atingiram valores recordes, no ano passado. De acordo com um novo estudo, aumentaram em 10 por cento as emissões provenientes da queima e da produção de gás desde 2015.",
-      "image": "https://cdn-images.rtp.pt/icm/noticias/images/8d/8d09b454d2bba8334285e4ad658742b0?w=350&q=50&rect=0,196,1024,561&auto=format"
+      "publishedAt": "2026-12-10T08:16:51Z",
+      "description": "Timor-Leste recebeu dos Estados Unidos uma nova Rede de Comunicações de Rádio e Emergência para reforçar a capacidade de resposta a emergência, anunciou hoje em comunicado a embaixada norte-americana em Díli.",
+      "image": "https://cdn-images.rtp.pt/noticias/images/default_rtpnoticias.png?w=350&q=50&auto=format"
+    },
+    {
+      "title": "Seul e Tóquio acusaram Pyongyang de ter disparado projétil para o Mar do Japão",
+      "url": "https://www.rtp.pt/noticias/mundo/seul-e-toquio-acusaram-pyongyang-de-ter-disparado-projetil-para-o-mar-do-japao_n1784454",
+      "source": "RTP Notícias",
+      "publishedAt": "2026-12-10T08:15:42Z",
+      "description": "A Coreia do Sul afirmou que a Coreia do Norte lançou hoje um projétil que ainda não foi identificado em direção ao mar tendo o Japão divulgado informações coincidentes sobre um disparo atribuído a Pyongyang.",
+      "image": "https://cdn-images.rtp.pt/icm/noticias/images/27/27edd30685a743df7a8fb230e1cc5b4a?w=350&q=50&rect=0,0,1200,658&auto=format"
+    },
+    {
+      "title": "MDM quer Governo com urgência a prestar informação sobre novos ataques em Cabo Delgado",
+      "url": "https://www.rtp.pt/noticias/mundo/mdm-quer-governo-com-urgencia-a-prestar-informacao-sobre-novos-ataques-em-cabo-delgado_n1784453",
+      "source": "RTP Notícias",
+      "publishedAt": "2026-12-10T08:13:06Z",
+      "description": "Notícia de RTP Notícias. Consulte o artigo na fonte original.",
+      "image": "https://cdn-images.rtp.pt/noticias/images/default_rtpnoticias.png?w=350&q=50&auto=format"
+    },
+    {
+      "title": "China expulsa do Partido Comunista antigo alto responsável da indústria de defesa",
+      "url": "https://www.rtp.pt/noticias/mundo/china-expulsa-do-partido-comunista-antigo-alto-responsavel-da-industria-de-defesa_n1784450",
+      "source": "RTP Notícias",
+      "publishedAt": "2026-12-10T07:58:19Z",
+      "description": "As autoridades chinesas anunciaram a expulsão do Partido Comunista Chinês (PCC) de Bian Zhigang, antigo alto responsável da indústria de defesa e do programa espacial do país asiático, após uma investigação que lhe imputou a aceitação de subornos.",
+      "image": "https://cdn-images.rtp.pt/icm/noticias/images/48/48c50da82b420eb7157a9fcc779ac916?w=350&q=50&rect=0,18,678,372&auto=format"
     }
   ]
 }
