@@ -1,6 +1,86 @@
 {
-  "updatedAt": "2026-12-11T03:30:48.944126Z",
+  "updatedAt": "2026-12-11T20:55:51.441444Z",
   "health": [
+    {
+      "title": "Pacto para a Saúde. Coordenador do relatório aponta \"desalinhamento entre as necessidades e respostas\"",
+      "url": "https://www.rtp.pt/noticias/pais/pacto-para-a-saude-coordenador-do-relatorio-aponta-desalinhamento-entre-as-necessidades-e-respostas_n1784928",
+      "source": "RTP Notícias",
+      "publishedAt": "2026-12-11T18:12:05Z",
+      "description": "Adalberto Campos Fernandes pede um consenso alargado em torno do Pacto para a Saúde, afirmando que se os partidos políticos falharem um entendimento, volta a falhar a resposta na saúde.",
+      "image": "https://cdn-images.rtp.pt/icm/noticias/images/85/8579bb89e143006a8effc1574a02369d.jpg?w=350&q=50&auto=format"
+    },
+    {
+      "title": "UE adota regulamento para travar faltas de medicamentos críticos",
+      "url": "https://healthnews.pt/2026/12/11/ue-adota-regulamento-para-travar-faltas-de-medicamentos-criticos/",
+      "source": "HealthNews",
+      "publishedAt": "2026-12-11T12:03:58Z",
+      "description": "O Conselho da União Europeia adotou hoje o Regulamento dos Medicamentos Críticos, que reforça a segurança do abastecimento de fármacos essenciais e entra em vigor após publicação no Jornal Oficial",
+      "image": ""
+    },
+    {
+      "title": "PS/Açores exige avaliação epidemiológica específica face ao risco de gripe aviária",
+      "url": "https://healthnews.pt/2026/12/11/ps-acores-exige-avaliacao-epidemiologica-especifica-face-ao-risco-de-gripe-aviaria/",
+      "source": "HealthNews",
+      "publishedAt": "2026-12-11T12:01:16Z",
+      "description": "O PS/Açores defendeu esta sexta-feira uma avaliação do risco epidemiológico regional e medidas de prevenção contra a gripe aviária de alta patogenicidade, alegando as especificidades do arquipélago e a confirmação de infeções em mamíferos, incluindo bovinos leiteiros",
+      "image": ""
+    },
+    {
+      "title": "Vacina contra a gripe de dose elevada alarga indicação a partir dos 50 anos",
+      "url": "https://healthnews.pt/2026/12/11/vacina-contra-a-gripe-de-dose-elevada-alarga-indicacao-a-partir-dos-50-anos/",
+      "source": "HealthNews",
+      "publishedAt": "2026-12-11T11:51:00Z",
+      "description": "Artigo acessível apenas a profissionais de saúde. Registe-se",
+      "image": ""
+    },
+    {
+      "title": "ACNUR alerta para inverno crítico entre deslocados e pede 50 milhões de dólares",
+      "url": "https://healthnews.pt/2026/12/11/acnur-alerta-para-inverno-critico-entre-deslocados-e-pede-50-milhoes-de-dolares/",
+      "source": "HealthNews",
+      "publishedAt": "2026-12-11T11:44:00Z",
+      "description": "O Alto Comissariado da ONU para os Refugiados lançou um apelo global para angariar 50 milhões de dólares e ajudar nove milhões de pessoas na Ucrânia, Síria, Afeganistão e Líbano a enfrentar o inverno, alertando para habitações danificadas e falta de financiamento",
+      "image": ""
+    },
+    {
+      "title": "OMS alerta para abismo no financiamento público da saúde entre países ricos e pobres",
+      "url": "https://healthnews.pt/2026/12/11/oms-alerta-para-abismo-no-financiamento-publico-da-saude-entre-paises-ricos-e-pobres/",
+      "source": "HealthNews",
+      "publishedAt": "2026-12-11T11:37:31Z",
+      "description": "A Organização Mundial da Saúde (OMS) advertiu hoje que o investimento público em saúde nos países de alto rendimento é 300 vezes superior ao dos países de baixo rendimento, uma disparidade que continua a aumentar e que deixa as famílias mais pobres a suportar quase metade dos custos do próprio bolso",
+      "image": ""
+    },
+    {
+      "title": "Registo único de saúde e concursos por mérito entre as propostas para o Pacto da Saúde",
+      "url": "https://healthnews.pt/2026/12/11/registo-unico-de-saude-e-concursos-por-merito-entre-as-propostas-para-o-pacto-da-saude/",
+      "source": "HealthNews",
+      "publishedAt": "2026-12-11T11:33:41Z",
+      "description": "Relatório coordenado por Adalberto Campos Fernandes propõe um registo eletrónico único por doente, com adesão obrigatória dos prestadores do SNS, e concursos por mérito para cerca de 200 cargos executivos das ULS e institutos de oncologia",
+      "image": ""
+    },
+    {
+      "title": "O SNS não vai lá com guinadas",
+      "url": "https://healthnews.pt/2026/12/11/o-sns-nao-vai-la-com-guinadas/",
+      "source": "HealthNews",
+      "publishedAt": "2026-12-11T11:26:54Z",
+      "description": "por Sérgio Sousa Mestre em Enfermagem de Saúde Pública; Enfermeiro Especialista de Enfermagem Comunitária e de Saúde Pública na ULSM; Enfermeiro Responsável do Serviço de Saúde Pública da ULSM; Coordenador Local da Equipa de Saúde Escolar da ULSM",
+      "image": ""
+    },
+    {
+      "title": "\"Estabilidade, previsibilidade e continuidade\". Pacto da Saúde propõe registo eletrónico único e ligação entre ULS",
+      "url": "https://www.rtp.pt/noticias/pais/estabilidade-previsibilidade-e-continuidade-pacto-da-saude-propoe-registo-eletronico-unico-e-ligacao-entre-uls_n1784791",
+      "source": "RTP Notícias",
+      "publishedAt": "2026-12-11T11:17:28Z",
+      "description": "Uma das principais propostas é a criação de um Registo de Saúde Eletrónico Único Nacional, para utentes e profissionais de saúde.",
+      "image": "https://cdn-images.rtp.pt/icm/noticias/images/fe/fe1da748db229c353d2be342e4facfa5.jpg?w=350&q=50&auto=format"
+    },
+    {
+      "title": "Pacto para a Saúde propõe 300 compromissos e debate público até março de 2027",
+      "url": "https://healthnews.pt/2026/12/11/pacto-para-a-saude-propoe-300-compromissos-e-debate-publico-ate-marco-de-2027/",
+      "source": "HealthNews",
+      "publishedAt": "2026-12-11T09:46:44Z",
+      "description": "Estratégia para 2030 reúne 300 compromissos em 15 domínios. Defende a preservação da universalidade, da equidade e da responsabilidade pública, mas propõe alterações na prestação e na gestão dos cuidados. O debate público deverá culminar numa conferência a 9 de janeiro.",
+      "image": ""
+    },
     {
       "title": "Júri anula provas de médicos apanhados a usar IA em prova nacional e remete factos ao MP",
       "url": "https://www.rtp.pt/noticias/pais/juri-anula-provas-de-medicos-apanhados-a-usar-ia-em-prova-nacional-e-remete-factos-ao-mp_n1784615",
@@ -10,190 +90,110 @@
       "image": "https://cdn-images.rtp.pt/icm/noticias/images/60/605512087223475d6ea9669ba4764fd5.jpg?w=350&q=50&auto=format"
     },
     {
-      "title": "Óculos inteligentes levam à anulação de duas provas de acesso ao internato médico",
-      "url": "https://healthnews.pt/2026/12/10/oculos-inteligentes-levam-a-anulacao-de-duas-provas-de-acesso-ao-internato-medico/",
-      "source": "HealthNews",
-      "publishedAt": "2026-12-10T15:41:09Z",
-      "description": "A Administração Central do Sistema de Saúde (ACSS) informou que o júri do procedimento concursal de ingresso no Internato Médico de 2027 deliberou anular duas provas da Prova Nacional de Acesso (PNA) de 2026, após ocorrências relacionadas com a utilização de óculos inteligentes, dispositivos eletrónicos proibidos durante a realização do exame.",
-      "image": ""
-    },
-    {
-      "title": "Doentes crónicos exigem registo clínico único e estatuto jurídico",
-      "url": "https://healthnews.pt/2026/12/10/doentes-cronicos-exigem-registo-clinico-unico-e-estatuto-juridico/",
-      "source": "HealthNews",
-      "publishedAt": "2026-12-10T13:42:04Z",
-      "description": "A Plataforma Saúde em Diálogo reclama um registo clínico acessível em todo o sistema de saúde e um estatuto jurídico para os doentes crónicos, defendendo respostas mais rápidas, direitos uniformes e a generalização da dispensa de medicamentos em proximidade",
-      "image": ""
-    },
-    {
-      "title": "Investigação sobre tumores cerebrais vence Prémio FAZ Ciência 2026",
-      "url": "https://healthnews.pt/2026/12/10/investigacao-sobre-tumores-cerebrais-vence-premio-faz-ciencia-2026/",
-      "source": "HealthNews",
-      "publishedAt": "2026-12-10T13:35:46Z",
-      "description": "Um projeto liderado por Marc Veldhoen, do Instituto Gulbenkian de Medicina Molecular, venceu o Prémio FAZ Ciência 2026. A investigação procura melhorar a eficácia da imunoterapia celular no tratamento do glioblastoma",
-      "image": ""
-    },
-    {
-      "title": "Casulo do bicho-da-seda abre caminho a novas terapias",
-      "url": "https://healthnews.pt/2026/12/10/casulo-do-bicho-da-seda-abre-caminho-a-novas-terapias/",
-      "source": "HealthNews",
-      "publishedAt": "2026-12-10T13:30:07Z",
-      "description": "Uma equipa de investigação com participação da Universidade de Coimbra demonstrou a compatibilidade de nanopartículas extraídas dos casulos do bicho-da-seda com células do sistema imunitário humano, abrindo perspetivas para a administração de fármacos",
-      "image": ""
-    },
-    {
-      "title": "Isabel Jonet recebe o Prémio Aluno Notável da AESE",
-      "url": "https://healthnews.pt/2026/12/10/isabel-jonet-recebe-o-premio-aluno-notavel-da-aese/",
-      "source": "HealthNews",
-      "publishedAt": "2026-12-10T13:17:21Z",
-      "description": "A presidente da Federação Portuguesa dos Bancos Alimentares Contra a Fome e da ENTRAJUDA foi distinguida pela AESE Business School pelo seu percurso profissional, intervenção social e contributo para a gestão das instituições de solidariedade",
-      "image": ""
-    },
-    {
-      "title": "Católica renova lideranças na Saúde e Enfermagem",
-      "url": "https://healthnews.pt/2026/12/10/catolica-renova-liderancas-na-saude-e-enfermagem/",
-      "source": "HealthNews",
-      "publishedAt": "2026-12-10T11:05:27Z",
-      "description": "Ana Mineiro e Paulo Alves foram reconduzidos na direção da Faculdade de Ciências da Saúde e Enfermagem e da Escola do Porto, respetivamente. Sílvia Caldeira assume a direção da Escola de Enfermagem de Lisboa para o triénio 2026-2029",
-      "image": ""
-    },
-    {
       "title": "Sindicato alerta para colapso nas urgências em Trás-os-Montes",
       "url": "https://www.rtp.pt/noticias/pais/sindicato-alerta-para-colapso-nas-urgencias-em-tras-os-montes_v1784481",
       "source": "RTP Notícias",
       "publishedAt": "2026-12-10T09:56:47Z",
       "description": "O Sindicato dos Médicos do Norte volta a denunciar carências graves nas urgências de Lamego, Chaves e Vila Real %u2014 da falta de médicos e equipamentos até à insuficiência de pontos de oxigénio %u2014, num processo que já soma 12 escusas de responsabilidade.",
       "image": "https://cdn-images.rtp.pt/icm/images/73/7373e38d2aa670245714cb2ac6814691_N.jpg?"
-    },
-    {
-      "title": "Aljustrel exige rigor na origem do enxofre que fechou posto da GNR",
-      "url": "https://healthnews.pt/2026/12/10/aljustrel-exige-rigor-na-origem-do-enxofre-que-fechou-posto-da-gnr/",
-      "source": "HealthNews",
-      "publishedAt": "2026-12-10T09:52:10Z",
-      "description": "A Câmara de Aljustrel quer saber o que provocou valores elevados de enxofre no posto da GNR local, que esteve encerrado várias horas entre segunda-feira à noite e a madrugada de terça. Um militar foi assistido por intoxicação e a autarquia vai pedir intervenção urgente a várias entidades, incluindo o Ministério do Ambiente",
-      "image": ""
-    },
-    {
-      "title": "Governo concede tolerância de ponto a 24 e 31 de dezembro",
-      "url": "https://healthnews.pt/2026/12/10/governo-concede-tolerancia-de-ponto-a-24-e-31-de-dezembro/",
-      "source": "HealthNews",
-      "publishedAt": "2026-12-10T08:26:00Z",
-      "description": "O Governo vai conceder tolerância de ponto aos trabalhadores que exercem funções públicas nos dias 24 e 31 de dezembro, disse à Lusa uma fonte oficial do gabinete do primeiro-ministro.",
-      "image": ""
-    },
-    {
-      "title": "Abrantes, Caldas e Santarém. Ministra admite que três urgências de obstetrícia não podem funcionar ao mesmo tempo",
-      "url": "https://www.rtp.pt/noticias/pais/abrantes-caldas-e-santarem-ministra-admite-que-tres-urgencias-de-obstetricia-nao-podem-funcionar-ao-mesmo-tempo_n1784323",
-      "source": "RTP Notícias",
-      "publishedAt": "2026-12-09T16:07:39Z",
-      "description": "A ministra da Saúde garantiu esta quarta-feira que as urgências de obstetrícia de Abrantes, Caldas da Rainha e Santarém estão em funcionamento, ainda que em rotação devido à falta de profissionais. No entanto, Ana Paula Martins admitiu que há constrangimentos.",
-      "image": "https://cdn-images.rtp.pt/icm/noticias/images/2a/2a78f05aa86df72be7b75c57ffe6db67.webp?w=350&q=50&auto=format"
-    },
-    {
-      "title": "Arrancou nas farmácias a campanha \"Dê troco a quem precisa\"",
-      "url": "https://www.rtp.pt/noticias/pais/arrancou-nas-farmacias-a-campanha-de-troco-a-quem-precisa_v1784294",
-      "source": "RTP Notícias",
-      "publishedAt": "2026-12-09T14:15:47Z",
-      "description": "Arrancou esta quarta-feira em mais de 600 farmácias do país, a campanha \"Dê troco a quem precisa\". Pretende ajudar famílias com mais dificuldades a pagar os medicamentos.",
-      "image": "https://cdn-images.rtp.pt/icm/noticias/images/14/14b137c288169e3b7305866efd0fcadf.jpeg?w=350&q=50&auto=format"
     }
   ],
   "world": [
     {
-      "title": "Quem é e que desafios enfrenta Eisenkot, o homem que pôs fim à era de Netanyahu?",
-      "url": "https://www.rtp.pt/noticias/mundo/quem-e-e-que-desafios-enfrenta-eisenkot-o-homem-que-pos-fim-a-era-de-netanyahu_n1784709",
-      "source": "RTP Notícias",
-      "publishedAt": "2026-12-10T22:49:20Z",
-      "description": "O antigo general Gadi Eisenkot tornou-se esta quinta-feira primeiro-ministro de Israel, vencendo uma batalha política que destrona Benjamin Netanyahu.",
-      "image": "https://cdn-images.rtp.pt/icm/noticias/images/15/159cbd92978eb0035bcc3944af00a3c2.JPG?w=350&q=50&auto=format"
+      "title": "EUA matam duas pessoas em ataque no Pacífico contra barco suspeito de tráfico de droga",
+      "url": "https://pt.euronews.com/2026/12/11/eua-matam-duas-pessoas-em-ataque-no-pacifico-contra-barco-suspeito-de-trafico-de-droga",
+      "source": "Euronews",
+      "publishedAt": "2026-12-11T19:36:00Z",
+      "description": "O número de mortos da campanha da administração Trump contra alegados traficantes de droga em águas latino‑americanas já ultrapassa 250, num contexto de crescente escrutínio sobre a legalidade e a eficácia destas ofensivas.",
+      "image": "https://images.euronews.com/articles/stories/10/03/11/15/1200x675_cmsv2_00309764-9a21-5d43-be8d-11f1533e39f2-10031115.jpg"
     },
     {
-      "title": "\"Pessoa do Ano\". Revista TIME distingue chefe da Anthropic",
-      "url": "https://www.rtp.pt/noticias/mundo/pessoa-do-ano-revista-time-distingue-chefe-da-anthropic_v1784686",
+      "title": "Eisenkot promete “novo capítulo” enquanto líderes mundiais saúdam mudança",
+      "url": "https://pt.euronews.com/2026/12/11/eisenkot-promete-novo-capitulo-enquanto-lideres-mundiais-saudam-mudanca",
+      "source": "Euronews",
+      "publishedAt": "2026-12-11T19:01:18Z",
+      "description": "O novo primeiro-ministro israelita prometeu orientar o país numa nova direção após derrotar Benjamin Netanyahu numa votação parlamentar. No entanto, o antigo general reconheceu que Israel continua profundamente dividido e que a mudança política poderá levar tempo.",
+      "image": "https://images.euronews.com/articles/stories/10/03/10/00/1200x675_cmsv2_d996f06d-90ac-51ff-9ca3-09bda69e7076-10031000.jpg"
+    },
+    {
+      "title": "Espanha volta ao foco da UE com recorde de chegadas às Ilhas Canárias",
+      "url": "https://pt.euronews.com/2026/12/11/espanha-volta-ao-foco-da-ue-com-recorde-de-chegadas-as-ilhas-canarias",
+      "source": "Euronews",
+      "publishedAt": "2026-12-11T18:39:59Z",
+      "description": "Em novembro, cerca de 17 000 migrantes chegaram ou tentaram chegar ao arquipélago espanhol, um aumento anual de 522% que inquieta Bruxelas sobre a gestão da migração irregular da UE.",
+      "image": "https://images.euronews.com/articles/stories/10/03/05/52/1200x675_cmsv2_ef9f4ca3-77b1-5da2-838c-ff03ce85fb7b-10030552.jpg"
+    },
+    {
+      "title": "China reforça laços militares com o Reino Unido após consultas de defesa",
+      "url": "https://pt.euronews.com/2026/12/11/china-reforca-lacos-militares-com-o-reino-unido-apos-consultas-de-defesa",
+      "source": "Euronews",
+      "publishedAt": "2026-12-11T18:32:28Z",
+      "description": "Ainda não foi divulgado qualquer relato britânico das conversações, três semanas depois de o ministro da Defesa de Pequim ter feito a primeira visita deste tipo a Londres em 25 anos.",
+      "image": "https://images.euronews.com/articles/stories/10/03/10/03/1200x675_cmsv2_4ec23829-67d3-55cd-8492-f04a1cf481ea-10031003.jpg"
+    },
+    {
+      "title": "Trump diz que Putin aceita tréguas de Ano Novo na Ucrânia e troca de prisioneiros",
+      "url": "https://pt.euronews.com/2026/12/11/trump-diz-que-putin-aceita-treguas-de-ano-novo-na-ucrania-e-troca-de-prisioneiros",
+      "source": "Euronews",
+      "publishedAt": "2026-12-11T18:15:43Z",
+      "description": "O presidente dos EUA disse que as tréguas temporárias abrangeriam o Ano Novo e o Natal ortodoxo, e que uma troca de prisioneiros permitiria o regresso de mais de 3400 pessoas.",
+      "image": "https://images.euronews.com/articles/stories/10/03/11/97/1200x675_cmsv2_2a2281c2-87be-5652-93c1-d016c62ad58a-10031197.jpg"
+    },
+    {
+      "title": "Líbano: fatos brancos em protestos do Hezbollah alimentam polémica e dúvidas",
+      "url": "https://pt.euronews.com/2026/12/11/libano-fatos-brancos-em-protestos-do-hezbollah-alimentam-polemica-e-duvidas",
+      "source": "Euronews",
+      "publishedAt": "2026-12-11T17:54:37Z",
+      "description": "De uniforme branco, manifestantes mantêm-se firmes, movem-se com disciplina, formando barreira humana que evita o confronto e impede que a situação escape ao controlo.",
+      "image": "https://images.euronews.com/articles/stories/10/02/90/60/1200x675_cmsv2_a0f8fc01-4316-5b35-b57a-dbf1fe2a459c-10029060.jpg"
+    },
+    {
+      "title": "Trump afirma que Putin concordou com cessar-fogo durante a quadra festiva",
+      "url": "https://www.rtp.pt/noticias/guerra-na-ucrania/trump-afirma-que-putin-concordou-com-cessar-fogo-durante-a-quadra-festiva_n1784922",
       "source": "RTP Notícias",
-      "publishedAt": "2026-12-10T21:16:48Z",
+      "publishedAt": "2026-12-11T17:21:21Z",
+      "description": "O presidente dos EUA, Donald Trump, adiantou esta sexta-feira que teve uma conversa \"produtiva\" com Vladimir Putin e que o presidente russo concordou com um cessar-fogo na guerra na Ucrânia durante a quadra festiva, de 31 de dezembro a 2 de janeiro e de 6 a 8 de janeiro.",
+      "image": "https://cdn-images.rtp.pt/icm/noticias/images/25/25e5a344e9f10ed46d3f1e715ae6c19b.JPG?w=350&q=50&auto=format"
+    },
+    {
+      "title": "Kiev. Carro armadilhado mata militar com título de \"herói da Ucrânia\"",
+      "url": "https://www.rtp.pt/noticias/mundo/kiev-carro-armadilhado-mata-militar-com-titulo-de-heroi-da-ucrania_n1784862",
+      "source": "RTP Notícias",
+      "publishedAt": "2026-12-11T14:59:13Z",
+      "description": "A explosão foi de tal forma violenta que projetou a viatura a dezenas de metros de distância, estilhaçou janelas num quarteirão inteiro e abriu uma cratera na via pública.",
+      "image": "https://cdn-images.rtp.pt/icm/noticias/images/0a/0abc1eb990d4b0f8a6be5347320742cc?w=350&q=50&rect=0,0,1500,822&auto=format"
+    },
+    {
+      "title": "Novo sismo. Abalo de magnitude 4.3 reaviva memórias em Caracas",
+      "url": "https://www.rtp.pt/noticias/mundo/novo-sismo-abalo-de-magnitude-4-3-reaviva-memorias-em-caracas_v1784833",
+      "source": "RTP Notícias",
+      "publishedAt": "2026-12-11T13:59:48Z",
       "description": "Notícia de RTP Notícias. Consulte o artigo na fonte original.",
-      "image": "https://cdn-images.rtp.pt/noticias/images/default_rtpnoticias.png?w=350&q=50&auto=format"
+      "image": "https://cdn-images.rtp.pt/icm/images/a1/a146b3a0e8bc2ec79fcbb2790a18330f_N.jpg?"
     },
     {
-      "title": "2026, o ano mais quente de sempre em Portugal",
-      "url": "https://www.rtp.pt/noticias/mundo/2026-o-ano-mais-quente-de-sempre-em-portugal_v1784683",
+      "title": "Explosão de carro em Kiev está a ser investigada",
+      "url": "https://www.rtp.pt/noticias/mundo/explosao-de-carro-em-kiev-esta-a-ser-investigada_v1784830",
       "source": "RTP Notícias",
-      "publishedAt": "2026-12-10T21:10:48Z",
-      "description": "Este ano é já o ano mais quente em Portugal desde que há registo, há quase 100 anos.",
-      "image": "https://cdn-images.rtp.pt/icm/images/82/82cb0b33072aa4d7342d2889261aefc3_N.jpg?"
+      "publishedAt": "2026-12-11T13:55:48Z",
+      "description": "O presidente da Ucrânia renova o pedido aos aliados. O país precisa de mísseis intercetores para neutralizar os ataques russos.",
+      "image": "https://cdn-images.rtp.pt/icm/noticias/images/7a/7afb53cf73e07242e44af1645abe0639.jpg?w=350&q=50&auto=format"
     },
     {
-      "title": "Novo primeiro-ministro em Israel. Knesset aprova Governo de Eisenkot",
-      "url": "https://www.rtp.pt/noticias/mundo/novo-primeiro-ministro-em-israel-knesset-aprova-governo-de-eisenkot_n1784650",
+      "title": "Reino Unido. \"Hacker ético\" expõe dados de António Costa e outros líderes mundiais",
+      "url": "https://www.rtp.pt/noticias/politica/reino-unido-hacker-etico-expoe-dados-de-antonio-costa-e-outros-lideres-mundiais_n1784802",
       "source": "RTP Notícias",
-      "publishedAt": "2026-12-10T20:17:42Z",
-      "description": "Gadi Eisenkot comprometeu-se a curar uma sociedade dividida e tem um plano para desarmar o grupo islamita Hamas e impedir o Irão de obter armas nucleares.",
-      "image": "https://cdn-images.rtp.pt/icm/noticias/images/67/6769e606bb26b261f372753c1f275fd5.JPG?w=350&q=50&auto=format"
+      "publishedAt": "2026-12-11T13:08:16Z",
+      "description": "É com o carimbo \"urgente\" que a investigação do Governo britânico está a ser feita. Em causa a exposição de passaportes de líderes mundiais como, por exemplo, o presidente francês e o presidente alemão, mas também o português António Costa, presidente do Conselho Europeu.",
+      "image": "https://cdn-images.rtp.pt/icm/noticias/images/dd/dd7663ffa562964c15d43d22dacac221?w=350&q=50&rect=0,32,1500,822&auto=format"
     },
     {
-      "title": "Ponte atingida durante ataques russos a Kiev",
-      "url": "https://www.rtp.pt/noticias/mundo/ponte-atingida-durante-ataques-russos-a-kiev_n1784670",
+      "title": "Moções de censura a primeiro-ministro francês recusadas",
+      "url": "https://www.rtp.pt/noticias/mundo/mocoes-de-censura-a-primeiro-ministro-frances-recusadas_n1784799",
       "source": "RTP Notícias",
-      "publishedAt": "2026-12-10T19:44:40Z",
-      "description": "As forças russas atingiram uma das principais pontes de Kiev num ataque desta noite.",
-      "image": "https://cdn-images.rtp.pt/icm/noticias/images/ec/ec85ad381736d7a3a6b38444d252950b?w=350&q=50&rect=0,69,1024,561&auto=format"
-    },
-    {
-      "title": "Reino Unido suspende vistos de visitante a todos os eritreus como forma de punição",
-      "url": "https://www.rtp.pt/noticias/mundo/reino-unido-suspende-vistos-de-visitante-a-todos-os-eritreus-como-forma-de-punicao_n1784667",
-      "source": "RTP Notícias",
-      "publishedAt": "2026-12-10T19:29:17Z",
-      "description": "O Reino Unido vai impedir a entrada de cidadãos da Eritreia, após disputa diplomática sobre repatriamento de migrantes. A medida entrou em vigor esta quinta-feira e abrange deslocações para férias, visitas familiares ou de negócios. Vistos de trabalho e de estudo podem ser solicitados.",
-      "image": "https://cdn-images.rtp.pt/icm/noticias/images/fd/fd604fbbe32b4beeba0da896f9373a02?w=350&q=50&rect=108,0,1122,615&auto=format"
-    },
-    {
-      "title": "Reino Unido proíbe vistos de visita para cidadãos da Eritreia devido à recusa em aceitar retornos",
-      "url": "https://pt.euronews.com/2026/12/10/reino-unido-proibe-vistos-de-visita-para-cidadaos-da-eritreia-devido-a-recusa-em-aceitar-r",
-      "source": "Euronews",
-      "publishedAt": "2026-12-10T19:08:31Z",
-      "description": "O Reino Unido impôs uma proibição generalizada à concessão de vistos de visitante a cidadãos da Eritreia, depois de o governo daquele país se ter recusado a aceitar o regresso de requerentes de asilo cujos pedidos foram indeferidos e de criminosos condenados.",
-      "image": "https://images.euronews.com/articles/stories/09/93/07/76/1200x675_cmsv2_21cfbbe9-b2db-5958-8ea2-88672aebd1fd-9930776.jpg"
-    },
-    {
-      "title": "Estónia: ministro alerta: guerras no Irão e na Ucrânia estão ligadas e 2027 pode ser mais perigoso",
-      "url": "https://pt.euronews.com/2026/12/10/estonia-ministro-alerta-guerras-no-irao-e-na-ucrania-estao-ligadas-e-2027-pode-ser-mais-pe",
-      "source": "Euronews",
-      "publishedAt": "2026-12-10T18:15:44Z",
-      "description": "Ministro dos Negócios Estrangeiros da Estónia juntou-se a líderes europeus no Fórum de Doha, reunindo-se com homólogos do Golfo para reforçar a parceria; sem fim à vista para as guerras iraniana e russa, 2027 poderá ser um ano ainda “mais perigoso” para o mundo",
-      "image": "https://images.euronews.com/articles/stories/10/02/41/36/1200x675_cmsv2_4d928954-d001-520c-a859-837e03da0f7e-10024136.jpg"
-    },
-    {
-      "title": "Polícia escocesa investiga 18 casos de agressão sexual com drogas ligadas a rede global",
-      "url": "https://pt.euronews.com/2026/12/10/policia-escocesa-investiga-18-casos-de-agressao-sexual-com-drogas-ligadas-a-rede-global",
-      "source": "Euronews",
-      "publishedAt": "2026-12-10T18:12:08Z",
-      "description": "Três homens foram acusados na Escócia durante investigações sobre abuso organizado de mulheres, alegadamente drogadas e agredidas sexualmente sem o saberem. A polícia alerta que a dimensão dos crimes pode ser muito maior do que se conhece.",
-      "image": "https://images.euronews.com/articles/stories/10/02/94/54/1200x675_cmsv2_2d56524b-33f7-5122-a2d5-4cf2c03341ca-10029454.jpg"
-    },
-    {
-      "title": "Indonésia: Prabowo lança em Bali reformas económicas e corteja investidores globais",
-      "url": "https://pt.euronews.com/2026/12/10/indonesia-prabowo-lanca-em-bali-reformas-economicas-e-corteja-investidores-globais",
-      "source": "Euronews",
-      "publishedAt": "2026-12-10T18:07:52Z",
-      "description": "Num fórum em Bali, o presidente da Indonésia prometeu reduzir o sector estatal, vender hotéis e abrir infraestruturas a investidores privados. Por trás está o Danantara, fundo no centro da maior reforma da economia indonésia em décadas",
-      "image": "https://images.euronews.com/articles/stories/10/02/85/19/1200x675_cmsv2_1145d8a0-34c2-5703-889f-7e00c9170d8e-10028519.jpg"
-    },
-    {
-      "title": "Bielorrússia liberta presos políticos: será que direitos humanos estão mesmo a melhorar no país?",
-      "url": "https://pt.euronews.com/2026/12/10/belarus-liberta-presos-politicos-mas-situacao-de-direitos-humanos-continua-grave",
-      "source": "Euronews",
-      "publishedAt": "2026-12-10T17:40:07Z",
-      "description": "Frequentemente descrita como “última ditadura da Europa”, a Bielorrússia parece libertar mais e deter menos presos políticos. Será que isso significa que o país está a melhorar em matéria de direitos humanos?",
-      "image": "https://images.euronews.com/articles/stories/10/02/07/32/1200x675_cmsv2_40099f0c-197c-5c6f-a809-2e6b04f88392-10020732.jpg"
-    },
-    {
-      "title": "África do Sul: Navi Pillay recebe Prémio Nobel da Paz de 2026 em Oslo",
-      "url": "https://pt.euronews.com/video/2026/12/10/africa-do-sul-navi-pillay-recebe-premio-nobel-da-paz-de-2026-em-oslo",
-      "source": "Euronews",
-      "publishedAt": "2026-12-10T17:37:57Z",
-      "description": "A jurista sul-africana Navi Pillay recebeu o Prémio Nobel da Paz de 2026 na Câmara Municipal de Oslo, galardoada pelos esforços em prol da paz e do direito internacional.",
-      "image": "https://images.euronews.com/articles/stories/10/02/94/15/1200x675_cmsv2_bdcaf0ff-8dc2-54c5-a9cd-3b2e8cf4c1b0-10029415.jpg"
+      "publishedAt": "2026-12-11T11:28:46Z",
+      "description": "Sebastien Lecornu, o primeiro-ministro francês, foi salvo. As moções de censura de esquerda foram recusadas.",
+      "image": "https://cdn-images.rtp.pt/icm/noticias/images/05/0594aa97b8aae9e865cc38782f640b7a.jpg?w=350&q=50&auto=format"
     }
   ]
 }
