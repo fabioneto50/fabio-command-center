@@ -1,6 +1,22 @@
 {
-  "updatedAt": "2026-12-12T11:09:23.932859Z",
+  "updatedAt": "2026-12-13T02:57:10.119570Z",
   "health": [
+    {
+      "title": "Associação diz que relatório sobre Pacto para a Saúde prova que tarefeiros não são problema",
+      "url": "https://www.rtp.pt/noticias/pais/associacao-diz-que-relatorio-sobre-pacto-para-a-saude-prova-que-tarefeiros-nao-sao-problema_n1785065",
+      "source": "RTP Notícias",
+      "publishedAt": "2026-12-12T15:25:23Z",
+      "description": "Os representantes dos médicos tarefeiros disseram hoje ser parte da solução e não o problema no setor da saúde, apontando que o relatório base para o futuro Pacto da Saúde afasta uma alegada vantagem económica neste tipo de serviços.",
+      "image": "https://cdn-images.rtp.pt/noticias/images/default_rtpnoticias.png?w=350&q=50&auto=format"
+    },
+    {
+      "title": "Pacto para a Saúde. \"Contrato geração\" no SNS quer reter 80% dos médicos",
+      "url": "https://www.rtp.pt/noticias/pais/pacto-para-a-saude-contrato-geracao-no-sns-quer-reter-80-dos-medicos_v1785049",
+      "source": "RTP Notícias",
+      "publishedAt": "2026-12-12T13:44:47Z",
+      "description": "O coordenador do Pacto para a Saúde defende um comando unificado no setor sem a Direção Executiva do SNS, que considera ineficaz.",
+      "image": "https://cdn-images.rtp.pt/icm/noticias/images/15/15ea6108608aa734d331d633731d584a.jpg?w=350&q=50&auto=format"
+    },
     {
       "title": "Nova maternidade de Coimbra vai substituir as duas atuais",
       "url": "https://healthnews.pt/2026/12/12/nova-maternidade-de-coimbra-vai-substituir-as-duas-atuais/",
@@ -66,14 +82,6 @@
       "image": ""
     },
     {
-      "title": "Sindicatos criticam demora na nomeação de nova administração da ULS do Algarve",
-      "url": "https://healthnews.pt/2026/12/12/sindicatos-criticam-demora-na-nomeacao-de-nova-administracao-da-uls-do-algarve/",
-      "source": "HealthNews",
-      "publishedAt": "2026-12-12T07:52:01Z",
-      "description": "A União dos Sindicatos do Algarve (USAL) criticou o Governo por ainda não ter nomeado um novo presidente para o conselho de administração da Unidade Local de Saúde (ULS) do Algarve, mais de um mês depois da exoneração de Tiago Botelho. Num comunicado, a estrutura sindical afirma que a demora está a criar um «vazio de liderança» e a agravar as condições de trabalho e a…",
-      "image": ""
-    },
-    {
       "title": "Pacto para a Saúde. Coordenador do relatório aponta \"desalinhamento entre as necessidades e respostas\"",
       "url": "https://www.rtp.pt/noticias/pais/pacto-para-a-saude-coordenador-do-relatorio-aponta-desalinhamento-entre-as-necessidades-e-respostas_n1784928",
       "source": "RTP Notícias",
@@ -88,112 +96,104 @@
       "publishedAt": "2026-12-11T11:17:28Z",
       "description": "Uma das principais propostas é a criação de um Registo de Saúde Eletrónico Único Nacional, para utentes e profissionais de saúde.",
       "image": "https://cdn-images.rtp.pt/icm/noticias/images/fe/fe1da748db229c353d2be342e4facfa5.jpg?w=350&q=50&auto=format"
-    },
-    {
-      "title": "Júri anula provas de médicos apanhados a usar IA em prova nacional e remete factos ao MP",
-      "url": "https://www.rtp.pt/noticias/pais/juri-anula-provas-de-medicos-apanhados-a-usar-ia-em-prova-nacional-e-remete-factos-ao-mp_n1784615",
-      "source": "RTP Notícias",
-      "publishedAt": "2026-12-10T17:47:14Z",
-      "description": "O júri anulou as provas dos dois médicos apanhados a usar óculos com Inteligência Artificial (IA) durante a Prova Nacional de Acesso (PNA) à formação especializada e remeteu os factos ao Ministério Público (MP), indicou hoje a ACSS.",
-      "image": "https://cdn-images.rtp.pt/icm/noticias/images/60/605512087223475d6ea9669ba4764fd5.jpg?w=350&q=50&auto=format"
     }
   ],
   "world": [
     {
-      "title": "Brasil cumprimenta novo primeiro-ministro de Israel e espera a retomada do “dialógo e cooperação\"",
-      "url": "https://pt.euronews.com/2026/12/12/brasil-cumprimenta-eisenkot-como-novo-primeiro-ministro-de-israel-e-espera-a-retomada-do-d",
-      "source": "Euronews",
-      "publishedAt": "2026-12-12T10:50:53Z",
-      "description": "O Governo do Brasil manifestou, na sexta-feira, disponibilidade para “retomar o diálogo” com Israel sob a liderança do novo primeiro-ministro e pede a Gadi Eisenkot que tome medidas concretas para instaurar a paz na região.",
-      "image": "https://images.euronews.com/articles/stories/10/03/16/63/1200x675_cmsv2_231612ff-80e4-520f-ad49-b9c5a3f8e934-10031663.jpg"
-    },
-    {
-      "title": "Lecornu enfrenta mais duas moções de censura ao usar mecanismo para contornar Parlamento",
-      "url": "https://www.rtp.pt/noticias/mundo/lecornu-enfrenta-mais-duas-mocoes-de-censura-ao-usar-mecanismo-para-contornar-parlamento_n1785006",
+      "title": "\"Revoltem-se\". Netanyahu exorta israelitas a \"fazerem ouvir a sua voz\" contra o novo Governo",
+      "url": "https://www.rtp.pt/noticias/mundo/revoltem-se-netanyahu-exorta-israelitas-a-fazerem-ouvir-a-sua-voz-contra-o-novo-governo_n1785132",
       "source": "RTP Notícias",
-      "publishedAt": "2026-12-12T10:43:22Z",
-      "description": "O primeiro-ministro francês, Sébastien Lecornu, sobreviveu a duas moções de censura, mas voltará a ser alvo destas, após recorrer novamente ao mecanismo constitucional que permite aprovar leis sem votação no Parlamento.",
-      "image": "https://cdn-images.rtp.pt/icm/noticias/images/83/831de4dd319c1b1f87edc04a89cbda69.JPG?w=350&q=50&auto=format"
+      "publishedAt": "2026-12-12T22:18:44Z",
+      "description": "O ex-primeiro-ministro israelita, Benjamin Netanyahu, pediu, este sábado, aos israelitas que \"façam ouvir a sua voz\" contra o novo Governo, enquanto milhares de pessoas responderam ao seu apelo para se manifestarem em Telavive.",
+      "image": "https://cdn-images.rtp.pt/icm/noticias/images/83/8305901018d655398af8aec76f86f994.jpg?w=350&q=50&auto=format"
     },
     {
-      "title": "EUA registam 900 novos casos de sarampo numa semana",
-      "url": "https://www.rtp.pt/noticias/mundo/eua-registam-900-novos-casos-de-sarampo-numa-semana_n1785007",
+      "title": "Ucrânia. Zelensky propõe mais três dias de tréguas",
+      "url": "https://www.rtp.pt/noticias/mundo/ucrania-zelensky-propoe-mais-tres-dias-de-treguas_v1785121",
       "source": "RTP Notícias",
-      "publishedAt": "2026-12-12T10:40:45Z",
-      "description": "Os Estados Unidos registaram quase 900 novos casos de sarampo em uma semana, quando se acelerou a propagação do vírus no país, que já tem oito mil infetados em 2026, quase 3,5 vezes o total de 2025.",
-      "image": "https://cdn-images.rtp.pt/icm/noticias/images/73/730cc681cc486e992307437dd3fc4a75.jpg?w=350&q=50&auto=format"
+      "publishedAt": "2026-12-12T20:44:47Z",
+      "description": "A Ucrânia propõe mais três dias de tréguas ao acordo anunciado pelos Estados Unidos e Rússia.",
+      "image": "https://cdn-images.rtp.pt/icm/images/73/7356dccf540eb197acbf180af8cdaab5_N.jpg?"
     },
     {
-      "title": "Zelensky promete resposta a atentado em Kiev com \"ligações à Rússia\"",
-      "url": "https://www.rtp.pt/noticias/mundo/zelensky-promete-resposta-a-atentado-em-kiev-com-ligacoes-a-russia_n1785008",
+      "title": "Explosões na Sérvia. População viveu momentos de pânico",
+      "url": "https://www.rtp.pt/noticias/mundo/explosoes-na-servia-populacao-viveu-momentos-de-panico_v1785119",
       "source": "RTP Notícias",
-      "publishedAt": "2026-12-12T10:35:47Z",
-      "description": "O Presidente ucraniano, Volodymyr Zelensky, afirmou que o suspeito mentor do atentado com carro armadilhado que matou quatro pessoas, incluindo um alto oficial do exército, sexta-feira em Kiev, tinha ligações à Rússia, e prometeu uma resposta.",
-      "image": "https://cdn-images.rtp.pt/icm/noticias/images/61/61cd440771da23ec16bdc608437a1388.JPG?w=350&q=50&auto=format"
+      "publishedAt": "2026-12-12T20:34:47Z",
+      "description": "Há casas destruídas, vítimas nos hospitais e uma população em choque que não sabe sequer se pode regressar a casa.",
+      "image": "https://cdn-images.rtp.pt/icm/images/f9/f9525f330073cf4d633cca8a54dd4bd5_N.jpg?"
     },
     {
-      "title": "UE avalia novo governo de Israel para possível redefinição das relações",
-      "url": "https://pt.euronews.com/2026/12/12/ue-avalia-novo-governo-de-israel-para-possivel-redefinicao-das-relacoes",
+      "title": "Milhares protestam contra a extrema-direita na Alemanha. Manifestantes pedem proibição da AfD",
+      "url": "https://pt.euronews.com/2026/12/12/milhares-protestam-contra-a-extrema-direita-na-alemanha-manifestantes-pedem-proibicao-da-a",
       "source": "Euronews",
-      "publishedAt": "2026-12-12T10:23:45Z",
-      "description": "A UE espera que o governo de Gadi Eisenkot reduza as tensões pós-Netanyahu. Bruxelas quer a entrada de ajuda em Gaza e travar a violência dos colonos, o que poderá aliviar restrições comerciais aos colonatos. Ministros da UE debatem mudança na segunda-feira.",
-      "image": "https://images.euronews.com/articles/stories/10/03/09/69/1200x675_cmsv2_23661d39-554b-507e-ab75-6ac3daf08984-10030969.jpg"
+      "publishedAt": "2026-12-12T17:56:44Z",
+      "description": "Após a eleição do primeiro-ministro-presidente da AfD na Alemanha, multiplicam-se os protestos. Este sábado, houve manifestações em mais de 40 cidades, contra o “extremismo de direita” e a favor da \"proteção da democracia”.",
+      "image": "https://images.euronews.com/articles/stories/10/03/17/24/1200x675_cmsv2_19a764e4-364a-56c8-822d-099d5a698718-10031724.jpg"
     },
     {
-      "title": "Supremo Tribunal suspende proteção a imigrantes sujeitos a deportação",
-      "url": "https://www.rtp.pt/noticias/mundo/supremo-tribunal-suspende-protecao-a-imigrantes-sujeitos-a-deportacao_n1785013",
-      "source": "RTP Notícias",
-      "publishedAt": "2026-12-12T10:19:34Z",
-      "description": "O Supremo Tribunal dos Estados Unidos suspendeu temporariamente uma decisão que restaurava a proteção de centenas de milhares de migrantes venezuelanos sujeitos a ordens de deportação.",
-      "image": "https://cdn-images.rtp.pt/noticias/images/default_rtpnoticias.png?w=350&q=50&auto=format"
-    },
-    {
-      "title": "Separatista catalão Puigdemont regressa a Espanha após nove anos de autoexílio",
-      "url": "https://pt.euronews.com/2026/12/12/separatista-catalao-puigdemont-regressa-a-espanha-apos-nove-anos-de-autoexilio",
+      "title": "De Lisboa a Roma, protestos contra o custo de vida e falta de habitação voltam às ruas",
+      "url": "https://pt.euronews.com/2026/12/12/de-lisboa-a-roma-protestos-contra-o-custo-de-vida-e-falta-de-habitacao-voltam-as-ruas",
       "source": "Euronews",
-      "publishedAt": "2026-12-12T10:19:21Z",
-      "description": "O ex-presidente catalão descolou às 8h32 para regressar a Espanha, já sem mandado de detenção relacionado com o «procés». No avião, acompanham-no a sua mulher e as duas filhas, além de vários jornalistas. A aterragem em Barcelona está prevista para as 10h30.",
-      "image": "https://images.euronews.com/articles/stories/10/03/16/68/1200x675_cmsv2_50351d53-5dc5-540a-a174-43cde3965bd7-10031668.jpg"
+      "publishedAt": "2026-12-12T17:14:57Z",
+      "description": "Em Portugal, a plataforma Casa para Viver retomou a luta contra o custo de vida e a falta de habitação com uma manifestação que levou milhares de pessoas às ruas do Porto, Coimbra e Lisboa. Em Itália, a capital Roma, foi palco de protestos semelhantes, mas com alguma tensão com a polícia.",
+      "image": "https://images.euronews.com/articles/stories/10/03/17/25/1200x675_cmsv2_d765ac14-6b75-5a0a-b5e2-a27e1e419994-10031725.jpg"
     },
     {
-      "title": "Maryland declara estado de emergência devido a ciberataques nos EUA",
-      "url": "https://www.rtp.pt/noticias/mundo/maryland-declara-estado-de-emergencia-devido-a-ciberataques-nos-eua_n1785000",
-      "source": "RTP Notícias",
-      "publishedAt": "2026-12-12T09:32:29Z",
-      "description": "O Estado norte-americano de Maryland tornou-se hoje o primeiro a declarar emergência em resposta a uma série de ciberataques dirigidos, em particular, ao sistema do serviço público de emprego.",
-      "image": "https://cdn-images.rtp.pt/noticias/images/default_rtpnoticias.png?w=350&q=50&auto=format"
-    },
-    {
-      "title": "Trump dá 90 dias ao Governo para rastrear vulnerabilidades após ciberataques",
-      "url": "https://www.rtp.pt/noticias/mundo/trump-da-90-dias-ao-governo-para-rastrear-vulnerabilidades-apos-ciberataques_n1785014",
-      "source": "RTP Notícias",
-      "publishedAt": "2026-12-12T09:31:32Z",
-      "description": "O presidente norte-americano, Donald Trump, estabeleceu na sexta-feira um prazo de 90 dias para que os órgãos civis do Governo federal avaliem os riscos de intrusão nos seus sistemas acessíveis através da internet, segundo um memorando da Casa Branca.",
-      "image": "https://cdn-images.rtp.pt/icm/noticias/images/e2/e251494bdb16d9c36cc554a252a62f60.JPG?w=350&q=50&auto=format"
-    },
-    {
-      "title": "Sérvia: explosão em fábrica de explosivos perto de Belgrado provoca mortes e centenas de feridos",
-      "url": "https://pt.euronews.com/video/2026/12/12/servia-explosao-em-fabrica-de-explosivos-perto-de-belgrado-provoca-mortes-e-centenas-de-fe",
+      "title": "Notícias do dia | 12 de dezembro 2026 - Noite",
+      "url": "https://pt.euronews.com/video/2026/12/12/noticias-do-dia-12-de-dezembro-2026-noite",
       "source": "Euronews",
-      "publishedAt": "2026-12-12T08:51:01Z",
-      "description": "Uma série de explosões numa fábrica de explosivos perto de Belgrado destruiu grande parte da localidade, obrigou moradores a evacuar e deixou muitos feridos, temendo‑se mortes",
-      "image": "https://images.euronews.com/articles/stories/10/03/16/70/1200x675_cmsv2_83dda785-6c99-5d4b-9ac4-14dde67ecbb6-10031670.jpg"
-    },
-    {
-      "title": "Explosão numa fábrica de munições perto de Belgrado deixa pelo menos 700 feridos",
-      "url": "https://pt.euronews.com/2026/12/12/explosao-numa-fabrica-de-municoes-perto-de-belgrado-deixa-pelo-menos-700-feridos",
-      "source": "Euronews",
-      "publishedAt": "2026-12-12T08:41:24Z",
-      "description": "Pelo menos 700 pessoas ficaram feridas numa explosão numa fábrica de munições perto de Belgrado, capital da Sérvia. As autoridades pedem aos residentes que evacuem a zona.",
-      "image": "https://images.euronews.com/articles/stories/10/03/16/48/1200x675_cmsv2_62f1da5b-7b4d-5120-b2b0-c8e7bbd6f626-10031648.jpg"
-    },
-    {
-      "title": "Notícias do dia | 12 de dezembro 2026 - Manhã",
-      "url": "https://pt.euronews.com/video/2026/12/12/noticias-do-dia-12-de-dezembro-2026-manha",
-      "source": "Euronews",
-      "publishedAt": "2026-12-12T06:00:20Z",
+      "publishedAt": "2026-12-12T17:00:35Z",
       "description": "Fique a par das notícias mais importantes de toda a Europa e não só, a 12 de dezembro de 2026 - últimas notícias, notícias de última hora, mundo, negócios, entretenimento, política, cultura, viagens.",
       "image": "https://images.euronews.com/articles/stories/10/03/16/35/1200x675_cmsv2_4d70169d-026d-597a-9079-e1fcf7257495-10031635.jpg"
+    },
+    {
+      "title": "Governo belga cai após o rei aceitar demissão do primeiro-ministro Bart de Wever",
+      "url": "https://pt.euronews.com/2026/12/12/governo-belga-cai-apos-o-rei-aceitar-demissao-do-primeiro-ministro-bart-de-wever",
+      "source": "Euronews",
+      "publishedAt": "2026-12-12T16:17:11Z",
+      "description": "De Wever já se ofereceu para se demitir por não conseguir um novo orçamento com os parceiros de coligação, mas o rei Filipe rejeitou e o primeiro-ministro deu-se até ao fim do ano para conseguir um acordo.",
+      "image": "https://images.euronews.com/articles/stories/10/03/18/23/1200x675_cmsv2_564768d7-18fe-5280-99a5-950384b3c285-10031823.jpg"
+    },
+    {
+      "title": "Itália e Alemanha: protestos em Roma e Berlim contra governo italiano e extrema-direita na Alemanha",
+      "url": "https://pt.euronews.com/video/2026/12/12/italia-e-alemanha-protestos-em-roma-e-berlim-contra-governo-italiano-e-extrema-direita-na",
+      "source": "Euronews",
+      "publishedAt": "2026-12-12T16:10:19Z",
+      "description": "Milhares saíram às ruas de Roma e Berlim para protestar contra o governo de Giorgia Meloni em Itália e a eleição do primeiro líder de extrema-direita de um estado alemão desde a Segunda Guerra Mundial.",
+      "image": "https://images.euronews.com/articles/stories/10/03/19/54/1200x675_cmsv2_842ced8d-2c4a-52b5-a964-60ea5279dedc-10031954.jpg"
+    },
+    {
+      "title": "Espanha: aplauso de pé a Puigdemont no regresso ao parlamento catalão",
+      "url": "https://pt.euronews.com/video/2026/12/12/espanha-aplauso-de-pe-a-puigdemont-no-regresso-ao-parlamento-catalao",
+      "source": "Euronews",
+      "publishedAt": "2026-12-12T14:59:25Z",
+      "description": "Carlos Puigdemont, líder independentista catalão, regressou a Barcelona em 12 de dezembro de 2026, nove anos após fugir do país, e voltou a defender a independência num discurso ao parlamento regional",
+      "image": "https://images.euronews.com/articles/stories/10/03/18/99/1200x675_cmsv2_755343cd-1efc-5283-827d-dd2c66bed43a-10031899.jpg"
+    },
+    {
+      "title": "Sobe para 55 o número de mortos em ataque saudita no norte do Iémen",
+      "url": "https://www.rtp.pt/noticias/guerra-no-medio-oriente/sobe-para-55-o-numero-de-mortos-em-ataque-saudita-no-norte-do-iemen_n1785060",
+      "source": "RTP Notícias",
+      "publishedAt": "2026-12-12T14:46:57Z",
+      "description": "O número de mortos do ataque de sexta-feira perpetrado pela coligação militar saudita a uma prisão no norte do Iémen subiu de 32 para 55 e o de feridos de 23 para 27, indica hoje um novo balanço oficial.",
+      "image": "https://cdn-images.rtp.pt/noticias/images/default_rtpnoticias.png?w=350&q=50&auto=format"
+    },
+    {
+      "title": "Governo belga cai. Rei aceita demissão do primeiro-ministro Bart De Wever",
+      "url": "https://www.rtp.pt/noticias/mundo/governo-belga-cai-rei-aceita-demissao-do-primeiro-ministro-bart-de-wever_n1785055",
+      "source": "RTP Notícias",
+      "publishedAt": "2026-12-12T14:17:15Z",
+      "description": "O primeiro-ministro conservador Bart De Wever desistiu do cargo devido à falta de consenso dentro da sua coligação sobre as negociações orçamentais.",
+      "image": "https://cdn-images.rtp.pt/icm/noticias/images/63/636a0de806c346fa0602c8db4a38388c.JPG?w=350&q=50&auto=format"
+    },
+    {
+      "title": "Localizados os corpos dos três portugueses desaparecidos na Galiza",
+      "url": "https://www.rtp.pt/noticias/mundo/localizados-os-corpos-dos-tres-portugueses-desaparecidos-na-galiza_n1785037",
+      "source": "RTP Notícias",
+      "publishedAt": "2026-12-12T13:14:24Z",
+      "description": "A Guarda Civil confirmou que os corpos dos três portugueses desaparecidos na Galiza foram encontrados dentro da aeronave, que foi localizada a 76 metros de profundidade.",
+      "image": "https://cdn-images.rtp.pt/icm/noticias/images/cc/ccc975b9a6b6d75125b9a7d779021d8e.jpg?w=350&q=50&auto=format"
     }
   ]
 }
