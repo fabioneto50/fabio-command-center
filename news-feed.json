@@ -1,6 +1,86 @@
 {
-  "updatedAt": "2026-12-14T07:56:46.161212Z",
+  "updatedAt": "2026-12-15T05:11:24.282788Z",
   "health": [
+    {
+      "title": "Tratamento pioneiro no Hospital de Santa Maria reduz idas às urgências",
+      "url": "https://www.rtp.pt/noticias/pais/tratamento-pioneiro-no-hospital-de-santa-maria-reduz-idas-as-urgencias_v1785488",
+      "source": "RTP Notícias",
+      "publishedAt": "2026-12-14T21:07:47Z",
+      "description": "O programa trata e monitoriza pessoas com Doença Pulmonar Obstrutiva Crónica de alto risco e assegura o acompanhamento dos doentes à distância, através de uma plataforma digital.",
+      "image": "https://cdn-images.rtp.pt/icm/images/9b/9bdac4dd8f73ec77f494d986a870678d_N.jpg?"
+    },
+    {
+      "title": "Governo dos Açores vai nomear nova administração para o hospital de Ponta Delgada",
+      "url": "https://healthnews.pt/2026/12/14/424836/",
+      "source": "HealthNews",
+      "publishedAt": "2026-12-14T18:59:42Z",
+      "description": "A secretária regional da Saúde dos Açores, Mónica Seidi, anunciou esta segunda-feira que o conselho de administração do Hospital do Divino Espírito Santo (HDES), em Ponta Delgada, não será reconduzido. A decisão foi comunicada numa conferência de imprensa, em Angra do Heroísmo.",
+      "image": ""
+    },
+    {
+      "title": "Enfermeiros de Águeda pressionados a conduzir viaturas de serviço",
+      "url": "https://healthnews.pt/2026/12/14/enfermeiros-de-agueda-pressionados-a-conduzir-viaturas-de-servico/",
+      "source": "HealthNews",
+      "publishedAt": "2026-12-14T15:18:57Z",
+      "description": "O Sindicato dos Enfermeiros denuncia que profissionais de apoio domiciliário do Centro de Saúde de Águeda, na ULS da Região de Aveiro, estão a ser ameaçados de substituição se recusarem conduzir viaturas institucionais. A situação levou a participações à Ordem dos Enfermeiros e à Inspeção Geral das Atividades Económicas",
+      "image": ""
+    },
+    {
+      "title": "IPST alerta para quebra na frequência de dádivas e aposta em fidelizar jovens dadores",
+      "url": "https://healthnews.pt/2026/12/14/ipst-alerta-para-quebra-na-frequencia-de-dadivas-e-aposta-em-fidelizar-jovens-dadores/",
+      "source": "HealthNews",
+      "publishedAt": "2026-12-14T15:10:27Z",
+      "description": "A presidente do Instituto Português do Sangue e da Transplantação, Antónia Escoval, alertou hoje para a diminuição do número de dádivas por dador na última década e defendeu uma renovação geracional, com fidelização dos jovens entre os 18 e os 24 anos que fazem a primeira dádiva mas nem sempre regressam",
+      "image": ""
+    },
+    {
+      "title": "Sustentabilidade do SNS exige avaliar o custo de não tratar, defende Plataforma Saúde em Diálogo",
+      "url": "https://healthnews.pt/2026/12/14/sustentabilidade-do-sns-exige-avaliar-o-custo-de-nao-tratar-defende-plataforma-saude-em-dialogo/",
+      "source": "HealthNews",
+      "publishedAt": "2026-12-14T15:06:44Z",
+      "description": "A Plataforma Saúde em Diálogo defende que a sustentabilidade do Serviço Nacional de Saúde não pode ser discutida apenas pela despesa. Jaime Melancia alertou, na conferência anual da plataforma, que é preciso contabilizar o custo de não tratar, de tratar tarde ou de tratar menos bem, e ouvir de facto as associações de doentes",
+      "image": ""
+    },
+    {
+      "title": "Pacto em Saúde quer reduzir desigualdades",
+      "url": "https://www.rtp.pt/noticias/pais/pacto-em-saude-quer-reduzir-desigualdades_v1785403",
+      "source": "RTP Notícias",
+      "publishedAt": "2026-12-14T13:48:47Z",
+      "description": "As associações de doentes esperam que o Pacto em Saúde também garanta uma maior participação dos doentes nas políticas de saúde. <br />",
+      "image": "https://cdn-images.rtp.pt/icm/images/98/98351726feb025f78d648d79e92691d4_N.jpg?"
+    },
+    {
+      "title": "Hospitais com mais cirurgias e consultas, menos internamentos e urgências em 2025",
+      "url": "https://healthnews.pt/2026/12/14/hospitais-com-mais-cirurgias-e-consultas-menos-internamentos-e-urgencias-em-2025/",
+      "source": "HealthNews",
+      "publishedAt": "2026-12-14T13:45:42Z",
+      "description": "Os hospitais portugueses realizaram 1,3 milhões de cirurgias e 24,3 milhões de consultas em 2025, mais 1,4% e 1,5% do que em 2024, enquanto os internamentos caíram 1,1% e os atendimentos nas urgências desceram 6,4%, segundo dados provisórios do INE",
+      "image": ""
+    },
+    {
+      "title": "Bombarral exige fim dos adiamentos e construção urgente do hospital do Oeste",
+      "url": "https://healthnews.pt/2026/12/14/bombarral-exige-fim-dos-adiamentos-e-construcao-urgente-do-hospital-do-oeste/",
+      "source": "HealthNews",
+      "publishedAt": "2026-12-14T13:41:24Z",
+      "description": "A Assembleia Municipal do Bombarral aprovou uma moção a exigir ao Governo o fim dos adiamentos e a construção urgente do novo hospital do Oeste, repudiando a exclusão do projeto do Orçamento do Estado para 2027 e pedindo critérios, localização e calendário",
+      "image": ""
+    },
+    {
+      "title": "Leiria: três mil assinaturas contra linhas de alta tensão sobre casas",
+      "url": "https://healthnews.pt/2026/12/14/leiria-tres-mil-assinaturas-contra-linhas-de-alta-tensao-sobre-casas/",
+      "source": "HealthNews",
+      "publishedAt": "2026-12-14T13:38:07Z",
+      "description": "Cerca de três mil pessoas subscreveram uma petição contra a reposição de duas linhas de muito alta tensão destruídas pela depressão Kristin sobre habitações em Santa Eufémia e Caranguejeira, no concelho de Leiria, exigindo um traçado alternativo e negociação urgente com o Governo e a REN",
+      "image": ""
+    },
+    {
+      "title": "Moçambique precisa de 171 milhões de euros para reforçar combate ao cancro até 2059",
+      "url": "https://healthnews.pt/2026/12/14/mocambique-precisa-de-171-milhoes-de-euros-para-reforcar-combate-ao-cancro-ate-2059/",
+      "source": "HealthNews",
+      "publishedAt": "2026-12-14T13:30:39Z",
+      "description": "O Ministério da Saúde moçambicano estima em 11,8 mil milhões de meticais o investimento adicional necessário para expandir os serviços oncológicos até 2059, ano em que a cobertura deverá crescer pelo menos um ponto percentual anualmente. A responsável pelo Programa Nacional de Controlo do Cancro alertou para a concentração dos serviços em Maputo, Beira e Nampula",
+      "image": ""
+    },
     {
       "title": "Médicos tarefeiros recusam ser bode expiatório dos problemas do SNS",
       "url": "https://www.rtp.pt/noticias/pais/medicos-tarefeiros-recusam-ser-bode-expiatorio-dos-problemas-do-sns_v1785177",
@@ -10,190 +90,110 @@
       "image": "https://cdn-images.rtp.pt/icm/images/93/936469cc259c0c1781fe7dc85923d2de_N.jpg?"
     },
     {
-      "title": "Portugal quer dar maior atenção a conflitos menos visíveis na ONU",
-      "url": "https://healthnews.pt/2026/12/13/portugal-quer-dar-maior-atencao-a-conflitos-menos-visiveis-na-onu/",
-      "source": "HealthNews",
-      "publishedAt": "2026-12-13T09:46:43Z",
-      "description": "Portugal regressa em janeiro ao Conselho de Segurança das Nações Unidas (ONU), como membro não permanente, para um mandato de dois anos. Será a quarta vez que o país integra o órgão, onde pretende defender que nenhum conflito deve ser considerado menos importante do que outro.",
-      "image": ""
-    },
-    {
-      "title": "Formar quem vai levar a inteligência artificial até ao doente",
-      "url": "https://healthnews.pt/2026/12/13/formar-quem-vai-levar-a-inteligencia-artificial-ate-ao-doente/",
-      "source": "HealthNews",
-      "publishedAt": "2026-12-13T09:19:51Z",
-      "description": "Jorge Mendes Professor e Investigador da NOVA Medical School | Faculdade de Ciências Médicas da Universidade Nova de Lisboa",
-      "image": ""
-    },
-    {
-      "title": "Bastonária dos Biólogos quer agenda «Uma Só Saúde» coordenada no topo do Governo",
-      "url": "https://healthnews.pt/2026/12/13/bastonaria-dos-biologos-quer-agenda-uma-so-saude-coordenada-no-topo-do-governo/",
-      "source": "HealthNews",
-      "publishedAt": "2026-12-13T08:49:46Z",
-      "description": "Casas degradadas, minas, aterros e pesticidas são alguns dos exemplos que Maria de Jesus da Silva Fernandes dá para mostrar até que ponto a qualidade do ambiente pesa na saúde. Em entrevista exclusiva, a bastonária da Ordem dos Biólogos lembra que a saúde ainda está muito ligada à doença e à cura. A saúde ambiental, pelo contrário, atua antes de a doença aparecer.",
-      "image": ""
-    },
-    {
-      "title": "ANEPC prepara transferência de verbas em atraso para associações humanitárias",
-      "url": "https://healthnews.pt/2026/12/13/anepc-prepara-transferencia-de-verbas-em-atraso-para-associacoes-humanitarias/",
-      "source": "HealthNews",
-      "publishedAt": "2026-12-13T08:18:21Z",
-      "description": "O secretário de Estado da Proteção Civil, Rui Rocha, afirmou no sábado que a Autoridade Nacional de Emergência e Proteção Civil (ANEPC) prevê regularizar, na próxima semana, cerca de 30 milhões de euros em dívida às associações humanitárias.",
-      "image": ""
-    },
-    {
-      "title": "Bombeiros pedem ao Governo decisões sobre proteção civil e carreiras",
-      "url": "https://healthnews.pt/2026/12/13/bombeiros-pedem-ao-governo-decisoes-sobre-protecao-civil-e-carreiras/",
-      "source": "HealthNews",
-      "publishedAt": "2026-12-13T07:57:03Z",
-      "description": "O presidente da Liga dos Bombeiros Portugueses (LBP), António Nunes, considera que o Governo tem cada vez menos tempo para responder às reivindicações do setor e pede que acelere a aprovação dos documentos em negociação, em particular da lei orgânica da Autoridade Nacional de Emergência e Proteção Civil (ANEPC).",
-      "image": ""
-    },
-    {
-      "title": "Casa de banho adaptada no Wonderland reforça inclusão de pessoas com ostomia",
-      "url": "https://healthnews.pt/2026/12/13/casa-de-banho-adaptada-no-wonderland-reforca-inclusao-de-pessoas-com-ostomia/",
-      "source": "HealthNews",
-      "publishedAt": "2026-12-13T07:25:33Z",
-      "description": "O Wonderland Lisboa disponibiliza, nesta edição, uma casa de banho adaptada às necessidades das pessoas com ostomia. A iniciativa decorre até 3 de janeiro, no Parque Eduardo VII, em Lisboa, e pretende facilitar os cuidados de higiene durante a visita ao evento.",
-      "image": ""
-    },
-    {
-      "title": "Disparidade na pobreza entre pessoas com e sem deficiência aumenta",
-      "url": "https://healthnews.pt/2026/12/13/disparidade-na-pobreza-entre-pessoas-com-e-sem-deficiencia-aumenta/",
-      "source": "HealthNews",
-      "publishedAt": "2026-12-13T07:05:46Z",
-      "description": "O desemprego e a pobreza continuam a afetar de forma desproporcionada as pessoas com deficiência em Portugal. A conclusão consta da 10.ª edição do relatório anual «Pessoas com Deficiência em Portugal – Indicadores de Direitos Humanos 2026», apresentado a 10 de dezembro pelo Observatório da Deficiência e Direitos Humanos (ODDH), do Instituto Superior de Ciências Sociais e…",
-      "image": ""
-    },
-    {
-      "title": "O Pacto da Saúde 2030!",
-      "url": "https://healthnews.pt/2026/12/13/o-pacto-da-saude-2030/",
-      "source": "HealthNews",
-      "publishedAt": "2026-12-13T07:00:33Z",
-      "description": "Sérgio Serra: Coordenador de Enfermagem - Inválidos do Comércio; RN, PGDip e MSc em Gestão dos Serviços de Saúde; Especialista em Enfermagem; Formador Nacional; Gerontologia e Políticas de Saúde",
-      "image": ""
-    },
-    {
       "title": "Associação diz que relatório sobre Pacto para a Saúde prova que tarefeiros não são problema",
       "url": "https://www.rtp.pt/noticias/pais/associacao-diz-que-relatorio-sobre-pacto-para-a-saude-prova-que-tarefeiros-nao-sao-problema_n1785065",
       "source": "RTP Notícias",
       "publishedAt": "2026-12-12T15:25:23Z",
       "description": "Os representantes dos médicos tarefeiros disseram hoje ser parte da solução e não o problema no setor da saúde, apontando que o relatório base para o futuro Pacto da Saúde afasta uma alegada vantagem económica neste tipo de serviços.",
       "image": "https://cdn-images.rtp.pt/noticias/images/default_rtpnoticias.png?w=350&q=50&auto=format"
-    },
-    {
-      "title": "Pacto para a Saúde. \"Contrato geração\" no SNS quer reter 80% dos médicos",
-      "url": "https://www.rtp.pt/noticias/pais/pacto-para-a-saude-contrato-geracao-no-sns-quer-reter-80-dos-medicos_v1785049",
-      "source": "RTP Notícias",
-      "publishedAt": "2026-12-12T13:44:47Z",
-      "description": "O coordenador do Pacto para a Saúde defende um comando unificado no setor sem a Direção Executiva do SNS, que considera ineficaz.",
-      "image": "https://cdn-images.rtp.pt/icm/noticias/images/15/15ea6108608aa734d331d633731d584a.jpg?w=350&q=50&auto=format"
-    },
-    {
-      "title": "Pacto para a Saúde. Coordenador do relatório aponta \"desalinhamento entre as necessidades e respostas\"",
-      "url": "https://www.rtp.pt/noticias/pais/pacto-para-a-saude-coordenador-do-relatorio-aponta-desalinhamento-entre-as-necessidades-e-respostas_n1784928",
-      "source": "RTP Notícias",
-      "publishedAt": "2026-12-11T18:12:05Z",
-      "description": "Adalberto Campos Fernandes pede um consenso alargado em torno do Pacto para a Saúde, afirmando que se os partidos políticos falharem um entendimento, volta a falhar a resposta na saúde.",
-      "image": "https://cdn-images.rtp.pt/icm/noticias/images/85/8579bb89e143006a8effc1574a02369d.jpg?w=350&q=50&auto=format"
     }
   ],
   "world": [
     {
-      "title": "Estados Unidos: cimeira do G20 em Miami deixa guerra na Ucrânia fora da agenda oficial",
-      "url": "https://pt.euronews.com/2026/12/14/estados-unidos-cimeira-do-g20-em-miami-deixa-guerra-na-ucrania-fora-da-agenda-oficial",
-      "source": "Euronews",
-      "publishedAt": "2026-12-14T07:54:02Z",
-      "description": "Bom dia. Angela Skujins assina a newsletter: diplomacia de golfe de Trump, foto embaraçosa no G20, Bruxelas e Jerusalém, UE a conter o peso económico de Pequim.",
-      "image": "https://images.euronews.com/articles/stories/10/03/32/22/1200x675_cmsv2_ae70b72d-b1e6-5fad-aee5-0afc4fb8c8da-10033222.jpg"
-    },
-    {
-      "title": "Coreia do Sul: Trump e Kim “sentem necessidade” de novo encontro, diz Lee",
-      "url": "https://pt.euronews.com/2026/12/14/coreia-do-sul-trump-e-kim-sentem-necessidade-de-novo-encontro-diz-lee",
-      "source": "Euronews",
-      "publishedAt": "2026-12-14T07:51:25Z",
-      "description": "O presidente dos EUA fez repetidas tentativas de aproximação a Kim antes da viagem à China em novembro, mas ficaram sem resposta",
-      "image": "https://images.euronews.com/articles/stories/10/03/31/40/1200x675_cmsv2_0f5bf798-5f39-5be3-b034-0e37ee450b57-10033140.jpg"
-    },
-    {
-      "title": "Houthis acusam Arábia Saudita de ataque que matou sete em hospital",
-      "url": "https://www.rtp.pt/noticias/guerra-no-medio-oriente/houthis-acusam-arabia-saudita-de-ataque-que-matou-sete-em-hospital_n1785309",
+      "title": "\"Paz nunca é obra apenas de uma pessoa\". Guterres homenageado em fim de mandato",
+      "url": "https://www.rtp.pt/noticias/mundo/paz-nunca-e-obra-apenas-de-uma-pessoa-guterres-homenageado-em-fim-de-mandato_v1785500",
       "source": "RTP Notícias",
-      "publishedAt": "2026-12-14T07:50:22Z",
-      "description": "Pelo menos sete pessoas morreram hoje e nove ficaram feridas num bombardeamento contra um hospital no oeste do Iémen, disseram os Houthis, que atribuíram o ataque à Arábia Saudita.",
-      "image": "https://cdn-images.rtp.pt/icm/noticias/images/a1/a17bb64c18a9a968dbc69957f83988b4?w=350&q=50&rect=0,0,1200,658&auto=format"
+      "publishedAt": "2026-12-15T00:35:47Z",
+      "description": "O secretário-geral das Nações Unidas alertou esta segunda-feira que a paz nunca é o trabalho de apenas uma pessoa.",
+      "image": "https://cdn-images.rtp.pt/icm/images/76/763fc361ac0b33b11fb330cdd74233c3_N.jpg?"
     },
     {
-      "title": "Estados Unidos: Trump propõe Ivanka para embaixadora na ONU, mas ela recusa",
-      "url": "https://pt.euronews.com/2026/12/14/estados-unidos-trump-propoe-ivanka-para-embaixadora-na-onu-mas-ela-recusa",
-      "source": "Euronews",
-      "publishedAt": "2026-12-14T07:42:23Z",
-      "description": "Cargo de embaixador junto da ONU está vago desde que Mike Waltz foi escolhido para substituir Karoline Leavitt, que saiu do cargo de porta-voz em agosto",
-      "image": "https://images.euronews.com/articles/stories/10/03/31/87/1200x675_cmsv2_78743684-6a8d-539d-9ea4-1ead121aff9e-10033187.jpg"
-    },
-    {
-      "title": "Advogados moçambicanos pedem inquérito parlamentar e investigação à morte de 25 `naparamas`",
-      "url": "https://www.rtp.pt/noticias/mundo/advogados-mocambicanos-pedem-inquerito-parlamentar-e-investigacao-a-morte-de-25-naparamas_n1785308",
+      "title": "G20 em Miami. Trump assina acordos bilaterais com Vietname e Índia",
+      "url": "https://www.rtp.pt/noticias/mundo/g20-em-miami-trump-assina-acordos-bilaterais-com-vietname-e-india_n1785492",
       "source": "RTP Notícias",
-      "publishedAt": "2026-12-14T07:39:25Z",
-      "description": "A Ordem dos Advogados de Moçambique (OAM) pediu hoje uma investigação criminal independente às mortes, por militares, de pelo menos 25 supostos guerrilheiros `naparamas` em Cabo Delgado, defendendo ainda uma comissão parlamentar de inquérito para apurar responsabilidades.",
+      "publishedAt": "2026-12-14T22:03:48Z",
+      "description": "O presidente norte-americano assinou esta segunda-feira dois acordos bilaterais à margem da cimeira do G20, em Miami. O entendimento com Hanói prevê a eliminação de grande parte das tarifas no comércio entre os dois países. Segundo Trump, o acordo comercial com a Índia foi avaliado em 500 mil milhões de dólares e é o culminar de quase dois anos de negociações.",
+      "image": "https://cdn-images.rtp.pt/icm/noticias/images/06/06dbe8a8b48cc92fec00d39b8bfb2eab.JPG?w=350&q=50&auto=format"
+    },
+    {
+      "title": "Zelensky agradece a líderes do G20 resposta a intervenção de Putin sobre guerra",
+      "url": "https://www.rtp.pt/noticias/mundo/zelensky-agradece-a-lideres-do-g20-resposta-a-intervencao-de-putin-sobre-guerra_n1785490",
+      "source": "RTP Notícias",
+      "publishedAt": "2026-12-14T21:56:32Z",
+      "description": "O Presidente ucraniano, Volodymyr Zelensky, agradeceu hoje aos líderes presentes na cimeira do G20 em Miami (Estados Unidos) a resposta à intervenção do Presidente russo por videoconferência, em que Vladimir Putin procurou justificar a invasão militar da Ucrânia.",
+      "image": "https://cdn-images.rtp.pt/icm/noticias/images/69/695259261881894e27a5f19497987dc3.JPG?w=350&q=50&auto=format"
+    },
+    {
+      "title": "Guterres deixa ONU com \"coração apertado\" e \"sem ilusões\" sobre estado do mundo",
+      "url": "https://www.rtp.pt/noticias/mundo/guterres-deixa-onu-com-coracao-apertado-e-sem-ilusoes-sobre-estado-do-mundo_n1785491",
+      "source": "RTP Notícias",
+      "publishedAt": "2026-12-14T21:53:50Z",
+      "description": "O secretário-geral da ONU, António Guterres, admitiu hoje que deixa o cargo com \"o coração apertado\" e \"sem ilusões sobre o estado do mundo\", lamentando as divisões geopolíticas, a multiplicação de conflitos e a prevalência da impunidade.",
+      "image": "https://cdn-images.rtp.pt/icm/noticias/images/96/96918b22a9193745a7d5fe388d1b458d.JPG?w=350&q=50&auto=format"
+    },
+    {
+      "title": "ONU insiste que Guterres deixará cargo em 31 de dezembro mesmo sem sucessor",
+      "url": "https://www.rtp.pt/noticias/mundo/onu-insiste-que-guterres-deixara-cargo-em-31-de-dezembro-mesmo-sem-sucessor_n1785467",
+      "source": "RTP Notícias",
+      "publishedAt": "2026-12-14T21:36:38Z",
+      "description": "O porta-voz do secretário-geral da ONU insistiu hoje que António Guterres deixará o cargo em 31 de dezembro, mesmo que o seu sucessor ainda não tenha sido escolhido até lá.",
       "image": "https://cdn-images.rtp.pt/noticias/images/default_rtpnoticias.png?w=350&q=50&auto=format"
     },
     {
-      "title": "Falha global no Microsoft Azure provoca cancelamento de quase 300 voos na Índia",
-      "url": "https://www.rtp.pt/noticias/mundo/falha-global-no-microsoft-azure-provoca-cancelamento-de-quase-300-voos-na-india_n1785307",
+      "title": "União Africana lamenta exclusão da África do Sul da cimeira do G20",
+      "url": "https://www.rtp.pt/noticias/mundo/uniao-africana-lamenta-exclusao-da-africa-do-sul-da-cimeira-do-g20_n1785471",
       "source": "RTP Notícias",
-      "publishedAt": "2026-12-14T07:38:42Z",
-      "description": "A companhia aérea indiana IndiGo, a maior do país, cancelou hoje pelo menos 297 voos e registou atrasos em dezenas de outros devido a uma falha mundial nos serviços de computação em nuvem Microsoft Azure, informou a empresa.",
-      "image": "https://cdn-images.rtp.pt/icm/noticias/images/2f/2f1e7c439cef0c6a96b3617a1919954b.jpg?w=350&q=50&auto=format"
-    },
-    {
-      "title": "Taiwan considera cooperação militar com EUA essencial para paz no Indo-Pacífico",
-      "url": "https://www.rtp.pt/noticias/mundo/taiwan-considera-cooperacao-militar-com-eua-essencial-para-paz-no-indo-pacifico_n1785306",
-      "source": "RTP Notícias",
-      "publishedAt": "2026-12-14T07:38:25Z",
-      "description": "Notícia de RTP Notícias. Consulte o artigo na fonte original.",
+      "publishedAt": "2026-12-14T21:35:08Z",
+      "description": "O presidente em exercício da União Africana (UA) lamentou hoje a ausência da África do Sul na cimeira do G20, que decorre em Doral, nos Estados Unidos, após o Governo norte-americano ter excluído o país do encontro.",
       "image": "https://cdn-images.rtp.pt/noticias/images/default_rtpnoticias.png?w=350&q=50&auto=format"
     },
     {
-      "title": "Justiça sul-coreana confirma prisão de ex-ministro por imposição de lei marcial",
-      "url": "https://www.rtp.pt/noticias/mundo/justica-sul-coreana-confirma-prisao-de-ex-ministro-por-imposicao-de-lei-marcial_n1785297",
-      "source": "RTP Notícias",
-      "publishedAt": "2026-12-14T07:23:28Z",
-      "description": "O Supremo Tribunal da Coreia do Sul confirmou hoje a pena de nove anos de prisão do ex-ministro do Interior, Lee Sang-min, condenado pelo papel na breve proclamação da lei marcial em 2024.",
-      "image": "https://cdn-images.rtp.pt/icm/noticias/images/28/287abf9ffe461313ecf1648e965b84fd?w=350&q=50&rect=0,8,679,372&auto=format"
-    },
-    {
-      "title": "Irão diz ter destruído centro de comando dos EUA no Kuwait",
-      "url": "https://www.rtp.pt/noticias/mundo/irao-diz-ter-destruido-centro-de-comando-dos-eua-no-kuwait_n1785295",
-      "source": "RTP Notícias",
-      "publishedAt": "2026-12-14T07:13:51Z",
-      "description": "A Guarda Revolucionária do Irão afirmou hoje ter destruído um centro de comando dos Estados Unidos no Kuwait, país aliado de Washington na região que, em paralelo, informou ter sido alvo de ataques contra o seu território.",
-      "image": "https://cdn-images.rtp.pt/icm/noticias/images/8b/8b5d5db35d4cf5ab1bb37c43e93542f1.jpg?w=350&q=50&auto=format"
-    },
-    {
-      "title": "Sérvia reforça segurança após explosão mortal em fábrica",
-      "url": "https://pt.euronews.com/2026/12/14/servia-reforca-seguranca-apos-explosao-mortal-em-fabrica",
+      "title": "Itália sanciona juíza de Turim por 27 acórdãos escritos com ChatGPT",
+      "url": "https://pt.euronews.com/2026/12/14/italia-sanciona-juiza-de-turim-por-27-acordaos-escritos-com-chatgpt",
       "source": "Euronews",
-      "publishedAt": "2026-12-14T07:03:06Z",
-      "description": "As autoridades sérvias dizem ter reforçado a segurança em instalações de defesa após várias explosões que mataram pelo menos 14 pessoas e feriram quase 1800. Não excluem “possível sabotagem”. O país iniciou no domingo três dias de luto nacional.",
-      "image": "https://images.euronews.com/articles/stories/10/03/13/28/1200x675_cmsv2_766e461c-f38c-558a-84bb-c3a7313fe785-10031328.jpg"
+      "publishedAt": "2026-12-14T19:54:18Z",
+      "description": "O Conselho Superior da Magistratura censura juíza do Tribunal da Relação de Turim por 27 acórdãos escritos com ajuda de IA. Absolvida da violação dos deveres de diligência, é tida como responsável por comportamento indevido perante as partes.",
+      "image": "https://images.euronews.com/articles/stories/10/03/41/36/1200x675_cmsv2_6b73dc24-29ac-54c4-833a-7e79fbdfded0-10034136.jpg"
     },
     {
-      "title": "Kuwait interceta drones e suspeita de novas ofensivas iranianas",
-      "url": "https://pt.euronews.com/2026/12/14/kuwait-interceta-drones-e-suspeita-de-novas-ofensivas-iranianas",
+      "title": "França: Rima Hassan é sancionada pelo Parlamento Europeu por retirar bandeira israelita",
+      "url": "https://pt.euronews.com/2026/12/14/franca-rima-hassan-e-sancionada-pelo-parlamento-europeu-por-retirar-bandeira-israelita",
       "source": "Euronews",
-      "publishedAt": "2026-12-14T06:44:00Z",
-      "description": "Os meios de comunicação regionais dizem que Teerão tinha como alvo um centro de drones norte-americano no país, que suspeita estar a apoiar esforços para contornar o bloqueio do Estreito de Ormuz e o \"contrabando\" de petróleo através da importante via navegável.",
-      "image": "https://images.euronews.com/articles/stories/10/03/29/87/1200x675_cmsv2_c375df62-a5ef-5688-bcbe-54b8844ab5d2-10032987.jpg"
+      "publishedAt": "2026-12-14T19:49:04Z",
+      "description": "A deputada francesa pró-Palestina retirou uma bandeira israelita do suporte numa exposição em memória das vítimas do ataque terrorista de 7 de outubro do Hamas. Perderá 15 dias de subsídio diário, cerca de 5 000 euros.",
+      "image": "https://images.euronews.com/articles/stories/10/03/40/63/1200x675_cmsv2_2c478251-72bb-5686-a5d2-0ad9bafc204d-10034063.jpg"
     },
     {
-      "title": "Ataques israelitas em Gaza fazem sete mortos, incluindo uma criança",
-      "url": "https://pt.euronews.com/2026/12/14/ataques-israelitas-em-gaza-fazem-sete-mortos-incluindo-uma-crianca",
+      "title": "China ameaça, mas UE aprova regras para carros \"Made in Europe\"",
+      "url": "https://pt.euronews.com/2026/12/14/china-ameaca-mas-ue-aprova-regras-para-carros-made-in-europe",
       "source": "Euronews",
-      "publishedAt": "2026-12-14T06:36:50Z",
-      "description": "A agência de defesa civil da Faixa de Gaza afirma ter registado pelo menos 24 mortes desde sexta-feira em vários ataques israelitas em todo o exclave. Os ataques prosseguem apesar de um cessar-fogo em vigor, mediado pelos EUA, e do novo governo israelita liderado por Gadi Eisenkot.",
-      "image": "https://images.euronews.com/articles/stories/10/03/29/86/1200x675_cmsv2_d79a0add-8039-5f35-9272-20aa4e756c74-10032986.jpg"
+      "publishedAt": "2026-12-14T19:46:02Z",
+      "description": "Os deputados europeus alargaram o âmbito das regras “Fabricado na Europa”, permitindo que produtos do Japão e da Coreia do Sul concorram a contratos públicos e apoios; noutros setores estratégicos, só bens feitos na UE, Reino Unido e países da EFTA contam como “Fabricado na Europa”.",
+      "image": "https://images.euronews.com/articles/stories/10/03/40/47/1200x675_cmsv2_4abf1bbd-9148-5ec6-9403-b3a377597b95-10034047.jpg"
+    },
+    {
+      "title": "Weidel rejeita críticas de Sikorski e recusa pedido de desculpas por criticar bombardeamentos dos Aliados",
+      "url": "https://pt.euronews.com/2026/12/14/weidel-rejeita-criticas-de-sikorski-e-recusa-pedido-de-desculpas-por-criticar-bombardeamen",
+      "source": "Euronews",
+      "publishedAt": "2026-12-14T19:43:58Z",
+      "description": "Invocando o seu “avô das SS”, o chefe da diplomacia polaca Sikorski pediu à líder da AfD, Weidel, que se desculpe por criticar os bombardeamentos aliados contra alemães. O seu porta‑voz disse à Euronews que tais palavras são ofensivas.",
+      "image": "https://images.euronews.com/articles/stories/10/03/43/13/1200x675_cmsv2_5aeeab08-acf4-5b25-9068-1b412944504d-10034313.jpg"
+    },
+    {
+      "title": "Israel: UE tenta relançar relações com novo governo em visita de Kaja Kallas",
+      "url": "https://pt.euronews.com/2026/12/14/israel-ue-tenta-relancar-relacoes-com-novo-governo-em-visita-de-kaja-kallas",
+      "source": "Euronews",
+      "publishedAt": "2026-12-14T19:09:41Z",
+      "description": "Bruxelas prepara-se para virar a página da era Netanyahu, mas ministros da UE querem que o novo governo israelita tome medidas concretas sobre o acesso humanitário a Gaza e a violência dos colonos na Cisjordânia.",
+      "image": "https://images.euronews.com/articles/stories/10/03/37/44/1200x675_cmsv2_65bf1b32-1a18-592a-9c62-3916a369fe76-10033744.jpg"
+    },
+    {
+      "title": "PSP deteve mais de dois mil estrangeiros por permanência ilegal em Portugal até novembro",
+      "url": "https://pt.euronews.com/2026/12/14/psp-deteve-mais-de-dois-mil-estrangeiros-por-permanencia-ilegal-em-portugal-ate-novembro",
+      "source": "Euronews",
+      "publishedAt": "2026-12-14T18:50:55Z",
+      "description": "A PSP deteve 2.011 estrangeiros entre janeiro e novembro de 2026, no âmbito de operações de fiscalização da permanência em território nacional e de combate a outros crimes, como a falsificação de documentos. O número supera as detenções registadas durante todo o ano de 2025.",
+      "image": "https://images.euronews.com/articles/stories/10/03/43/14/1200x675_cmsv2_22197dad-a80b-5d7f-9577-71bfc1744279-10034314.jpg"
     }
   ]
 }
