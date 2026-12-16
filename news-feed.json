@@ -1,6 +1,22 @@
 {
-  "updatedAt": "2026-12-16T12:28:43.325754Z",
+  "updatedAt": "2026-12-16T21:45:39.238148Z",
   "health": [
+    {
+      "title": "Assistência Médica Internacional reforça ajuda alimentar a famílias com necessidades",
+      "url": "https://www.rtp.pt/noticias/pais/assistencia-medica-internacional-reforca-ajuda-alimentar-a-familias-com-necessidades_v1785885",
+      "source": "RTP Notícias",
+      "publishedAt": "2026-12-16T14:08:47Z",
+      "description": "Esta manhã, voluntários fizeram cabazes de natal e começou a distribuição a 500 famílias.",
+      "image": "https://cdn-images.rtp.pt/icm/images/2c/2c569fb1bea6fa1111d60371312f3e3c_N.jpg?"
+    },
+    {
+      "title": "Equipas com maior recuperação das listas de espera de cirurgias e consultas vão ganhar mais",
+      "url": "https://www.rtp.pt/noticias/pais/equipas-com-maior-recuperacao-das-listas-de-espera-de-cirurgias-e-consultas-vao-ganhar-mais_v1785864",
+      "source": "RTP Notícias",
+      "publishedAt": "2026-12-16T13:23:47Z",
+      "description": "O Governo aprovou a portaria que revoga o polémico diploma de junho, que levou à suspensão da atividade durante o verão.",
+      "image": "https://cdn-images.rtp.pt/icm/noticias/images/21/2164149ea8d21e3dca15dd34aeda7d77.jpg?w=350&q=50&auto=format"
+    },
     {
       "title": "Carlos Ochoa Leite: “O presentismo é um custo que quase nenhuma empresa mede”",
       "url": "https://healthnews.pt/2026/12/16/carlos-ochoa-leite-o-presentismo-e-um-custo-que-quase-nenhuma-empresa-mede/",
@@ -80,120 +96,104 @@
       "publishedAt": "2026-12-16T07:35:58Z",
       "description": "O grupo parlamentar do PS exigiu ao Governo medidas urgentes para garantir a segurança de doentes e profissionais nos hospitais de Vila Real, Chaves e Lamego. Os socialistas pedem também uma avaliação independente às três unidades, na sequência de alertas do Sindicato dos Médicos do Norte (SMN).",
       "image": ""
-    },
-    {
-      "title": "Reforma na saúde vista com \"ganhos de eficiência\", direção executiva precisa de \"comando efetivo\"",
-      "url": "https://www.rtp.pt/noticias/pais/reforma-na-saude-vista-com-ganhos-de-eficiencia-direcao-executiva-precisa-de-comando-efetivo_n1785558",
-      "source": "RTP Notícias",
-      "publishedAt": "2026-12-15T13:10:36Z",
-      "description": "Luís Filipe Pereira, ex-ministro nos governos de Durão Barroso e Santana Lopes, e Fernando Leal da Costa, antigo governante no executivo de Passos Coelho, veem benefícios numa futura reforma estrutural na saúde. Os dois reconhecem que existem \"riscos\" com as fusões, mas sublinham que são mudanças necessárias.",
-      "image": "https://cdn-images.rtp.pt/icm/noticias/images/aa/aa3050a00fd4845e04b1bbdc33dadd49.jpg?w=350&q=75_&auto=format&q=50"
-    },
-    {
-      "title": "Tratamento pioneiro no Hospital de Santa Maria reduz idas às urgências",
-      "url": "https://www.rtp.pt/noticias/pais/tratamento-pioneiro-no-hospital-de-santa-maria-reduz-idas-as-urgencias_v1785488",
-      "source": "RTP Notícias",
-      "publishedAt": "2026-12-14T21:07:47Z",
-      "description": "Notícia de RTP Notícias. Consulte o artigo na fonte original.",
-      "image": "https://cdn-images.rtp.pt/icm/images/9b/9bdac4dd8f73ec77f494d986a870678d_N.jpg?"
     }
   ],
   "world": [
     {
-      "title": "Andy Burnham sugere que todas as famílias paguem imposto para financiar BBC e reduz valor anual",
-      "url": "https://pt.euronews.com/2026/12/16/familias-britanicas-passam-a-pagar-taxa-da-bbc-com-reforma-de-andy-burnham",
+      "title": "Reino Unido: Banksy confirma novo mural numa loja no País de Gales",
+      "url": "https://pt.euronews.com/video/2026/12/16/reino-unido-banksy-confirma-novo-mural-numa-loja-no-pais-de-gales",
       "source": "Euronews",
-      "publishedAt": "2026-12-16T12:21:18Z",
-      "description": "As casas que recorrem apenas a serviços de streaming perderiam a isenção, enquanto líderes da oposição afirmam que um primeiro-ministro que nunca venceu eleições não tem legitimidade para aumentar impostos.",
-      "image": "https://images.euronews.com/articles/stories/10/03/72/73/1200x675_cmsv2_09209887-7a4f-5296-bbfd-c0db89f6d69e-10037273.jpg"
+      "publishedAt": "2026-12-16T21:32:27Z",
+      "description": "Um balão de ar quente amarelo, sorridente, a embater em torres de eletricidade é o tema da nova obra de Banksy. O mural, “The Office Party”, surgiu durante a noite na parede de uma loja na cidade galesa de Newport.",
+      "image": "https://images.euronews.com/articles/stories/10/03/81/45/1200x675_cmsv2_3962d53e-a6d2-5a47-999e-c20b40d51057-10038145.jpg"
     },
     {
-      "title": "Estados Unidos dão palco a criminoso de guerra, acusa presidente da Escola de Economia de Kiev",
-      "url": "https://pt.euronews.com/2026/12/16/estados-unidos-dao-palco-a-criminoso-de-guerra-acusa-presidente-da-escola-de-economia-de-k",
+      "title": "ONU alerta que 52,8 milhões de brasileiros são pobres e pede combate às desigualdades",
+      "url": "https://www.rtp.pt/noticias/mundo/onu-alerta-que-52-8-milhoes-de-brasileiros-sao-pobres-e-pede-combate-as-desigualdades_n1785982",
+      "source": "RTP Notícias",
+      "publishedAt": "2026-12-16T21:12:10Z",
+      "description": "A relatora especial das Nações Unidas para a pobreza extrema e os direitos humanos, Elena Díaz Galán, defendeu hoje que o Brasil enfrente as desigualdades estruturais para erradicar a pobreza, que persiste para 52,8 milhões de brasileiros.",
+      "image": "https://cdn-images.rtp.pt/noticias/images/default_rtpnoticias.png?w=350&q=50&auto=format"
+    },
+    {
+      "title": "União Europeia e Índia formalizam acordo de comércio livre",
+      "url": "https://www.rtp.pt/noticias/mundo/uniao-europeia-e-india-formalizam-acordo-de-comercio-livre_v1785998",
+      "source": "RTP Notícias",
+      "publishedAt": "2026-12-16T21:11:48Z",
+      "description": "Notícia de RTP Notícias. Consulte o artigo na fonte original.",
+      "image": "https://cdn-images.rtp.pt/noticias/images/default_rtpnoticias.png?w=350&q=50&auto=format"
+    },
+    {
+      "title": "Quem quer a paz na Europa. Macron e Zelensky respondem a Trump",
+      "url": "https://www.rtp.pt/noticias/mundo/quem-quer-a-paz-na-europa-macron-e-zelensky-respondem-a-trump_v1785994",
+      "source": "RTP Notícias",
+      "publishedAt": "2026-12-16T21:03:47Z",
+      "description": "A Ucrânia, várias países europeus e o Canadá vão testar um novo sistema antimíssil. A coligação antibalística foi discutida por Macron e Zelensky numa reunião em Paris. Os presidentes de França e da Ucrânia responderam a Trump sobre quem realmente quer a paz na Europa.",
+      "image": "https://cdn-images.rtp.pt/icm/images/f6/f67d941cd6623258e6a2f69973f4b27f_N.jpg?"
+    },
+    {
+      "title": "Rajoy não assume culpas após condenação de ex-ministro por espionagem",
+      "url": "https://pt.euronews.com/2026/12/16/rajoy-evita-assumir-culpas-apos-condenacao-do-ex-ministro-por-espionagem",
       "source": "Euronews",
-      "publishedAt": "2026-12-16T12:20:06Z",
-      "description": "Presidente da Escola de Economia de Kiev, Tymofiy Mylovanov, criticou Washington por acolher Vladimir Putin na cimeira do G20 enquanto ucranianos continuam a morrer em ataques russos",
-      "image": "https://images.euronews.com/articles/stories/10/03/69/99/1200x675_cmsv2_029c7bbf-9993-5238-bb42-829ea1974d3b-10036999.jpg"
+      "publishedAt": "2026-12-16T19:48:45Z",
+      "description": "Rajoy afirma que as responsabilidades políticas da operação Kitchen foram apuradas há anos, respeita a sentença, ainda passível de recurso, e mantém o que declarou como testemunha, um dia após as condenações da Audiência Nacional.",
+      "image": "https://images.euronews.com/articles/stories/10/03/78/05/1200x675_cmsv2_2d926b37-8c06-53ea-b444-27762ee496c4-10037805.jpg"
     },
     {
-      "title": "Finlândia reforça segurança contra drones na fronteira com a Rússia",
-      "url": "https://pt.euronews.com/2026/12/16/finlandia-reforca-seguranca-contra-drones-na-fronteira-com-a-russia",
+      "title": "Portugal saúda libertação de luso-venezuelano detido há vários anos na Venezuela",
+      "url": "https://www.rtp.pt/noticias/mundo/portugal-sauda-libertacao-de-luso-venezuelano-detido-ha-varios-anos-na-venezuela_n1785964",
+      "source": "RTP Notícias",
+      "publishedAt": "2026-12-16T19:41:04Z",
+      "description": "O ministro dos Negócios Estrangeiros português, Paulo Rangel, saudou hoje a libertação do cidadão luso-venezuelano Juan Francisco Rodríguez Dos Ramos, \"após vários anos de detenção na Venezuela\", segundo uma publicação do ministério numa rede social.",
+      "image": "https://cdn-images.rtp.pt/noticias/images/default_rtpnoticias.png?w=350&q=50&auto=format"
+    },
+    {
+      "title": "Ataque israelita a base da ONU na Síria mata dois capacetes azuis nepaleses e faz 12 feridos",
+      "url": "https://pt.euronews.com/2026/12/16/ataque-israelita-a-base-da-onu-na-siria-mata-dois-capacetes-azuis-nepaleses-e-faz-12-ferid",
       "source": "Euronews",
-      "publishedAt": "2026-12-16T12:08:00Z",
-      "description": "Finlândia partilha 1 340 quilómetros de fronteira com a Rússia e pôs fim a várias décadas de neutralidade política ao aderir à NATO em 2023.",
-      "image": "https://images.euronews.com/articles/stories/10/03/74/38/1200x675_cmsv2_73210b72-c1a5-59de-a86c-cb50e70f2898-10037438.jpg"
+      "publishedAt": "2026-12-16T19:39:54Z",
+      "description": "Ataque ocorre numa altura de disputa mais ampla sobre a presença militar de Israel numa zona tampão vigiada pela ONU, criada ao abrigo de um acordo de 1974 com a Síria.",
+      "image": "https://images.euronews.com/articles/stories/10/03/80/99/1200x675_cmsv2_05e6f9fe-951d-5c2b-84d0-b147e16d47f6-10038099.jpg"
     },
     {
-      "title": "Agente de IA explora falhas antigas e invade sistemas de quatro organismos públicos portugueses",
-      "url": "https://pt.euronews.com/2026/12/16/agente-de-ia-explora-falhas-antigas-e-invade-sistemas-de-quatro-organismos-publicos-portug",
+      "title": "PSG bate Mamelodi Sundowns por 2-0 e revalida Taça Intercontinental da FIFA",
+      "url": "https://pt.euronews.com/2026/12/16/psg-bate-mamelodi-sundowns-por-2-0-e-revalida-taca-intercontinental-da-fifa",
       "source": "Euronews",
-      "publishedAt": "2026-12-16T11:56:45Z",
-      "description": "Além das quatro entidades públicas, foi atacado um fornecedor de alojamento web. Intrusão, conduzida entre 25 de setembro e 8 de outubro deste ano, resultou na descodificação de 170.328 registos de utilizadores. Agente aproveitou falhas como servidores desatualizados e palavras-passe por alterar.",
-      "image": "https://images.euronews.com/articles/stories/10/03/72/76/1200x675_cmsv2_b50aca5c-06ed-5164-8e2c-f79bcd4ec0b0-10037276.jpg"
+      "publishedAt": "2026-12-16T19:32:26Z",
+      "description": "O PSG fechou um 2026 cheio de troféus com mais um título internacional, enquanto os sul-africanos Mamelodi Sundowns terminaram a campanha após eliminarem o brasileiro Palmeiras. O Qatar acolheu pela terceira vez seguida as fases finais da Taça Intercontinental.",
+      "image": "https://images.euronews.com/articles/stories/10/03/80/81/1200x675_cmsv2_2fc214e7-34b2-5ccc-afb8-d7c74a200334-10038081.jpg"
     },
     {
-      "title": "Ucrânia e Rússia trocam 1.000 prisioneiros de guerra em acordo que prevê libertar 3.404",
-      "url": "https://pt.euronews.com/video/2026/12/16/ucrania-e-russia-trocam-1-000-prisioneiros-de-guerra-em-acordo-que-preve-libertar-3-404",
+      "title": "Guterres espera resolução rápida do impasse sobre sucessor ou escolha de interino",
+      "url": "https://www.rtp.pt/noticias/mundo/guterres-espera-resolucao-rapida-do-impasse-sobre-sucessor-ou-escolha-de-interino_n1785953",
+      "source": "RTP Notícias",
+      "publishedAt": "2026-12-16T19:25:54Z",
+      "description": "O secretário-geral da ONU, António Guterres, disse hoje esperar uma resolução rápida do impasse sobre a escolha do seu sucessor, apontando que pode ser um interino a assumir funções no fim do seu mandato, a 31 de dezembro.",
+      "image": "https://cdn-images.rtp.pt/noticias/images/default_rtpnoticias.png?w=350&q=50&auto=format"
+    },
+    {
+      "title": "Presidente israelita condena violência anticristã em conversa com o Papa Leão XIV",
+      "url": "https://www.rtp.pt/noticias/mundo/presidente-israelita-condena-violencia-anticrista-em-conversa-com-o-papa-leao-xiv_n1785954",
+      "source": "RTP Notícias",
+      "publishedAt": "2026-12-16T19:23:33Z",
+      "description": "O Papa Leão XIV falou, esta quarta-feira, com o presidente israelita, tendo manifestado preocupação com a situação em Gaza e na Cisjordânia.",
+      "image": "https://cdn-images.rtp.pt/icm/noticias/images/17/173938c8b2cb78d7ddc8ea3c18291b13.jpg?w=350&q=50&auto=format"
+    },
+    {
+      "title": "Sérvia: equipas de resgate vasculham casas após explosões mortais em fábrica",
+      "url": "https://pt.euronews.com/video/2026/12/16/servia-equipas-de-resgate-vasculham-casas-apos-explosoes-mortais-em-fabrica",
       "source": "Euronews",
-      "publishedAt": "2026-12-16T11:20:16Z",
-      "description": "Soldados russos libertados celebraram o regresso a Moscovo, enquanto prisioneiros de guerra ucranianos chegavam à Bielorrússia. A operação deverá garantir a libertação de 3.404 militares de ambos os lados.",
-      "image": "https://images.euronews.com/articles/stories/10/03/74/96/1200x675_cmsv2_2c7a31a9-9366-5a3a-ae92-1a54c1e4f796-10037496.jpg"
+      "publishedAt": "2026-12-16T19:10:40Z",
+      "description": "Socorristas continuam a procurar casas destruídas na Sérvia após explosões em fábricas que causaram pelo menos 14 mortos e mais de 1 800 feridos, devastando grande parte da pequena cidade. Com o inverno a aproximar‑se, sobreviventes enfrentam desalojamento e incerteza.",
+      "image": "https://images.euronews.com/articles/stories/10/03/80/96/1200x675_cmsv2_50f8c046-971c-575a-88c9-fc841cf3689e-10038096.jpg"
     },
     {
-      "title": "Le Pen enfrenta aposta jurídica de alto risco antes das eleições presidenciais francesas",
-      "url": "https://pt.euronews.com/2026/12/16/le-pen-enfrenta-aposta-juridica-de-alto-risco-antes-das-eleicoes-presidenciais-francesas",
+      "title": "Encerramento das residências universitárias motiva protestos no Irão",
+      "url": "https://pt.euronews.com/2026/12/16/despejos-nas-residencias-universitarias-motivam-protestos-no-irao",
       "source": "Euronews",
-      "publishedAt": "2026-12-16T11:19:04Z",
-      "description": "Marine Le Pen defende que a sua condenação por desvio de fundos públicos europeus é inconstitucional, uma alegação que foi rejeitada tanto no julgamento inicial como em recurso.",
-      "image": "https://images.euronews.com/articles/stories/10/03/72/21/1200x675_cmsv2_fdeac8eb-c7fe-5289-9292-4e89d963f356-10037221.jpg"
-    },
-    {
-      "title": "Eisenkot com mão pesada. Líder israelita promete reprimir violência \"racista\"",
-      "url": "https://www.rtp.pt/noticias/guerra-no-medio-oriente/eisenkot-com-mao-pesada-lider-israelita-promete-reprimir-violencia-racista_n1785820",
-      "source": "RTP Notícias",
-      "publishedAt": "2026-12-16T11:08:09Z",
-      "description": "A \"linha vermelha\" foi ultrapassada, avisa o primeiro-ministro de Israel, que condena a violência gerada durante manifestações de apoio a Benjamin Netanyahu e contra o novo Governo.",
-      "image": "https://cdn-images.rtp.pt/icm/noticias/images/3f/3f68dbeb97e74364500e17a9e3f103c0?w=350&q=50&rect=0,0,1500,822&auto=format"
-    },
-    {
-      "title": "Imprevisibilidade europeia. Primeiro-ministro britânico indeciso quanto a inversão do Brexit",
-      "url": "https://www.rtp.pt/noticias/mundo/imprevisibilidade-europeia-primeiro-ministro-britanico-indeciso-quanto-a-inversao-do-brexit_n1785831",
-      "source": "RTP Notícias",
-      "publishedAt": "2026-12-16T10:59:26Z",
-      "description": "Andy Burnham está preocupado com as imprevisibilidades europeias, incluindo as eleições francesas, e admite não ter a certeza de que o Reino Unido deva voltar a aderir à União Europeia.",
-      "image": "https://cdn-images.rtp.pt/icm/noticias/images/0a/0a75376f8ac6056d4a13f89b34078937?w=350&q=50&rect=0,14,1024,561&auto=format"
-    },
-    {
-      "title": "Witkoff e Kushner na Bielorrússia para nova troca de prisioneiros russos e ucranianos",
-      "url": "https://www.rtp.pt/noticias/guerra-na-ucrania/witkoff-e-kushner-na-bielorrussia-para-nova-troca-de-prisioneiros-russos-e-ucranianos_n1785828",
-      "source": "RTP Notícias",
-      "publishedAt": "2026-12-16T10:44:44Z",
-      "description": "Steve Witkoff e Jared Kushner, enviados especiais de Donald Trump para as negociações para a paz entre a Rússia e a Ucrânia, aterraram esta quarta-feira na Bielorrússia para acompanhar a troca de prisioneiros russos e ucranianos.",
-      "image": "https://cdn-images.rtp.pt/icm/noticias/images/71/713d31760b663db756032c9f72286986.JPG?w=350&q=50&auto=format"
-    },
-    {
-      "title": "Seul acusa Pyongyang de ter efetuado disparo de projétil em direção ao mar",
-      "url": "https://www.rtp.pt/noticias/mundo/seul-acusa-pyongyang-de-ter-efetuado-disparo-de-projetil-em-direcao-ao-mar_n1785811",
-      "source": "RTP Notícias",
-      "publishedAt": "2026-12-16T09:56:38Z",
-      "description": "A Coreia do Norte lançou hoje um projétil em direção ao mar, disse o Exército da Coreia do Sul, um dia depois de Pyongyang ter anunciado que planeava reforçar as forças nucleares.",
-      "image": "https://cdn-images.rtp.pt/icm/noticias/images/37/37c64b018837c037d258e0c235bcea9a?w=350&q=50&rect=0,0,1499,822&auto=format"
-    },
-    {
-      "title": "OpenAI, Anthropic e Meta unidas contra operação russa de desinformação",
-      "url": "https://www.rtp.pt/noticias/mundo/openai-anthropic-e-meta-unidas-contra-operacao-russa-de-desinformacao_n1785816",
-      "source": "RTP Notícias",
-      "publishedAt": "2026-12-16T09:48:59Z",
-      "description": "A OpenAI, a Anthropic e a Meta revelaram uma operação do exército russo de recrutamento no estrangeiro baseada na desinformação e na utilização em massa de inteligência artificial. As gigantes tecnológicas uniram-se para descobrir os contornos desta operação.",
-      "image": "https://cdn-images.rtp.pt/icm/noticias/images/6b/6bd63e3e79979438d02e1a6bc91a72e8.JPG?w=350&q=50&auto=format"
-    },
-    {
-      "title": "Cimeira do G20. Guerra na Ucrânia afasta Washington dos aliados",
-      "url": "https://www.rtp.pt/noticias/mundo/cimeira-do-g20-guerra-na-ucrania-afasta-washington-dos-aliados_n1785801",
-      "source": "RTP Notícias",
-      "publishedAt": "2026-12-16T09:29:32Z",
-      "description": "Nem a estátua de ouro de Trump com 6,7 metros de altura consegue esconder a divisão que a cimeira do G20 pôs a nu. O presidente norte-americano defendeu o homólogo russo, ao afirmar que \"são precisos dois para dançar o tango\" e alegando que Volodymyr Zelensky também teve um papel na guerra que já dura há cinco anos. Em resposta, o presidente francês apontou o dedo a Donald…",
-      "image": "https://cdn-images.rtp.pt/icm/noticias/images/9e/9ef4e0049ac8d5b1f1f1e005cd126d1d?w=350&q=50&rect=0,12,1500,822&auto=format"
+      "publishedAt": "2026-12-16T19:09:12Z",
+      "description": "Numa altura de agravamento da crise energética e de propagação de doenças sazonais, universidades iranianas avançam para ensino virtual e esvaziam alojamentos, levantando dúvidas se a medida visa só poupar energia ou também prevenir novos protestos.",
+      "image": "https://images.euronews.com/articles/stories/10/03/70/05/1200x675_cmsv2_febc48c0-8db9-5fdc-a80a-0621b7589be6-10037005.jpg"
     }
   ]
 }
