@@ -1,6 +1,86 @@
 {
-  "updatedAt": "2026-12-17T02:27:28.784597Z",
+  "updatedAt": "2026-12-17T16:37:00.755390Z",
   "health": [
+    {
+      "title": "Passo de gigante na deteção de mais de 50 tipos de cancro",
+      "url": "https://www.rtp.pt/noticias/mundo/passo-de-gigante-na-detecao-de-mais-de-50-tipos-de-cancro_v1786144",
+      "source": "RTP Notícias",
+      "publishedAt": "2026-12-17T13:30:48Z",
+      "description": "Um novo teste sanguíneo foi aprovado pela autoridade do medicamento norte-americano e tem uma taxa de fiabilidade elevada.",
+      "image": "https://cdn-images.rtp.pt/icm/noticias/images/e4/e486749cce62493d01fbc841773af9aa.jpg?w=350&q=50&auto=format"
+    },
+    {
+      "title": "Autoridades de saúde alertam para o risco de mais hospitalizações por gripe no Natal",
+      "url": "https://www.rtp.pt/noticias/pais/autoridades-de-saude-alertam-para-o-risco-de-mais-hospitalizacoes-por-gripe-no-natal_v1786142",
+      "source": "RTP Notícias",
+      "publishedAt": "2026-12-17T13:27:47Z",
+      "description": "O país já regista um aumento de infeções respiratórias graves. Esta é uma tendência em toda a Europa, o que levou o Centro Europeu de Controlo de Doenças a emitir um alerta.",
+      "image": "https://cdn-images.rtp.pt/icm/noticias/images/83/83cea63431ed244a0330a09e59bdd964.jpg?w=350&q=50&auto=format"
+    },
+    {
+      "title": "Enfermeiros avançam com quinzena de greves no final de janeiro e início de fevereiro",
+      "url": "https://healthnews.pt/2026/12/17/enfermeiros-avancam-com-quinzena-de-greves-no-final-de-janeiro-e-inicio-de-fevereiro/",
+      "source": "HealthNews",
+      "publishedAt": "2026-12-17T13:20:46Z",
+      "description": "O Sindicato dos Enfermeiros Portugueses (SEP) decidiu hoje avançar com uma quinzena de greves, no final de janeiro e início de fevereiro, para exigir ao Ministério da Saúde soluções para os problemas que afetam a classe, anunciou o presidente do SEP, José Carlos Martins",
+      "image": ""
+    },
+    {
+      "title": "Senhora Ministra, os anos também contam",
+      "url": "https://healthnews.pt/2026/12/17/senhora-ministra-os-anos-tambem-contam/",
+      "source": "HealthNews",
+      "publishedAt": "2026-12-17T12:41:50Z",
+      "description": "Gisela Almeida Enfermeira no INEM; Especialista e Mestre em Enfermagem de Reabilitação; Assistente Convidada na Escola Superior de Enfermagem da Universidade de Coimbra; Mestranda em Enfermagem Médico-Cirúrgica - Pessoa em Situação Crítica, Escola Superior de Saúde da Universidade de Leiria e Oeste.",
+      "image": ""
+    },
+    {
+      "title": "Movimento global para a saúde: a universalidade dos problemas e das soluções",
+      "url": "https://healthnews.pt/2026/12/17/movimento-global-para-a-saude-a-universalidade-dos-problemas-e-das-solucoes/",
+      "source": "HealthNews",
+      "publishedAt": "2026-12-17T11:40:21Z",
+      "description": "Cristina Vaz de Almeida: Presidente da Sociedade Portuguesa de Literacia em Saúde",
+      "image": ""
+    },
+    {
+      "title": "Fnam reconhece diagnóstico do Pacto para a Saúde, mas critica falta de medidas concretas",
+      "url": "https://healthnews.pt/2026/12/17/fnam-reconhece-diagnostico-do-pacto-para-a-saude-mas-critica-falta-de-medidas-concretas/",
+      "source": "HealthNews",
+      "publishedAt": "2026-12-17T11:06:22Z",
+      "description": "O Sindicato dos Médicos da Zona Sul (SMZS), membro da Federação Nacional dos Médicos (Fnam), concorda com o diagnóstico da Estratégia Orientadora do Pacto Estratégico para a Saúde 2030 sobre os problemas do Serviço Nacional de Saúde (SNS), mas considera que o documento não apresenta medidas concretas, prazos nem financiamento para os resolver.",
+      "image": ""
+    },
+    {
+      "title": "ULS de Matosinhos acompanha 300 pessoas com esclerose múltipla",
+      "url": "https://healthnews.pt/2026/12/17/uls-de-matosinhos-acompanha-300-pessoas-com-esclerose-multipla/",
+      "source": "HealthNews",
+      "publishedAt": "2026-12-17T09:28:02Z",
+      "description": "A Unidade Local de Saúde de Matosinhos (ULSM) acompanha cerca de 300 pessoas com esclerose múltipla na Clínica de Ambulatório da Pessoa com Esclerose Múltipla (CAPEM), em funcionamento desde 26 de outubro.",
+      "image": ""
+    },
+    {
+      "title": "Medicação para dormir quase duplica entre alunos desde 2018",
+      "url": "https://healthnews.pt/2026/12/17/medicacao-para-dormir-quase-duplica-entre-alunos-desde-2018/",
+      "source": "HealthNews",
+      "publishedAt": "2026-12-17T09:20:18Z",
+      "description": "O uso de medicação para dormir quase duplicou entre os alunos desde 2018 e 28% dizem ter sido vítimas de bullying. A sensação de segurança na escola e o gosto pela escola também diminuíram, segundo os dados do relatório nacional do estudo Health Behaviour in School-aged Children (HBSC/OMS), divulgados esta quinta-feira.",
+      "image": ""
+    },
+    {
+      "title": "Um em cada quatro alunos do 1.º ciclo usa ecrãs para lidar com emoções negativas",
+      "url": "https://healthnews.pt/2026/12/17/um-em-cada-quatro-alunos-do-1-o-ciclo-usa-ecras-para-lidar-com-emocoes-negativas/",
+      "source": "HealthNews",
+      "publishedAt": "2026-12-17T09:17:23Z",
+      "description": "Um em cada quatro alunos do 1.º ciclo usa dispositivos eletrónicos para escapar a sentimentos negativos. Entre estas crianças, 12,2% dizem sentir uma tristeza insuportável mais de uma vez por semana e 33,8% afirmam que, por vezes, se sentem sozinhas. Quase metade envolveu-se em lutas no último ano.",
+      "image": ""
+    },
+    {
+      "title": "Mais de um quarto dos alunos do secundário pede conselhos emocionais à IA",
+      "url": "https://healthnews.pt/2026/12/17/mais-de-um-quarto-dos-alunos-do-secundario-pede-conselhos-emocionais-a-ia/",
+      "source": "HealthNews",
+      "publishedAt": "2026-12-17T09:08:21Z",
+      "description": "A maioria dos alunos do ensino secundário que utiliza ferramentas de inteligência artificial (IA) recorre a estas para realizar tarefas escolares. Mais de metade considera que a tecnologia melhora o seu desempenho, enquanto mais de um quarto pede conselhos sobre questões pessoais ou emocionais.",
+      "image": ""
+    },
     {
       "title": "Assistência Médica Internacional reforça ajuda alimentar a famílias com necessidades",
       "url": "https://www.rtp.pt/noticias/pais/assistencia-medica-internacional-reforca-ajuda-alimentar-a-familias-com-necessidades_v1785885",
@@ -16,184 +96,104 @@
       "publishedAt": "2026-12-16T13:23:47Z",
       "description": "O Governo aprovou a portaria que revoga o polémico diploma de junho, que levou à suspensão da atividade durante o verão.",
       "image": "https://cdn-images.rtp.pt/icm/noticias/images/21/2164149ea8d21e3dca15dd34aeda7d77.jpg?w=350&q=50&auto=format"
-    },
-    {
-      "title": "Carlos Ochoa Leite: “O presentismo é um custo que quase nenhuma empresa mede”",
-      "url": "https://healthnews.pt/2026/12/16/carlos-ochoa-leite-o-presentismo-e-um-custo-que-quase-nenhuma-empresa-mede/",
-      "source": "HealthNews",
-      "publishedAt": "2026-12-16T10:08:39Z",
-      "description": "Em entrevista exclusiva ao HealthNews, Carlos Ochoa Leite, especialista em Medicina do Trabalho no IPO Porto e presidente da Sociedade Portuguesa de Medicina do Trabalho (SPMT), alerta para o impacto subestimado do presentismo e das infeções respiratórias nas empresas, defende a vacinação como prioridade e apela a uma maior flexibilidade na organização do trabalho para travar…",
-      "image": ""
-    },
-    {
-      "title": "Filipe Froes: «A preparação compensa, e muito»",
-      "url": "https://healthnews.pt/2026/12/16/filipe-froes-a-preparacao-compensa-e-muito/",
-      "source": "HealthNews",
-      "publishedAt": "2026-12-16T10:04:18Z",
-      "description": "Em entrevista exclusiva ao HealthNews, Filipe Froes, Assistente Hospitalar Graduado de Pneumologia e especialista em Medicina Intensiva; coordenador da UCI Médico-Cirúrgica do Hospital Pulido Valente — CHULN/ULSSM e; Professor Catedrático Convidado da FMUC, analisa o papel das novas vacinas contra gripe e COVID-19, da mRNA às lições da pandemia",
-      "image": ""
-    },
-    {
-      "title": "Évora terá unidade de investigação clínica no novo hospital",
-      "url": "https://healthnews.pt/2026/12/16/evora-tera-unidade-de-investigacao-clinica-no-novo-hospital/",
-      "source": "HealthNews",
-      "publishedAt": "2026-12-16T09:46:54Z",
-      "description": "Um protocolo para a criação da Unidade de Investigação Clínica GIMM CARE Alentejo Central, no novo Hospital Central do Alentejo, foi assinado a 15 de dezembro, em Évora. O acordo define o modelo de funcionamento, a estrutura de direção e os contributos da Unidade Local de Saúde do Alentejo Central (ULSAC), do Instituto Gulbenkian de Medicina Molecular (GIMM) e da Universidade…",
-      "image": ""
-    },
-    {
-      "title": "Cartão de saúde municipal vai abranger 23 especialidades em Figueira de Castelo Rodrigo",
-      "url": "https://healthnews.pt/2026/12/16/cartao-de-saude-municipal-vai-abranger-23-especialidades-em-figueira-de-castelo-rodrigo/",
-      "source": "HealthNews",
-      "publishedAt": "2026-12-16T09:34:36Z",
-      "description": "A Câmara Municipal de Figueira de Castelo Rodrigo vai investir mais de 500 mil euros no cartão de saúde municipal “Cuidar dos Nossos”, destinado a assegurar o acesso gratuito da população residente a consultas, exames e outros cuidados de saúde.",
-      "image": ""
-    },
-    {
-      "title": "Médicos denunciam degradação no centro de saúde de Monção",
-      "url": "https://healthnews.pt/2026/12/16/medicos-denunciam-degradacao-no-centro-de-saude-de-moncao/",
-      "source": "HealthNews",
-      "publishedAt": "2026-12-16T09:11:30Z",
-      "description": "O Sindicato dos Médicos do Norte (SMN) denunciou esta quarta-feira a degradação do centro de saúde de Monção, que, segundo a estrutura sindical, não reúne condições adequadas para os profissionais nem para os cerca de 20 mil utentes que serve.",
-      "image": ""
-    },
-    {
-      "title": "Dança junta gerações e combate a solidão entre idosos no Marco de Canaveses",
-      "url": "https://healthnews.pt/2026/12/16/danca-junta-geracoes-e-combate-a-solidao-entre-idosos-no-marco-de-canaveses/",
-      "source": "HealthNews",
-      "publishedAt": "2026-12-16T09:08:51Z",
-      "description": "A dança contemporânea tornou-se, para Maria Fernanda Vieira, uma forma de aliviar as dores e afastar as preocupações. Aos 70 anos, participa no espetáculo “Musicalidade”, que reúne pessoas dos 17 aos 95 anos e estreia na sexta-feira, 18 de dezembro, no Emergente Centro Cultural, no Marco de Canaveses.",
-      "image": ""
-    },
-    {
-      "title": "Plano da Politécnica de Macau prevê campus conjunto com Coimbra",
-      "url": "https://healthnews.pt/2026/12/16/plano-da-politecnica-de-macau-preve-campus-conjunto-com-coimbra/",
-      "source": "HealthNews",
-      "publishedAt": "2026-12-16T08:13:55Z",
-      "description": "A Universidade Politécnica de Macau (UPM) quer reforçar a cooperação com Portugal e com os restantes países de língua portuguesa, incluindo a transferência de tecnologia desenvolvida em parceria com instituições da China continental. A orientação consta do Plano Quinquenal de Desenvolvimento da instituição para 2026-2030, divulgado pelo reitor, Zhou Zhongrong.",
-      "image": ""
-    },
-    {
-      "title": "Hospital de Aveiro: Governo mantém plano de expansão faseada",
-      "url": "https://healthnews.pt/2026/12/16/hospital-de-aveiro-governo-mantem-plano-de-expansao-faseada/",
-      "source": "HealthNews",
-      "publishedAt": "2026-12-16T07:50:35Z",
-      "description": "A ministra da Saúde, Ana Paula Martins, reafirmou o compromisso do Governo com a expansão e requalificação do Hospital de Aveiro. A primeira intervenção deverá incidir sobre o Serviço de Urgência, seguindo-se as restantes fases do projeto, segundo a Câmara Municipal de Aveiro.",
-      "image": ""
-    },
-    {
-      "title": "Orçamento da Saúde e Proteção Civil da Madeira aumenta 30 milhões",
-      "url": "https://healthnews.pt/2026/12/16/orcamento-da-saude-e-protecao-civil-da-madeira-aumenta-30-milhoes/",
-      "source": "HealthNews",
-      "publishedAt": "2026-12-16T07:47:32Z",
-      "description": "A Saúde e a Proteção Civil da Madeira terão uma dotação global de cerca de 580 milhões de euros no Orçamento Regional para 2027, mais aproximadamente 30 milhões do que este ano. A verba inclui 405 milhões destinados ao Serviço de Saúde da Região Autónoma da Madeira (SESARAM), anunciou a secretária regional com a tutela, Micaela Freitas.",
-      "image": ""
-    },
-    {
-      "title": "PS exige avaliação independente aos hospitais de Vila Real, Chaves e Lamego",
-      "url": "https://healthnews.pt/2026/12/16/ps-exige-avaliacao-independente-aos-hospitais-de-vila-real-chaves-e-lamego/",
-      "source": "HealthNews",
-      "publishedAt": "2026-12-16T07:35:58Z",
-      "description": "O grupo parlamentar do PS exigiu ao Governo medidas urgentes para garantir a segurança de doentes e profissionais nos hospitais de Vila Real, Chaves e Lamego. Os socialistas pedem também uma avaliação independente às três unidades, na sequência de alertas do Sindicato dos Médicos do Norte (SMN).",
-      "image": ""
     }
   ],
   "world": [
     {
-      "title": "Von der Leyen acredita que tréguas de Natal podem levar a \"paz duradoura\" na Ucrânia",
-      "url": "https://www.rtp.pt/noticias/mundo/von-der-leyen-acredita-que-treguas-de-natal-podem-levar-a-paz-duradoura-na-ucrania_n1786009",
-      "source": "RTP Notícias",
-      "publishedAt": "2026-12-17T00:15:51Z",
-      "description": "A presidente da Comissão Europeia considerou hoje que as tréguas na Ucrânia durante o período natalício podem \"constituir o início de uma paz justa e duradoura\" e saudou o acordo para uma troca de prisioneiros.",
-      "image": "https://cdn-images.rtp.pt/icm/noticias/images/e3/e3a480e1ff3b38d6ace2d1503a1b262d.jpg?w=350&q=50&auto=format"
-    },
-    {
-      "title": "Primeiro-ministro iraquiano ordena operação em Jurf al-Nasr em plena crise com milícias pró-Irão",
-      "url": "https://www.rtp.pt/noticias/mundo/primeiro-ministro-iraquiano-ordena-operacao-em-jurf-al-nasr-em-plena-crise-com-milicias-pro-irao_n1786015",
-      "source": "RTP Notícias",
-      "publishedAt": "2026-12-17T00:13:50Z",
-      "description": "O primeiro-ministro do Iraque, Ali al-Zaidi, determinou uma operação das forças iraquianas em direção a Jurf al-Nasr, a 60 quilómetros da capital, Bagdade, face à recusa das milícias pró-Irão, que permanecem na cidade, em se desmobilizarem por completo.",
-      "image": "https://cdn-images.rtp.pt/noticias/images/default_rtpnoticias.png?w=350&q=50&auto=format"
-    },
-    {
-      "title": "Zelensky insiste que Trump está do lado de Putin e questiona mediação",
-      "url": "https://www.rtp.pt/noticias/mundo/zelensky-insiste-que-trump-esta-do-lado-de-putin-e-questiona-mediacao_n1786007",
-      "source": "RTP Notícias",
-      "publishedAt": "2026-12-16T23:17:36Z",
-      "description": "O Presidente ucraniano, Volodymyr Zelensky, voltou a manifestar hoje dúvidas sobre o trabalho de mediação realizado pelo homólogo norte-americano, Donald Trump, para terminar a guerra na Ucrânia, acusando-o de estar \"a tomar o partido\" do líder russo, Vladimir Putin.",
-      "image": "https://cdn-images.rtp.pt/icm/noticias/images/95/95a037547b169b4c39a3dd95583221f5.JPG?w=350&q=50&auto=format"
-    },
-    {
-      "title": "Hernández de Cos nomeado presidente do BCE após aval final de líderes europeus",
-      "url": "https://www.rtp.pt/noticias/mundo/hernandez-de-cos-nomeado-presidente-do-bce-apos-aval-final-de-lideres-europeus_n1786004",
-      "source": "RTP Notícias",
-      "publishedAt": "2026-12-16T22:35:15Z",
-      "description": "O Conselho Europeu deu esta quarta-feira \"luz verde\" final à escolha do espanhol Pablo Hernández de Cos para presidente do Banco Central Europeu (BCE), sucedendo a Christine Lagarde a partir de fevereiro de 2027, aprovando ainda duas outras nomeações.",
-      "image": "https://cdn-images.rtp.pt/icm/noticias/images/0f/0fe9ffffa0705646ce55e767aaf6911e.png?w=350&q=50&auto=format"
-    },
-    {
-      "title": "Argentina entra em recessão, indicam últimos registos de 2026",
-      "url": "https://www.rtp.pt/noticias/economia/argentina-entra-em-recessao-indicam-ultimos-registos-de-2026_n1786003",
-      "source": "RTP Notícias",
-      "publishedAt": "2026-12-16T22:30:00Z",
-      "description": "A economia argentina entrou em recessão no terceiro trimestre do ano, registando uma queda de 1,6 por cento em relação ao trimestre anterior, anunciou, esta quarta-feira, o Instituto Nacional de Estatística (Indec).",
-      "image": "https://cdn-images.rtp.pt/icm/noticias/images/f2/f2c6ffd713fae7b53fc46203718216e9.webp?w=350&q=50&auto=format"
-    },
-    {
-      "title": "Supremo francês rejeita os recursos de Le Pen contra a sua condenação por desvio de fundos",
-      "url": "https://www.rtp.pt/noticias/mundo/supremo-frances-rejeita-os-recursos-de-le-pen-contra-a-sua-condenacao-por-desvio-de-fundos_n1786002",
-      "source": "RTP Notícias",
-      "publishedAt": "2026-12-16T22:30:00Z",
-      "description": "O Supremo Tribunal francês rejeitou hoje os recursos de constitucionalidade apresentados pela líder da extrema-direita Marine Le Pen contra a sua condenação por desvio de fundos do Parlamento Europeu, o que pode impedir a sua candidatura à presidência.",
-      "image": "https://cdn-images.rtp.pt/icm/noticias/images/c7/c78181743d3f278dba9ab0625fc9c73c.png?w=350&q=50&auto=format"
-    },
-    {
-      "title": "Reino Unido: Banksy confirma novo mural numa loja no País de Gales",
-      "url": "https://pt.euronews.com/video/2026/12/16/reino-unido-banksy-confirma-novo-mural-numa-loja-no-pais-de-gales",
+      "title": "Gaza: famílias deslocadas lutam para proteger bens da chuva e das cheias",
+      "url": "https://pt.euronews.com/video/2026/12/17/gaza-familias-deslocadas-lutam-para-proteger-bens-da-chuva-e-das-cheias",
       "source": "Euronews",
-      "publishedAt": "2026-12-16T21:32:27Z",
-      "description": "Um balão de ar quente amarelo, sorridente, a embater em torres de eletricidade é o tema da nova obra de Banksy. O mural, “The Office Party”, surgiu durante a noite na parede de uma loja na cidade galesa de Newport.",
-      "image": "https://images.euronews.com/articles/stories/10/03/81/45/1200x675_cmsv2_3962d53e-a6d2-5a47-999e-c20b40d51057-10038145.jpg"
+      "publishedAt": "2026-12-17T16:28:39Z",
+      "description": "Chuvas fortes continuaram a inundar, esta quinta-feira, 17 de dezembro de 2026, campos de deslocados, deixando famílias a tentar salvar pertences. Infraestruturas de saneamento danificadas aumentam receios de doenças infecciosas",
+      "image": "https://images.euronews.com/articles/stories/10/03/96/29/1200x675_cmsv2_a93d48de-ef88-54de-a4c6-128334c7b885-10039629.jpg"
     },
     {
-      "title": "Rajoy não assume culpas após condenação de ex-ministro por espionagem",
-      "url": "https://pt.euronews.com/2026/12/16/rajoy-evita-assumir-culpas-apos-condenacao-do-ex-ministro-por-espionagem",
+      "title": "Sérvia: moradores regressam a Barič para recuperar bens após explosões numa fábrica",
+      "url": "https://pt.euronews.com/video/2026/12/17/servia-moradores-regressam-a-baric-para-recuperar-bens-apos-explosoes-numa-fabrica",
       "source": "Euronews",
-      "publishedAt": "2026-12-16T19:48:45Z",
-      "description": "Rajoy afirma que as responsabilidades políticas da operação Kitchen foram apuradas há anos, respeita a sentença, ainda passível de recurso, e mantém o que declarou como testemunha, um dia após as condenações da Audiência Nacional.",
-      "image": "https://images.euronews.com/articles/stories/10/03/78/05/1200x675_cmsv2_2d926b37-8c06-53ea-b444-27762ee496c4-10037805.jpg"
-    },
-    {
-      "title": "Ataque israelita a base da ONU na Síria mata dois capacetes azuis nepaleses e faz 12 feridos",
-      "url": "https://pt.euronews.com/2026/12/16/ataque-israelita-a-base-da-onu-na-siria-mata-dois-capacetes-azuis-nepaleses-e-faz-12-ferid",
-      "source": "Euronews",
-      "publishedAt": "2026-12-16T19:39:54Z",
-      "description": "Ataque ocorre numa altura de disputa mais ampla sobre a presença militar de Israel numa zona tampão vigiada pela ONU, criada ao abrigo de um acordo de 1974 com a Síria.",
-      "image": "https://images.euronews.com/articles/stories/10/03/80/99/1200x675_cmsv2_05e6f9fe-951d-5c2b-84d0-b147e16d47f6-10038099.jpg"
-    },
-    {
-      "title": "PSG bate Mamelodi Sundowns por 2-0 e revalida Taça Intercontinental da FIFA",
-      "url": "https://pt.euronews.com/2026/12/16/psg-bate-mamelodi-sundowns-por-2-0-e-revalida-taca-intercontinental-da-fifa",
-      "source": "Euronews",
-      "publishedAt": "2026-12-16T19:32:26Z",
-      "description": "O PSG fechou um 2026 cheio de troféus com mais um título internacional, enquanto os sul-africanos Mamelodi Sundowns terminaram a campanha após eliminarem o brasileiro Palmeiras. O Qatar acolheu pela terceira vez seguida as fases finais da Taça Intercontinental.",
-      "image": "https://images.euronews.com/articles/stories/10/03/80/81/1200x675_cmsv2_2fc214e7-34b2-5ccc-afb8-d7c74a200334-10038081.jpg"
-    },
-    {
-      "title": "Sérvia: equipas de resgate vasculham casas após explosões mortais em fábrica",
-      "url": "https://pt.euronews.com/video/2026/12/16/servia-equipas-de-resgate-vasculham-casas-apos-explosoes-mortais-em-fabrica",
-      "source": "Euronews",
-      "publishedAt": "2026-12-16T19:10:40Z",
-      "description": "Socorristas continuam a procurar casas destruídas na Sérvia após explosões em fábricas que causaram pelo menos 14 mortos e mais de 1 800 feridos, devastando grande parte da pequena cidade. Com o inverno a aproximar‑se, sobreviventes enfrentam desalojamento e incerteza.",
+      "publishedAt": "2026-12-17T16:23:38Z",
+      "description": "Cinco dias após explosões mortais numa fábrica devastarem Barič, residentes regressaram na quinta-feira e encontraram ruas desertas, carros destruídos e casas danificadas; quase 6 000 pessoas tinham sido evacuadas e continuam sem poder voltar em definitivo.",
       "image": "https://images.euronews.com/articles/stories/10/03/80/96/1200x675_cmsv2_50f8c046-971c-575a-88c9-fc841cf3689e-10038096.jpg"
     },
     {
-      "title": "Encerramento das residências universitárias motiva protestos no Irão",
-      "url": "https://pt.euronews.com/2026/12/16/despejos-nas-residencias-universitarias-motivam-protestos-no-irao",
+      "title": "Zelenskyy critica Rússia por bloqueio das exportações de alimentos do Mar Negro, após encontro com Modi",
+      "url": "https://pt.euronews.com/2026/12/17/zelenskyy-critica-russia-por-bloqueio-das-exportacoes-de-alimentos-do-mar-negro-apos-encon",
       "source": "Euronews",
-      "publishedAt": "2026-12-16T19:09:12Z",
-      "description": "Numa altura de agravamento da crise energética e de propagação de doenças sazonais, universidades iranianas avançam para ensino virtual e esvaziam alojamentos, levantando dúvidas se a medida visa só poupar energia ou também prevenir novos protestos.",
-      "image": "https://images.euronews.com/articles/stories/10/03/70/05/1200x675_cmsv2_febc48c0-8db9-5fdc-a80a-0621b7589be6-10037005.jpg"
+      "publishedAt": "2026-12-17T16:08:38Z",
+      "description": "Após conversações em Bruxelas com o primeiro‑ministro indiano, Narendra Modi, o presidente ucraniano, Volodymyr Zelenskyy, acusou Moscovo de bloquear esforços para garantir exportações alimentares seguras pelo mar Negro.",
+      "image": "https://images.euronews.com/articles/stories/10/03/93/44/1200x675_cmsv2_f04af229-d774-5227-90b9-331b832ce6e3-10039344.jpg"
+    },
+    {
+      "title": "Índia: explosão em mina de carvão faz pelo menos 33 mortos e vários desaparecidos",
+      "url": "https://pt.euronews.com/2026/12/17/india-explosao-em-mina-de-carvao-faz-pelo-menos-33-mortos-e-varios-desaparecidos",
+      "source": "Euronews",
+      "publishedAt": "2026-12-17T15:57:53Z",
+      "description": "A explosão na mina estatal levantou novas dúvidas sobre as normas de segurança e o papel de um operador privado, enquanto a polícia efetua uma terceira detenção ligada ao desastre.",
+      "image": "https://images.euronews.com/articles/stories/10/03/94/82/1200x675_cmsv2_d007f659-ee69-5f4a-850c-3fcb02f3ac4d-10039482.jpg"
+    },
+    {
+      "title": "Burnham coloca em cima da mesa regresso do Reino Unido à UE num plano de dez anos",
+      "url": "https://pt.euronews.com/2026/12/17/reino-unido-burnham-admite-reentrada-na-ue-em-plano-de-10-anos",
+      "source": "Euronews",
+      "publishedAt": "2026-12-17T15:35:55Z",
+      "description": "Olano a dez anos do primeiro-ministro britânico rejeita o statu quo pós-Brexit, promete definir um modelo para laços mais estreitos com a UE antes das próximas legislativas e propõe reformas profundas do Estado britânico.",
+      "image": "https://images.euronews.com/articles/stories/10/03/92/02/1200x675_cmsv2_81568a1d-c912-57ee-9eff-2b9c064c6634-10039202.jpg"
+    },
+    {
+      "title": "Cardeal Pizzaballa faz visita de Natal à Faixa de Gaza",
+      "url": "https://pt.euronews.com/2026/12/17/cardeal-pizzaballa-faz-visita-de-natal-a-faixa-de-gaza",
+      "source": "Euronews",
+      "publishedAt": "2026-12-17T15:34:11Z",
+      "description": "O patriarca latino de Jerusalém chegou quinta-feira à Faixa para a habitual visita pastoral pré-natalícia à paróquia da Sagrada Família. Vai encontrar-se com famílias, idosos, crianças e quem serve a população. No domingo, 20 de dezembro, celebrará a Missa de Natal",
+      "image": "https://images.euronews.com/articles/stories/10/03/90/85/1200x675_cmsv2_cfbf1ae4-8a67-5256-bf67-77f1fbc7a081-10039085.jpg"
+    },
+    {
+      "title": "Trump vetou a chamada \"lei Epstein\"",
+      "url": "https://www.rtp.pt/noticias/mundo/trump-vetou-a-chamada-lei-epstein_v1786151",
+      "source": "RTP Notícias",
+      "publishedAt": "2026-12-17T13:49:48Z",
+      "description": "A \"lei Epstein\" previa a divulgação de mais ficheiros relacionados com o criminoso sexual.",
+      "image": "https://cdn-images.rtp.pt/icm/noticias/images/0f/0f5e2b8f9482dfd4c11299055dd920eb.jpg?w=350&q=50&auto=format"
+    },
+    {
+      "title": "Europa quis dar a Zelensky o palco que Donald Trump lhe recusou no G20",
+      "url": "https://www.rtp.pt/noticias/mundo/europa-quis-dar-a-zelensky-o-palco-que-donald-trump-lhe-recusou-no-g20_v1786149",
+      "source": "RTP Notícias",
+      "publishedAt": "2026-12-17T13:47:48Z",
+      "description": "O Presidente ucraniano juntou-se aos líderes europeus em Bruxelas, numa cimeira em que a solidariedade política voltou a sobrepor-se às decisões financeiras.",
+      "image": "https://cdn-images.rtp.pt/icm/images/24/240d0cb424df74dc236674a28520a82b_N.jpg?"
+    },
+    {
+      "title": "União Europeia e a Ucrânia assinaram um pacto estratégico na Defesa",
+      "url": "https://www.rtp.pt/noticias/guerra-na-ucrania/uniao-europeia-e-a-ucrania-assinaram-um-pacto-estrategico-na-defesa_v1786148",
+      "source": "RTP Notícias",
+      "publishedAt": "2026-12-17T13:45:48Z",
+      "description": "Volodymyr Zelensky está hoje em Bruxelas. A União Europeia e a Ucrânia assinaram um pacto estratégico para integrar as indústrias de defesa, com um apoio de três mil milhões de euros para Kiev.",
+      "image": "https://cdn-images.rtp.pt/icm/images/48/4837ace0d07a543227fcae9c4c4774c7_N.jpg?"
+    },
+    {
+      "title": "Passo de gigante na deteção de mais de 50 tipos de cancro",
+      "url": "https://www.rtp.pt/noticias/mundo/passo-de-gigante-na-detecao-de-mais-de-50-tipos-de-cancro_v1786144",
+      "source": "RTP Notícias",
+      "publishedAt": "2026-12-17T13:30:48Z",
+      "description": "Um novo teste sanguíneo foi aprovado pela autoridade do medicamento norte-americano e tem uma taxa de fiabilidade elevada.",
+      "image": "https://cdn-images.rtp.pt/icm/noticias/images/e4/e486749cce62493d01fbc841773af9aa.jpg?w=350&q=50&auto=format"
+    },
+    {
+      "title": "Bruxelas multa TikTok em 1,91 mil milhões por design viciante que prejudica utilizadores",
+      "url": "https://www.rtp.pt/noticias/mundo/bruxelas-multa-tiktok-em-1-91-mil-milhoes-por-design-viciante-que-prejudica-utilizadores_n1786100",
+      "source": "RTP Notícias",
+      "publishedAt": "2026-12-17T11:20:56Z",
+      "description": "A Comissão Europeia aplicou hoje uma multa de 1,91 mil milhões de euros à plataforma chinesa TikTok devido ao design viciante, considerando-o prejudicial ao bem-estar físico e mental dos utilizadores, sobretudo dos menores e adultos vulneráveis.",
+      "image": "https://cdn-images.rtp.pt/icm/noticias/images/97/97d5e7b2f723b9fe80094e0cf438dacb?w=350&q=50&rect=0,0,1500,822&auto=format"
+    },
+    {
+      "title": "Buscas no Vox. Procuradores europeus procuram documentação em Madrid",
+      "url": "https://www.rtp.pt/noticias/mundo/buscas-no-vox-procuradores-europeus-procuram-documentacao-em-madrid_n1786092",
+      "source": "RTP Notícias",
+      "publishedAt": "2026-12-17T10:34:46Z",
+      "description": "A sede do partido espanhol de extrema-direita Vox, em Madrid, é alvo de buscas. As autoridades procuram documentação sobre alegada fraude no Parlamento Europeu.",
+      "image": "https://cdn-images.rtp.pt/icm/noticias/images/8f/8f48aae12986e0def7f8683f8190f8f4?w=350&q=50&rect=0,63,1024,561&auto=format"
     }
   ]
 }
