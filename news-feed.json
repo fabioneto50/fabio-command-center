@@ -1,6 +1,22 @@
 {
-  "updatedAt": "2026-12-18T13:54:42.001372Z",
+  "updatedAt": "2026-12-18T18:56:27.445999Z",
   "health": [
+    {
+      "title": "Atividade gripal aumenta e leva a maior procura dos serviços do SNS e do INEM",
+      "url": "https://www.rtp.pt/noticias/pais/atividade-gripal-aumenta-e-leva-a-maior-procura-dos-servicos-do-sns-e-do-inem_n1786543",
+      "source": "RTP Notícias",
+      "publishedAt": "2026-12-18T17:14:49Z",
+      "description": "O aumento da atividade gripal está a refletir-se numa maior procura do Serviço Nacional de Saúde, com mais atendimentos na Linha SNS 24, no INEM, nos centros de saúde e nas urgências hospitalares, revelam hoje dados da DGS.",
+      "image": "https://cdn-images.rtp.pt/icm/noticias/images/18/188ffbf87f297f382a7add211e1577dc.JPG?w=350&q=50&auto=format"
+    },
+    {
+      "title": "Mafra com plano de Saúde para idosos",
+      "url": "https://www.rtp.pt/noticias/pais/mafra-com-plano-de-saude-para-idosos_n1786495",
+      "source": "RTP Notícias",
+      "publishedAt": "2026-12-18T14:22:29Z",
+      "description": "A Câmara de Mafra quer facilitar o acesso aos cuidados de Saúde dos idosos com menos recursos financeiros. Razão a qual avança com um plano de Saúde destinado a pessoas com mais de 65 anos e em situação de vulnerabilidade económica.",
+      "image": "https://cdn-images.rtp.pt/icm/noticias/images/6b/6bad626176aca75089d6816c439c4602.webp?w=350&q=50&auto=format"
+    },
     {
       "title": "João Diogo — «Ainda estamos muito reféns da lógica de fazer mais e não incentivamos fazer diferente»",
       "url": "https://healthnews.pt/2026/12/18/joao-diogo-ainda-estamos-muito-refens-da-logica-de-fazer-mais-e-nao-incentivamos-fazer-diferente/",
@@ -80,120 +96,104 @@
       "publishedAt": "2026-12-18T07:15:44Z",
       "description": "O presidente da Junta de Freguesia de Castelo do Neiva, em Viana do Castelo, denunciou descargas de sangue na Rua do Passadiço, ocorridas a 17 e 27 de novembro e na quarta-feira, considerando-as “inaceitáveis” e alertando para riscos para a saúde pública",
       "image": ""
-    },
-    {
-      "title": "“Ou transcendemos a saúde ou não se resolve”: o aviso do coordenador de saúde mental",
-      "url": "https://healthnews.pt/2026/12/18/ou-transcendemos-a-saude-ou-nao-se-resolve-o-aviso-do-coordenador-de-saude-mental/",
-      "source": "HealthNews",
-      "publishedAt": "2026-12-18T07:14:19Z",
-      "description": "Miguel Xavier diz que os cuidados de saúde primários e a pedopsiquiatria recebem um número avassalador de pedidos de avaliação psicológica e que a resposta não pode ficar confinada ao setor da saúde. Os dados nacionais do estudo colaborativo com a OMS mostram mais bullying, insegurança nas escolas, problemas de sono e consumo de medicamentos para dormir.",
-      "image": ""
-    },
-    {
-      "title": "Autoridades de saúde alertam para o risco de mais hospitalizações por gripe no Natal",
-      "url": "https://www.rtp.pt/noticias/pais/autoridades-de-saude-alertam-para-o-risco-de-mais-hospitalizacoes-por-gripe-no-natal_v1786142",
-      "source": "RTP Notícias",
-      "publishedAt": "2026-12-17T13:27:47Z",
-      "description": "O país já regista um aumento de infeções respiratórias graves. Esta é uma tendência em toda a Europa, o que levou o Centro Europeu de Controlo de Doenças a emitir um alerta.",
-      "image": "https://cdn-images.rtp.pt/icm/noticias/images/83/83cea63431ed244a0330a09e59bdd964.jpg?w=350&q=50&auto=format"
     }
   ],
   "world": [
     {
-      "title": "Manifestações em França. Mobilizados 70 mil operacionais das forças de segurança",
-      "url": "https://www.rtp.pt/noticias/mundo/manifestacoes-em-franca-mobilizados-70-mil-operacionais-das-forcas-de-seguranca_n1786473",
+      "title": "ONU autoriza força no Líbano a prosseguir missões após fim do mandato este mês",
+      "url": "https://www.rtp.pt/noticias/mundo/onu-autoriza-forca-no-libano-a-prosseguir-missoes-apos-fim-do-mandato-este-mes_n1786561",
       "source": "RTP Notícias",
-      "publishedAt": "2026-12-18T13:40:45Z",
-      "description": "Em França, 70 mil agentes vão ser mobilizados, em todo o país, para as novas manifestações populares por melhores condições de vida. O objetivo é evitar a repetição dos distúrbios e das pilhagens registados em outubro.",
-      "image": "https://cdn-images.rtp.pt/icm/noticias/images/20/20b8b603db85678e772bf81c7330364b.JPG?w=350&q=50&auto=format"
-    },
-    {
-      "title": "Hungria: advogado aponta possível ligação russa a assalto a carro de valores ucraniano",
-      "url": "https://pt.euronews.com/2026/12/18/hungria-advogado-aponta-possivel-ligacao-russa-a-assalto-a-carro-de-valores-ucraniano",
-      "source": "Euronews",
-      "publishedAt": "2026-12-18T12:49:49Z",
-      "description": "Um advogado do banco estatal ucraniano Oschadbank levantou a hipótese de envolvimento dos serviços secretos russos na apreensão de dinheiro e ouro pelas autoridades húngaras, enquanto decorre uma investigação por alegada detenção ilegal e tortura.",
-      "image": "https://images.euronews.com/articles/stories/10/03/76/73/1200x675_cmsv2_0144814f-ba9f-51b4-859f-fb898bbf338b-10037673.jpg"
-    },
-    {
-      "title": "Rússia planeia impor limites ao tráfego móvel estrangeiro e aumenta restrições às VPN",
-      "url": "https://pt.euronews.com/2026/12/18/russia-planeia-impor-limites-ao-trafego-movel-estrangeiro-e-aumenta-restricoes-as-vpn",
-      "source": "Euronews",
-      "publishedAt": "2026-12-18T12:49:24Z",
-      "description": "Um projeto de lei prevê um limite máximo de 50GB por mês para o tráfego móvel internacional e a cobrança de um custo adicional aos assinantes que excedam esse limite.",
-      "image": "https://images.euronews.com/articles/stories/10/04/04/61/1200x675_cmsv2_658e4326-7fd2-5381-a5cc-97bbe36dc0e6-10040461.jpg"
-    },
-    {
-      "title": "Residentes de São Paulo tentam recuperar bens após cheias devastadoras",
-      "url": "https://pt.euronews.com/2026/12/18/residentes-de-sao-paulo-tentam-recuperar-bens-apos-cheias-devastadoras",
-      "source": "Euronews",
-      "publishedAt": "2026-12-18T12:27:36Z",
-      "description": "Residentes na região metropolitana de São Paulo tentam recuperar bens após cheias. Em três dias, choveu o equivalente a 20. Mais de duas mil pessoas ficaram desalojadas.",
-      "image": "https://images.euronews.com/articles/stories/10/04/03/99/1200x675_cmsv2_164d6162-498a-52f4-a420-e888c6e382c5-10040399.jpg"
-    },
-    {
-      "title": "Moldova avança na adesão à UE após levantamento do veto húngaro",
-      "url": "https://pt.euronews.com/2026/12/18/moldova-avanca-na-adesao-a-ue-apos-levantamento-do-veto-hungaro",
-      "source": "Euronews",
-      "publishedAt": "2026-12-18T12:24:20Z",
-      "description": "Hungria levanta veto e abre todos os capítulos de negociação para Ucrânia e Moldova. Moldova quer fechar negociações até 2028 e pode adiantar-se. Ucrânia concluiu só 15% das reformas exigidas, e guerra, dimensão e agricultura dificultam candidatura.",
-      "image": "https://images.euronews.com/articles/stories/10/04/03/86/1200x675_cmsv2_a930d51e-b9be-5b6a-b61d-69d9b67788cf-10040386.jpg"
-    },
-    {
-      "title": "União Europeia: eurodeputados debatem orçamento e ‘duplo critério’",
-      "url": "https://pt.euronews.com/2026/12/18/uniao-europeia-eurodeputados-debatem-orcamento-e-duplo-criterio",
-      "source": "Euronews",
-      "publishedAt": "2026-12-18T11:30:57Z",
-      "description": "Europa deve gastar mais para cumprir as suas ambições ou usar melhor o dinheiro disponível? Eurodeputados Lopatka e Botenga debatem o próximo orçamento plurianual e alegadas “duplas normas” na política externa da UE",
-      "image": "https://images.euronews.com/articles/stories/10/03/78/96/1200x675_cmsv2_88875b89-c07b-5fa3-ab2f-585dd3c0316d-10037896.jpg"
-    },
-    {
-      "title": "Embaixador diz que Ucrânia quer concluir negociações de adesão à UE até 2028",
-      "url": "https://pt.euronews.com/2026/12/18/embaixador-diz-que-ucrania-quer-concluir-negociacoes-de-adesao-a-ue-ate-2028",
-      "source": "Euronews",
-      "publishedAt": "2026-12-18T11:26:41Z",
-      "description": "Ucrânia pretende encerrar pelo menos sete capítulos de negociação da adesão à UE no próximo ano, disse à Euronews o embaixador de Kiev junto do bloco, Taras Kachka, que afastou receios sobre concorrência agrícola e defendeu o historial do país no combate à corrupção.",
-      "image": "https://images.euronews.com/articles/stories/10/04/00/75/1200x675_cmsv2_33147025-c488-52d9-9d22-9bc432d139b0-10040075.jpg"
-    },
-    {
-      "title": "DESI 1917. Identificada estrela que remonta à infância do Universo e ainda guarda um segredo",
-      "url": "https://www.rtp.pt/noticias/mundo/desi-1917-identificada-estrela-que-remonta-a-infancia-do-universo-e-ainda-guarda-um-segredo_n1785877",
-      "source": "RTP Notícias",
-      "publishedAt": "2026-12-18T11:00:22Z",
-      "description": "Brilha há mais de 13 mil milhões de anos, quase não contém ferro e apresenta uma composição química que os cientistas ainda não conseguem explicar. Uma estrela descoberta por astrónomos internacionais que pode ajudar a desvendar como nasceram as primeiras estrelas do Universo.",
-      "image": "https://cdn-images.rtp.pt/icm/noticias/images/2f/2f8f55c19fd163d1331959767702a2d6.jpg?w=350&q=50&auto=format"
-    },
-    {
-      "title": "Patriarca de Jerusalém pede união face à crise em Gaza",
-      "url": "https://www.rtp.pt/noticias/mundo/patriarca-de-jerusalem-pede-uniao-face-a-crise-em-gaza_v1786374",
-      "source": "RTP Notícias",
-      "publishedAt": "2026-12-18T09:41:48Z",
-      "description": "Na Faixa de Gaza, o Patriarca latino de Jerusalém visitou vários campos de tendas para testemunhar as condições humanitárias das famílias deslocadas.",
-      "image": "https://cdn-images.rtp.pt/icm/images/8b/8b210e9beaf05dedb4a2a681b5a9c2a4_N.jpg?"
-    },
-    {
-      "title": "Independentista Puigdemont renuncia a lugar de deputado na Catalunha",
-      "url": "https://www.rtp.pt/noticias/mundo/independentista-puigdemont-renuncia-a-lugar-de-deputado-na-catalunha_n1786365",
-      "source": "RTP Notícias",
-      "publishedAt": "2026-12-18T09:35:27Z",
-      "description": "O independentista catalão Carles Puigdemont voltou a sentar-se hoje no parlamento autonómico da Catalunha, nove anos após ter deixado Espanha para fugir à justiça, mas anunciou que não vai ser deputado e vai renunciar ao lugar na assembleia.",
-      "image": "https://cdn-images.rtp.pt/icm/noticias/images/d8/d84e9319346ecbc0540771d85837ae8a?w=350&q=50&rect=0,0,1499,822&auto=format"
-    },
-    {
-      "title": "Rússia. Putin garante resposta a qualquer agressão",
-      "url": "https://www.rtp.pt/noticias/mundo/russia-putin-garante-resposta-a-qualquer-agressao_v1786371",
-      "source": "RTP Notícias",
-      "publishedAt": "2026-12-18T09:30:49Z",
-      "description": "Na Rússia, Vladimir Putin deixou novo aviso aos dirigentes ocidentais para que não provoquem Moscovo e evitem repetir \"experiências negativas\".",
-      "image": "https://cdn-images.rtp.pt/icm/noticias/images/2d/2dd7e55ecde146aba87ffc36e7c28b64.jpg?w=350&q=50&auto=format"
-    },
-    {
-      "title": "Trump diz nada ter a esconder no caso Epstein",
-      "url": "https://www.rtp.pt/noticias/mundo/trump-diz-nada-ter-a-esconder-no-caso-epstein_v1786370",
-      "source": "RTP Notícias",
-      "publishedAt": "2026-12-18T09:26:47Z",
-      "description": "Notícia de RTP Notícias. Consulte o artigo na fonte original.",
+      "publishedAt": "2026-12-18T18:17:07Z",
+      "description": "O Conselho de Segurança das Nações Unidas autorizou hoje a força da ONU no Líbano (FINUL) a prosseguir algumas missões até final de 2027 e definiu março como prazo para decidir os termos do apoio futuro ao país.",
       "image": "https://cdn-images.rtp.pt/noticias/images/default_rtpnoticias.png?w=350&q=50&auto=format"
+    },
+    {
+      "title": "Ucrânia. Volodymyr Zelensky considera tréguas de Natal \"boa oportunidade\" para cessar-fogo",
+      "url": "https://www.rtp.pt/noticias/mundo/ucrania-volodymyr-zelensky-considera-treguas-de-natal-boa-oportunidade-para-cessar-fogo_n1786554",
+      "source": "RTP Notícias",
+      "publishedAt": "2026-12-18T17:45:38Z",
+      "description": "O presidente da Ucrânia quer prolongar a pausa temporária dos combates com a Rússia e evitar que a guerra seja retomada após as festividades.",
+      "image": "https://cdn-images.rtp.pt/icm/noticias/images/06/06add6d503ab8ce32ca84534569c8013.JPG?w=350&q=50&auto=format"
+    },
+    {
+      "title": "Espanha: Euronews Verify analisa desinformação pós-eleições e impacto da energia nos preços",
+      "url": "https://pt.euronews.com/2026/12/18/espanha-euronews-verify-analisa-desinformacao-pos-eleicoes-e-impacto-da-energia-nos-precos",
+      "source": "Euronews",
+      "publishedAt": "2026-12-18T17:35:35Z",
+      "description": "O Euronews Verify desmonta falsos rumores virais após as eleições em Espanha, revelando vídeos gerados por IA, imagens fabricadas e publicações enganosas nas redes sociais.",
+      "image": "https://images.euronews.com/articles/stories/10/01/88/58/1200x675_cmsv2_ec358862-2c8a-5c9a-9cb0-aa46f868c807-10018858.jpg"
+    },
+    {
+      "title": "Tréguas de Natal são uma oportunidade para cessar-fogo permanente defende Zelensky",
+      "url": "https://www.rtp.pt/noticias/mundo/treguas-de-natal-sao-uma-oportunidade-para-cessar-fogo-permanente-defende-zelensky_n1786518",
+      "source": "RTP Notícias",
+      "publishedAt": "2026-12-18T17:29:09Z",
+      "description": "O Presidente ucraniano defendeu hoje que as três tréguas entre Moscovo e Kiev previstas para o final de dezembro e início de janeiro representam uma \"ótima oportunidade\" para um cessar-fogo permanente na Ucrânia, desde que a Rússia o deseje.",
+      "image": "https://cdn-images.rtp.pt/icm/noticias/images/e9/e9a7762492f355e5ff113c30a48cbea7.JPG?w=350&q=50&auto=format"
+    },
+    {
+      "title": "Notícias do dia | 18 de dezembro 2026 - Noite",
+      "url": "https://pt.euronews.com/video/2026/12/18/noticias-do-dia-18-de-dezembro-2026-noite",
+      "source": "Euronews",
+      "publishedAt": "2026-12-18T17:00:35Z",
+      "description": "Fique a par das notícias mais importantes de toda a Europa e não só, a 18 de dezembro de 2026 - últimas notícias, notícias de última hora, mundo, negócios, entretenimento, política, cultura, viagens.",
+      "image": "https://images.euronews.com/articles/stories/10/04/12/16/1200x675_cmsv2_3c0ce071-1e5f-538c-9e19-decaa51d05ea-10041216.jpg"
+    },
+    {
+      "title": "Luigi Mangione conhece hoje a sentença no caso do homicídio de um executivo de seguros",
+      "url": "https://www.rtp.pt/noticias/mundo/luigi-mangione-conhece-hoje-a-sentenca-no-caso-do-homicidio-de-um-executivo-de-seguros_n1786524",
+      "source": "RTP Notícias",
+      "publishedAt": "2026-12-18T16:34:24Z",
+      "description": "Os procuradores pedem prisão perpétua, enquanto a defesa solicita, no máximo, 25 anos de prisão.",
+      "image": "https://cdn-images.rtp.pt/icm/noticias/images/78/78a776d135c7adb4a195244fa8056564.jpg?w=350&q=50&auto=format"
+    },
+    {
+      "title": "Fundo climático europeu destina mais de 300 milhões de euros a projetos de gás e biomassa",
+      "url": "https://pt.euronews.com/2026/12/18/fundo-climatico-europeu-destina-mais-de-300-milhoes-de-euros-a-projetos-de-gas-e-biomassa",
+      "source": "Euronews",
+      "publishedAt": "2026-12-18T16:22:39Z",
+      "description": "A ONG Bankwatch Network diz que o uso de fundos da UE em projetos de gás fóssil abre uma brecha nas regras de elegibilidade, apesar das metas de ampla descarbonização.",
+      "image": "https://images.euronews.com/articles/stories/10/04/07/08/1200x675_cmsv2_4d552afc-ada3-5581-b059-73815c9194c0-10040708.jpg"
+    },
+    {
+      "title": "Ucrânia: ataque russo destrói igreja histórica cossaca em Zaporizhzhia",
+      "url": "https://pt.euronews.com/video/2026/12/18/ucrania-ataque-russo-destroi-igreja-historica-cossaca-em-zaporizhzhia",
+      "source": "Euronews",
+      "publishedAt": "2026-12-18T15:30:49Z",
+      "description": "Igreja histórica em estilo cossaco na ilha Khortytsia, em Zaporizhzhia, destruída por incêndio após ataque russo, segundo serviços de emergência ucranianos",
+      "image": "https://images.euronews.com/articles/stories/10/04/08/28/1200x675_cmsv2_2d3b0725-cddd-5301-b6bf-b0f8f1f13c26-10040828.jpg"
+    },
+    {
+      "title": "Ucrânia: fotógrafa de guerra recorda cinco anos de invasão russa e das pessoas retratadas",
+      "url": "https://pt.euronews.com/2026/12/18/ucrania-fotografa-de-guerra-recorda-cinco-anos-de-invasao-russa-e-das-pessoas-retratadas",
+      "source": "Euronews",
+      "publishedAt": "2026-12-18T15:22:43Z",
+      "description": "Antiga fotógrafa de casamentos, a ucraniana Vlada Liberova documenta há quase cinco anos os horrores da invasão russa sem deixar que a guerra dite a sua vida, lembrando todos os que fotografou e perdeu no conflito.",
+      "image": "https://images.euronews.com/articles/stories/10/04/00/74/1200x675_cmsv2_865c3088-2270-5a2c-85a6-55ad02424334-10040074.jpg"
+    },
+    {
+      "title": "Líbano: fogo deflagra junto à sede do governo em Beirute durante protesto do Hezbollah",
+      "url": "https://pt.euronews.com/video/2026/12/18/libano-fogo-deflagra-junto-a-sede-do-governo-em-beirute-durante-protesto-do-hezbollah",
+      "source": "Euronews",
+      "publishedAt": "2026-12-18T14:59:47Z",
+      "description": "Apoiantes do Hezbollah disparam fogo-de-artifício contra forças de segurança em Beirute, provocando incêndio perto do Grande Serail durante protestos por um caso de explosivos",
+      "image": "https://images.euronews.com/articles/stories/10/04/08/73/1200x675_cmsv2_e4850552-d4f4-5aed-b6df-0d09b62bdd2d-10040873.jpg"
+    },
+    {
+      "title": "Adiamento da discussão do Orçamento preocupa eurodeputados",
+      "url": "https://www.rtp.pt/noticias/mundo/adiamento-da-discussao-do-orcamento-preocupa-eurodeputados_v1786486",
+      "source": "RTP Notícias",
+      "publishedAt": "2026-12-18T13:57:47Z",
+      "description": "O próximo quadro financeiro da UE para o período de 2028 a 3034 deveria ter sido discutido esta semana em Bruxelas, mas o presidente do Conselho Europeu, António Costa, adiou a discussão a pedido de Pedro Sánchez, que perdeu as eleições em Espanha.",
+      "image": "https://cdn-images.rtp.pt/icm/noticias/images/d7/d78eeb3759d42fd6bc2e44d132f84acc.jpeg?w=350&q=50&auto=format"
+    },
+    {
+      "title": "Guerra na Ucrânia intensifica-se antes da trégua de Natal",
+      "url": "https://www.rtp.pt/noticias/mundo/guerra-na-ucrania-intensifica-se-antes-da-tregua-de-natal_v1786483",
+      "source": "RTP Notícias",
+      "publishedAt": "2026-12-18T13:53:49Z",
+      "description": "Há novos ataques de parte a parte. Kiev voltou a atingir a Ponte da Crimeia e a região de Lugansk e Moscovo lançou uma nova vaga de ataques contra sete regiões ucranianas.",
+      "image": "https://cdn-images.rtp.pt/icm/noticias/images/64/6438541a12c86108e15e2a76603d6117.jpg?w=350&q=50&auto=format"
     }
   ]
 }
