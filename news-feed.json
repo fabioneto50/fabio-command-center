@@ -1,6 +1,14 @@
 {
-  "updatedAt": "2026-12-18T18:56:27.445999Z",
+  "updatedAt": "2026-12-18T22:49:25.510122Z",
   "health": [
+    {
+      "title": "André Ventura submetido a uma intervenção cirúrgica de urgência",
+      "url": "https://www.rtp.pt/noticias/pais/andre-ventura-submetido-a-uma-intervencao-cirurgica-de-urgencia_n1786637",
+      "source": "RTP Notícias",
+      "publishedAt": "2026-12-18T19:45:42Z",
+      "description": "O presidente do Chega vai ser submetido, ainda esta sexta-feira, a uma intervenção cirúrgica urgente.",
+      "image": "https://cdn-images.rtp.pt/icm/noticias/images/79/792f1a3cab1aaf82f022de4d8682e17e.jpg?w=350&q=50&auto=format"
+    },
     {
       "title": "Atividade gripal aumenta e leva a maior procura dos serviços do SNS e do INEM",
       "url": "https://www.rtp.pt/noticias/pais/atividade-gripal-aumenta-e-leva-a-maior-procura-dos-servicos-do-sns-e-do-inem_n1786543",
@@ -31,14 +39,6 @@
       "source": "RTP Notícias",
       "publishedAt": "2026-12-18T08:38:10Z",
       "description": "A investigadora Maria do Rosário Oliveira Martins alertou à Lusa que cerca de 80% dos migrantes africanos permanecem no continente, deslocados, nomeadamente, por conflitos, fenómenos climáticos extremos e insegurança alimentar, o que pressiona os sistemas de saúde em África.",
-      "image": "https://cdn-images.rtp.pt/noticias/images/default_rtpnoticias.png?w=350&q=50&auto=format"
-    },
-    {
-      "title": "Atrasos na regularização levam imigrantes às urgências pressionando hospitais",
-      "url": "https://www.rtp.pt/noticias/pais/atrasos-na-regularizacao-levam-imigrantes-as-urgencias-pressionando-hospitais_n1786340",
-      "source": "RTP Notícias",
-      "publishedAt": "2026-12-18T08:37:45Z",
-      "description": "Uma professora do Instituto de Higiene e Medicina Tropical (IHMT) da Universidade NOVA de Lisboa alertou que os atrasos na regularização e na atribuição de médico de família levam muitos imigrantes a recorrer às urgências, pressionando os hospitais.",
       "image": "https://cdn-images.rtp.pt/noticias/images/default_rtpnoticias.png?w=350&q=50&auto=format"
     },
     {
@@ -100,20 +100,68 @@
   ],
   "world": [
     {
+      "title": "Moscovo rejeita \"ligação russa\" na explosão mortal em fábrica de armamento na Sérvia",
+      "url": "https://www.rtp.pt/noticias/mundo/moscovo-rejeita-ligacao-russa-na-explosao-mortal-em-fabrica-de-armamento-na-servia_n1786650",
+      "source": "RTP Notícias",
+      "publishedAt": "2026-12-18T22:05:16Z",
+      "description": "O Governo russo rejeitou hoje qualquer \"ligação russa\" à explosão ocorrida há uma semana numa fábrica de armamento na localidade sérvia de Baric, perto de Belgrado, que deixou 16 mortos e 1.700 pessoas a requerer cuidados médicos.",
+      "image": "https://cdn-images.rtp.pt/noticias/images/default_rtpnoticias.png?w=350&q=50&auto=format"
+    },
+    {
+      "title": "Luigi Mangione condenado a mais de 35 anos de prisão",
+      "url": "https://www.rtp.pt/noticias/mundo/luigi-mangione-condenado-a-mais-de-35-anos-de-prisao_n1786666",
+      "source": "RTP Notícias",
+      "publishedAt": "2026-12-18T21:50:04Z",
+      "description": "Luigi Mangione estava acusado do homicídio de Brian Thompson, diretor executivo de uma empresa de seguros de saúde norte-americana em Nova Iorque, em 2024.",
+      "image": "https://cdn-images.rtp.pt/icm/noticias/images/2d/2d2866a4b1e6a276bf6a9dbb21ec02b9.JPG?w=350&q=50&auto=format"
+    },
+    {
+      "title": "Guerra Ucrânia",
+      "url": "https://www.rtp.pt/noticias/mundo/guerra-ucrania_v1786662",
+      "source": "RTP Notícias",
+      "publishedAt": "2026-12-18T21:05:48Z",
+      "description": "Notícia de RTP Notícias. Consulte o artigo na fonte original.",
+      "image": "https://cdn-images.rtp.pt/noticias/images/default_rtpnoticias.png?w=350&q=50&auto=format"
+    },
+    {
+      "title": "Dois reclusos fogem da prisão de Mons, na Bélgica, após serrarem grades da cela",
+      "url": "https://pt.euronews.com/2026/12/18/dois-reclusos-fogem-da-prisao-de-mons-na-belgica-apos-serrarem-grades-da-cela",
+      "source": "Euronews",
+      "publishedAt": "2026-12-18T19:56:51Z",
+      "description": "Dois reclusos, de nacionalidade francesa e albanesa, fugiram na sexta-feira da prisão de Mons, no sul de Bélgica, depois de serrarem as grades da cela que partilhavam e utilizarem lençóis como cordas para saltarem os muros.",
+      "image": "https://images.euronews.com/articles/stories/10/04/12/34/1200x675_cmsv2_0f04862b-c4c3-52af-b99a-e758def2c49d-10041234.jpg"
+    },
+    {
+      "title": "Dinamarca negoceia com Afeganistão devoluções forçadas de afegãos",
+      "url": "https://pt.euronews.com/2026/12/18/dinamarca-negoceia-com-afeganistao-devolucoes-forcadas-de-afegaos",
+      "source": "Euronews",
+      "publishedAt": "2026-12-18T19:36:22Z",
+      "description": "Alemanha, França e Suécia também iniciaram conversações com as autoridades talibãs para permitirem deportações para o Afeganistão, passo criticado por organizações de direitos humanos.",
+      "image": "https://images.euronews.com/articles/stories/10/04/11/59/1200x675_cmsv2_94a3929d-93b2-5b24-86e4-6eaeb347637c-10041159.jpg"
+    },
+    {
+      "title": "Forças da ONU no Líbano iniciam retirada ao fim de quase 50 anos no terreno",
+      "url": "https://www.rtp.pt/noticias/guerra-no-medio-oriente/forcas-da-onu-no-libano-iniciam-retirada-ao-fim-de-quase-50-anos-no-terreno_n1786613",
+      "source": "RTP Notícias",
+      "publishedAt": "2026-12-18T19:20:22Z",
+      "description": "O mandato da Força Interina das Nações Unidas no Líbano (FINUL) expira a 31 de dezembro, quando começará uma retirada gradual, de acordo com a decisão adotada esta sexta-feira pelo Conselho de Segurança das Nações Unidas",
+      "image": "https://cdn-images.rtp.pt/icm/noticias/images/9d/9db5746deedb17515aac45afa56e5159.JPG?w=350&q=50&auto=format"
+    },
+    {
+      "title": "Acidentes com minas provocaram este ano 11 mortos e 19 feridos em Angola",
+      "url": "https://www.rtp.pt/noticias/mundo/acidentes-com-minas-provocaram-este-ano-11-mortos-e-19-feridos-em-angola_n1786593",
+      "source": "RTP Notícias",
+      "publishedAt": "2026-12-18T18:55:56Z",
+      "description": "Angola registou este ano 11 mortos e 19 feridos em 14 acidentes com engenhos explosivos, divulgou hoje o Centro Nacional de Desminagem (CND).",
+      "image": "https://cdn-images.rtp.pt/noticias/images/default_rtpnoticias.png?w=350&q=50&auto=format"
+    },
+    {
       "title": "ONU autoriza força no Líbano a prosseguir missões após fim do mandato este mês",
-      "url": "https://www.rtp.pt/noticias/mundo/onu-autoriza-forca-no-libano-a-prosseguir-missoes-apos-fim-do-mandato-este-mes_n1786561",
+      "url": "https://www.rtp.pt/noticias/guerra-no-medio-oriente/onu-autoriza-forca-no-libano-a-prosseguir-missoes-apos-fim-do-mandato-este-mes_n1786561",
       "source": "RTP Notícias",
       "publishedAt": "2026-12-18T18:17:07Z",
       "description": "O Conselho de Segurança das Nações Unidas autorizou hoje a força da ONU no Líbano (FINUL) a prosseguir algumas missões até final de 2027 e definiu março como prazo para decidir os termos do apoio futuro ao país.",
       "image": "https://cdn-images.rtp.pt/noticias/images/default_rtpnoticias.png?w=350&q=50&auto=format"
-    },
-    {
-      "title": "Ucrânia. Volodymyr Zelensky considera tréguas de Natal \"boa oportunidade\" para cessar-fogo",
-      "url": "https://www.rtp.pt/noticias/mundo/ucrania-volodymyr-zelensky-considera-treguas-de-natal-boa-oportunidade-para-cessar-fogo_n1786554",
-      "source": "RTP Notícias",
-      "publishedAt": "2026-12-18T17:45:38Z",
-      "description": "O presidente da Ucrânia quer prolongar a pausa temporária dos combates com a Rússia e evitar que a guerra seja retomada após as festividades.",
-      "image": "https://cdn-images.rtp.pt/icm/noticias/images/06/06add6d503ab8ce32ca84534569c8013.JPG?w=350&q=50&auto=format"
     },
     {
       "title": "Espanha: Euronews Verify analisa desinformação pós-eleições e impacto da energia nos preços",
@@ -124,28 +172,12 @@
       "image": "https://images.euronews.com/articles/stories/10/01/88/58/1200x675_cmsv2_ec358862-2c8a-5c9a-9cb0-aa46f868c807-10018858.jpg"
     },
     {
-      "title": "Tréguas de Natal são uma oportunidade para cessar-fogo permanente defende Zelensky",
-      "url": "https://www.rtp.pt/noticias/mundo/treguas-de-natal-sao-uma-oportunidade-para-cessar-fogo-permanente-defende-zelensky_n1786518",
-      "source": "RTP Notícias",
-      "publishedAt": "2026-12-18T17:29:09Z",
-      "description": "O Presidente ucraniano defendeu hoje que as três tréguas entre Moscovo e Kiev previstas para o final de dezembro e início de janeiro representam uma \"ótima oportunidade\" para um cessar-fogo permanente na Ucrânia, desde que a Rússia o deseje.",
-      "image": "https://cdn-images.rtp.pt/icm/noticias/images/e9/e9a7762492f355e5ff113c30a48cbea7.JPG?w=350&q=50&auto=format"
-    },
-    {
       "title": "Notícias do dia | 18 de dezembro 2026 - Noite",
       "url": "https://pt.euronews.com/video/2026/12/18/noticias-do-dia-18-de-dezembro-2026-noite",
       "source": "Euronews",
       "publishedAt": "2026-12-18T17:00:35Z",
       "description": "Fique a par das notícias mais importantes de toda a Europa e não só, a 18 de dezembro de 2026 - últimas notícias, notícias de última hora, mundo, negócios, entretenimento, política, cultura, viagens.",
       "image": "https://images.euronews.com/articles/stories/10/04/12/16/1200x675_cmsv2_3c0ce071-1e5f-538c-9e19-decaa51d05ea-10041216.jpg"
-    },
-    {
-      "title": "Luigi Mangione conhece hoje a sentença no caso do homicídio de um executivo de seguros",
-      "url": "https://www.rtp.pt/noticias/mundo/luigi-mangione-conhece-hoje-a-sentenca-no-caso-do-homicidio-de-um-executivo-de-seguros_n1786524",
-      "source": "RTP Notícias",
-      "publishedAt": "2026-12-18T16:34:24Z",
-      "description": "Os procuradores pedem prisão perpétua, enquanto a defesa solicita, no máximo, 25 anos de prisão.",
-      "image": "https://cdn-images.rtp.pt/icm/noticias/images/78/78a776d135c7adb4a195244fa8056564.jpg?w=350&q=50&auto=format"
     },
     {
       "title": "Fundo climático europeu destina mais de 300 milhões de euros a projetos de gás e biomassa",
@@ -162,38 +194,6 @@
       "publishedAt": "2026-12-18T15:30:49Z",
       "description": "Igreja histórica em estilo cossaco na ilha Khortytsia, em Zaporizhzhia, destruída por incêndio após ataque russo, segundo serviços de emergência ucranianos",
       "image": "https://images.euronews.com/articles/stories/10/04/08/28/1200x675_cmsv2_2d3b0725-cddd-5301-b6bf-b0f8f1f13c26-10040828.jpg"
-    },
-    {
-      "title": "Ucrânia: fotógrafa de guerra recorda cinco anos de invasão russa e das pessoas retratadas",
-      "url": "https://pt.euronews.com/2026/12/18/ucrania-fotografa-de-guerra-recorda-cinco-anos-de-invasao-russa-e-das-pessoas-retratadas",
-      "source": "Euronews",
-      "publishedAt": "2026-12-18T15:22:43Z",
-      "description": "Antiga fotógrafa de casamentos, a ucraniana Vlada Liberova documenta há quase cinco anos os horrores da invasão russa sem deixar que a guerra dite a sua vida, lembrando todos os que fotografou e perdeu no conflito.",
-      "image": "https://images.euronews.com/articles/stories/10/04/00/74/1200x675_cmsv2_865c3088-2270-5a2c-85a6-55ad02424334-10040074.jpg"
-    },
-    {
-      "title": "Líbano: fogo deflagra junto à sede do governo em Beirute durante protesto do Hezbollah",
-      "url": "https://pt.euronews.com/video/2026/12/18/libano-fogo-deflagra-junto-a-sede-do-governo-em-beirute-durante-protesto-do-hezbollah",
-      "source": "Euronews",
-      "publishedAt": "2026-12-18T14:59:47Z",
-      "description": "Apoiantes do Hezbollah disparam fogo-de-artifício contra forças de segurança em Beirute, provocando incêndio perto do Grande Serail durante protestos por um caso de explosivos",
-      "image": "https://images.euronews.com/articles/stories/10/04/08/73/1200x675_cmsv2_e4850552-d4f4-5aed-b6df-0d09b62bdd2d-10040873.jpg"
-    },
-    {
-      "title": "Adiamento da discussão do Orçamento preocupa eurodeputados",
-      "url": "https://www.rtp.pt/noticias/mundo/adiamento-da-discussao-do-orcamento-preocupa-eurodeputados_v1786486",
-      "source": "RTP Notícias",
-      "publishedAt": "2026-12-18T13:57:47Z",
-      "description": "O próximo quadro financeiro da UE para o período de 2028 a 3034 deveria ter sido discutido esta semana em Bruxelas, mas o presidente do Conselho Europeu, António Costa, adiou a discussão a pedido de Pedro Sánchez, que perdeu as eleições em Espanha.",
-      "image": "https://cdn-images.rtp.pt/icm/noticias/images/d7/d78eeb3759d42fd6bc2e44d132f84acc.jpeg?w=350&q=50&auto=format"
-    },
-    {
-      "title": "Guerra na Ucrânia intensifica-se antes da trégua de Natal",
-      "url": "https://www.rtp.pt/noticias/mundo/guerra-na-ucrania-intensifica-se-antes-da-tregua-de-natal_v1786483",
-      "source": "RTP Notícias",
-      "publishedAt": "2026-12-18T13:53:49Z",
-      "description": "Há novos ataques de parte a parte. Kiev voltou a atingir a Ponte da Crimeia e a região de Lugansk e Moscovo lançou uma nova vaga de ataques contra sete regiões ucranianas.",
-      "image": "https://cdn-images.rtp.pt/icm/noticias/images/64/6438541a12c86108e15e2a76603d6117.jpg?w=350&q=50&auto=format"
     }
   ]
 }
