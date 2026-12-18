@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-18T00:44:11.608184Z",
+  "updatedAt": "2026-12-18T06:37:47.782367Z",
   "health": [
     {
       "title": "Natal dos Hospitais. Festa decorreu em Alcoitão e no Hospital de São João",
@@ -8,14 +8,6 @@
       "publishedAt": "2026-12-17T21:18:54Z",
       "description": "Hoje foi dia de Natal dos Hospitais. Um clássico na RTP com 82 anos de história.",
       "image": "https://cdn-images.rtp.pt/icm/images/3c/3c89710e6718dbd2a78bff886fcdb389_N.jpg?"
-    },
-    {
-      "title": "Passo de gigante na deteção de mais de 50 tipos de cancro",
-      "url": "https://www.rtp.pt/noticias/mundo/passo-de-gigante-na-detecao-de-mais-de-50-tipos-de-cancro_v1786144",
-      "source": "RTP Notícias",
-      "publishedAt": "2026-12-17T13:30:48Z",
-      "description": "Um novo teste sanguíneo foi aprovado pela autoridade do medicamento norte-americano e tem uma taxa de fiabilidade elevada.",
-      "image": "https://cdn-images.rtp.pt/icm/noticias/images/e4/e486749cce62493d01fbc841773af9aa.jpg?w=350&q=50&auto=format"
     },
     {
       "title": "Autoridades de saúde alertam para o risco de mais hospitalizações por gripe no Natal",
@@ -44,6 +36,54 @@
   ],
   "world": [
     {
+      "title": "Três pessoas morreram no mais recente ataque dos EUA a um barco suspeito de narcotráfico no mar das Caraíbas",
+      "url": "https://pt.euronews.com/2026/12/18/tres-pessoas-morreram-no-mais-recente-ataque-dos-eua-a-um-barco-suspeito-de-narcotrafico-n",
+      "source": "Euronews",
+      "publishedAt": "2026-12-18T06:32:54Z",
+      "description": "Durante a sua campanha, Donald Trump prometeu combater traficantes de droga e cartéis, sobretudo os que fazem passar fentanilo. Muitos questionam, porém, a legitimidade e a eficácia dos ataques lançados pela sua administração em águas internacionais.",
+      "image": "https://images.euronews.com/articles/stories/10/04/00/19/1200x675_cmsv2_c4ca7abe-52a1-5e36-a043-ba80ef754c1e-10040019.jpg"
+    },
+    {
+      "title": "Congresso norte-americano derruba veto de Trump que travava divulgação dos ficheiros Epstein",
+      "url": "https://pt.euronews.com/2026/12/18/congresso-norte-americano-derruba-veto-de-trump-que-travava-divulgacao-dos-ficheiros-epste",
+      "source": "Euronews",
+      "publishedAt": "2026-12-18T06:23:29Z",
+      "description": "Os democratas saudaram a votação quase unânime para anular o veto presidencial de Trump em ambas as câmaras do Congresso como uma grande vitória. O líder democrata na Câmara dos Representantes, Hakeem Jeffries, celebrou o momento como um triunfo do povo norte-americano.",
+      "image": "https://images.euronews.com/articles/stories/10/03/99/48/1200x675_cmsv2_3f65e745-22c6-5c26-96da-840d3eef287e-10039948.jpg"
+    },
+    {
+      "title": "Irão anuncia que quatro petroleiros atingiram minas no estreito de Ormuz",
+      "url": "https://www.rtp.pt/noticias/mundo/irao-anuncia-que-quatro-petroleiros-atingiram-minas-no-estreito-de-ormuz_n1786303",
+      "source": "RTP Notícias",
+      "publishedAt": "2026-12-18T06:23:22Z",
+      "description": "A Guardas Revolucionária iraniana anunciou hoje que quatro petroleiros atingiram minas na quinta-feira no estreito de Ormuz, cujo controlo é reivindicado por Teerão, informou a agência oficial iraniana Irna.",
+      "image": "https://cdn-images.rtp.pt/icm/noticias/images/68/682e2a5aeb69be18efa12355939fc9da?w=350&q=50&rect=0,0,842,462&auto=format"
+    },
+    {
+      "title": "Estados Unidos rejeitam declarações atribuídas a Trump pela China sobre Taiwan",
+      "url": "https://www.rtp.pt/noticias/mundo/estados-unidos-rejeitam-declaracoes-atribuidas-a-trump-pela-china-sobre-taiwan_n1786301",
+      "source": "RTP Notícias",
+      "publishedAt": "2026-12-18T06:15:10Z",
+      "description": "Os Estados Unidos desmentiram as declarações atribuídas pela China ao Presidente Donald Trump sobre Taiwan, após um encontro com Xi Jinping na Florida, classificando a versão divulgada por Pequim como \"inexata\" e \"mais um exemplo de propaganda chinesa\".",
+      "image": "https://cdn-images.rtp.pt/icm/noticias/images/8e/8ead002f5869413a1d41bc174761a3eb?w=350&q=50&rect=0,0,1200,658&auto=format"
+    },
+    {
+      "title": "Inquérito conclui que ataque antissemita em Sydney não poderia ter sido evitado",
+      "url": "https://www.rtp.pt/noticias/mundo/inquerito-conclui-que-ataque-antissemita-em-sydney-nao-poderia-ter-sido-evitado_n1786299",
+      "source": "RTP Notícias",
+      "publishedAt": "2026-12-18T06:07:21Z",
+      "description": "Um inquérito independente sobre o antissemitismo na Austrália concluiu que não houve falhas das forças de segurança que pudessem ter impedido o ataque armado ocorrido em dezembro de 2025, durante uma celebração judaica em Sydney.",
+      "image": "https://cdn-images.rtp.pt/icm/noticias/images/8b/8b085aa5eca8c7f6a0c183d898ecbc70?w=350&q=50&rect=0,49,768,421&auto=format"
+    },
+    {
+      "title": "Notícias do dia | 18 de dezembro 2026 - Manhã",
+      "url": "https://pt.euronews.com/video/2026/12/18/noticias-do-dia-18-de-dezembro-2026-manha",
+      "source": "Euronews",
+      "publishedAt": "2026-12-18T06:00:19Z",
+      "description": "Fique a par das notícias mais importantes de toda a Europa e não só, a 18 de dezembro de 2026 - últimas notícias, notícias de última hora, mundo, negócios, entretenimento, política, cultura, viagens.",
+      "image": "https://images.euronews.com/articles/stories/10/04/01/16/1200x675_cmsv2_5f380e46-cfe6-5e4b-96dd-ab9c221c9375-10040116.jpg"
+    },
+    {
       "title": "Protesto contra Eisenkot bloqueia acesso a Jerusalém ao som de palavras de ordem racistas",
       "url": "https://www.rtp.pt/noticias/mundo/protesto-contra-eisenkot-bloqueia-acesso-a-jerusalem-ao-som-de-palavras-de-ordem-racistas_n1786287",
       "source": "RTP Notícias",
@@ -68,14 +108,6 @@
       "image": "https://cdn-images.rtp.pt/noticias/images/default_rtpnoticias.png?w=350&q=50&auto=format"
     },
     {
-      "title": "União Europeia aprovou o 22º pacote de sanções à Rússia",
-      "url": "https://www.rtp.pt/noticias/mundo/uniao-europeia-aprovou-o-22o-pacote-de-sancoes-a-russia_v1786271",
-      "source": "RTP Notícias",
-      "publishedAt": "2026-12-17T20:55:48Z",
-      "description": "Foi dada luz verde à abertura dos últimos pontos negociais para a adesão da Ucrânia.",
-      "image": "https://cdn-images.rtp.pt/icm/images/85/85f5cca1616640ead077af9bbb13146e_N.jpg?"
-    },
-    {
       "title": "Espanha: governo de Sánchez, PP e Vox iniciam transição de poderes na Moncloa",
       "url": "https://pt.euronews.com/2026/12/17/governo-pp-e-vox-iniciam-transicao-de-poderes-em-moncloa",
       "source": "Euronews",
@@ -98,46 +130,6 @@
       "publishedAt": "2026-12-17T19:24:19Z",
       "description": "Entre os investigados está um vereador expulso do PP e o enteado de Laureano Oubiña. A organização planeava introduzir mais de 5,5 toneladas de cocaína na Galiza.",
       "image": "https://images.euronews.com/articles/stories/10/03/93/72/1200x675_cmsv2_f49e8745-a632-5e1e-8a84-ba8989a26579-10039372.jpg"
-    },
-    {
-      "title": "\"Grande lição\". Congresso dos EUA anulou veto de Trump ao projeto de lei sobre Epstein",
-      "url": "https://www.rtp.pt/noticias/mundo/grande-licao-congresso-dos-eua-anulou-veto-de-trump-ao-projeto-de-lei-sobre-epstein_n1786240",
-      "source": "RTP Notícias",
-      "publishedAt": "2026-12-17T19:10:34Z",
-      "description": "O Congresso norte-americano anulou, esta quinta-feira, o veto de Donald Trump ao projeto de lei sobre o caso Epstein. O texto torna-se, assim, definitivamente em lei, contra a vontade do presidente dos EUA.",
-      "image": "https://cdn-images.rtp.pt/icm/noticias/images/89/89beff8e149ac29f9a0dff0d96c5bf41.jpg?w=350&q=50&auto=format"
-    },
-    {
-      "title": "Gemma Arias-Vásquez torna-se na primeira chefe do governo de Gibraltar",
-      "url": "https://pt.euronews.com/2026/12/17/gemma-arias-vasquez-torna-se-na-primeira-chefe-do-governo-de-gibraltar",
-      "source": "Euronews",
-      "publishedAt": "2026-12-17T18:55:11Z",
-      "description": "A nova chefe de governo promete defender os interesses de Gibraltar, enquanto o Parlamento Europeu adia para pelo menos fevereiro a votação do acordo pós-Brexit com a UE.",
-      "image": "https://images.euronews.com/articles/stories/10/03/97/71/1200x675_cmsv2_9b521f64-3ba8-5412-b21e-deab2b30a5fd-10039771.jpg"
-    },
-    {
-      "title": "Israel assina acordo de 4,7 mil milhões de euros para fornecer mísseis à Alemanha",
-      "url": "https://pt.euronews.com/2026/12/17/israel-assina-acordo-de-47-mil-milhoes-de-euros-para-fornecer-misseis-a-alemanha",
-      "source": "Euronews",
-      "publishedAt": "2026-12-17T18:45:30Z",
-      "description": "Parte do acordo é um contrato entre a Elbit Systems de Israel, a Diehl Defence da Alemanha e o ministério da Defesa alemão, no valor de cerca de 3,7 mil milhões de euros.",
-      "image": "https://images.euronews.com/articles/stories/10/03/97/38/1200x675_cmsv2_d73887fe-9fca-5819-afd8-d2e0736c4e27-10039738.jpg"
-    },
-    {
-      "title": "Tanzânia: inundações submergem bairros de Dar es Salaam e fazem cinco mortos",
-      "url": "https://pt.euronews.com/video/2026/12/17/tanzania-inundacoes-submergem-bairros-de-dar-es-salaam-e-fazem-cinco-mortos",
-      "source": "Euronews",
-      "publishedAt": "2026-12-17T18:37:01Z",
-      "description": "Chuvas intensas inundaram bairros residenciais em Dar es Salaam, a maior cidade do país, deixando centenas de pessoas desalojadas e a afetar rotas de transporte principais. As autoridades confirmaram mortes, mas ainda não divulgaram o número de mortos.",
-      "image": "https://images.euronews.com/articles/stories/10/03/97/11/1200x675_cmsv2_ea9242df-4fd4-5627-94a7-35346cfb2ec0-10039711.jpg"
-    },
-    {
-      "title": "Trump vetou a chamada \"lei Epstein\"",
-      "url": "https://www.rtp.pt/noticias/mundo/trump-vetou-a-chamada-lei-epstein_v1786151",
-      "source": "RTP Notícias",
-      "publishedAt": "2026-12-17T13:49:48Z",
-      "description": "A \"lei Epstein\" previa a divulgação de mais ficheiros relacionados com o criminoso sexual.",
-      "image": "https://cdn-images.rtp.pt/icm/noticias/images/0f/0f5e2b8f9482dfd4c11299055dd920eb.jpg?w=350&q=50&auto=format"
     }
   ]
 }
