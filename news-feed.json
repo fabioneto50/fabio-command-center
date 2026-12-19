@@ -1,6 +1,14 @@
 {
-  "updatedAt": "2026-12-19T02:13:07.526876Z",
+  "updatedAt": "2026-12-19T07:57:43.001659Z",
   "health": [
+    {
+      "title": "20h André Ventura vai ser submetido a \"intervenção cirúrgica urgente\"",
+      "url": "https://www.rtp.pt/noticias/noticiario-antena1/20h-andre-ventura-vai-ser-submetido-a-intervencao-cirurgica-urgente_a1_1786649",
+      "source": "RTP Notícias",
+      "publishedAt": "2026-12-18T20:16:02Z",
+      "description": "Notícia de RTP Notícias. Consulte o artigo na fonte original.",
+      "image": "https://cdn-images.rtp.pt/noticias/images/antena1_default.png?w=350&q=50&auto=format"
+    },
     {
       "title": "André Ventura submetido a uma intervenção cirúrgica de urgência",
       "url": "https://www.rtp.pt/noticias/pais/andre-ventura-submetido-a-uma-intervencao-cirurgica-de-urgencia_n1786637",
@@ -26,14 +34,6 @@
       "image": "https://cdn-images.rtp.pt/icm/noticias/images/6b/6bad626176aca75089d6816c439c4602.webp?w=350&q=50&auto=format"
     },
     {
-      "title": "João Diogo — «Ainda estamos muito reféns da lógica de fazer mais e não incentivamos fazer diferente»",
-      "url": "https://healthnews.pt/2026/12/18/joao-diogo-ainda-estamos-muito-refens-da-logica-de-fazer-mais-e-nao-incentivamos-fazer-diferente/",
-      "source": "HealthNews",
-      "publishedAt": "2026-12-18T09:00:31Z",
-      "description": "Em entrevista exclusiva ao HealthNews, João Diogo, Coordenador da Comissão de Inovação e Valor da Saúde do Health Parliament Portugal, explica por que razão contabilizar consultas e cirurgias é insuficiente para a forma como hoje já é possível pensar e executar política de saúde . Entre as dez recomendações da Comissão estão a criação de uma rede para testar novas formas de…",
-      "image": ""
-    },
-    {
       "title": "Cerca de 80% dos migrantes africanos ficam no continente pressionando sistemas de saúde - Investigadora",
       "url": "https://www.rtp.pt/noticias/pais/cerca-de-80-dos-migrantes-africanos-ficam-no-continente-pressionando-sistemas-de-saude-investigadora_n1786338",
       "source": "RTP Notícias",
@@ -42,63 +42,39 @@
       "image": "https://cdn-images.rtp.pt/noticias/images/default_rtpnoticias.png?w=350&q=50&auto=format"
     },
     {
-      "title": "Enfermeiras condenadas por cederem dados de 860 grávidas",
-      "url": "https://healthnews.pt/2026/12/18/enfermeiras-condenadas-por-cederem-dados-de-860-gravidas/",
-      "source": "HealthNews",
-      "publishedAt": "2026-12-18T07:34:33Z",
-      "description": "O Tribunal da Feira condenou duas enfermeiras a penas de prisão suspensas por cederem dados pessoais de 860 grávidas a uma delegada de informação médica, também condenada no processo. A sentença, proferida a 9 de dezembro, julgou totalmente procedente a acusação do Ministério Público, segundo uma nota da Procuradoria-Geral Regional do Porto.",
-      "image": ""
+      "title": "Atrasos na regularização levam imigrantes às urgências pressionando hospitais",
+      "url": "https://www.rtp.pt/noticias/pais/atrasos-na-regularizacao-levam-imigrantes-as-urgencias-pressionando-hospitais_n1786340",
+      "source": "RTP Notícias",
+      "publishedAt": "2026-12-18T08:37:45Z",
+      "description": "Uma professora do Instituto de Higiene e Medicina Tropical (IHMT) da Universidade NOVA de Lisboa alertou que os atrasos na regularização e na atribuição de médico de família levam muitos imigrantes a recorrer às urgências, pressionando os hospitais.",
+      "image": "https://cdn-images.rtp.pt/noticias/images/default_rtpnoticias.png?w=350&q=50&auto=format"
     },
     {
-      "title": "Doenças profissionais em Portugal chegam a 18.458 em 2025, com mulheres em maioria",
-      "url": "https://healthnews.pt/2026/12/18/doencas-profissionais-em-portugal-chegam-a-18-458-em-2025-com-mulheres-em-maioria/",
-      "source": "HealthNews",
-      "publishedAt": "2026-12-18T07:20:03Z",
-      "description": "Portugal registou 18.458 doenças profissionais em 2025, 62,2% das quais em mulheres. A Direção-Geral da Saúde alerta para a subnotificação, apesar do aumento das certificações na última década, e para a necessidade de publicar anualmente a estatística nacional",
-      "image": ""
-    },
-    {
-      "title": "Governo reforça resposta à dependência do jogo e recusa “narrativa de inação”",
-      "url": "https://healthnews.pt/2026/12/18/governo-reforca-resposta-a-dependencia-do-jogo-e-recusa-narrativa-de-inacao/",
-      "source": "HealthNews",
-      "publishedAt": "2026-12-18T07:19:36Z",
-      "description": "A ministra da Saúde anunciou o alargamento da Linha Vida 1414 a 24 horas em 2027, a expansão ao Porto da unidade de intervenção no jogo e a revisão do valor pago às comunidades terapêuticas, respondendo ao Livre no Parlamento",
-      "image": ""
-    },
-    {
-      "title": "Gripe aviária: 21 focos e mais de dois milhões de animais infetados em Portugal",
-      "url": "https://healthnews.pt/2026/12/18/gripe-aviaria-21-focos-e-mais-de-dois-milhoes-de-animais-infetados-em-portugal/",
-      "source": "HealthNews",
-      "publishedAt": "2026-12-18T07:18:45Z",
-      "description": "O número de focos de gripe aviária detetados em Portugal este ano subiu para 21, após novas confirmações nos distritos de Santarém e Faro, segundo dados da Direção-Geral de Alimentação e Veterinária (DGAV). Até agora, 2.143.944 animais foram infetados",
-      "image": ""
-    },
-    {
-      "title": "Bloco de Esquerda interpela Ministério da Saúde sobre centro de saúde de Monção degradado e sem verba do PRR",
-      "url": "https://healthnews.pt/2026/12/18/bloco-de-esquerda-interpela-ministerio-da-saude-sobre-centro-de-saude-de-moncao-degradado-e-sem-verba-do-prr/",
-      "source": "HealthNews",
-      "publishedAt": "2026-12-18T07:17:55Z",
-      "description": "O Bloco de Esquerda questionou o Ministério da Saúde sobre o estado de degradação do centro de saúde de Monção, que serve cerca de 20 mil utentes e perdeu 1,34 milhões de euros do PRR para a requalificação, num investimento inicialmente orçado em 2,5 milhões. O sindicato dos médicos do Norte denunciou infiltrações, bolor e casas de banho avariadas; a ULSAM diz que trabalha…",
-      "image": ""
-    },
-    {
-      "title": "Açores garantem contagem de tempo de serviço a mais de mil técnicos auxiliares de saúde",
-      "url": "https://healthnews.pt/2026/12/18/acores-garantem-contagem-de-tempo-de-servico-a-mais-de-mil-tecnicos-auxiliares-de-saude/",
-      "source": "HealthNews",
-      "publishedAt": "2026-12-18T07:16:11Z",
-      "description": "O Governo dos Açores aprovou um decreto que assegura a contagem do tempo de serviço efetivamente prestado em 2024, 2025 e 2026 pelos técnicos auxiliares de saúde, abrangendo mais de mil trabalhadores do Serviço Regional de Saúde. O SINTAP saudou a medida, que atribui 1,5 pontos por ano, num total de 4,5, com retroativos a 1 de janeiro de 2024",
-      "image": ""
-    },
-    {
-      "title": "Descargas de sangue na via pública em Castelo do Neiva indignam autarca",
-      "url": "https://healthnews.pt/2026/12/18/descargas-de-sangue-na-via-publica-em-castelo-do-neiva-indignam-autarca/",
-      "source": "HealthNews",
-      "publishedAt": "2026-12-18T07:15:44Z",
-      "description": "O presidente da Junta de Freguesia de Castelo do Neiva, em Viana do Castelo, denunciou descargas de sangue na Rua do Passadiço, ocorridas a 17 e 27 de novembro e na quarta-feira, considerando-as “inaceitáveis” e alertando para riscos para a saúde pública",
-      "image": ""
+      "title": "Autoridades de saúde alertam para o risco de mais hospitalizações por gripe no Natal",
+      "url": "https://www.rtp.pt/noticias/pais/autoridades-de-saude-alertam-para-o-risco-de-mais-hospitalizacoes-por-gripe-no-natal_v1786142",
+      "source": "RTP Notícias",
+      "publishedAt": "2026-12-17T13:27:47Z",
+      "description": "O país já regista um aumento de infeções respiratórias graves. Esta é uma tendência em toda a Europa, o que levou o Centro Europeu de Controlo de Doenças a emitir um alerta.",
+      "image": "https://cdn-images.rtp.pt/icm/noticias/images/83/83cea63431ed244a0330a09e59bdd964.jpg?w=350&q=50&auto=format"
     }
   ],
   "world": [
+    {
+      "title": "Luigi Mangione condenado a 35 anos por perseguição ligada a morte de executivo nos EUA",
+      "url": "https://pt.euronews.com/2026/12/19/luigi-mangione-condenado-a-35-anos-por-perseguicao-ligada-a-morte-de-executivo-nos-eua",
+      "source": "Euronews",
+      "publishedAt": "2026-12-19T07:36:10Z",
+      "description": "No dia 4 de dezembro de 2024, câmaras de vigilância captaram um atirador mascarado a aproximar‑se pelas costas do CEO da UnitedHealthcare, Brian Thompson, em Midtown Manhattan, e a disparar várias vezes antes de fugir. A polícia prendeu Mangione cinco dias depois, na Pensilvânia.",
+      "image": "https://images.euronews.com/articles/stories/10/04/15/64/1200x675_cmsv2_3ad62028-9b94-5cea-ae15-3429196caaac-10041564.jpg"
+    },
+    {
+      "title": "Notícias do dia | 19 de dezembro 2026 - Manhã",
+      "url": "https://pt.euronews.com/video/2026/12/19/noticias-do-dia-19-de-dezembro-2026-manha",
+      "source": "Euronews",
+      "publishedAt": "2026-12-19T06:00:19Z",
+      "description": "Fique a par das notícias mais importantes de toda a Europa e não só, a 19 de dezembro de 2026 - últimas notícias, notícias de última hora, mundo, negócios, entretenimento, política, cultura, viagens.",
+      "image": "https://images.euronews.com/articles/stories/10/04/15/68/1200x675_cmsv2_a3981434-972f-5bde-bc79-71d5546afb7c-10041568.jpg"
+    },
     {
       "title": "Portugal manifesta \"profundo pesar\" após naufrágio em Lampedusa que fez 15 mortos",
       "url": "https://www.rtp.pt/noticias/mundo/portugal-manifesta-profundo-pesar-apos-naufragio-em-lampedusa-que-fez-15-mortos_n1786669",
@@ -178,22 +154,6 @@
       "publishedAt": "2026-12-18T17:00:35Z",
       "description": "Fique a par das notícias mais importantes de toda a Europa e não só, a 18 de dezembro de 2026 - últimas notícias, notícias de última hora, mundo, negócios, entretenimento, política, cultura, viagens.",
       "image": "https://images.euronews.com/articles/stories/10/04/12/16/1200x675_cmsv2_3c0ce071-1e5f-538c-9e19-decaa51d05ea-10041216.jpg"
-    },
-    {
-      "title": "Fundo climático europeu destina mais de 300 milhões de euros a projetos de gás e biomassa",
-      "url": "https://pt.euronews.com/2026/12/18/fundo-climatico-europeu-destina-mais-de-300-milhoes-de-euros-a-projetos-de-gas-e-biomassa",
-      "source": "Euronews",
-      "publishedAt": "2026-12-18T16:22:39Z",
-      "description": "A ONG Bankwatch Network diz que o uso de fundos da UE em projetos de gás fóssil abre uma brecha nas regras de elegibilidade, apesar das metas de ampla descarbonização.",
-      "image": "https://images.euronews.com/articles/stories/10/04/07/08/1200x675_cmsv2_4d552afc-ada3-5581-b059-73815c9194c0-10040708.jpg"
-    },
-    {
-      "title": "Ucrânia: ataque russo destrói igreja histórica cossaca em Zaporizhzhia",
-      "url": "https://pt.euronews.com/video/2026/12/18/ucrania-ataque-russo-destroi-igreja-historica-cossaca-em-zaporizhzhia",
-      "source": "Euronews",
-      "publishedAt": "2026-12-18T15:30:49Z",
-      "description": "Igreja histórica em estilo cossaco na ilha Khortytsia, em Zaporizhzhia, destruída por incêndio após ataque russo, segundo serviços de emergência ucranianos",
-      "image": "https://images.euronews.com/articles/stories/10/04/08/28/1200x675_cmsv2_2d3b0725-cddd-5301-b6bf-b0f8f1f13c26-10040828.jpg"
     }
   ]
 }
