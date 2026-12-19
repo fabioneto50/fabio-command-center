@@ -1,6 +1,14 @@
 {
-  "updatedAt": "2026-12-19T18:28:21.738709Z",
+  "updatedAt": "2026-12-19T22:11:30.535648Z",
   "health": [
+    {
+      "title": "André Ventura continua internado após intervenção cirúrgica",
+      "url": "https://www.rtp.pt/noticias/politica/andre-ventura-continua-internado-apos-intervencao-cirurgica_v1786801",
+      "source": "RTP Notícias",
+      "publishedAt": "2026-12-19T20:47:48Z",
+      "description": "O presidente do Chega foi operado a uma apendicite aguda. A \"intervenção cirúrgica urgente\" a que André Ventura foi submetido correu \"como previsto\". O presidente do Chega está a recuperar, mas ainda não teve alta. Vai continuar no hospital até domingo.",
+      "image": "https://cdn-images.rtp.pt/icm/images/a9/a9b03ffb1837b107ebe95c40847f6962_N.jpg?"
+    },
     {
       "title": "INEM: delegações regionais ficam extintas e presidente volta a ser escolhido por concurso",
       "url": "https://healthnews.pt/2026/12/19/inem-delegacoes-regionais-ficam-extintas-e-presidente-volta-a-ser-escolhido-por-concurso/",
@@ -88,17 +96,57 @@
       "publishedAt": "2026-12-18T14:22:29Z",
       "description": "A Câmara de Mafra quer facilitar o acesso aos cuidados de Saúde dos idosos com menos recursos financeiros. Razão a qual avança com um plano de Saúde destinado a pessoas com mais de 65 anos e em situação de vulnerabilidade económica.",
       "image": "https://cdn-images.rtp.pt/icm/noticias/images/6b/6bad626176aca75089d6816c439c4602.webp?w=350&q=50&auto=format"
-    },
-    {
-      "title": "Cerca de 80% dos migrantes africanos ficam no continente pressionando sistemas de saúde - Investigadora",
-      "url": "https://www.rtp.pt/noticias/pais/cerca-de-80-dos-migrantes-africanos-ficam-no-continente-pressionando-sistemas-de-saude-investigadora_n1786338",
-      "source": "RTP Notícias",
-      "publishedAt": "2026-12-18T08:38:10Z",
-      "description": "A investigadora Maria do Rosário Oliveira Martins alertou à Lusa que cerca de 80% dos migrantes africanos permanecem no continente, deslocados, nomeadamente, por conflitos, fenómenos climáticos extremos e insegurança alimentar, o que pressiona os sistemas de saúde em África.",
-      "image": "https://cdn-images.rtp.pt/noticias/images/default_rtpnoticias.png?w=350&q=50&auto=format"
     }
   ],
   "world": [
+    {
+      "title": "Centenas de migrantes chegam a salvo às Canárias",
+      "url": "https://www.rtp.pt/noticias/mundo/centenas-de-migrantes-chegam-a-salvo-as-canarias_v1786824",
+      "source": "RTP Notícias",
+      "publishedAt": "2026-12-19T21:58:48Z",
+      "description": "Os migrantes seguiam em duas embarcações que tiveram de ser resgatadas pelo serviço de salvamento marítimo espanhol. A primeira chegou com 222 pessoas e pouco depois uma outra com 74 pessoas após uma travessia de oito dias desde a Gâmbia e o Senegal.",
+      "image": "https://cdn-images.rtp.pt/icm/images/8e/8e63637e2a195b300a8543d8f5c2a329_N.jpg?"
+    },
+    {
+      "title": "Cheias no Equador fazem pelo menos 11 mortos",
+      "url": "https://www.rtp.pt/noticias/mundo/cheias-no-equador-fazem-pelo-menos-11-mortos_v1786823",
+      "source": "RTP Notícias",
+      "publishedAt": "2026-12-19T21:57:48Z",
+      "description": "Pelo menos 11 pessoas morreram e mais de dez estão desaparececidas por causa das chuvas torrenciais qiue têm atingido o país. A situação que tem sido associada ao El Niño levou à declaração do estado de emergência nacional desde a semana passada.",
+      "image": "https://cdn-images.rtp.pt/icm/images/08/08c19ca0062e32283113af9e30da04c7_N.jpg?"
+    },
+    {
+      "title": "Naufrágio ao largo de Lampedusa fez 19 mortos",
+      "url": "https://www.rtp.pt/noticias/mundo/naufragio-ao-largo-de-lampedusa-fez-19-mortos_v1786821",
+      "source": "RTP Notícias",
+      "publishedAt": "2026-12-19T21:46:53Z",
+      "description": "Duas crianças, um homem e uma mulher foram os últimos corpos resgatados este sábado de manhã. Já ontem tinham sido localizados 15 vítimas mortais, entre os quais seis crianças.",
+      "image": "https://cdn-images.rtp.pt/icm/images/2f/2fab3773e82136824bb6b1188f03b4d1_N.jpg?"
+    },
+    {
+      "title": "Uso de gás lacrimogéneo contestado em França",
+      "url": "https://www.rtp.pt/noticias/mundo/uso-de-gas-lacrimogeneo-contestado-em-franca_v1786815",
+      "source": "RTP Notícias",
+      "publishedAt": "2026-12-19T21:33:49Z",
+      "description": "Está a ser contestado o uso de gás lacrimogéneo depois de muitas pessoas terem recorrido aos hospitais com problemas de visão, audição e de pele.",
+      "image": "https://cdn-images.rtp.pt/icm/images/6b/6ba2e5835457b2c0a162d1bc1be6e5e3_N.jpg?"
+    },
+    {
+      "title": "Natal já está em contagem decrescente",
+      "url": "https://www.rtp.pt/noticias/mundo/natal-ja-esta-em-contagem-decrescente_v1786814",
+      "source": "RTP Notícias",
+      "publishedAt": "2026-12-19T21:31:47Z",
+      "description": "Na contagem decrescente para o Natal, por todo o mundo há preparativos para a grande noite. Da Finlândia ao Brasil, o Pai Natal assumiu diferentes formas para espalhar o espírito natalício.",
+      "image": "https://cdn-images.rtp.pt/icm/images/4f/4fea5b36be13a9cfc60e537d9d52a0c7_N.jpg?"
+    },
+    {
+      "title": "Milhares na rua em Telavive contra novo executivo Eisenkot",
+      "url": "https://www.rtp.pt/noticias/mundo/milhares-na-rua-em-telavive-contra-novo-executivo-eisenkot_v1786808",
+      "source": "RTP Notícias",
+      "publishedAt": "2026-12-19T21:15:48Z",
+      "description": "As manifestações duram há já duas semanas e a polícia tem encerrado algumas ruas de forma preventiva.",
+      "image": "https://cdn-images.rtp.pt/icm/images/81/81c11d14d4123dab558c337a59df3b30_N.jpg?"
+    },
     {
       "title": "Trump ameaça retirar tropas da Coreia do Sul por défice comercial e custos de defesa",
       "url": "https://pt.euronews.com/2026/12/19/trump-ameaca-retirar-tropas-da-coreia-do-sul-por-defice-comercial-e-custos-de-defesa",
@@ -124,22 +172,6 @@
       "image": "https://images.euronews.com/articles/stories/10/04/19/50/1200x675_cmsv2_646d457a-72a5-5814-bb99-b6d53f9e4150-10041950.jpg"
     },
     {
-      "title": "Protestos em França com pequenos incidentes e milhares de polícias nas ruas",
-      "url": "https://www.rtp.pt/noticias/mundo/protestos-em-franca-com-pequenos-incidentes-e-milhares-de-policias-nas-ruas_n1786775",
-      "source": "RTP Notícias",
-      "publishedAt": "2026-12-19T16:54:24Z",
-      "description": "Os protestos que estão na rua em França já provocaram pequenos incidentes. O Governo mobilizou cerca de 70 mil agentes para prevenir a repetição dos episódios de violência de 17 de outubro. Os sindicatos, o movimento dos Coletes Amarelos e outros grupos convocaram os protestos deste sábado contra o elevado custo de vida, pela habitação e educação.",
-      "image": "https://cdn-images.rtp.pt/icm/noticias/images/b7/b78426f523d451bc3bc36b431a703e65?w=350&q=50&rect=0,47,1500,822&auto=format"
-    },
-    {
-      "title": "Roménia abate drone que violou o seu espaço aéreo sobre o mar Negro",
-      "url": "https://www.rtp.pt/noticias/mundo/romenia-abate-drone-que-violou-o-seu-espaco-aereo-sobre-o-mar-negro_n1786773",
-      "source": "RTP Notícias",
-      "publishedAt": "2026-12-19T16:28:23Z",
-      "description": "Dois caças F-16 do Exército turco estacionados em território romeno para reforçar a defesa do flanco oriental da NATO foram mobilizados após a deteção de três objetos voadores perto da mesma zona. Incidentes ocorrem um dia após três navios comerciais terem sido atingidos por drones em águas romenas.",
-      "image": "https://cdn-images.rtp.pt/icm/noticias/images/fb/fb3bc19c97bd7166c145271f3072bc89?w=350&q=50&rect=0,0,1500,822&auto=format"
-    },
-    {
       "title": "Lampedusa aumenta balanço de naufrágio para 19 mortos e três desaparecidos",
       "url": "https://pt.euronews.com/2026/12/19/lampedusa-aumenta-balanco-de-naufragio-para-19-mortos-e-tres-desaparecidos",
       "source": "Euronews",
@@ -162,38 +194,6 @@
       "publishedAt": "2026-12-19T16:02:04Z",
       "description": "Migrantes sem documentos mobilizam-se em França no Dia Internacional dos Migrantes, exigem estatuto legal e igualdade, enquanto patrões temem perder mão-de-obra e vários países europeus abrem os mercados de trabalho.",
       "image": "https://images.euronews.com/articles/stories/10/04/02/82/1200x675_cmsv2_3201cb4f-4d2f-5b3f-9f60-74a8acd51fb0-10040282.jpg"
-    },
-    {
-      "title": "UE condena ataques a navios no Mar Negro atribuídos à Rússia",
-      "url": "https://www.rtp.pt/noticias/mundo/ue-condena-ataques-a-navios-no-mar-negro-atribuidos-a-russia_n1786745",
-      "source": "RTP Notícias",
-      "publishedAt": "2026-12-19T14:29:50Z",
-      "description": "A União Europeia (UE) condenou hoje \"veementemente\" os ataques com drones atribuídos à Rússia contra navios mercantes no Mar Negro, ocorridos na sexta-feira junto à costa romena.",
-      "image": "https://cdn-images.rtp.pt/icm/noticias/images/07/07e0f54ac3f23dae6c8c55dddd1d71be.JPG?w=350&q=50&auto=format"
-    },
-    {
-      "title": "Detidos seis suspeitos de distribuírem carne em mau estado em Espanha e Portugal",
-      "url": "https://www.rtp.pt/noticias/mundo/detidos-seis-suspeitos-de-distribuirem-carne-em-mau-estado-em-espanha-e-portugal_n1786742",
-      "source": "RTP Notícias",
-      "publishedAt": "2026-12-19T13:56:19Z",
-      "description": "Seis pessoas foram detidas pela Guarda Civil espanhola, por suspeita de integrarem uma rede dedicada à introdução no mercado, em Espanha e Portugal, de carne em mau estado, proveniente de gado doente ou em condições sanitárias inadequadas.",
-      "image": "https://cdn-images.rtp.pt/icm/noticias/images/f3/f36da579c38c864524141e269dae4625.jpg?w=350&q=50&auto=format"
-    },
-    {
-      "title": "Trump ameaça Cuba dizendo que alguns regimes \"vão cair\"",
-      "url": "https://www.rtp.pt/noticias/mundo/trump-ameaca-cuba-dizendo-que-alguns-regimes-vao-cair_v1786744",
-      "source": "RTP Notícias",
-      "publishedAt": "2026-12-19T13:46:48Z",
-      "description": "Donald Trump voltou a ameaçar Cuba. O presidente dos Estados Unidos diz que há regimes que vão cair e que não têm outra escolha.",
-      "image": "https://cdn-images.rtp.pt/icm/images/68/68850827cb4769a91faa2dccaf87299f_N.jpg?"
-    },
-    {
-      "title": "França. Segurança reforçada para responder a 500 manifestações",
-      "url": "https://www.rtp.pt/noticias/mundo/franca-seguranca-reforcada-para-responder-a-500-manifestacoes_v1786743",
-      "source": "RTP Notícias",
-      "publishedAt": "2026-12-19T13:44:48Z",
-      "description": "Os franceses saem este sábado à rua para uma jornada contra o aumento do custo de vida. Estão previstas 500 manifestações.",
-      "image": "https://cdn-images.rtp.pt/icm/noticias/images/b0/b0da73d31ffae4a2083fcc5692e1a7ac.jpg?w=350&q=50&auto=format"
     }
   ]
 }
