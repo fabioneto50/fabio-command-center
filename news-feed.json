@@ -1,20 +1,76 @@
 {
-  "updatedAt": "2026-12-19T07:57:43.001659Z",
+  "updatedAt": "2026-12-19T14:13:11.763854Z",
   "health": [
     {
-      "title": "20h André Ventura vai ser submetido a \"intervenção cirúrgica urgente\"",
-      "url": "https://www.rtp.pt/noticias/noticiario-antena1/20h-andre-ventura-vai-ser-submetido-a-intervencao-cirurgica-urgente_a1_1786649",
-      "source": "RTP Notícias",
-      "publishedAt": "2026-12-18T20:16:02Z",
-      "description": "Notícia de RTP Notícias. Consulte o artigo na fonte original.",
-      "image": "https://cdn-images.rtp.pt/noticias/images/antena1_default.png?w=350&q=50&auto=format"
+      "title": "INEM: delegações regionais ficam extintas e presidente volta a ser escolhido por concurso",
+      "url": "https://healthnews.pt/2026/12/19/inem-delegacoes-regionais-ficam-extintas-e-presidente-volta-a-ser-escolhido-por-concurso/",
+      "source": "HealthNews",
+      "publishedAt": "2026-12-19T07:17:28Z",
+      "description": "O parlamento rejeitou a reposição das delegações regionais do INEM, extintas pela nova lei orgânica, e aprovou que a escolha do presidente do instituto volte a ser feita por concurso, após apreciação parlamentar do diploma do Governo",
+      "image": ""
     },
     {
-      "title": "André Ventura submetido a uma intervenção cirúrgica de urgência",
-      "url": "https://www.rtp.pt/noticias/pais/andre-ventura-submetido-a-uma-intervencao-cirurgica-de-urgencia_n1786637",
+      "title": "Parlamento aprova apenas duas de oito iniciativas sobre cuidadores informais",
+      "url": "https://healthnews.pt/2026/12/19/parlamento-aprova-apenas-duas-de-oito-iniciativas-sobre-cuidadores-informais/",
+      "source": "HealthNews",
+      "publishedAt": "2026-12-19T07:16:44Z",
+      "description": "O parlamento aprovou sexta-feira duas das oito iniciativas em discussão sobre o Estatuto do Cuidador Informal, traduzidas em recomendações ao Governo para reforçar apoios e melhorar critérios de reconhecimento. PSD e CDS-PP viram passar o seu projeto de resolução com abstenção do PCP; o PS teve votos contra do CDS e do PS",
+      "image": ""
+    },
+    {
+      "title": "Setúbal leva monotorização do ar às escolas do concelho",
+      "url": "https://healthnews.pt/2026/12/19/setubal-leva-monotorizacao-do-ar-as-escolas-do-concelho/",
+      "source": "HealthNews",
+      "publishedAt": "2026-12-19T07:15:37Z",
+      "description": "A Câmara Municipal de Setúbal quer criar uma rede de monotorização meteorológica nas escolas do concelho, depois de ter instalado equipamentos de medição da qualidade do ar e de indicadores meteorológicos na Escola Básica de Azeitão. O projeto “Respirar + Fundo”, promovido pela associação ‘Bora Ambientar e financiado integralmente pela autarquia, num investimento de 2457…",
+      "image": ""
+    },
+    {
+      "title": "Greve de 24 horas no Hospital de Santarém a 5 de janeiro marca arranque do ano na Lezíria",
+      "url": "https://healthnews.pt/2026/12/19/greve-de-24-horas-no-hospital-de-santarem-a-5-de-janeiro-marca-arranque-do-ano-na-leziria/",
+      "source": "HealthNews",
+      "publishedAt": "2026-12-19T07:14:07Z",
+      "description": "O STTS convocou uma greve de 24 horas para 5 de janeiro nos trabalhadores da ULS da Lezíria, com manifestação às 10:00 junto ao Hospital Distrital de Santarém. A paralisação abrange todas as carreiras, do hospital aos cuidados primários, e inclui os trabalhadores do SUCH. Serviços mínimos assegurados",
+      "image": ""
+    },
+    {
+      "title": "Cães, dança e escultura: 12 semanas a tratar a depressão fora do consultório",
+      "url": "https://healthnews.pt/2026/12/19/caes-danca-e-escultura-12-semanas-a-tratar-a-depressao-fora-do-consultorio/",
+      "source": "HealthNews",
+      "publishedAt": "2026-12-19T07:13:37Z",
+      "description": "O AtivaMente levou 12 semanas de atividades em grupo a utentes com depressão ligeira e moderada. Caminhadas, hidroginástica, terapia com cães e oficinas de escultura de livros fizeram parte de um programa que terminou com relações construídas e uma rede de apoio entre participantes",
+      "image": ""
+    },
+    {
+      "title": "Consumo de medicamentos GLP-1 acelera na Europa até 2030 e redesenha padrões alimentares",
+      "url": "https://healthnews.pt/2026/12/19/consumo-de-medicamentos-glp-1-acelera-na-europa-ate-2030-e-redesenha-padroes-alimentares/",
+      "source": "HealthNews",
+      "publishedAt": "2026-12-19T07:12:00Z",
+      "description": "A utilização de fármacos GLP-1 deverá quase quadruplicar na Europa Ocidental até 2030, passando de 3,2% para 12% dos adultos, segundo a Bain & Company. Em Portugal, os consumidores destes medicamentos mostram maior apetência por proteína, suplementos e substitutos de refeições, numa tendência que já altera o retalho e a restauração",
+      "image": ""
+    },
+    {
+      "title": "Júri sem médicos do trabalho no concurso da ULS do Médio Ave motiva indignação da ANaMeT",
+      "url": "https://healthnews.pt/2026/12/19/juri-sem-medicos-do-trabalho-no-concurso-da-uls-do-medio-ave-motiva-indignacao-da-anamet/",
+      "source": "HealthNews",
+      "publishedAt": "2026-12-19T07:11:34Z",
+      "description": "A Associação Nacional dos Médicos de Medicina do Trabalho contesta a composição do júri que selecionou o médico do trabalho da Unidade Local de Saúde do Médio Ave, onde nenhum dos cinco membros designados pertence à especialidade. A ULS invoca o acordo coletivo e a falta de contactos; a associação exige explicações e aponta o exemplo da Radiologia",
+      "image": ""
+    },
+    {
+      "title": "APCP pede metas de acesso e qualidade no Pacto para a Saúde",
+      "url": "https://healthnews.pt/2026/12/19/apcp-pede-metas-de-acesso-e-qualidade-no-pacto-para-a-saude/",
+      "source": "HealthNews",
+      "publishedAt": "2026-12-19T07:09:40Z",
+      "description": "A Associação Portuguesa de Cuidados Paliativos saudou a Estratégia Orientadora para o Pacto para a Saúde 2030, que reconhece os cuidados paliativos como resposta essencial do SNS, mas alertou que as metas têm de medir acesso, qualidade e resultados junto das pessoas e famílias, e não apenas a capacidade instalada",
+      "image": ""
+    },
+    {
+      "title": "André Ventura submetido a intervenção cirúrgica de urgência",
+      "url": "https://www.rtp.pt/noticias/pais/andre-ventura-submetido-a-intervencao-cirurgica-de-urgencia_n1786637",
       "source": "RTP Notícias",
       "publishedAt": "2026-12-18T19:45:42Z",
-      "description": "O presidente do Chega vai ser submetido, ainda esta sexta-feira, a uma intervenção cirúrgica urgente.",
+      "description": "O presidente do Chega foi submetido na sexta-feira a uma intervenção cirúrgica urgente.",
       "image": "https://cdn-images.rtp.pt/icm/noticias/images/79/792f1a3cab1aaf82f022de4d8682e17e.jpg?w=350&q=50&auto=format"
     },
     {
@@ -40,120 +96,104 @@
       "publishedAt": "2026-12-18T08:38:10Z",
       "description": "A investigadora Maria do Rosário Oliveira Martins alertou à Lusa que cerca de 80% dos migrantes africanos permanecem no continente, deslocados, nomeadamente, por conflitos, fenómenos climáticos extremos e insegurança alimentar, o que pressiona os sistemas de saúde em África.",
       "image": "https://cdn-images.rtp.pt/noticias/images/default_rtpnoticias.png?w=350&q=50&auto=format"
-    },
-    {
-      "title": "Atrasos na regularização levam imigrantes às urgências pressionando hospitais",
-      "url": "https://www.rtp.pt/noticias/pais/atrasos-na-regularizacao-levam-imigrantes-as-urgencias-pressionando-hospitais_n1786340",
-      "source": "RTP Notícias",
-      "publishedAt": "2026-12-18T08:37:45Z",
-      "description": "Uma professora do Instituto de Higiene e Medicina Tropical (IHMT) da Universidade NOVA de Lisboa alertou que os atrasos na regularização e na atribuição de médico de família levam muitos imigrantes a recorrer às urgências, pressionando os hospitais.",
-      "image": "https://cdn-images.rtp.pt/noticias/images/default_rtpnoticias.png?w=350&q=50&auto=format"
-    },
-    {
-      "title": "Autoridades de saúde alertam para o risco de mais hospitalizações por gripe no Natal",
-      "url": "https://www.rtp.pt/noticias/pais/autoridades-de-saude-alertam-para-o-risco-de-mais-hospitalizacoes-por-gripe-no-natal_v1786142",
-      "source": "RTP Notícias",
-      "publishedAt": "2026-12-17T13:27:47Z",
-      "description": "O país já regista um aumento de infeções respiratórias graves. Esta é uma tendência em toda a Europa, o que levou o Centro Europeu de Controlo de Doenças a emitir um alerta.",
-      "image": "https://cdn-images.rtp.pt/icm/noticias/images/83/83cea63431ed244a0330a09e59bdd964.jpg?w=350&q=50&auto=format"
     }
   ],
   "world": [
     {
-      "title": "Luigi Mangione condenado a 35 anos por perseguição ligada a morte de executivo nos EUA",
-      "url": "https://pt.euronews.com/2026/12/19/luigi-mangione-condenado-a-35-anos-por-perseguicao-ligada-a-morte-de-executivo-nos-eua",
-      "source": "Euronews",
-      "publishedAt": "2026-12-19T07:36:10Z",
-      "description": "No dia 4 de dezembro de 2024, câmaras de vigilância captaram um atirador mascarado a aproximar‑se pelas costas do CEO da UnitedHealthcare, Brian Thompson, em Midtown Manhattan, e a disparar várias vezes antes de fugir. A polícia prendeu Mangione cinco dias depois, na Pensilvânia.",
-      "image": "https://images.euronews.com/articles/stories/10/04/15/64/1200x675_cmsv2_3ad62028-9b94-5cea-ae15-3429196caaac-10041564.jpg"
+      "title": "Detidos seis suspeitos de distribuírem carne em mau estado em Espanha e Portugal",
+      "url": "https://www.rtp.pt/noticias/mundo/detidos-seis-suspeitos-de-distribuirem-carne-em-mau-estado-em-espanha-e-portugal_n1786742",
+      "source": "RTP Notícias",
+      "publishedAt": "2026-12-19T13:56:19Z",
+      "description": "Seis pessoas foram detidas pela Guarda Civil espanhola, por suspeita de integrarem uma rede dedicada à introdução no mercado, em Espanha e Portugal, de carne em mau estado, proveniente de gado doente ou em condições sanitárias inadequadas.",
+      "image": "https://cdn-images.rtp.pt/icm/noticias/images/f3/f36da579c38c864524141e269dae4625.jpg?w=350&q=50&auto=format"
     },
     {
-      "title": "Notícias do dia | 19 de dezembro 2026 - Manhã",
-      "url": "https://pt.euronews.com/video/2026/12/19/noticias-do-dia-19-de-dezembro-2026-manha",
+      "title": "Trump ameaça Cuba dizendo que alguns regimes \"vão cair\"",
+      "url": "https://www.rtp.pt/noticias/mundo/trump-ameaca-cuba-dizendo-que-alguns-regimes-vao-cair_v1786744",
+      "source": "RTP Notícias",
+      "publishedAt": "2026-12-19T13:46:48Z",
+      "description": "Donald Trump voltou a ameaçar Cuba. O presidente dos Estados Unidos diz que há regimes que vão cair e que não têm outra escolha.",
+      "image": "https://cdn-images.rtp.pt/icm/images/68/68850827cb4769a91faa2dccaf87299f_N.jpg?"
+    },
+    {
+      "title": "França. Segurança reforçada para responder a 500 manifestações",
+      "url": "https://www.rtp.pt/noticias/mundo/franca-seguranca-reforcada-para-responder-a-500-manifestacoes_v1786743",
+      "source": "RTP Notícias",
+      "publishedAt": "2026-12-19T13:44:48Z",
+      "description": "Os franceses saem este sábado à rua para uma jornada contra o aumento do custo de vida. Estão previstas 500 manifestações.",
+      "image": "https://cdn-images.rtp.pt/icm/images/f9/f9e5322060520923d1292f4db6563efa_N.jpg?"
+    },
+    {
+      "title": "Aumenta para 17 número de mortos em naufrágio de bote com migrantes em Lampedusa",
+      "url": "https://www.rtp.pt/noticias/mundo/aumenta-para-17-numero-de-mortos-em-naufragio-de-bote-com-migrantes-em-lampedusa_n1786725",
+      "source": "RTP Notícias",
+      "publishedAt": "2026-12-19T12:52:54Z",
+      "description": "O número de mortos no naufrágio ao largo da ilha italiana de Lampedusa de um bote insuflável com migrantes, na quinta-feira, aumentou para 17, todos mulheres e crianças, segundo a agência noticiosa francesa AFP.",
+      "image": "https://cdn-images.rtp.pt/noticias/images/default_rtpnoticias.png?w=350&q=50&auto=format"
+    },
+    {
+      "title": "Empresa de transportes públicos de Lisboa constituída arguida pelo acidente mortal do elevador da Glória",
+      "url": "https://pt.euronews.com/2026/12/19/empresa-de-transportes-publicos-de-lisboa-constituida-arguida-pelo-acidente-mortal-do-elev",
       "source": "Euronews",
-      "publishedAt": "2026-12-19T06:00:19Z",
+      "publishedAt": "2026-12-19T12:35:07Z",
+      "description": "A Carris foi constituída arguida no inquérito ao acidente de 3 de setembro de 2025 no Ascensor da Glória, que resultou em 16 mortos, incluindo vários turistas.",
+      "image": "https://images.euronews.com/articles/stories/10/04/17/91/1200x675_cmsv2_ab3757af-8982-5d1e-b225-78bacae190c1-10041791.jpg"
+    },
+    {
+      "title": "Reino Unido e Europa em 2026: alargamento a Leste, viragem à direita e relação em debate",
+      "url": "https://pt.euronews.com/2026/12/19/reino-unido-e-europa-em-2026-alargamento-a-leste-viragem-a-direita-e-relacao-em-debate",
+      "source": "Euronews",
+      "publishedAt": "2026-12-19T12:14:17Z",
+      "description": "Retrospectiva de 2026 na Europa: últimas negociações de adesão da Ucrânia à UE, novo quadro de asilo com travessias marítimas mais letais, eleições em Espanha, subida da AfD, Jogos Olímpicos em Itália e aproximação à UE do primeiro-ministro britânico Andy Burnham. Feliz Natal de Bruxelas — até 11 de janeiro de 2027",
+      "image": "https://images.euronews.com/articles/stories/10/03/14/29/1200x675_cmsv2_97810339-5d9d-5e7c-9a00-88e195533171-10031429.jpg"
+    },
+    {
+      "title": "Hamas denuncia \"desprezo flagrante\" de Israel pelo cessar-fogo na Faixa de Gaza",
+      "url": "https://www.rtp.pt/noticias/mundo/hamas-denuncia-desprezo-flagrante-de-israel-pelo-cessar-fogo-na-faixa-de-gaza_n1786726",
+      "source": "RTP Notícias",
+      "publishedAt": "2026-12-19T12:05:17Z",
+      "description": "O Hamas alertou hoje para um \"desprezo flagrante\" pelos compromissos assumidos no âmbito do cessar-fogo na Faixa de Gaza, na sequência das declarações do primeiro-ministro israelita que excluíram uma retirada do território num \"futuro próximo\".",
+      "image": "https://cdn-images.rtp.pt/icm/noticias/images/3c/3c2967cf746b5c45c3e74e7f0c39ba1f.JPG?w=350&q=50&auto=format"
+    },
+    {
+      "title": "Fiji prolonga estado de desastre natural devido a seca associada ao \"El Niño\"",
+      "url": "https://www.rtp.pt/noticias/mundo/fiji-prolonga-estado-de-desastre-natural-devido-a-seca-associada-ao-el-nino_n1786717",
+      "source": "RTP Notícias",
+      "publishedAt": "2026-12-19T12:03:55Z",
+      "description": "As autoridades das ilhas Fiji, no oceano Pacífico, prolongaram por mais 30 dias a declaração de estado de desastre natural no país, devido ao agravamento da seca associada ao fenómeno climático \"El Niño\", anunciou o Governo fijiano.",
+      "image": "https://cdn-images.rtp.pt/icm/noticias/images/d6/d6b6cd7f32c6b0fb3b5998985f371d10.JPG?w=350&q=50&auto=format"
+    },
+    {
+      "title": "Notícias do dia | 19 de dezembro 2026 - Tarde",
+      "url": "https://pt.euronews.com/video/2026/12/19/noticias-do-dia-19-de-dezembro-2026-tarde",
+      "source": "Euronews",
+      "publishedAt": "2026-12-19T11:00:07Z",
       "description": "Fique a par das notícias mais importantes de toda a Europa e não só, a 19 de dezembro de 2026 - últimas notícias, notícias de última hora, mundo, negócios, entretenimento, política, cultura, viagens.",
       "image": "https://images.euronews.com/articles/stories/10/04/15/68/1200x675_cmsv2_a3981434-972f-5bde-bc79-71d5546afb7c-10041568.jpg"
     },
     {
-      "title": "Portugal manifesta \"profundo pesar\" após naufrágio em Lampedusa que fez 15 mortos",
-      "url": "https://www.rtp.pt/noticias/mundo/portugal-manifesta-profundo-pesar-apos-naufragio-em-lampedusa-que-fez-15-mortos_n1786669",
-      "source": "RTP Notícias",
-      "publishedAt": "2026-12-18T22:52:23Z",
-      "description": "O Ministério dos Negócios Estrangeiros português lamentou hoje o naufrágio ao largo da ilha italiana de Lampedusa, que vitimou pelo menos oito mulheres e sete crianças, manifestando \"profundo pesar\" pelas vítimas.",
-      "image": "https://cdn-images.rtp.pt/icm/noticias/images/e1/e1aa1ffd3a42e2212be5ce8dc6b52cea.jpg?w=350&q=50&auto=format"
-    },
-    {
-      "title": "Moscovo rejeita \"ligação russa\" na explosão mortal em fábrica de armamento na Sérvia",
-      "url": "https://www.rtp.pt/noticias/mundo/moscovo-rejeita-ligacao-russa-na-explosao-mortal-em-fabrica-de-armamento-na-servia_n1786650",
-      "source": "RTP Notícias",
-      "publishedAt": "2026-12-18T22:05:16Z",
-      "description": "O Governo russo rejeitou hoje qualquer \"ligação russa\" à explosão ocorrida há uma semana numa fábrica de armamento na localidade sérvia de Baric, perto de Belgrado, que deixou 16 mortos e 1.700 pessoas a requerer cuidados médicos.",
-      "image": "https://cdn-images.rtp.pt/noticias/images/default_rtpnoticias.png?w=350&q=50&auto=format"
-    },
-    {
-      "title": "Luigi Mangione condenado a mais de 35 anos de prisão",
-      "url": "https://www.rtp.pt/noticias/mundo/luigi-mangione-condenado-a-mais-de-35-anos-de-prisao_n1786666",
-      "source": "RTP Notícias",
-      "publishedAt": "2026-12-18T21:50:04Z",
-      "description": "Luigi Mangione estava acusado do homicídio de Brian Thompson, diretor executivo de uma empresa de seguros de saúde norte-americana em Nova Iorque, em 2024.",
-      "image": "https://cdn-images.rtp.pt/icm/noticias/images/2d/2d2866a4b1e6a276bf6a9dbb21ec02b9.JPG?w=350&q=50&auto=format"
-    },
-    {
-      "title": "Guerra Ucrânia",
-      "url": "https://www.rtp.pt/noticias/mundo/guerra-ucrania_v1786662",
-      "source": "RTP Notícias",
-      "publishedAt": "2026-12-18T21:05:48Z",
-      "description": "Notícia de RTP Notícias. Consulte o artigo na fonte original.",
-      "image": "https://cdn-images.rtp.pt/noticias/images/default_rtpnoticias.png?w=350&q=50&auto=format"
-    },
-    {
-      "title": "Dois reclusos fogem da prisão de Mons, na Bélgica, após serrarem grades da cela",
-      "url": "https://pt.euronews.com/2026/12/18/dois-reclusos-fogem-da-prisao-de-mons-na-belgica-apos-serrarem-grades-da-cela",
+      "title": "Europa em 2027: eurodeputados debatem desafios no programa “The Ring”",
+      "url": "https://pt.euronews.com/2026/12/19/europa-em-2027-eurodeputados-debatem-desafios-no-programa-the-ring",
       "source": "Euronews",
-      "publishedAt": "2026-12-18T19:56:51Z",
-      "description": "Dois reclusos, de nacionalidade francesa e albanesa, fugiram na sexta-feira da prisão de Mons, no sul de Bélgica, depois de serrarem as grades da cela que partilhavam e utilizarem lençóis como cordas para saltarem os muros.",
-      "image": "https://images.euronews.com/articles/stories/10/04/12/34/1200x675_cmsv2_0f04862b-c4c3-52af-b99a-e758def2c49d-10041234.jpg"
+      "publishedAt": "2026-12-19T10:00:46Z",
+      "description": "Que revelou este ano sobre a capacidade da UE para responder a crises? Eurodeputados Scuderi e Auštrevičius debatem falhas em 2026 e desafios para 2027",
+      "image": "https://images.euronews.com/articles/stories/10/03/91/58/1200x675_cmsv2_55a6a778-15af-5664-8214-e0bd7ab312fe-10039158.jpg"
     },
     {
-      "title": "Dinamarca negoceia com Afeganistão devoluções forçadas de afegãos",
-      "url": "https://pt.euronews.com/2026/12/18/dinamarca-negoceia-com-afeganistao-devolucoes-forcadas-de-afegaos",
+      "title": "Roménia: drones atingem três navios mercantes no mar Negro, capitão desaparecido",
+      "url": "https://pt.euronews.com/2026/12/19/romenia-drones-atingem-tres-navios-mercantes-no-mar-negro-capitao-desaparecido",
       "source": "Euronews",
-      "publishedAt": "2026-12-18T19:36:22Z",
-      "description": "Alemanha, França e Suécia também iniciaram conversações com as autoridades talibãs para permitirem deportações para o Afeganistão, passo criticado por organizações de direitos humanos.",
-      "image": "https://images.euronews.com/articles/stories/10/04/11/59/1200x675_cmsv2_94a3929d-93b2-5b24-86e4-6eaeb347637c-10041159.jpg"
+      "publishedAt": "2026-12-19T09:16:15Z",
+      "description": "O Ministério dos Negócios Estrangeiros da Roménia afirmou condenar veementemente os ataques a navios comerciais no mar Negro, considerando-os mais uma escalada irresponsável.",
+      "image": "https://images.euronews.com/articles/stories/10/04/16/05/1200x675_cmsv2_848f2a06-2ddf-579e-92c2-3611def1e8ab-10041605.jpg"
     },
     {
-      "title": "Forças da ONU no Líbano iniciam retirada ao fim de quase 50 anos no terreno",
-      "url": "https://www.rtp.pt/noticias/mundo/forcas-da-onu-no-libano-iniciam-retirada-ao-fim-de-quase-50-anos-no-terreno_n1786613",
-      "source": "RTP Notícias",
-      "publishedAt": "2026-12-18T19:20:22Z",
-      "description": "O mandato da Força Interina das Nações Unidas no Líbano (FINUL) expira a 31 de dezembro, quando começará uma retirada gradual, de acordo com a decisão adotada esta sexta-feira pelo Conselho de Segurança das Nações Unidas",
-      "image": "https://cdn-images.rtp.pt/icm/noticias/images/9d/9db5746deedb17515aac45afa56e5159.JPG?w=350&q=50&auto=format"
-    },
-    {
-      "title": "Acidentes com minas provocaram este ano 11 mortos e 19 feridos em Angola",
-      "url": "https://www.rtp.pt/noticias/mundo/acidentes-com-minas-provocaram-este-ano-11-mortos-e-19-feridos-em-angola_n1786593",
-      "source": "RTP Notícias",
-      "publishedAt": "2026-12-18T18:55:56Z",
-      "description": "Angola registou este ano 11 mortos e 19 feridos em 14 acidentes com engenhos explosivos, divulgou hoje o Centro Nacional de Desminagem (CND).",
-      "image": "https://cdn-images.rtp.pt/noticias/images/default_rtpnoticias.png?w=350&q=50&auto=format"
-    },
-    {
-      "title": "Espanha: Euronews Verify analisa desinformação pós-eleições e impacto da energia nos preços",
-      "url": "https://pt.euronews.com/2026/12/18/espanha-euronews-verify-analisa-desinformacao-pos-eleicoes-e-impacto-da-energia-nos-precos",
+      "title": "Reino Unido admite falhanço do Brexit e abre porta ao regresso à União Europeia",
+      "url": "https://pt.euronews.com/2026/12/19/reino-unido-admite-falhanco-do-brexit-e-abre-porta-ao-regresso-a-uniao-europeia",
       "source": "Euronews",
-      "publishedAt": "2026-12-18T17:35:35Z",
-      "description": "O Euronews Verify desmonta falsos rumores virais após as eleições em Espanha, revelando vídeos gerados por IA, imagens fabricadas e publicações enganosas nas redes sociais.",
-      "image": "https://images.euronews.com/articles/stories/10/01/88/58/1200x675_cmsv2_ec358862-2c8a-5c9a-9cb0-aa46f868c807-10018858.jpg"
-    },
-    {
-      "title": "Notícias do dia | 18 de dezembro 2026 - Noite",
-      "url": "https://pt.euronews.com/video/2026/12/18/noticias-do-dia-18-de-dezembro-2026-noite",
-      "source": "Euronews",
-      "publishedAt": "2026-12-18T17:00:35Z",
-      "description": "Fique a par das notícias mais importantes de toda a Europa e não só, a 18 de dezembro de 2026 - últimas notícias, notícias de última hora, mundo, negócios, entretenimento, política, cultura, viagens.",
-      "image": "https://images.euronews.com/articles/stories/10/04/12/16/1200x675_cmsv2_3c0ce071-1e5f-538c-9e19-decaa51d05ea-10041216.jpg"
+      "publishedAt": "2026-12-19T09:13:15Z",
+      "description": "Dez anos após o referendo do Brexit, o primeiro-ministro britânico Andy Burnham mudou o debate sobre a relação do Reino Unido com a Europa, reconhecendo os danos da saída da UE e abrindo a porta a um possível regresso.",
+      "image": "https://images.euronews.com/articles/stories/10/04/10/73/1200x675_cmsv2_9eeca40e-d004-53b6-bb1f-a7037c4f593e-10041073.jpg"
     }
   ]
 }
