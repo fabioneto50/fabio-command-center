@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-19T14:13:11.763854Z",
+  "updatedAt": "2026-12-19T18:28:21.738709Z",
   "health": [
     {
       "title": "INEM: delegações regionais ficam extintas e presidente volta a ser escolhido por concurso",
@@ -100,6 +100,78 @@
   ],
   "world": [
     {
+      "title": "Trump ameaça retirar tropas da Coreia do Sul por défice comercial e custos de defesa",
+      "url": "https://pt.euronews.com/2026/12/19/trump-ameaca-retirar-tropas-da-coreia-do-sul-por-defice-comercial-e-custos-de-defesa",
+      "source": "Euronews",
+      "publishedAt": "2026-12-19T17:45:59Z",
+      "description": "Os responsáveis sul-coreanos minimizaram a possibilidade de uma retirada iminente após os presidentes dos EUA e da Coreia do Sul concordarem em continuar as negociações sobre comércio e segurança, incluindo submarinos nucleares.",
+      "image": "https://images.euronews.com/articles/stories/10/04/17/51/1200x675_cmsv2_d28c902b-4a07-5f5a-8b5f-bf9c3a76a4f7-10041751.jpg"
+    },
+    {
+      "title": "Voo Paris-Miami da Air France desvia para Keflavik após alarme no porão",
+      "url": "https://pt.euronews.com/2026/12/19/voo-paris-miami-da-air-france-desvia-para-keflavik-apos-alarme-no-porao",
+      "source": "Euronews",
+      "publishedAt": "2026-12-19T17:44:18Z",
+      "description": "O avião, com 293 passageiros a bordo, aterrou em Keflavik após um alerta no porão de carga. A Air France prevê levá-los de volta a Paris este sábado.",
+      "image": "https://images.euronews.com/articles/stories/10/04/17/57/1200x675_cmsv2_781a3257-286e-5dec-bbbd-3a4a9057d5b1-10041757.jpg"
+    },
+    {
+      "title": "Notícias do dia | 19 de dezembro 2026 - Noite",
+      "url": "https://pt.euronews.com/video/2026/12/19/noticias-do-dia-19-de-dezembro-2026-noite",
+      "source": "Euronews",
+      "publishedAt": "2026-12-19T17:00:35Z",
+      "description": "Fique a par das notícias mais importantes de toda a Europa e não só, a 19 de dezembro de 2026 - últimas notícias, notícias de última hora, mundo, negócios, entretenimento, política, cultura, viagens.",
+      "image": "https://images.euronews.com/articles/stories/10/04/19/50/1200x675_cmsv2_646d457a-72a5-5814-bb99-b6d53f9e4150-10041950.jpg"
+    },
+    {
+      "title": "Protestos em França com pequenos incidentes e milhares de polícias nas ruas",
+      "url": "https://www.rtp.pt/noticias/mundo/protestos-em-franca-com-pequenos-incidentes-e-milhares-de-policias-nas-ruas_n1786775",
+      "source": "RTP Notícias",
+      "publishedAt": "2026-12-19T16:54:24Z",
+      "description": "Os protestos que estão na rua em França já provocaram pequenos incidentes. O Governo mobilizou cerca de 70 mil agentes para prevenir a repetição dos episódios de violência de 17 de outubro. Os sindicatos, o movimento dos Coletes Amarelos e outros grupos convocaram os protestos deste sábado contra o elevado custo de vida, pela habitação e educação.",
+      "image": "https://cdn-images.rtp.pt/icm/noticias/images/b7/b78426f523d451bc3bc36b431a703e65?w=350&q=50&rect=0,47,1500,822&auto=format"
+    },
+    {
+      "title": "Roménia abate drone que violou o seu espaço aéreo sobre o mar Negro",
+      "url": "https://www.rtp.pt/noticias/mundo/romenia-abate-drone-que-violou-o-seu-espaco-aereo-sobre-o-mar-negro_n1786773",
+      "source": "RTP Notícias",
+      "publishedAt": "2026-12-19T16:28:23Z",
+      "description": "Dois caças F-16 do Exército turco estacionados em território romeno para reforçar a defesa do flanco oriental da NATO foram mobilizados após a deteção de três objetos voadores perto da mesma zona. Incidentes ocorrem um dia após três navios comerciais terem sido atingidos por drones em águas romenas.",
+      "image": "https://cdn-images.rtp.pt/icm/noticias/images/fb/fb3bc19c97bd7166c145271f3072bc89?w=350&q=50&rect=0,0,1500,822&auto=format"
+    },
+    {
+      "title": "Lampedusa aumenta balanço de naufrágio para 19 mortos e três desaparecidos",
+      "url": "https://pt.euronews.com/2026/12/19/lampedusa-aumenta-balanco-de-naufragio-para-19-mortos-e-tres-desaparecidos",
+      "source": "Euronews",
+      "publishedAt": "2026-12-19T16:08:56Z",
+      "description": "Prosseguem as buscas pelos migrantes do naufrágio ao largo de Lampedusa. As autoridades italianas encontraram 19 corpos e Piantedosi visitou a ilha na manhã de sábado.",
+      "image": "https://images.euronews.com/articles/stories/10/04/18/13/1200x675_cmsv2_9105303d-15ab-5cdc-b9b4-9ea7753db57f-10041813.jpg"
+    },
+    {
+      "title": "Ucrânia: ataque russo com mísseis e drones na região de Cherkasy faz um morto e sete feridos",
+      "url": "https://pt.euronews.com/2026/12/19/ucrania-ataque-russo-com-misseis-e-drones-na-regiao-de-cherkasy-faz-um-morto-e-sete-ferido",
+      "source": "Euronews",
+      "publishedAt": "2026-12-19T16:04:47Z",
+      "description": "Os ataques ocorreram numa altura em que, no início deste mês, o Serviço de Segurança da Ucrânia (SBU) anunciou ter acusado um suspeito de um atentado com um carro armadilhado em Kiev que matou quatro pessoas, incluindo um general ucraniano.",
+      "image": "https://images.euronews.com/articles/stories/10/04/17/52/1200x675_cmsv2_0aebe235-d80e-57a9-863b-ac9de00799eb-10041752.jpg"
+    },
+    {
+      "title": "Greve de trabalhadores migrantes em França destaca papel na economia",
+      "url": "https://pt.euronews.com/2026/12/19/greve-de-trabalhadores-migrantes-em-franca-destaca-papel-na-economia",
+      "source": "Euronews",
+      "publishedAt": "2026-12-19T16:02:04Z",
+      "description": "Migrantes sem documentos mobilizam-se em França no Dia Internacional dos Migrantes, exigem estatuto legal e igualdade, enquanto patrões temem perder mão-de-obra e vários países europeus abrem os mercados de trabalho.",
+      "image": "https://images.euronews.com/articles/stories/10/04/02/82/1200x675_cmsv2_3201cb4f-4d2f-5b3f-9f60-74a8acd51fb0-10040282.jpg"
+    },
+    {
+      "title": "UE condena ataques a navios no Mar Negro atribuídos à Rússia",
+      "url": "https://www.rtp.pt/noticias/mundo/ue-condena-ataques-a-navios-no-mar-negro-atribuidos-a-russia_n1786745",
+      "source": "RTP Notícias",
+      "publishedAt": "2026-12-19T14:29:50Z",
+      "description": "A União Europeia (UE) condenou hoje \"veementemente\" os ataques com drones atribuídos à Rússia contra navios mercantes no Mar Negro, ocorridos na sexta-feira junto à costa romena.",
+      "image": "https://cdn-images.rtp.pt/icm/noticias/images/07/07e0f54ac3f23dae6c8c55dddd1d71be.JPG?w=350&q=50&auto=format"
+    },
+    {
       "title": "Detidos seis suspeitos de distribuírem carne em mau estado em Espanha e Portugal",
       "url": "https://www.rtp.pt/noticias/mundo/detidos-seis-suspeitos-de-distribuirem-carne-em-mau-estado-em-espanha-e-portugal_n1786742",
       "source": "RTP Notícias",
@@ -121,79 +193,7 @@
       "source": "RTP Notícias",
       "publishedAt": "2026-12-19T13:44:48Z",
       "description": "Os franceses saem este sábado à rua para uma jornada contra o aumento do custo de vida. Estão previstas 500 manifestações.",
-      "image": "https://cdn-images.rtp.pt/icm/images/f9/f9e5322060520923d1292f4db6563efa_N.jpg?"
-    },
-    {
-      "title": "Aumenta para 17 número de mortos em naufrágio de bote com migrantes em Lampedusa",
-      "url": "https://www.rtp.pt/noticias/mundo/aumenta-para-17-numero-de-mortos-em-naufragio-de-bote-com-migrantes-em-lampedusa_n1786725",
-      "source": "RTP Notícias",
-      "publishedAt": "2026-12-19T12:52:54Z",
-      "description": "O número de mortos no naufrágio ao largo da ilha italiana de Lampedusa de um bote insuflável com migrantes, na quinta-feira, aumentou para 17, todos mulheres e crianças, segundo a agência noticiosa francesa AFP.",
-      "image": "https://cdn-images.rtp.pt/noticias/images/default_rtpnoticias.png?w=350&q=50&auto=format"
-    },
-    {
-      "title": "Empresa de transportes públicos de Lisboa constituída arguida pelo acidente mortal do elevador da Glória",
-      "url": "https://pt.euronews.com/2026/12/19/empresa-de-transportes-publicos-de-lisboa-constituida-arguida-pelo-acidente-mortal-do-elev",
-      "source": "Euronews",
-      "publishedAt": "2026-12-19T12:35:07Z",
-      "description": "A Carris foi constituída arguida no inquérito ao acidente de 3 de setembro de 2025 no Ascensor da Glória, que resultou em 16 mortos, incluindo vários turistas.",
-      "image": "https://images.euronews.com/articles/stories/10/04/17/91/1200x675_cmsv2_ab3757af-8982-5d1e-b225-78bacae190c1-10041791.jpg"
-    },
-    {
-      "title": "Reino Unido e Europa em 2026: alargamento a Leste, viragem à direita e relação em debate",
-      "url": "https://pt.euronews.com/2026/12/19/reino-unido-e-europa-em-2026-alargamento-a-leste-viragem-a-direita-e-relacao-em-debate",
-      "source": "Euronews",
-      "publishedAt": "2026-12-19T12:14:17Z",
-      "description": "Retrospectiva de 2026 na Europa: últimas negociações de adesão da Ucrânia à UE, novo quadro de asilo com travessias marítimas mais letais, eleições em Espanha, subida da AfD, Jogos Olímpicos em Itália e aproximação à UE do primeiro-ministro britânico Andy Burnham. Feliz Natal de Bruxelas — até 11 de janeiro de 2027",
-      "image": "https://images.euronews.com/articles/stories/10/03/14/29/1200x675_cmsv2_97810339-5d9d-5e7c-9a00-88e195533171-10031429.jpg"
-    },
-    {
-      "title": "Hamas denuncia \"desprezo flagrante\" de Israel pelo cessar-fogo na Faixa de Gaza",
-      "url": "https://www.rtp.pt/noticias/mundo/hamas-denuncia-desprezo-flagrante-de-israel-pelo-cessar-fogo-na-faixa-de-gaza_n1786726",
-      "source": "RTP Notícias",
-      "publishedAt": "2026-12-19T12:05:17Z",
-      "description": "O Hamas alertou hoje para um \"desprezo flagrante\" pelos compromissos assumidos no âmbito do cessar-fogo na Faixa de Gaza, na sequência das declarações do primeiro-ministro israelita que excluíram uma retirada do território num \"futuro próximo\".",
-      "image": "https://cdn-images.rtp.pt/icm/noticias/images/3c/3c2967cf746b5c45c3e74e7f0c39ba1f.JPG?w=350&q=50&auto=format"
-    },
-    {
-      "title": "Fiji prolonga estado de desastre natural devido a seca associada ao \"El Niño\"",
-      "url": "https://www.rtp.pt/noticias/mundo/fiji-prolonga-estado-de-desastre-natural-devido-a-seca-associada-ao-el-nino_n1786717",
-      "source": "RTP Notícias",
-      "publishedAt": "2026-12-19T12:03:55Z",
-      "description": "As autoridades das ilhas Fiji, no oceano Pacífico, prolongaram por mais 30 dias a declaração de estado de desastre natural no país, devido ao agravamento da seca associada ao fenómeno climático \"El Niño\", anunciou o Governo fijiano.",
-      "image": "https://cdn-images.rtp.pt/icm/noticias/images/d6/d6b6cd7f32c6b0fb3b5998985f371d10.JPG?w=350&q=50&auto=format"
-    },
-    {
-      "title": "Notícias do dia | 19 de dezembro 2026 - Tarde",
-      "url": "https://pt.euronews.com/video/2026/12/19/noticias-do-dia-19-de-dezembro-2026-tarde",
-      "source": "Euronews",
-      "publishedAt": "2026-12-19T11:00:07Z",
-      "description": "Fique a par das notícias mais importantes de toda a Europa e não só, a 19 de dezembro de 2026 - últimas notícias, notícias de última hora, mundo, negócios, entretenimento, política, cultura, viagens.",
-      "image": "https://images.euronews.com/articles/stories/10/04/15/68/1200x675_cmsv2_a3981434-972f-5bde-bc79-71d5546afb7c-10041568.jpg"
-    },
-    {
-      "title": "Europa em 2027: eurodeputados debatem desafios no programa “The Ring”",
-      "url": "https://pt.euronews.com/2026/12/19/europa-em-2027-eurodeputados-debatem-desafios-no-programa-the-ring",
-      "source": "Euronews",
-      "publishedAt": "2026-12-19T10:00:46Z",
-      "description": "Que revelou este ano sobre a capacidade da UE para responder a crises? Eurodeputados Scuderi e Auštrevičius debatem falhas em 2026 e desafios para 2027",
-      "image": "https://images.euronews.com/articles/stories/10/03/91/58/1200x675_cmsv2_55a6a778-15af-5664-8214-e0bd7ab312fe-10039158.jpg"
-    },
-    {
-      "title": "Roménia: drones atingem três navios mercantes no mar Negro, capitão desaparecido",
-      "url": "https://pt.euronews.com/2026/12/19/romenia-drones-atingem-tres-navios-mercantes-no-mar-negro-capitao-desaparecido",
-      "source": "Euronews",
-      "publishedAt": "2026-12-19T09:16:15Z",
-      "description": "O Ministério dos Negócios Estrangeiros da Roménia afirmou condenar veementemente os ataques a navios comerciais no mar Negro, considerando-os mais uma escalada irresponsável.",
-      "image": "https://images.euronews.com/articles/stories/10/04/16/05/1200x675_cmsv2_848f2a06-2ddf-579e-92c2-3611def1e8ab-10041605.jpg"
-    },
-    {
-      "title": "Reino Unido admite falhanço do Brexit e abre porta ao regresso à União Europeia",
-      "url": "https://pt.euronews.com/2026/12/19/reino-unido-admite-falhanco-do-brexit-e-abre-porta-ao-regresso-a-uniao-europeia",
-      "source": "Euronews",
-      "publishedAt": "2026-12-19T09:13:15Z",
-      "description": "Dez anos após o referendo do Brexit, o primeiro-ministro britânico Andy Burnham mudou o debate sobre a relação do Reino Unido com a Europa, reconhecendo os danos da saída da UE e abrindo a porta a um possível regresso.",
-      "image": "https://images.euronews.com/articles/stories/10/04/10/73/1200x675_cmsv2_9eeca40e-d004-53b6-bb1f-a7037c4f593e-10041073.jpg"
+      "image": "https://cdn-images.rtp.pt/icm/noticias/images/b0/b0da73d31ffae4a2083fcc5692e1a7ac.jpg?w=350&q=50&auto=format"
     }
   ]
 }
