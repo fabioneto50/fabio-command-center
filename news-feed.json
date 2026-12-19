@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-18T22:49:25.510122Z",
+  "updatedAt": "2026-12-19T02:13:07.526876Z",
   "health": [
     {
       "title": "André Ventura submetido a uma intervenção cirúrgica de urgência",
@@ -100,6 +100,14 @@
   ],
   "world": [
     {
+      "title": "Portugal manifesta \"profundo pesar\" após naufrágio em Lampedusa que fez 15 mortos",
+      "url": "https://www.rtp.pt/noticias/mundo/portugal-manifesta-profundo-pesar-apos-naufragio-em-lampedusa-que-fez-15-mortos_n1786669",
+      "source": "RTP Notícias",
+      "publishedAt": "2026-12-18T22:52:23Z",
+      "description": "O Ministério dos Negócios Estrangeiros português lamentou hoje o naufrágio ao largo da ilha italiana de Lampedusa, que vitimou pelo menos oito mulheres e sete crianças, manifestando \"profundo pesar\" pelas vítimas.",
+      "image": "https://cdn-images.rtp.pt/icm/noticias/images/e1/e1aa1ffd3a42e2212be5ce8dc6b52cea.jpg?w=350&q=50&auto=format"
+    },
+    {
       "title": "Moscovo rejeita \"ligação russa\" na explosão mortal em fábrica de armamento na Sérvia",
       "url": "https://www.rtp.pt/noticias/mundo/moscovo-rejeita-ligacao-russa-na-explosao-mortal-em-fabrica-de-armamento-na-servia_n1786650",
       "source": "RTP Notícias",
@@ -141,7 +149,7 @@
     },
     {
       "title": "Forças da ONU no Líbano iniciam retirada ao fim de quase 50 anos no terreno",
-      "url": "https://www.rtp.pt/noticias/guerra-no-medio-oriente/forcas-da-onu-no-libano-iniciam-retirada-ao-fim-de-quase-50-anos-no-terreno_n1786613",
+      "url": "https://www.rtp.pt/noticias/mundo/forcas-da-onu-no-libano-iniciam-retirada-ao-fim-de-quase-50-anos-no-terreno_n1786613",
       "source": "RTP Notícias",
       "publishedAt": "2026-12-18T19:20:22Z",
       "description": "O mandato da Força Interina das Nações Unidas no Líbano (FINUL) expira a 31 de dezembro, quando começará uma retirada gradual, de acordo com a decisão adotada esta sexta-feira pelo Conselho de Segurança das Nações Unidas",
@@ -153,14 +161,6 @@
       "source": "RTP Notícias",
       "publishedAt": "2026-12-18T18:55:56Z",
       "description": "Angola registou este ano 11 mortos e 19 feridos em 14 acidentes com engenhos explosivos, divulgou hoje o Centro Nacional de Desminagem (CND).",
-      "image": "https://cdn-images.rtp.pt/noticias/images/default_rtpnoticias.png?w=350&q=50&auto=format"
-    },
-    {
-      "title": "ONU autoriza força no Líbano a prosseguir missões após fim do mandato este mês",
-      "url": "https://www.rtp.pt/noticias/guerra-no-medio-oriente/onu-autoriza-forca-no-libano-a-prosseguir-missoes-apos-fim-do-mandato-este-mes_n1786561",
-      "source": "RTP Notícias",
-      "publishedAt": "2026-12-18T18:17:07Z",
-      "description": "O Conselho de Segurança das Nações Unidas autorizou hoje a força da ONU no Líbano (FINUL) a prosseguir algumas missões até final de 2027 e definiu março como prazo para decidir os termos do apoio futuro ao país.",
       "image": "https://cdn-images.rtp.pt/noticias/images/default_rtpnoticias.png?w=350&q=50&auto=format"
     },
     {
