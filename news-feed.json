@@ -1,9 +1,9 @@
 {
-  "updatedAt": "2026-12-19T22:11:30.535648Z",
+  "updatedAt": "2026-12-20T00:59:23.024762Z",
   "health": [
     {
-      "title": "André Ventura continua internado após intervenção cirúrgica",
-      "url": "https://www.rtp.pt/noticias/politica/andre-ventura-continua-internado-apos-intervencao-cirurgica_v1786801",
+      "title": "André Ventura permanece internado após intervenção cirúrgica",
+      "url": "https://www.rtp.pt/noticias/politica/andre-ventura-permanece-internado-apos-intervencao-cirurgica_v1786801",
       "source": "RTP Notícias",
       "publishedAt": "2026-12-19T20:47:48Z",
       "description": "O presidente do Chega foi operado a uma apendicite aguda. A \"intervenção cirúrgica urgente\" a que André Ventura foi submetido correu \"como previsto\". O presidente do Chega está a recuperar, mas ainda não teve alta. Vai continuar no hospital até domingo.",
@@ -100,6 +100,14 @@
   ],
   "world": [
     {
+      "title": "Kiev afirma ter atacado uma das maiores refinarias do sul da Rússia",
+      "url": "https://www.rtp.pt/noticias/guerra-na-ucrania/kiev-afirma-ter-atacado-uma-das-maiores-refinarias-do-sul-da-russia_n1786769",
+      "source": "RTP Notícias",
+      "publishedAt": "2026-12-19T22:50:17Z",
+      "description": "As forças ucranianas anunciaram hoje ter atacado a refinaria de Ilski, na região de Krasnodar, uma das maiores do sul da Rússia.",
+      "image": "https://cdn-images.rtp.pt/noticias/images/default_rtpnoticias.png?w=350&q=50&auto=format"
+    },
+    {
       "title": "Centenas de migrantes chegam a salvo às Canárias",
       "url": "https://www.rtp.pt/noticias/mundo/centenas-de-migrantes-chegam-a-salvo-as-canarias_v1786824",
       "source": "RTP Notícias",
@@ -138,14 +146,6 @@
       "publishedAt": "2026-12-19T21:31:47Z",
       "description": "Na contagem decrescente para o Natal, por todo o mundo há preparativos para a grande noite. Da Finlândia ao Brasil, o Pai Natal assumiu diferentes formas para espalhar o espírito natalício.",
       "image": "https://cdn-images.rtp.pt/icm/images/4f/4fea5b36be13a9cfc60e537d9d52a0c7_N.jpg?"
-    },
-    {
-      "title": "Milhares na rua em Telavive contra novo executivo Eisenkot",
-      "url": "https://www.rtp.pt/noticias/mundo/milhares-na-rua-em-telavive-contra-novo-executivo-eisenkot_v1786808",
-      "source": "RTP Notícias",
-      "publishedAt": "2026-12-19T21:15:48Z",
-      "description": "As manifestações duram há já duas semanas e a polícia tem encerrado algumas ruas de forma preventiva.",
-      "image": "https://cdn-images.rtp.pt/icm/images/81/81c11d14d4123dab558c337a59df3b30_N.jpg?"
     },
     {
       "title": "Trump ameaça retirar tropas da Coreia do Sul por défice comercial e custos de defesa",
