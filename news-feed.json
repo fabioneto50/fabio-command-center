@@ -1,76 +1,84 @@
 {
-  "updatedAt": "2026-12-20T06:22:23.559609Z",
+  "updatedAt": "2026-12-20T22:25:25.910084Z",
   "health": [
     {
-      "title": "André Ventura permanece internado após intervenção cirúrgica",
-      "url": "https://www.rtp.pt/noticias/politica/andre-ventura-permanece-internado-apos-intervencao-cirurgica_v1786801",
+      "title": "André Ventura já teve alta hospitalar após cirurgia de urgência",
+      "url": "https://www.rtp.pt/noticias/politica/andre-ventura-ja-teve-alta-hospitalar-apos-cirurgia-de-urgencia_n1786952",
       "source": "RTP Notícias",
-      "publishedAt": "2026-12-19T20:47:48Z",
-      "description": "O presidente do Chega foi operado a uma apendicite aguda. A \"intervenção cirúrgica urgente\" a que André Ventura foi submetido correu \"como previsto\". O presidente do Chega está a recuperar, mas ainda não teve alta. Vai continuar no hospital até domingo.",
-      "image": "https://cdn-images.rtp.pt/icm/images/a9/a9b03ffb1837b107ebe95c40847f6962_N.jpg?"
+      "publishedAt": "2026-12-20T17:54:38Z",
+      "description": "Em comunicado, o Chega adiantou que Ventura \"mantém ainda algumas dores e desconforto\" e irá terminar a recuperação em casa.",
+      "image": "https://cdn-images.rtp.pt/icm/noticias/images/7a/7a78707bd47f3b11d2753c1f509c273c.jpg?w=350&q=50&auto=format"
     },
     {
-      "title": "INEM: delegações regionais ficam extintas e presidente volta a ser escolhido por concurso",
-      "url": "https://healthnews.pt/2026/12/19/inem-delegacoes-regionais-ficam-extintas-e-presidente-volta-a-ser-escolhido-por-concurso/",
+      "title": "Ataque informático ao Governo de Alberta compromete dados pessoais",
+      "url": "https://healthnews.pt/2026/12/20/ataque-informatico-ao-governo-de-alberta-compromete-dados-pessoais/",
       "source": "HealthNews",
-      "publishedAt": "2026-12-19T07:17:28Z",
-      "description": "O parlamento rejeitou a reposição das delegações regionais do INEM, extintas pela nova lei orgânica, e aprovou que a escolha do presidente do instituto volte a ser feita por concurso, após apreciação parlamentar do diploma do Governo",
+      "publishedAt": "2026-12-20T13:57:25Z",
+      "description": "O Governo de Alberta estima que cerca de 350 mil pessoas possam ter sido afetadas por um ciberataque aos sistemas informáticos da província canadiana. O número poderá subir ou descer à medida que as autoridades analisam os dados e identificam registos duplicados. Globalnews.ca",
       "image": ""
     },
     {
-      "title": "Parlamento aprova apenas duas de oito iniciativas sobre cuidadores informais",
-      "url": "https://healthnews.pt/2026/12/19/parlamento-aprova-apenas-duas-de-oito-iniciativas-sobre-cuidadores-informais/",
+      "title": "Proteção Civil regista 38 ocorrências devido ao mau tempo",
+      "url": "https://healthnews.pt/2026/12/20/protecao-civil-regista-38-ocorrencias-devido-ao-mau-tempo/",
       "source": "HealthNews",
-      "publishedAt": "2026-12-19T07:16:44Z",
-      "description": "O parlamento aprovou sexta-feira duas das oito iniciativas em discussão sobre o Estatuto do Cuidador Informal, traduzidas em recomendações ao Governo para reforçar apoios e melhorar critérios de reconhecimento. PSD e CDS-PP viram passar o seu projeto de resolução com abstenção do PCP; o PS teve votos contra do CDS e do PS",
+      "publishedAt": "2026-12-20T10:01:03Z",
+      "description": "A Proteção Civil registou 38 ocorrências relacionadas com o mau tempo durante a noite de sábado para domingo, sobretudo quedas de árvores. A região Norte foi a mais afetada, com destaque para a Área Metropolitana do Porto, onde se verificaram 13 ocorrências.",
       "image": ""
     },
     {
-      "title": "Setúbal leva monotorização do ar às escolas do concelho",
-      "url": "https://healthnews.pt/2026/12/19/setubal-leva-monotorizacao-do-ar-as-escolas-do-concelho/",
+      "title": "Ataque informático deixa portal da Proteção Civil açoriana inacessível",
+      "url": "https://healthnews.pt/2026/12/20/ataque-informatico-deixa-portal-da-protecao-civil-acoriana-inacessivel/",
       "source": "HealthNews",
-      "publishedAt": "2026-12-19T07:15:37Z",
-      "description": "A Câmara Municipal de Setúbal quer criar uma rede de monotorização meteorológica nas escolas do concelho, depois de ter instalado equipamentos de medição da qualidade do ar e de indicadores meteorológicos na Escola Básica de Azeitão. O projeto “Respirar + Fundo”, promovido pela associação ‘Bora Ambientar e financiado integralmente pela autarquia, num investimento de 2457…",
+      "publishedAt": "2026-12-20T09:53:29Z",
+      "description": "O portal do Serviço Regional de Proteção Civil e Bombeiros dos Açores (SRPCBA) foi alvo de um ciberataque. A página inicial exibia mensagens atribuídas ao grupo Gothic Panda Enterprises e o acesso às funcionalidades do portal estava indisponível, constatou a Lusa.",
       "image": ""
     },
     {
-      "title": "Greve de 24 horas no Hospital de Santarém a 5 de janeiro marca arranque do ano na Lezíria",
-      "url": "https://healthnews.pt/2026/12/19/greve-de-24-horas-no-hospital-de-santarem-a-5-de-janeiro-marca-arranque-do-ano-na-leziria/",
+      "title": "Peça sobre dependência estreia no Teatro São João em janeiro",
+      "url": "https://healthnews.pt/2026/12/20/peca-sobre-dependencia-estreia-no-teatro-sao-joao-em-janeiro/",
       "source": "HealthNews",
-      "publishedAt": "2026-12-19T07:14:07Z",
-      "description": "O STTS convocou uma greve de 24 horas para 5 de janeiro nos trabalhadores da ULS da Lezíria, com manifestação às 10:00 junto ao Hospital Distrital de Santarém. A paralisação abrange todas as carreiras, do hospital aos cuidados primários, e inclui os trabalhadores do SUCH. Serviços mínimos assegurados",
+      "publishedAt": "2026-12-20T09:50:19Z",
+      "description": "A peça “Pessoas, lugares e coisas”, do dramaturgo britânico Duncan Macmillan, estreia em janeiro no Teatro Nacional São João, no Porto, com encenação de Sara Carinhas. Apresentado pela primeira vez em Portugal, o espetáculo acompanha o percurso de recuperação de Emma, uma atriz que decide internar-se num centro de reabilitação depois de colapsar em palco durante uma…",
       "image": ""
     },
     {
-      "title": "Cães, dança e escultura: 12 semanas a tratar a depressão fora do consultório",
-      "url": "https://healthnews.pt/2026/12/19/caes-danca-e-escultura-12-semanas-a-tratar-a-depressao-fora-do-consultorio/",
+      "title": "One Health e modernização do ensino entre as prioridades de Raquel Duarte",
+      "url": "https://healthnews.pt/2026/12/20/one-health-e-modernizacao-do-ensino-entre-as-prioridades-de-raquel-duarte/",
       "source": "HealthNews",
-      "publishedAt": "2026-12-19T07:13:37Z",
-      "description": "O AtivaMente levou 12 semanas de atividades em grupo a utentes com depressão ligeira e moderada. Caminhadas, hidroginástica, terapia com cães e oficinas de escultura de livros fizeram parte de um programa que terminou com relações construídas e uma rede de apoio entre participantes",
+      "publishedAt": "2026-12-20T09:37:47Z",
+      "description": "Raquel Duarte tomou posse como diretora do Instituto de Ciências Biomédicas Abel Salazar (ICBAS) da Universidade do Porto, a 18 de dezembro. A cerimónia realizou-se no Salão Nobre da Reitoria da Universidade do Porto.",
       "image": ""
     },
     {
-      "title": "Consumo de medicamentos GLP-1 acelera na Europa até 2030 e redesenha padrões alimentares",
-      "url": "https://healthnews.pt/2026/12/19/consumo-de-medicamentos-glp-1-acelera-na-europa-ate-2030-e-redesenha-padroes-alimentares/",
+      "title": "Albufeira acolhe 21.º Congresso de Hipertensão e Risco Cardiovascular Global em 2027",
+      "url": "https://healthnews.pt/2026/12/20/albufeira-acolhe-21-o-congresso-de-hipertensao-e-risco-cardiovascular-global-em-2027/",
       "source": "HealthNews",
-      "publishedAt": "2026-12-19T07:12:00Z",
-      "description": "A utilização de fármacos GLP-1 deverá quase quadruplicar na Europa Ocidental até 2030, passando de 3,2% para 12% dos adultos, segundo a Bain & Company. Em Portugal, os consumidores destes medicamentos mostram maior apetência por proteína, suplementos e substitutos de refeições, numa tendência que já altera o retalho e a restauração",
+      "publishedAt": "2026-12-20T07:00:43Z",
+      "description": "O 21.º Congresso Português de Hipertensão e Risco Cardiovascular Global decorre de 18 a 21 de fevereiro de 2027, no Hotel Real Santa Eulália, em Albufeira. O evento marca o encerramento da Missão 70/26 e inclui uma mesa dedicada às recomendações nacionais e internacionais",
       "image": ""
     },
     {
-      "title": "Júri sem médicos do trabalho no concurso da ULS do Médio Ave motiva indignação da ANaMeT",
-      "url": "https://healthnews.pt/2026/12/19/juri-sem-medicos-do-trabalho-no-concurso-da-uls-do-medio-ave-motiva-indignacao-da-anamet/",
+      "title": "Rede suspeita de vender carne de gado doente em Espanha e Portugal",
+      "url": "https://healthnews.pt/2026/12/20/rede-suspeita-de-vender-carne-de-gado-doente-em-espanha-e-portugal/",
       "source": "HealthNews",
-      "publishedAt": "2026-12-19T07:11:34Z",
-      "description": "A Associação Nacional dos Médicos de Medicina do Trabalho contesta a composição do júri que selecionou o médico do trabalho da Unidade Local de Saúde do Médio Ave, onde nenhum dos cinco membros designados pertence à especialidade. A ULS invoca o acordo coletivo e a falta de contactos; a associação exige explicações e aponta o exemplo da Radiologia",
+      "publishedAt": "2026-12-20T06:29:29Z",
+      "description": "Seis pessoas foram detidas pela Guarda Civil espanhola por suspeita de integrarem uma rede que introduzia no mercado, em Espanha e Portugal, carne proveniente de animais doentes ou criados em condições sanitárias inadequadas.",
       "image": ""
     },
     {
-      "title": "APCP pede metas de acesso e qualidade no Pacto para a Saúde",
-      "url": "https://healthnews.pt/2026/12/19/apcp-pede-metas-de-acesso-e-qualidade-no-pacto-para-a-saude/",
+      "title": "Missão da OMS avalia resposta ao cancro em Angola",
+      "url": "https://healthnews.pt/2026/12/20/missao-da-oms-avalia-resposta-ao-cancro-em-angola/",
       "source": "HealthNews",
-      "publishedAt": "2026-12-19T07:09:40Z",
-      "description": "A Associação Portuguesa de Cuidados Paliativos saudou a Estratégia Orientadora para o Pacto para a Saúde 2030, que reconhece os cuidados paliativos como resposta essencial do SNS, mas alertou que as metas têm de medir acesso, qualidade e resultados junto das pessoas e famílias, e não apenas a capacidade instalada",
+      "publishedAt": "2026-12-20T06:23:00Z",
+      "description": "Um médico paliativista português vai integrar uma missão internacional que irá avaliar a resposta ao cancro em Angola e contribuir para a definição de um circuito de cuidados paliativos para doentes oncológicos. O objetivo é melhorar o acesso a cuidados especializados, aliviar o sofrimento e promover a qualidade de vida.",
+      "image": ""
+    },
+    {
+      "title": "UNICEF alerta para agravamento da desnutrição infantil no Afeganistão",
+      "url": "https://healthnews.pt/2026/12/20/unicef-alerta-para-agravamento-da-desnutricao-infantil-no-afeganistao/",
+      "source": "HealthNews",
+      "publishedAt": "2026-12-20T06:17:15Z",
+      "description": "A redução do financiamento humanitário está a levar ao encerramento de centros de saúde e de serviços de nutrição no Afeganistão, deixando mais de 150 mil crianças em risco de ficar sem tratamento para a desnutrição aguda grave em 2027. O alerta foi lançado pela UNICEF, que prevê que milhares de crianças possam morrer se os encerramentos persistirem.",
       "image": ""
     },
     {
@@ -88,112 +96,104 @@
       "publishedAt": "2026-12-18T17:14:49Z",
       "description": "O aumento da atividade gripal está a refletir-se numa maior procura do Serviço Nacional de Saúde, com mais atendimentos na Linha SNS 24, no INEM, nos centros de saúde e nas urgências hospitalares, revelam hoje dados da DGS.",
       "image": "https://cdn-images.rtp.pt/icm/noticias/images/18/188ffbf87f297f382a7add211e1577dc.JPG?w=350&q=50&auto=format"
-    },
-    {
-      "title": "Mafra com plano de Saúde para idosos",
-      "url": "https://www.rtp.pt/noticias/pais/mafra-com-plano-de-saude-para-idosos_n1786495",
-      "source": "RTP Notícias",
-      "publishedAt": "2026-12-18T14:22:29Z",
-      "description": "A Câmara de Mafra quer facilitar o acesso aos cuidados de Saúde dos idosos com menos recursos financeiros. Razão a qual avança com um plano de Saúde destinado a pessoas com mais de 65 anos e em situação de vulnerabilidade económica.",
-      "image": "https://cdn-images.rtp.pt/icm/noticias/images/6b/6bad626176aca75089d6816c439c4602.webp?w=350&q=50&auto=format"
     }
   ],
   "world": [
     {
-      "title": "Kiev afirma ter atacado uma das maiores refinarias do sul da Rússia",
-      "url": "https://www.rtp.pt/noticias/guerra-na-ucrania/kiev-afirma-ter-atacado-uma-das-maiores-refinarias-do-sul-da-russia_n1786769",
+      "title": "Polémica no Reino Unido. Governo quer extinguir Câmara dos Lordes",
+      "url": "https://www.rtp.pt/noticias/mundo/polemica-no-reino-unido-governo-quer-extinguir-camara-dos-lordes_v1786977",
       "source": "RTP Notícias",
-      "publishedAt": "2026-12-19T22:50:17Z",
-      "description": "As forças ucranianas anunciaram hoje ter atacado a refinaria de Ilski, na região de Krasnodar, uma das maiores do sul da Rússia.",
-      "image": "https://cdn-images.rtp.pt/noticias/images/default_rtpnoticias.png?w=350&q=50&auto=format"
+      "publishedAt": "2026-12-20T20:55:48Z",
+      "description": "No Reino Unido, está a ser polémica a proposta do primeiro-ministro para extinguir a histórica Câmara dos Lordes. Está mesmo a gerar-se uma crise institucional com Buckingham, com o rei a pedir esclarecimentos.",
+      "image": "https://cdn-images.rtp.pt/icm/images/66/66cc66a0558a5645f2e93b8cc280cea5_N.jpg?"
     },
     {
-      "title": "Centenas de migrantes chegam a salvo às Canárias",
-      "url": "https://www.rtp.pt/noticias/mundo/centenas-de-migrantes-chegam-a-salvo-as-canarias_v1786824",
+      "title": "Guerra na Ucrânia. Putin diz que quem está sob ataque é a Rússia",
+      "url": "https://www.rtp.pt/noticias/guerra-na-ucrania/guerra-na-ucrania-putin-diz-que-quem-esta-sob-ataque-e-a-russia_v1786974",
       "source": "RTP Notícias",
-      "publishedAt": "2026-12-19T21:58:48Z",
-      "description": "Os migrantes seguiam em duas embarcações que tiveram de ser resgatadas pelo serviço de salvamento marítimo espanhol. A primeira chegou com 222 pessoas e pouco depois uma outra com 74 pessoas após uma travessia de oito dias desde a Gâmbia e o Senegal.",
-      "image": "https://cdn-images.rtp.pt/icm/images/8e/8e63637e2a195b300a8543d8f5c2a329_N.jpg?"
+      "publishedAt": "2026-12-20T20:52:47Z",
+      "description": "Ataques russos à Ucrânia provocaram cinco mortos e mais de 65 feridos. Kiev voltou a atingir com mísseis a ponte de ligação da Rússia à Crimeia, ocupada e anexada pelo Kremlin desde 2014.",
+      "image": "https://cdn-images.rtp.pt/icm/noticias/images/0f/0f2f416dee3c0a3ebc35bdd1594040f7.jpg?w=350&q=50&auto=format"
     },
     {
-      "title": "Cheias no Equador fazem pelo menos 11 mortos",
-      "url": "https://www.rtp.pt/noticias/mundo/cheias-no-equador-fazem-pelo-menos-11-mortos_v1786823",
+      "title": "Tajiquistão encerra época de judo: Japão impõe-se no Masters de Dushanbe",
+      "url": "https://pt.euronews.com/2026/12/20/tajiquistao-encerra-epoca-de-judo-japao-impoe-se-no-masters-de-dushanbe",
+      "source": "Euronews",
+      "publishedAt": "2026-12-20T20:26:09Z",
+      "description": "Goki Tajima e Mizuki Sugimura conquistaram o ouro para o Japão, enquanto Ilia Sulamanidze somou mais um título Masters à sua coleção. Celia Cancan derrotou a campeã mundial em título e Muzaffarbek Turoboyev encerrou o World Judo Tour 2026 com um ippon espetacular",
+      "image": "https://images.euronews.com/articles/stories/10/04/26/30/1200x675_cmsv2_68816e80-ef2a-5f4a-ae35-f572922ec8bd-10042630.jpg"
+    },
+    {
+      "title": "Hungria: Magyar visita tropas no Kosovo e na Bósnia-Herzegovina",
+      "url": "https://pt.euronews.com/2026/12/20/hungria-magyar-visita-tropas-no-kosovo-e-na-bosnia-herzegovina",
+      "source": "Euronews",
+      "publishedAt": "2026-12-20T20:19:53Z",
+      "description": "Após visitar os soldados húngaros que servem na missão de manutenção de paz da NATO no Kosovo (KFOR), o primeiro-ministro segue para a Bósnia-Herzegovina para também se reunir com os militares húngaros aí destacados",
+      "image": "https://images.euronews.com/articles/stories/10/04/22/55/1200x675_cmsv2_748e12da-1c9d-5c05-ad4e-aeb166fa7a8f-10042255.jpg"
+    },
+    {
+      "title": "Japão aprova revisão da defesa de 410 mil milhões: EUA e Europa apoiam, China e Rússia contestam",
+      "url": "https://pt.euronews.com/2026/12/20/japao-aprova-revisao-da-defesa-de-410-mil-milhoes-eua-e-europa-apoiam-china-e-russia-conte",
+      "source": "Euronews",
+      "publishedAt": "2026-12-20T19:59:48Z",
+      "description": "A nova estratégia de segurança de Tóquio procura preparar o país para conflitos prolongados, tirando lições da guerra na Ucrânia. Potências regionais reagem de forma muito diferente",
+      "image": "https://images.euronews.com/articles/stories/10/04/25/15/1200x675_cmsv2_9706b8fa-a1c1-5cd0-8e7a-1dcbcfb43cca-10042515.jpg"
+    },
+    {
+      "title": "Líbano: líder do Hezbollah promete protestos “sem limites” em Beirute",
+      "url": "https://pt.euronews.com/2026/12/20/libano-lider-do-hezbollah-promete-protestos-sem-limites-em-beirute",
+      "source": "Euronews",
+      "publishedAt": "2026-12-20T19:39:11Z",
+      "description": "Pelo menos duas pessoas morreram e cinco ficaram feridas num tiroteio após cerca de 200 000 apoiantes do Hezbollah se reunirem em Beirute para contestar planos do governo de desarmar o grupo.",
+      "image": "https://images.euronews.com/articles/stories/10/04/25/71/1200x675_cmsv2_ab28c842-3d01-519b-a676-0ffd6644ace7-10042571.jpg"
+    },
+    {
+      "title": "Tailândia encontra mais de 120 migrantes em ilha e alarga investigação a tráfico humano",
+      "url": "https://pt.euronews.com/2026/12/20/tailandia-encontra-mais-de-120-migrantes-em-ilha-e-alarga-investigacao-a-trafico-humano",
+      "source": "Euronews",
+      "publishedAt": "2026-12-20T19:28:45Z",
+      "description": "A descoberta de 122 pessoas do Bangladesh e de Myanmar ocorre depois de as autoridades terem localizado um campo improvisado onde migrantes disseram ter sido mantidos contra a sua vontade",
+      "image": "https://images.euronews.com/articles/stories/10/04/25/72/1200x675_cmsv2_e9d0c16c-7083-5359-90fb-df8c82d1e3bc-10042572.jpg"
+    },
+    {
+      "title": "Ataque de drone trava fluxo de petróleo no Iraque. Guardas da Revolução do Irão relatam explosões em Hormuz",
+      "url": "https://pt.euronews.com/2026/12/20/ataque-de-drone-trava-fluxo-de-petroleo-no-iraque-guardas-da-revolucao-do-irao-relatam-exp",
+      "source": "Euronews",
+      "publishedAt": "2026-12-20T18:31:17Z",
+      "description": "Bombagem de crude em Baçorá foi temporariamente suspensa após um drone atingir um petroleiro em águas iraquianas, com destroços a atingirem outro navio. Guardas Revolucionários iranianos relataram explosões e incêndios noutros dois petroleiros no Estreito de Ormuz.",
+      "image": "https://images.euronews.com/articles/stories/10/04/25/90/1200x675_cmsv2_f2785728-f854-5b44-b832-46b476d1bb35-10042590.jpg"
+    },
+    {
+      "title": "Sea Watch resgata 167 migrantes no Mediterrâneo Central",
+      "url": "https://www.rtp.pt/noticias/mundo/sea-watch-resgata-167-migrantes-no-mediterraneo-central_n1786933",
       "source": "RTP Notícias",
-      "publishedAt": "2026-12-19T21:57:48Z",
-      "description": "Pelo menos 11 pessoas morreram e mais de dez estão desaparececidas por causa das chuvas torrenciais qiue têm atingido o país. A situação que tem sido associada ao El Niño levou à declaração do estado de emergência nacional desde a semana passada.",
-      "image": "https://cdn-images.rtp.pt/icm/images/08/08c19ca0062e32283113af9e30da04c7_N.jpg?"
+      "publishedAt": "2026-12-20T17:03:34Z",
+      "description": "O navio da ONG alemã Sea Watch resgatou 167 migrantes nas últimas horas no Mediterrâneo Central, entre os quais 24 mulheres e 55 menores, muitos deles não acompanhados, num momento de chegadas contínuas às costas italianas.",
+      "image": "https://cdn-images.rtp.pt/icm/noticias/images/3a/3a4ec971fb1abb4b8b0b491f0ab18597.jpg?w=350&q=50&auto=format"
     },
     {
-      "title": "Naufrágio ao largo de Lampedusa fez 19 mortos",
-      "url": "https://www.rtp.pt/noticias/mundo/naufragio-ao-largo-de-lampedusa-fez-19-mortos_v1786821",
+      "title": "Noite de confrontos entre polícia e manifestantes em Israel",
+      "url": "https://www.rtp.pt/noticias/mundo/noite-de-confrontos-entre-policia-e-manifestantes-em-israel_v1786910",
       "source": "RTP Notícias",
-      "publishedAt": "2026-12-19T21:46:53Z",
-      "description": "Duas crianças, um homem e uma mulher foram os últimos corpos resgatados este sábado de manhã. Já ontem tinham sido localizados 15 vítimas mortais, entre os quais seis crianças.",
-      "image": "https://cdn-images.rtp.pt/icm/images/2f/2fab3773e82136824bb6b1188f03b4d1_N.jpg?"
+      "publishedAt": "2026-12-20T14:26:47Z",
+      "description": "Telavive foi palco de uma grande manifestação contra o novo Governo de Gadi Eisenkot: milhares de pessoas nas ruas, 29 polícias feridos e dezenas de civis hospitalizados.",
+      "image": "https://cdn-images.rtp.pt/icm/images/6a/6a3028614db788caca287267b1327620_N.jpg?"
     },
     {
-      "title": "Uso de gás lacrimogéneo contestado em França",
-      "url": "https://www.rtp.pt/noticias/mundo/uso-de-gas-lacrimogeneo-contestado-em-franca_v1786815",
+      "title": "Protesto do Hezbollah leva milhares às ruas",
+      "url": "https://www.rtp.pt/noticias/mundo/protesto-do-hezbollah-leva-milhares-as-ruas_v1786907",
       "source": "RTP Notícias",
-      "publishedAt": "2026-12-19T21:33:49Z",
-      "description": "Está a ser contestado o uso de gás lacrimogéneo depois de muitas pessoas terem recorrido aos hospitais com problemas de visão, audição e de pele.",
-      "image": "https://cdn-images.rtp.pt/icm/images/6b/6ba2e5835457b2c0a162d1bc1be6e5e3_N.jpg?"
+      "publishedAt": "2026-12-20T14:22:47Z",
+      "description": "Mais de 70 mil pessoas enchem, neste momento, as principais praças junto à sede do governo em Beirut, no Líbano. É a maior manifestação antigovernamental organizada pelo Hezbollah desde o início dos protestos, há quase três semanas.",
+      "image": "https://cdn-images.rtp.pt/icm/images/5e/5e23f6173a3a5d88b339bb5e03b1a363_N.jpg?"
     },
     {
-      "title": "Natal já está em contagem decrescente",
-      "url": "https://www.rtp.pt/noticias/mundo/natal-ja-esta-em-contagem-decrescente_v1786814",
+      "title": "Norte-americanos realizaram ataque contra barco suspeito de narcotráfico",
+      "url": "https://www.rtp.pt/noticias/mundo/norte-americanos-realizaram-ataque-contra-barco-suspeito-de-narcotrafico_v1786903",
       "source": "RTP Notícias",
-      "publishedAt": "2026-12-19T21:31:47Z",
-      "description": "Na contagem decrescente para o Natal, por todo o mundo há preparativos para a grande noite. Da Finlândia ao Brasil, o Pai Natal assumiu diferentes formas para espalhar o espírito natalício.",
-      "image": "https://cdn-images.rtp.pt/icm/images/4f/4fea5b36be13a9cfc60e537d9d52a0c7_N.jpg?"
-    },
-    {
-      "title": "Trump ameaça retirar tropas da Coreia do Sul por défice comercial e custos de defesa",
-      "url": "https://pt.euronews.com/2026/12/19/trump-ameaca-retirar-tropas-da-coreia-do-sul-por-defice-comercial-e-custos-de-defesa",
-      "source": "Euronews",
-      "publishedAt": "2026-12-19T17:45:59Z",
-      "description": "Os responsáveis sul-coreanos minimizaram a possibilidade de uma retirada iminente após os presidentes dos EUA e da Coreia do Sul concordarem em continuar as negociações sobre comércio e segurança, incluindo submarinos nucleares.",
-      "image": "https://images.euronews.com/articles/stories/10/04/17/51/1200x675_cmsv2_d28c902b-4a07-5f5a-8b5f-bf9c3a76a4f7-10041751.jpg"
-    },
-    {
-      "title": "Voo Paris-Miami da Air France desvia para Keflavik após alarme no porão",
-      "url": "https://pt.euronews.com/2026/12/19/voo-paris-miami-da-air-france-desvia-para-keflavik-apos-alarme-no-porao",
-      "source": "Euronews",
-      "publishedAt": "2026-12-19T17:44:18Z",
-      "description": "O avião, com 293 passageiros a bordo, aterrou em Keflavik após um alerta no porão de carga. A Air France prevê levá-los de volta a Paris este sábado.",
-      "image": "https://images.euronews.com/articles/stories/10/04/17/57/1200x675_cmsv2_781a3257-286e-5dec-bbbd-3a4a9057d5b1-10041757.jpg"
-    },
-    {
-      "title": "Notícias do dia | 19 de dezembro 2026 - Noite",
-      "url": "https://pt.euronews.com/video/2026/12/19/noticias-do-dia-19-de-dezembro-2026-noite",
-      "source": "Euronews",
-      "publishedAt": "2026-12-19T17:00:35Z",
-      "description": "Fique a par das notícias mais importantes de toda a Europa e não só, a 19 de dezembro de 2026 - últimas notícias, notícias de última hora, mundo, negócios, entretenimento, política, cultura, viagens.",
-      "image": "https://images.euronews.com/articles/stories/10/04/19/50/1200x675_cmsv2_646d457a-72a5-5814-bb99-b6d53f9e4150-10041950.jpg"
-    },
-    {
-      "title": "Lampedusa aumenta balanço de naufrágio para 19 mortos e três desaparecidos",
-      "url": "https://pt.euronews.com/2026/12/19/lampedusa-aumenta-balanco-de-naufragio-para-19-mortos-e-tres-desaparecidos",
-      "source": "Euronews",
-      "publishedAt": "2026-12-19T16:08:56Z",
-      "description": "Prosseguem as buscas pelos migrantes do naufrágio ao largo de Lampedusa. As autoridades italianas encontraram 19 corpos e Piantedosi visitou a ilha na manhã de sábado.",
-      "image": "https://images.euronews.com/articles/stories/10/04/18/13/1200x675_cmsv2_9105303d-15ab-5cdc-b9b4-9ea7753db57f-10041813.jpg"
-    },
-    {
-      "title": "Ucrânia: ataque russo com mísseis e drones na região de Cherkasy faz um morto e sete feridos",
-      "url": "https://pt.euronews.com/2026/12/19/ucrania-ataque-russo-com-misseis-e-drones-na-regiao-de-cherkasy-faz-um-morto-e-sete-ferido",
-      "source": "Euronews",
-      "publishedAt": "2026-12-19T16:04:47Z",
-      "description": "Os ataques ocorreram numa altura em que, no início deste mês, o Serviço de Segurança da Ucrânia (SBU) anunciou ter acusado um suspeito de um atentado com um carro armadilhado em Kiev que matou quatro pessoas, incluindo um general ucraniano.",
-      "image": "https://images.euronews.com/articles/stories/10/04/17/52/1200x675_cmsv2_0aebe235-d80e-57a9-863b-ac9de00799eb-10041752.jpg"
-    },
-    {
-      "title": "Greve de trabalhadores migrantes em França destaca papel na economia",
-      "url": "https://pt.euronews.com/2026/12/19/greve-de-trabalhadores-migrantes-em-franca-destaca-papel-na-economia",
-      "source": "Euronews",
-      "publishedAt": "2026-12-19T16:02:04Z",
-      "description": "Migrantes sem documentos mobilizam-se em França no Dia Internacional dos Migrantes, exigem estatuto legal e igualdade, enquanto patrões temem perder mão-de-obra e vários países europeus abrem os mercados de trabalho.",
-      "image": "https://images.euronews.com/articles/stories/10/04/02/82/1200x675_cmsv2_3201cb4f-4d2f-5b3f-9f60-74a8acd51fb0-10040282.jpg"
+      "publishedAt": "2026-12-20T14:15:48Z",
+      "description": "Três pessoas sobreviveram à ofensiva. O ataque aconteceu ao largo da costa da América do Sul na passada noite de sexta-feira.",
+      "image": "https://cdn-images.rtp.pt/icm/images/8e/8e609c52812fb256bbe9765142663d72_N.jpg?"
     }
   ]
 }
