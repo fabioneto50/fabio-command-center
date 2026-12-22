@@ -1,6 +1,70 @@
 {
-  "updatedAt": "2026-12-22T01:27:45.871114Z",
+  "updatedAt": "2026-12-22T08:56:26.853037Z",
   "health": [
+    {
+      "title": "Falta de médicos condiciona urgências em Portalegre e Elvas",
+      "url": "https://healthnews.pt/2026/12/22/falta-de-medicos-condiciona-urgencias-em-portalegre-e-elvas/",
+      "source": "HealthNews",
+      "publishedAt": "2026-12-22T07:10:32Z",
+      "description": "A falta de médicos está a condicionar, esta segunda-feira, o funcionamento das urgências de Ortopedia dos hospitais de Portalegre e Elvas e de Ginecologia e Obstetrícia do Hospital de Portalegre, obrigando ao encaminhamento de doentes para outras unidades hospitalares.",
+      "image": ""
+    },
+    {
+      "title": "Idoso com demência declarado inimputável após morte de utente em lar",
+      "url": "https://healthnews.pt/2026/12/22/idoso-com-demencia-declarado-inimputavel-apos-morte-de-utente-em-lar/",
+      "source": "HealthNews",
+      "publishedAt": "2026-12-22T07:09:55Z",
+      "description": "O Tribunal de Beja decretou esta segunda-feira o internamento em hospital psiquiátrico de um homem de 93 anos, julgado pela morte de outro utente de um lar em Garvão, no concelho de Ourique, em dezembro de 2025, após ter sido declarado inimputável em razão de anomalia psíquica.",
+      "image": ""
+    },
+    {
+      "title": "Misericórdia de Vila Franca de Xira apoia prevenção do bullying e da violência no namoro",
+      "url": "https://healthnews.pt/2026/12/22/misericordia-de-vila-franca-de-xira-apoia-prevencao-do-bullying-e-da-violencia-no-namoro/",
+      "source": "HealthNews",
+      "publishedAt": "2026-12-22T07:06:25Z",
+      "description": "A Misericórdia de Vila Franca de Xira entregou à associação Corações Com Coroa um donativo destinado a financiar ações de prevenção do bullying e da violência no namoro em quatro escolas do concelho, abrangendo um total de oito turmas.",
+      "image": ""
+    },
+    {
+      "title": "Investigadores desenvolvem elixir bucal à base de água termal",
+      "url": "https://healthnews.pt/2026/12/22/investigadores-desenvolvem-elixir-bucal-a-base-de-agua-termal/",
+      "source": "HealthNews",
+      "publishedAt": "2026-12-22T07:05:22Z",
+      "description": "As propriedades anti-inflamatórias das águas sulfurosas das Termas da Terronha, no concelho de Vimioso, distrito de Bragança, poderão estar na base do desenvolvimento de um elixir bucal destinado à prevenção de doenças da cavidade oral, na sequência dos resultados de um projeto de investigação científica divulgados esta segunda-feira.",
+      "image": ""
+    },
+    {
+      "title": "Menos consultas nos centros de saúde da Madeira em 2025",
+      "url": "https://healthnews.pt/2026/12/22/menos-consultas-nos-centros-de-saude-da-madeira-em-2025/",
+      "source": "HealthNews",
+      "publishedAt": "2026-12-22T07:02:41Z",
+      "description": "As unidades de cuidados primários da Madeira realizaram 298.556 consultas médicas em 2025, uma descida de 2,3% face a 2024. A medicina geral e familiar continua a dominar, com 76,7% do total, mas foi nas consultas de nutrição que se registou o maior crescimento",
+      "image": ""
+    },
+    {
+      "title": "Saúde com dois novos doutoramentos e uma licenciatura em Saúde Digital na ULO",
+      "url": "https://healthnews.pt/2026/12/22/saude-com-dois-novos-doutoramentos-e-uma-licenciatura-em-saude-digital-na-ulo/",
+      "source": "HealthNews",
+      "publishedAt": "2026-12-22T07:00:50Z",
+      "description": "A Escola Superior de Saúde da Universidade de Leiria e Oeste (ULO) vai ter, pela primeira vez, doutoramentos em Fisioterapia e em Reabilitação e Envelhecimento. Entram em funcionamento no ano letivo 2027/2028 e foram apresentados na sessão do 53.º aniversário da escola, na sexta-feira, em Leiria",
+      "image": ""
+    },
+    {
+      "title": "Évora avança com expropriação de 8,1 hectares para acessos ao novo hospital",
+      "url": "https://healthnews.pt/2026/12/22/evora-avanca-com-expropriacao-de-81-hectares-para-acessos-ao-novo-hospital/",
+      "source": "HealthNews",
+      "publishedAt": "2026-12-22T07:00:11Z",
+      "description": "A Câmara de Évora vai expropriar 81.385 metros quadrados em 15 prédios rústicos e mistos para construir os acessos rodoviários ao novo Hospital Central do Alentejo. O aviso de utilidade pública, com caráter de urgência, foi publicado em Diário da República e abre caminho à empreitada, que o município quer concluída até ao final de 2027",
+      "image": ""
+    },
+    {
+      "title": "Uganda livre do ébola: OMS exige fim imediato das restrições de viagem",
+      "url": "https://healthnews.pt/2026/12/22/uganda-livre-do-ebola-oms-exige-fim-imediato-das-restricoes-de-viagem/",
+      "source": "HealthNews",
+      "publishedAt": "2026-12-22T06:03:54Z",
+      "description": "Tedros Ghebreyesus apelou hoje, em Kampala, ao levantamento imediato das restrições de viagem contra o Uganda, país livre do ébola desde 27 de agosto. O dirigente da OMS visitou antes zonas afetadas no leste da RDCongo, onde o surto já matou metade dos mais de 13.500 infetados",
+      "image": ""
+    },
     {
       "title": "Governo aprova ajuste ao regime dos tarefeiros para não perder \"centenas de médicos\"",
       "url": "https://www.rtp.pt/noticias/pais/governo-aprova-ajuste-ao-regime-dos-tarefeiros-para-nao-perder-centenas-de-medicos_n1787157",
@@ -10,182 +74,118 @@
       "image": "https://cdn-images.rtp.pt/icm/noticias/images/03/0329165d0072a57713f915872c605e24.JPG?w=350&q=50&auto=format"
     },
     {
+      "title": "Quando a IA nos ajuda a pensar melhor do que sozinhos",
+      "url": "https://healthnews.pt/2026/12/21/quando-a-ia-nos-ajuda-a-pensar-melhor-do-que-sozinhos/",
+      "source": "HealthNews",
+      "publishedAt": "2026-12-21T20:00:55Z",
+      "description": "Um estudo da Fundação Champalimaud mostra que modelos de linguagem conseguem prever e até orientar o percurso da nossa memória semântica. A colaboração com IA pode reduzir a inibição que surge entre humanos",
+      "image": ""
+    },
+    {
       "title": "Alexandra Azevedo de Carvalho: «O objetivo não é que Portugal passe a depender mais da Europa. É que consiga fazer mais, em Portugal, para a Europa e também através da Europa»",
       "url": "https://healthnews.pt/2026/12/21/alexandra-azevedo-de-carvalho-o-objetivo-nao-e-que-portugal-passe-a-depender-mais-da-europa-e-que-consiga-fazer-mais-em-portugal-para-a-europa-e-tambem-atraves-da-europa/",
       "source": "HealthNews",
       "publishedAt": "2026-12-21T13:51:28Z",
       "description": "Em entrevista exclusiva ao HealthNews, a antropóloga Alexandra Azevedo de Carvalho defende que o Serviço Europeu de Saúde (SES) não duplica instrumentos existentes, mas transforma a cooperação europeia numa capacidade permanente de planeamento e prestação partilhada de cuidados, articulando registos nacionais com interoperabilidade europeia e mobilidade estratégica de…",
       "image": ""
-    },
-    {
-      "title": "Ius Omnibus pede que plataformas online assumam responsabilidade por produtos inseguros vindos de fora da UE",
-      "url": "https://healthnews.pt/2026/12/21/ius-omnibus-pede-que-plataformas-online-assumam-responsabilidade-por-produtos-inseguros-vindos-de-fora-da-ue/",
-      "source": "HealthNews",
-      "publishedAt": "2026-12-21T13:25:48Z",
-      "description": "A associação europeia de consumidores Ius Omnibus considera insuficiente a proposta de Ato Legislativo Europeu Sobre os Produtos apresentada pela Comissão Europeia a 10 de dezembro e apela ao Parlamento Europeu e ao Conselho para que as plataformas de comércio eletrónico assumam, em último recurso, a qualidade de operador económico responsável",
-      "image": ""
-    },
-    {
-      "title": "Rui Nêveda: “O doente deve ser parte ativa da solução” na luta contra a DPOC",
-      "url": "https://healthnews.pt/2026/12/21/rui-neveda-o-doente-deve-ser-parte-ativa-da-solucao-na-luta-contra-a-dpoc/",
-      "source": "HealthNews",
-      "publishedAt": "2026-12-21T13:16:45Z",
-      "description": "Em entrevista exclusiva ao HealthNews, Rui Nêveda, pneumologista na ULS Alto Minho, defende que a espirometria tem de fazer parte da rotina dos Cuidados de Saúde Primários e alerta para a importância do diagnóstico precoce, da telemonitorização e da integração de cuidados na abordagem da DPOC",
-      "image": ""
-    },
-    {
-      "title": "Inteligência artificial no laboratório de fertilização in vitro: espermatozoides analisados sem perda de viabilidade",
-      "url": "https://healthnews.pt/2026/12/21/inteligencia-artificial-no-laboratorio-de-fertilizacao-in-vitro-espermatozoides-analisados-sem-perda-de-viabilidade/",
-      "source": "HealthNews",
-      "publishedAt": "2026-12-21T13:06:14Z",
-      "description": "Investigação em medicina da reprodução recorre a imagem hiperespectral e algoritmos preditivos para escolher melhor as células reprodutivas e vigiar, em tempo real, o ambiente das incubadoras. Aplicações clínicas ainda não chegaram, mas o IVI Fertility Lisboa fala em mudança de paradigma",
-      "image": ""
-    },
-    {
-      "title": "Preço leva famílias a escolher opções mais calóricas nesta consoada",
-      "url": "https://healthnews.pt/2026/12/21/preco-leva-familias-a-escolher-opcoes-mais-caloricas-nesta-consoada/",
-      "source": "HealthNews",
-      "publishedAt": "2026-12-21T12:59:18Z",
-      "description": "O aumento do custo dos alimentos, com o cabaz de Natal a subir 9% e o bacalhau a disparar cerca de 30%, está a condicionar as escolhas alimentares das famílias portuguesas e a comprometer o equilíbrio nutricional da consoada, alerta Susana Ganhão-Arranhado, coordenadora da licenciatura em Ciências da Nutrição da Atlântica",
-      "image": ""
-    },
-    {
-      "title": "Aprovação europeia de novo comprimido oral para obesidade e diabetes tipo 2",
-      "url": "https://healthnews.pt/2026/12/21/aprovacao-europeia-de-novo-comprimido-oral-para-obesidade-e-diabetes-tipo-2/",
-      "source": "HealthNews",
-      "publishedAt": "2026-12-21T12:55:37Z",
-      "description": "Artigo acessível apenas a profissionais de saúde. Registe-se",
-      "image": ""
-    },
-    {
-      "title": "Plataforma Saúde em Diálogo pede Estatuto do Doente Crónico e participação efetiva no Pacto para a Saúde 2030",
-      "url": "https://healthnews.pt/2026/12/21/plataforma-saude-em-dialogo-pede-estatuto-do-doente-cronico-e-participacao-efetiva-no-pacto-para-a-saude-2030/",
-      "source": "HealthNews",
-      "publishedAt": "2026-12-21T12:51:12Z",
-      "description": "A Plataforma Saúde em Diálogo reconhece o contributo da Estratégia Orientadora para o Pacto para a Saúde 2030, mas defende a criação de um Estatuto do Doente Crónico, a regulamentação da Carta para a Participação Pública em Saúde e o envolvimento direto dos doentes na avaliação de tecnologias de saúde. Jaime Melancia sublinha que \"quem precisa de cuidados de saúde hoje não…",
-      "image": ""
-    },
-    {
-      "title": "Serra da Estrela: estradas reabertas após queda de neve",
-      "url": "https://healthnews.pt/2026/12/21/serra-da-estrela-estradas-reabertas-apos-queda-de-neve/",
-      "source": "HealthNews",
-      "publishedAt": "2026-12-21T12:18:04Z",
-      "description": "As estradas de acesso ao maciço central da Serra da Estrela, encerradas desde sábado devido à queda de neve, reabriram hoje, às 08h00, confirmou o Comando Sub-Regional de Emergência e Proteção Civil das Beiras e Serra da Estrela.",
-      "image": ""
-    },
-    {
-      "title": "SNS financia tratamento de feridas associadas à epidermólise bolhosa",
-      "url": "https://healthnews.pt/2026/12/21/sns-financia-tratamento-de-feridas-associadas-a-epidermolise-bolhosa/",
-      "source": "HealthNews",
-      "publishedAt": "2026-12-21T11:42:39Z",
-      "description": "O Serviço Nacional de Saúde (SNS) vai financiar, em contexto hospitalar, o Filsuvez, medicamento destinado ao tratamento das feridas associadas à epidermólise bolhosa distrófica e juncional, anunciou hoje a biofarmacêutica Chiesi España & Portugal.",
-      "image": ""
-    },
-    {
-      "title": "Cuidados paliativos reclamam metas de acesso e qualidade no Pacto para a Saúde",
-      "url": "https://healthnews.pt/2026/12/21/cuidados-paliativos-reclamam-metas-de-acesso-e-qualidade-no-pacto-para-a-saude/",
-      "source": "HealthNews",
-      "publishedAt": "2026-12-21T10:00:49Z",
-      "description": "A Associação Portuguesa de Cuidados Paliativos (APCP) saudou a inclusão desta área na Estratégia Orientadora para o Pacto para a Saúde 2030, defendendo, contudo, a definição de metas e indicadores que permitam avaliar o acesso efetivo aos cuidados, a qualidade da assistência prestada e os resultados para os doentes e as suas famílias.",
-      "image": ""
     }
   ],
   "world": [
     {
-      "title": "EUA vão enviar mais militares para a Baía de Guantánamo em fase de incerteza sobre Cuba",
-      "url": "https://www.rtp.pt/noticias/mundo/eua-vao-enviar-mais-militares-para-a-baia-de-guantanamo-em-fase-de-incerteza-sobre-cuba_n1787187",
-      "source": "RTP Notícias",
-      "publishedAt": "2026-12-21T22:39:53Z",
-      "description": "O governo liderado por Donald Trump planeia enviar pessoal e recursos adicionais para a base naval na Baía de Guantánamo, para realizar exercícios militares, adiantaram responsáveis norte-americanos, numa fase de incerteza sobre uma eventual ação dos EUA contra Cuba.",
-      "image": "https://cdn-images.rtp.pt/icm/noticias/images/98/98c7ede66b418a70c30b44b5dd3f7ed0.JPG?w=350&q=75_&auto=format&q=50"
+      "title": "Grécia: quase 700 migrantes chegam ao sul de Creta em 48 horas",
+      "url": "https://pt.euronews.com/2026/12/22/grecia-quase-700-migrantes-chegam-ao-sul-de-creta-em-48-horas",
+      "source": "Euronews",
+      "publishedAt": "2026-12-22T08:53:42Z",
+      "description": "A situação atual mostra uma crescente pressão sobre Creta, devido às rotas migratórias. Centenas de pessoas têm sido resgatadas em sucessivos incidentes ao largo da costa sul da ilha.",
+      "image": "https://images.euronews.com/articles/stories/10/04/47/06/1200x675_cmsv2_dd6b749d-f8cf-56c6-be0c-58092fc7decf-10044706.jpg"
     },
     {
-      "title": "Presidente mexicana avisa que intervenção militar em Cuba \"não leva a nada de bom\"",
-      "url": "https://www.rtp.pt/noticias/mundo/presidente-mexicana-avisa-que-intervencao-militar-em-cuba-nao-leva-a-nada-de-bom_n1787185",
-      "source": "RTP Notícias",
-      "publishedAt": "2026-12-21T22:31:14Z",
-      "description": "A Presidente do México, Claudia Sheinbaum, voltou a criticar hoje o bloqueio imposto pelos EUA a Cuba e manifestou-se contra qualquer intervenção militar estrangeira na ilha, sublinhando que este tipo de ações \"não leva a nada de bom\".",
-      "image": "https://cdn-images.rtp.pt/icm/noticias/images/9a/9af3669ddb95b542a2d56ce2c9931b81.JPG?w=350&q=50&auto=format"
+      "title": "Turquia: prédio de seis andares desaba em Konya, um morto e três desaparecidos",
+      "url": "https://pt.euronews.com/2026/12/22/turquia-predio-de-seis-andares-desaba-em-konya-um-morto-e-tres-desaparecidos",
+      "source": "Euronews",
+      "publishedAt": "2026-12-22T08:43:05Z",
+      "description": "No distrito de Karatay, em Konya, o desabamento parcial de um edifício de seis andares, que tinha licença para reforço estrutural, causou uma vítima mortal; foram resgatadas nove pessoas e as buscas por três pessoas continuam, tendo sido detidos seis suspeitos.",
+      "image": "https://images.euronews.com/articles/stories/10/04/44/43/1200x675_cmsv2_42720e2f-bcdb-5de8-9b4f-d5e893c4dbab-10044443.jpg"
     },
     {
-      "title": "Greve dos maquinistas cancela 355 comboios Urbanos de Lisboa até às 19:00",
-      "url": "https://www.rtp.pt/noticias/mundo/greve-dos-maquinistas-cancela-355-comboios-urbanos-de-lisboa-ate-as-1900_n1787183",
-      "source": "RTP Notícias",
-      "publishedAt": "2026-12-21T22:19:54Z",
-      "description": "A greve dos Urbanos de Lisboa continua até quarta-feira, dia 23. Depois há uma nova greve total (nas várias valências da rede da CP) em 31 de dezembro, tal como aconteceu na sexta-feira, dia 18.",
-      "image": "https://cdn-images.rtp.pt/icm/noticias/images/0c/0ce1ea9d4ede7fbcaa7bc767f035aa4f?w=350&q=50&rect=0,6,1773,972&auto=format"
+      "title": "União Europeia reforça Autoridade Europeia do Trabalho e avança com ESSPASS de Segurança Social",
+      "url": "https://pt.euronews.com/2026/12/22/uniao-europeia-reforca-autoridade-europeia-do-trabalho-e-avanca-com-esspass-de-seguranca-s",
+      "source": "Euronews",
+      "publishedAt": "2026-12-22T08:34:40Z",
+      "description": "O Conselho Europeu aprovou o Passe Europeu de Segurança Social e o alargamento do mandato da Autoridade Europeia do Trabalho, um marco para o Pacote de Mobilidade Laboral Justa da Comissão. Mas os cidadãos ainda terão de esperar para sentirem todos os benefícios.",
+      "image": "https://images.euronews.com/articles/stories/10/04/04/15/1200x675_cmsv2_6d4a4acd-a57d-571f-9c09-41d27500b349-10040415.jpg"
     },
     {
-      "title": "Primeiro-ministro britânico promete combater \"comportamento predatório\" após caso semelhante ao Pelicot",
-      "url": "https://www.rtp.pt/noticias/mundo/primeiro-ministro-britanico-promete-combater-comportamento-predatorio-apos-caso-semelhante-ao-pelicot_n1787167",
+      "title": "Argentina: tribunal lê hoje sentença sobre morte de Maradona",
+      "url": "https://pt.euronews.com/2026/12/22/argentina-tribunal-le-hoje-sentenca-sobre-morte-de-maradona",
+      "source": "Euronews",
+      "publishedAt": "2026-12-22T08:28:33Z",
+      "description": "Em Buenos Aires, é proferida a sentença sobre os seis profissionais de saúde acusados pela morte de Maradona. O Ministério Público pede até 12 anos de prisão: cuidados domiciliários estão na mira da acusação.",
+      "image": "https://images.euronews.com/articles/stories/10/04/44/88/1200x675_cmsv2_e8b2a65c-ac90-53e9-a005-c848996bde97-10044488.jpg"
+    },
+    {
+      "title": "CGD repõe serviços gradualmente e governador do BdP aconselha a ter dinheiro em casa",
+      "url": "https://pt.euronews.com/2026/12/22/cgd-repoe-servicos-gradualmente-e-governador-do-bdp-aconselha-a-ter-dinheiro-em-casa",
+      "source": "Euronews",
+      "publishedAt": "2026-12-22T08:17:19Z",
+      "description": "A Caixa Geral de Depósitos (CGD) está a proceder à reposição gradual dos seus serviços após ter sido alvo de um ciberataque. Entretanto, o governador do Banco de Portugal aconselhou os portugueses a ter mais do que um meio de pagamento à disposição.",
+      "image": "https://images.euronews.com/articles/stories/10/04/45/54/1200x675_cmsv2_eb875cd3-c180-54c3-932a-6a9b05d50b79-10044554.jpg"
+    },
+    {
+      "title": "Unicef pede 64,8 milhões para apoiar 1,2 milhões de pessoas em Moçambique em 2027",
+      "url": "https://www.rtp.pt/noticias/mundo/unicef-pede-64-8-milhoes-para-apoiar-1-2-milhoes-de-pessoas-em-mocambique-em-2027_n1787226",
       "source": "RTP Notícias",
-      "publishedAt": "2026-12-21T22:12:18Z",
-      "description": "O primeiro-ministro britânico, Andy Burnham, comprometeu-se hoje a combater o \"comportamento predatório\" na sua raiz e chamou \"desprezíveis\" aos cinco homens condenados por abusar e violar repetidamente de uma mulher, incluindo o ex-marido.",
+      "publishedAt": "2026-12-22T08:12:17Z",
+      "description": "O Fundo das Nações Unidas para a Infância (Unicef) alertou hoje que precisa de 69,3 milhões de dólares (64,8 milhões de euros) para dar assistência humanitária a 1,2 milhões de moçambicanos em 2027, incluindo 790 mil crianças.",
+      "image": "https://cdn-images.rtp.pt/icm/noticias/images/5b/5b5257fada95dba9740ffc9123ed8684?w=350&q=50&rect=0,166,1236,678&auto=format"
+    },
+    {
+      "title": "Câmara dos Representantes proíbe apostas em guerras ou mortes no mercado de previsões",
+      "url": "https://www.rtp.pt/noticias/mundo/camara-dos-representantes-proibe-apostas-em-guerras-ou-mortes-no-mercado-de-previsoes_n1787211",
+      "source": "RTP Notícias",
+      "publishedAt": "2026-12-22T08:00:04Z",
+      "description": "A Câmara dos Representantes dos Estados Unidos aprovou um projeto de lei bipartidário que proíbe plataformas do mercado de previsões de oferecer contratos relacionados com a guerra, operações militares norte-americanas, ataques terroristas, assassínios ou a morte de uma pessoa.",
+      "image": "https://cdn-images.rtp.pt/icm/noticias/images/9d/9d358fe74e833118df1ac1aab4eae929?w=350&q=50&rect=0,0,1499,822&auto=format"
+    },
+    {
+      "title": "Combates intensos entre Exército e rebeldes no leste da RDCongo",
+      "url": "https://www.rtp.pt/noticias/mundo/combates-intensos-entre-exercito-e-rebeldes-no-leste-da-rdcongo_n1787206",
+      "source": "RTP Notícias",
+      "publishedAt": "2026-12-22T07:55:50Z",
+      "description": "O exército de Kinshasa disse hoje que há vários dias que decorrem combates intensos com um grupo rebelde apoiado pelo Ruanda, junto à cidade estratégica de Uvira, no leste da República Democrática do Congo (RDCongo).",
+      "image": "https://cdn-images.rtp.pt/icm/noticias/images/b5/b5bc361f24c95f721f3d72469df25035?w=350&q=50&rect=0,0,1499,822&auto=format"
+    },
+    {
+      "title": "Benim: enxame de abelhas interrompe jogo da primeira divisão em Savalou",
+      "url": "https://pt.euronews.com/video/2026/12/22/benim-enxame-de-abelhas-interrompe-jogo-da-primeira-divisao-em-savalou",
+      "source": "Euronews",
+      "publishedAt": "2026-12-22T07:38:56Z",
+      "description": "Enxame de abelhas interrompe jogo da primeira divisão no Benim, em Savalou, levando jogadores e adeptos a procurar abrigo; partida termina 2-2",
+      "image": "https://images.euronews.com/articles/stories/10/04/45/51/1200x675_cmsv2_b468780d-17ea-587b-85e9-27db62d85dec-10044551.jpg"
+    },
+    {
+      "title": "Jensen Huang pede desculpa à equipa da NVIDIA após escândalo e diz ter \"falhado\"",
+      "url": "https://www.rtp.pt/noticias/mundo/jensen-huang-pede-desculpa-a-equipa-da-nvidia-apos-escandalo-e-diz-ter-falhado_n1787191",
+      "source": "RTP Notícias",
+      "publishedAt": "2026-12-22T07:36:10Z",
+      "description": "O CEO da Nvidia, Jensen Huang, pediu hoje desculpas à equipa num e-mail interno após algumas semanas turbulentas na empresa, pelo escândalo em que está envolvido.",
       "image": "https://cdn-images.rtp.pt/noticias/images/default_rtpnoticias.png?w=350&q=50&auto=format"
     },
     {
-      "title": "Macron insiste em nova missão de paz no Líbano após saída da FINUL",
-      "url": "https://www.rtp.pt/noticias/guerra-no-medio-oriente/macron-insiste-em-nova-missao-de-paz-no-libano-apos-saida-da-finul_n1787165",
+      "title": "Anthropic altera as regras para regular melhor os grupos de agentes de IA",
+      "url": "https://www.rtp.pt/noticias/mundo/anthropic-altera-as-regras-para-regular-melhor-os-grupos-de-agentes-de-ia_n1787199",
       "source": "RTP Notícias",
-      "publishedAt": "2026-12-21T22:11:36Z",
-      "description": "O Presidente francês, Emmanuel Macron, reafirmou hoje a exigência da retirada das tropas israelitas do sul do Líbano e insistiu numa nova missão internacional para substituir a atual, das Nações Unidas, que termina no final do ano.",
-      "image": "https://cdn-images.rtp.pt/noticias/images/default_rtpnoticias.png?w=350&q=50&auto=format"
+      "publishedAt": "2026-12-22T07:33:36Z",
+      "description": "A tecnológica norte-americana Anthropic atualizou as regras aplicadas aos modelos de inteligência artificial (IA) para melhor regular as ações dos agentes de IA quando operam em grupo, visando evitar os desvios observados este ano.",
+      "image": "https://cdn-images.rtp.pt/icm/noticias/images/a3/a330180177b97e35792881c792903058?w=350&q=50&rect=0,0,1499,822&auto=format"
     },
     {
-      "title": "Conselho de Segurança propõe Catherine Pollard como secretária-geral interina da ONU",
-      "url": "https://www.rtp.pt/noticias/mundo/conselho-de-seguranca-propoe-catherine-pollard-como-secretaria-geral-interina-da-onu_n1787177",
+      "title": "Guarda Revolucionária ataca sistemas antimíssil dos EUA em base no Kuwait",
+      "url": "https://www.rtp.pt/noticias/mundo/guarda-revolucionaria-ataca-sistemas-antimissil-dos-eua-em-base-no-kuwait_n1787198",
       "source": "RTP Notícias",
-      "publishedAt": "2026-12-21T22:08:10Z",
-      "description": "Catherine Pollard foi proposta \"por aclamação\" para ocupar o cargo entre 1 de janeiro e 28 de fevereiro. Continua o impasse na escolha do sucessor de António Guterres.",
-      "image": "https://cdn-images.rtp.pt/icm/noticias/images/2b/2bb0c2d863304eac12c1a3911d90d3a7?w=350&q=50&rect=0,0,1500,822&auto=format"
-    },
-    {
-      "title": "Espanha: PP e Vox fecham acordo para partido de Feijóo presidir ao Congresso e Senado",
-      "url": "https://pt.euronews.com/2026/12/21/espanha-pp-e-vox-fecham-acordo-para-partido-de-feijoo-presidir-ao-congresso-e-senado",
-      "source": "Euronews",
-      "publishedAt": "2026-12-21T19:49:39Z",
-      "description": "Acordo garante ao Vox representação nas mesas do Congresso e do Senado, enquanto ambos os partidos ainda negoceiam o programa do futuro governo de Alberto Núñez Feijóo e ajustam os pontos de maior fricção",
-      "image": "https://images.euronews.com/articles/stories/10/04/41/93/1200x675_cmsv2_22aeac16-93c9-5118-a35b-c599dfbfcdaf-10044193.jpg"
-    },
-    {
-      "title": "Macron visita Líbano para apoiar tropas francesas e a estabilidade regional",
-      "url": "https://pt.euronews.com/2026/12/21/macron-visita-libano-para-apoiar-tropas-francesas-e-a-estabilidade-regional",
-      "source": "Euronews",
-      "publishedAt": "2026-12-21T19:34:01Z",
-      "description": "Chegado esta segunda-feira a Beirute, Emmanuel Macron passa dois dias no Líbano para se encontrar com militares franceses da UNIFIL e reafirmar o apoio de França às autoridades libanesas, num contexto de fortes tensões sobre o desarmamento do Hezbollah",
-      "image": "https://images.euronews.com/articles/stories/10/04/39/05/1200x675_cmsv2_08dc8221-ffd7-5a70-a17b-c4620984664d-10043905.jpg"
-    },
-    {
-      "title": "Chéquia: Praga espera até 800 mil turistas em dezembro",
-      "url": "https://pt.euronews.com/2026/12/21/chequia-praga-espera-ate-800-mil-turistas-em-dezembro",
-      "source": "Euronews",
-      "publishedAt": "2026-12-21T19:31:10Z",
-      "description": "Capital checa atrai turistas locais e estrangeiros nesta época de Natal.",
-      "image": "https://images.euronews.com/articles/stories/10/04/39/06/1200x675_cmsv2_8c1ac85b-49ff-5131-a555-21364c6229c9-10043906.jpg"
-    },
-    {
-      "title": "Hungria após Orbán: nova relação com a UE avança, entre reformas e conflitos sobre migração",
-      "url": "https://pt.euronews.com/2026/12/21/hungria-apos-orban-nova-relacao-com-a-ue-avanca-entre-reformas-e-conflitos-sobre-migracao",
-      "source": "Euronews",
-      "publishedAt": "2026-12-21T19:17:11Z",
-      "description": "A vitória eleitoral de Péter Magyar em abril pôs fim a anos de confrontos amargos entre Budapeste e Bruxelas, mas, ao aproximar-se 2027, disputas por resolver podem pôr à prova a boa vontade recentemente conquistada",
-      "image": "https://images.euronews.com/articles/stories/10/02/85/05/1200x675_cmsv2_fa3bdf86-5afb-5c04-be98-c652c3aaa1b1-10028505.jpg"
-    },
-    {
-      "title": "França: ciberataque expõe dados de dezenas de milhares de jornalistas",
-      "url": "https://pt.euronews.com/2026/12/21/franca-ciberataque-expoe-dados-de-dezenas-de-milhares-de-jornalistas",
-      "source": "Euronews",
-      "publishedAt": "2026-12-21T18:47:25Z",
-      "description": "Um pirata informático afirma ter roubado os dados da Comissão da carteira de identidade dos jornalistas profissionais. Nomes, pseudónimos, moradas pessoais, números de telefone e fotografias estarão entre as informações divulgadas.",
-      "image": "https://images.euronews.com/articles/stories/10/04/41/77/1200x675_cmsv2_4d9cf2f5-4a3a-5eb6-9b1c-6209c9f5fdab-10044177.jpg"
-    },
-    {
-      "title": "Notícias do dia | 21 de dezembro 2026 - Noite",
-      "url": "https://pt.euronews.com/video/2026/12/21/noticias-do-dia-21-de-dezembro-2026-noite",
-      "source": "Euronews",
-      "publishedAt": "2026-12-21T17:00:35Z",
-      "description": "Fique a par das notícias mais importantes de toda a Europa e não só, a 21 de dezembro de 2026 - últimas notícias, notícias de última hora, mundo, negócios, entretenimento, política, cultura, viagens.",
-      "image": "https://images.euronews.com/articles/stories/10/04/41/60/1200x675_cmsv2_f7a44e25-45e4-5e56-9003-ff593bf4b451-10044160.jpg"
+      "publishedAt": "2026-12-22T07:27:43Z",
+      "description": "A Guarda Revolucionária do Irão afirmou ter realizado, durante a madrugada, um ataque contra uma base militar no Kuwait que albergava sistemas antimíssil Patriot dos Estados Unidos (EUA), como resposta a uma violação do espaço aéreo iraniano.",
+      "image": "https://cdn-images.rtp.pt/icm/noticias/images/c5/c5d09c4c57d204c65bcaf7b28645a411?w=350&q=50&rect=0,0,1499,822&auto=format"
     }
   ]
 }
