@@ -1,93 +1,29 @@
 {
-  "updatedAt": "2026-12-23T02:23:09.152207Z",
+  "updatedAt": "2026-12-23T17:20:09.892564Z",
   "health": [
     {
-      "title": "Médico de Maradona condenado a dez anos de cadeia por homicídio negligente",
-      "url": "https://www.rtp.pt/noticias/mundo/medico-de-maradona-condenado-a-dez-anos-de-cadeia-por-homicidio-negligente_n1787312",
+      "title": "14h Ministra culpa portal do SNS por \"perceção errada\" nas urgências",
+      "url": "https://www.rtp.pt/noticias/noticiario-antena1/14h-ministra-culpa-portal-do-sns-por-percecao-errada-nas-urgencias_a1_1787465",
       "source": "RTP Notícias",
-      "publishedAt": "2026-12-22T16:23:11Z",
-      "description": "Um tribunal argentino condenou, esta terça-feira, a equipa médica que acompanhava Diego Maradona, com o neurocirurgião Leopoldo Luque a ser sentenciado em dez anos de cadeia.",
-      "image": "https://cdn-images.rtp.pt/icm/noticias/images/56/5642cdb47ff9fd4c8729febc7e214362.webp?w=350&q=75_&auto=format&q=50"
+      "publishedAt": "2026-12-23T14:30:04Z",
+      "description": "Notícia de RTP Notícias. Consulte o artigo na fonte original.",
+      "image": "https://cdn-images.rtp.pt/noticias/images/antena1_default.png?w=350&q=50&auto=format"
     },
     {
-      "title": "Saúde e longevidade entre as prioridades do financiamento à ciência até 2031",
-      "url": "https://healthnews.pt/2026/12/22/saude-e-longevidade-entre-as-prioridades-do-financiamento-a-ciencia-ate-2031/",
-      "source": "HealthNews",
-      "publishedAt": "2026-12-22T09:13:46Z",
-      "description": "O Conselho de Ministros aprovou, na segunda-feira, um financiamento de 3.320 milhões de euros para a ciência e a inovação, no âmbito do contrato-programa com a Agência para a Investigação e Inovação (AI2) para o período de 2027 a 2031. A saúde e a longevidade integram os quatro domínios estratégicos definidos pelo executivo.",
-      "image": ""
+      "title": "Diploma sobre tarefeiros. Ordem dos Médicos faz duras críticas a ajustes do Governo",
+      "url": "https://www.rtp.pt/noticias/pais/diploma-sobre-tarefeiros-ordem-dos-medicos-faz-duras-criticas-a-ajustes-do-governo_v1787450",
+      "source": "RTP Notícias",
+      "publishedAt": "2026-12-23T13:28:47Z",
+      "description": "O bastonário da Ordem dos Médicos teme que o Governo se prepare para dar títulos de especialistas a médicos sem competências e considera isso inaceitável.",
+      "image": "https://cdn-images.rtp.pt/icm/noticias/images/01/01acd5c5fd01ae0dc18ac439a037551f.jpg?w=350&q=50&auto=format"
     },
     {
-      "title": "Cuidadores informais reclamam maior proteção social e financeira",
-      "url": "https://healthnews.pt/2026/12/22/cuidadores-informais-reclamam-maior-protecao-social-e-financeira/",
-      "source": "HealthNews",
-      "publishedAt": "2026-12-22T08:51:48Z",
-      "description": "A Associação Nacional de Cuidadores Informais (ANCI) reivindicou esta terça-feira o alargamento dos critérios de acesso ao Estatuto do Cuidador Informal e o reforço dos apoios financeiros, laborais e sociais, alertando para a “persistente situação de vulnerabilidade” das famílias que asseguram a prestação de cuidados.",
-      "image": ""
-    },
-    {
-      "title": "Governo flexibiliza regime dos tarefeiros para garantir resposta assistencial",
-      "url": "https://healthnews.pt/2026/12/22/governo-flexibiliza-regime-dos-tarefeiros-para-garantir-resposta-assistencial/",
-      "source": "HealthNews",
-      "publishedAt": "2026-12-22T07:40:52Z",
-      "description": "O Governo aprovou, na segunda-feira, um ajustamento ao regime de contratação de médicos em prestação de serviços, conhecidos como tarefeiros, que estabelece um período transitório de três anos para os profissionais não especialistas que já exercem funções no Serviço Nacional de Saúde (SNS), evitando a perda de capacidade assistencial nas unidades de saúde.",
-      "image": ""
-    },
-    {
-      "title": "DGS volta a avaliar hábitos alimentares e atividade física dos portugueses",
-      "url": "https://healthnews.pt/2026/12/22/dgs-volta-a-avaliar-habitos-alimentares-e-atividade-fisica-dos-portugueses/",
-      "source": "HealthNews",
-      "publishedAt": "2026-12-22T07:36:42Z",
-      "description": "Cerca de 5.800 pessoas começam hoje, 22 de dezembro, a ser convidadas a participar no novo Inquérito Nacional de Alimentação e Atividade Física (INAAF), promovido pela Direção-Geral da Saúde (DGS), que pretende avaliar a evolução dos hábitos alimentares, dos níveis de atividade física e do estado nutricional da população portuguesa, dez anos após a realização do último estudo.",
-      "image": ""
-    },
-    {
-      "title": "DGS preocupada com obesidade infantil e desigualdades alimentares",
-      "url": "https://healthnews.pt/2026/12/22/dgs-preocupada-com-obesidade-infantil-e-desigualdades-alimentares/",
-      "source": "HealthNews",
-      "publishedAt": "2026-12-22T07:33:40Z",
-      "description": "Os hábitos alimentares das crianças e dos adolescentes e a prevalência da obesidade entre os grupos socioeconomicamente mais desfavorecidos estão entre as principais preocupações da Direção-Geral da Saúde (DGS), que pretende avaliar a evolução das desigualdades no acesso a uma alimentação saudável ao longo da última década.",
-      "image": ""
-    },
-    {
-      "title": "Cancro do pâncreas: custo de novo medicamento pode limitar acesso",
-      "url": "https://healthnews.pt/2026/12/22/cancro-do-pancreas-custo-de-novo-medicamento-pode-limitar-acesso/",
-      "source": "HealthNews",
-      "publishedAt": "2026-12-22T07:24:40Z",
-      "description": "O daraxonrasib, comercializado sob a designação Rasonque, representa um avanço significativo no tratamento do cancro do pâncreas metastático, ao prolongar a sobrevivência dos doentes e retardar a progressão da doença. Contudo, o custo mensal do tratamento, que poderá atingir os 35 mil euros, suscita preocupações quanto à acessibilidade da nova opção terapêutica.",
-      "image": ""
-    },
-    {
-      "title": "Falta de médicos condiciona urgências em Portalegre e Elvas",
-      "url": "https://healthnews.pt/2026/12/22/falta-de-medicos-condiciona-urgencias-em-portalegre-e-elvas/",
-      "source": "HealthNews",
-      "publishedAt": "2026-12-22T07:10:32Z",
-      "description": "A falta de médicos está a condicionar, esta segunda-feira, o funcionamento das urgências de Ortopedia dos hospitais de Portalegre e Elvas e de Ginecologia e Obstetrícia do Hospital de Portalegre, obrigando ao encaminhamento de doentes para outras unidades hospitalares.",
-      "image": ""
-    },
-    {
-      "title": "Idoso com demência declarado inimputável após morte de utente em lar",
-      "url": "https://healthnews.pt/2026/12/22/idoso-com-demencia-declarado-inimputavel-apos-morte-de-utente-em-lar/",
-      "source": "HealthNews",
-      "publishedAt": "2026-12-22T07:09:55Z",
-      "description": "O Tribunal de Beja decretou esta segunda-feira o internamento em hospital psiquiátrico de um homem de 93 anos, julgado pela morte de outro utente de um lar em Garvão, no concelho de Ourique, em dezembro de 2025, após ter sido declarado inimputável em razão de anomalia psíquica.",
-      "image": ""
-    },
-    {
-      "title": "UNICEF pede 64,8 milhões de euros para assistência humanitária em Moçambique",
-      "url": "https://healthnews.pt/2026/12/22/unicef-pede-648-milhoes-de-euros-para-assistencia-humanitaria-em-mocambique/",
-      "source": "HealthNews",
-      "publishedAt": "2026-12-22T07:06:40Z",
-      "description": "O Fundo das Nações Unidas para a Infância (UNICEF) anunciou hoje necessitar de 69,3 milhões de dólares (64,8 milhões de euros) para prestar assistência humanitária a 1,2 milhões de pessoas em Moçambique durante 2027, entre as quais 790 mil crianças.",
-      "image": ""
-    },
-    {
-      "title": "Misericórdia de Vila Franca de Xira apoia prevenção do bullying e da violência no namoro",
-      "url": "https://healthnews.pt/2026/12/22/misericordia-de-vila-franca-de-xira-apoia-prevencao-do-bullying-e-da-violencia-no-namoro/",
-      "source": "HealthNews",
-      "publishedAt": "2026-12-22T07:06:25Z",
-      "description": "A Misericórdia de Vila Franca de Xira entregou à associação Corações Com Coroa um donativo destinado a financiar ações de prevenção do bullying e da violência no namoro em quatro escolas do concelho, abrangendo um total de oito turmas.",
-      "image": ""
+      "title": "13H Urgências no Natal: Ministra afasta constrangimentos graves",
+      "url": "https://www.rtp.pt/noticias/noticiario-antena1/13h-urgencias-no-natal-ministra-afasta-constrangimentos-graves_a1_1787449",
+      "source": "RTP Notícias",
+      "publishedAt": "2026-12-23T13:27:03Z",
+      "description": "Notícia de RTP Notícias. Consulte o artigo na fonte original.",
+      "image": "https://cdn-images.rtp.pt/noticias/images/antena1_default.png?w=350&q=50&auto=format"
     },
     {
       "title": "Governo aprova ajuste ao regime dos tarefeiros para não perder \"centenas de médicos\"",
@@ -100,100 +36,100 @@
   ],
   "world": [
     {
-      "title": "Seis mortos em Zaporizhia e Kiev alvo de ataque com mísseis balísticos",
-      "url": "https://www.rtp.pt/noticias/mundo/seis-mortos-em-zaporizhia-e-kiev-alvo-de-ataque-com-misseis-balisticos_n1787363",
-      "source": "RTP Notícias",
-      "publishedAt": "2026-12-22T21:51:42Z",
-      "description": "A menos de 48 horas da trégua negociada entre Kiev e Moscovo, uma chuva de mísseis balísticos abateu-se sobre a capital ucraniana. E em Zaporizhia há já a registar seis vítimas mortais nos ataques lançados esta noite pelas forças russas.",
-      "image": "https://cdn-images.rtp.pt/icm/noticias/images/ca/ca99635427b14d7168a2b161db72f100?w=350&q=50&rect=0,62,1500,822&auto=format"
-    },
-    {
-      "title": "Trump acusa Netanyahu de \"tentar sabotar o novo governo\" israelita",
-      "url": "https://www.rtp.pt/noticias/mundo/trump-acusa-netanyahu-de-tentar-sabotar-o-novo-governo-israelita_n1787354",
-      "source": "RTP Notícias",
-      "publishedAt": "2026-12-22T20:53:50Z",
-      "description": "O Presidente norte-americano, Donald Trump, disse hoje não ter visto os avisos sobre o Irão do ex-primeiro-ministro israelita Benjamin Netanyahu, pouco antes de reunir com o seu sucessor, Gadi Eisenkot, comentando que está \"a tentar sabotar o novo Governo\".",
-      "image": "https://cdn-images.rtp.pt/icm/noticias/images/56/560ac173f56a91e91f3e157284bc01b9?w=350&q=50&rect=0,179,1500,822&auto=format"
-    },
-    {
-      "title": "Constituição das Cortes em Espanha. Deputados tomam posse na quarta-feira",
-      "url": "https://www.rtp.pt/noticias/mundo/constituicao-das-cortes-em-espanha-deputados-tomam-posse-na-quarta-feira_v1787360",
-      "source": "RTP Notícias",
-      "publishedAt": "2026-12-22T20:47:47Z",
-      "description": "Na quarta-feira tomam posse todos os eleitos nas ultimas eleições espanholas e eleitos os presidentes do Parlamento e do Senado, ambos do PP. Mas, ao contrário, do que foi anunciado ainda não é conhecido o acordo de Governo entre o Partido Popular e o VOX.",
-      "image": "https://cdn-images.rtp.pt/icm/images/2c/2c90468518208623e977835133f65013_N.jpg?"
-    },
-    {
-      "title": "Eisenkot nos EUA. Trump recebe novo primeiro-ministro israelita",
-      "url": "https://www.rtp.pt/noticias/mundo/eisenkot-nos-eua-trump-recebe-novo-primeiro-ministro-israelita_v1787358",
-      "source": "RTP Notícias",
-      "publishedAt": "2026-12-22T20:43:47Z",
-      "description": "O novo primeiro-ministro israelita, Gadi Eisenkot, vai reunir-se<br />esta terça-feira à noite noite com Donald Trump pela primeira vez, com o Irão como um dos principais temas da agenda.",
-      "image": "https://cdn-images.rtp.pt/icm/images/78/78b2069106e4b0868ac6001e1bb0d9e2_N.jpg?"
-    },
-    {
-      "title": "Vaga global de ciberataques. Vários países afetados por ataques informáticos",
-      "url": "https://www.rtp.pt/noticias/mundo/vaga-global-de-ciberataques-varios-paises-afetados-por-ataques-informaticos_v1787352",
-      "source": "RTP Notícias",
-      "publishedAt": "2026-12-22T20:20:47Z",
-      "description": "Uma vaga de ciberataques está a atingir empresas e instituições em vários países do mundo.",
-      "image": "https://cdn-images.rtp.pt/icm/images/86/861ada0e5842906e4a431e52334a3d7a_N.jpg?"
-    },
-    {
-      "title": "Trump quer comprar sede histórica da Cruz Vermelha para expansão da Casa Branca",
-      "url": "https://pt.euronews.com/2026/12/22/trump-quer-comprar-sede-historica-da-cruz-vermelha-para-expansao-da-casa-branca",
+      "title": "Espanha abre novo parlamento com negociações PP-Vox para coligação de direita",
+      "url": "https://pt.euronews.com/2026/12/23/espanha-abre-novo-parlamento-com-negociacoes-pp-vox-para-coligacao-de-direita",
       "source": "Euronews",
-      "publishedAt": "2026-12-22T19:49:56Z",
-      "description": "Líderes democratas no Congresso prometeram travar o acordo, descrevendo-o como um abuso de poder presidencial.",
-      "image": "https://images.euronews.com/articles/stories/10/04/55/83/1200x675_cmsv2_c8f04dd0-f6e7-50f6-9c25-df779efff68c-10045583.jpg"
+      "publishedAt": "2026-12-23T17:08:46Z",
+      "description": "Partido Popular e Vox alcançam primeiro acordo de partilha de poder desde as eleições, elegendo novo presidente do parlamento enquanto prosseguem as negociações para coligação.",
+      "image": "https://images.euronews.com/articles/stories/10/04/64/57/1200x675_cmsv2_7e36b857-22d4-52dc-a7ce-0ee0fab41e1f-10046457.jpg"
     },
     {
-      "title": "Estados Unidos realizam exercícios militares perto de Cuba à medida que Trump aumenta pressão",
-      "url": "https://pt.euronews.com/2026/12/22/estados-unidos-realizam-exercicios-militares-perto-de-cuba-a-medida-que-trump-aumenta-pres",
-      "source": "Euronews",
-      "publishedAt": "2026-12-22T19:47:29Z",
-      "description": "Trump afirmou recentemente acreditar que “algo muito dramático e positivo vai acontecer com Cuba” nos próximos dois anos",
-      "image": "https://images.euronews.com/articles/stories/10/04/55/72/1200x675_cmsv2_62feb7ee-0471-5bad-9502-3eb83583ce2f-10045572.jpg"
-    },
-    {
-      "title": "Irão. Netanyahu avisa que \"tempo está a esgotar-se\" antes de reunião de Trump com Eisenkot",
-      "url": "https://www.rtp.pt/noticias/guerra-no-medio-oriente/irao-netanyahu-avisa-que-tempo-esta-a-esgotar-se-antes-de-reuniao-de-trump-com-eisenkot_n1787332",
+      "title": "Chefe da diplomacia da UE exige que Rússia respeite trégua de natal após novos ataques",
+      "url": "https://www.rtp.pt/noticias/mundo/chefe-da-diplomacia-da-ue-exige-que-russia-respeite-tregua-de-natal-apos-novos-ataques_n1787492",
       "source": "RTP Notícias",
-      "publishedAt": "2026-12-22T18:51:42Z",
-      "description": "O ex-chefe do Governo israelita Benjamin Netanyahu avisou hoje que \"o tempo está a esgotar-se\" para agir contra o Irão, horas antes do primeiro encontro do seu sucessor, Gadi Eisenkot, com o Presidente norte-americano, Donald Trump.",
-      "image": "https://cdn-images.rtp.pt/noticias/images/default_rtpnoticias.png?w=350&q=50&auto=format"
+      "publishedAt": "2026-12-23T16:56:22Z",
+      "description": "A chefe da diplomacia da União Europeia (UE), Kaja Kallas, exortou hoje a Rússia a respeitar a trégua de natal acordada para a Ucrânia, depois de novos ataques russos terem causado a morte a civis, na véspera natalícia.",
+      "image": "https://cdn-images.rtp.pt/icm/noticias/images/af/aff57cad3fbd7dcad3af8fc73d776dfa.JPG?w=350&q=50&auto=format"
     },
     {
-      "title": "Ativado Gabinete de Crise perante \"agravamento significativo da situação no ciberespaço\"",
-      "url": "https://pt.euronews.com/2026/12/22/ataques-informaticos-ativado-gabinete-de-crise-perante-agravamento-significativo-da-situac",
+      "title": "Ministra francesa Catherine Vautrin visita forças da operação Sentinelle em Paris",
+      "url": "https://pt.euronews.com/2026/12/23/ministra-francesa-catherine-vautrin-visita-forcas-da-operacao-sentinelle-em-paris",
       "source": "Euronews",
-      "publishedAt": "2026-12-22T18:02:04Z",
-      "description": "O Conselho Superior de Segurança do Ciberespaço (CSSC) admitiu hoje um \"agravamento significativo da situação no ciberespaço global e nacional\". Reunião aconteceu após ataque informático à Caixa Geral de Depósitos. Entidades reconhecem \"aumento muito expressivo do número de incidentes\".",
-      "image": "https://images.euronews.com/articles/stories/10/04/55/78/1200x675_cmsv2_ec7cb5de-4ab2-5f4d-89b0-0beeb6ca1373-10045578.jpg"
+      "publishedAt": "2026-12-23T16:40:55Z",
+      "description": "Numa altura em que as festas de fim de ano atraem milhares de turistas a Paris, a ministra da Defesa e dos Antigos Combatentes visitou as forças militares responsáveis pela segurança na capital francesa.",
+      "image": "https://images.euronews.com/articles/stories/10/04/65/12/1200x675_cmsv2_e0d31018-1121-5c30-9fd1-744639ac9cd5-10046512.jpg"
     },
     {
-      "title": "Equador: imagens aéreas mostram San Vicente soterrada em lama",
-      "url": "https://pt.euronews.com/video/2026/12/22/equador-imagens-aereas-mostram-san-vicente-soterrada-em-lama",
-      "source": "Euronews",
-      "publishedAt": "2026-12-22T17:30:16Z",
-      "description": "Deslizamentos de terras em San Vicente, no Equador, causaram 19 mortos, deixaram casas soterradas e uma pessoa desaparecida, enquanto residentes e equipas de resgate lutam sob estado de emergência",
-      "image": "https://images.euronews.com/articles/stories/10/04/53/37/1200x675_cmsv2_6f89d13f-d842-5456-b056-f38bf34fc73d-10045337.jpg"
+      "title": "França antecipa eleições presidenciais para 11 e 25 de abril",
+      "url": "https://www.rtp.pt/noticias/mundo/franca-antecipa-eleicoes-presidenciais-para-11-e-25-de-abril_n1787482",
+      "source": "RTP Notícias",
+      "publishedAt": "2026-12-23T16:32:50Z",
+      "description": "As eleições presidenciais francesas vão realizar-se em 11 e 25 de abril de 2027, uma semana antes das datas inicialmente previstas, para evitar a coincidência da segunda volta com as celebrações do Dia do Trabalhador.",
+      "image": "https://cdn-images.rtp.pt/icm/noticias/images/b9/b9cb6aaebb8ce3db613a33b328ba8492.JPG?w=350&q=50&auto=format"
     },
     {
-      "title": "Suíça: Ministério Público promete agir \"rapidamente\" no caso do incêndio de Crans-Montana",
-      "url": "https://pt.euronews.com/2026/12/22/suica-ministerio-publico-promete-agir-rapidamente-no-caso-do-incendio-de-crans-montana",
+      "title": "França antecipa presidenciais para 11 e 25 de abril de 2027",
+      "url": "https://pt.euronews.com/2026/12/23/franca-antecipa-presidenciais-para-11-e-25-de-abril-de-2027",
       "source": "Euronews",
-      "publishedAt": "2026-12-22T17:27:31Z",
-      "description": "A investigação centrou-se nos proprietários do Le Constellation, um casal francês chamado Jacques e Jessica Moretti, bem como nas autoridades locais.",
-      "image": "https://images.euronews.com/articles/stories/10/04/53/58/1200x675_cmsv2_88e751c0-24ff-55f6-bcf9-c1f997bd85b0-10045358.jpg"
+      "publishedAt": "2026-12-23T16:02:56Z",
+      "description": "As datas das eleições foram adiadas para evitar que o segundo turno se realizasse logo a seguir aos tradicionais desfiles altamente políticos do dia 1 de maio.",
+      "image": "https://images.euronews.com/articles/stories/10/04/66/43/1200x675_cmsv2_0b7e7246-b446-5e9a-a2da-b2a6d3ee3a74-10046643.jpg"
     },
     {
-      "title": "Alemanha detém dois suspeitos de planear ataque incendiário a fábrica de peças de drones",
-      "url": "https://pt.euronews.com/2026/12/22/alemanha-detem-dois-suspeitos-de-planear-ataque-incendiario-a-fabrica-de-pecas-de-drones",
+      "title": "Irão vai tentar manter controlo do estreito de Ormuz por muito tempo, diz ex-diplomata dos EUA",
+      "url": "https://pt.euronews.com/2026/12/23/irao-vai-tentar-manter-controlo-do-estreito-de-ormuz-por-muito-tempo-diz-ex-diplomata-dos-",
       "source": "Euronews",
-      "publishedAt": "2026-12-22T17:22:52Z",
-      "description": "Fabricantes europeus de defesa estão em alerta máximo para eventuais ataques após uma série de incidentes no continente, alegadamente ligados à invasão russa da Ucrânia.",
-      "image": "https://images.euronews.com/articles/stories/10/04/54/81/1200x675_cmsv2_db8091de-30e4-5a4f-b887-ee10f463db00-10045481.jpg"
+      "publishedAt": "2026-12-23T15:47:51Z",
+      "description": "O antigo diplomata norte-americano para a energia Amos Hochstein disse à Euronews que o Irão não vai ceder esta via marítima crucial e que Ormuz está “aberto” apenas devido à forte presença militar dos EUA",
+      "image": "https://images.euronews.com/articles/stories/10/02/47/82/1200x675_cmsv2_42c162ba-4769-5bfa-8780-9d33dd9c7560-10024782.jpg"
+    },
+    {
+      "title": "Espanha: queda de helicóptero nos Pirenéus faz três mortos",
+      "url": "https://pt.euronews.com/2026/12/23/espanha-queda-de-helicoptero-nos-pireneus-faz-tres-mortos",
+      "source": "Euronews",
+      "publishedAt": "2026-12-23T15:42:38Z",
+      "description": "Aparelho contratado para operações de prevenção e monitorização de avalanches despenhou-se numa zona montanhosa de Alt Àneu, na província de Lérida. As causas do acidente estão a ser investigadas.",
+      "image": "https://images.euronews.com/articles/stories/10/04/65/59/1200x675_cmsv2_e7179b2e-e8a7-5da6-b077-3d97963e9850-10046559.jpg"
+    },
+    {
+      "title": "Presidente promulga Orçamento do Estado e requer fiscalização sucessiva ao TC do IVA Zero, rendas e touradas",
+      "url": "https://pt.euronews.com/2026/12/23/presidente-promulga-orcamento-do-estado-e-requer-fiscalizacao-sucessiva-ao-tc-do-iva-zero-",
+      "source": "Euronews",
+      "publishedAt": "2026-12-23T15:26:52Z",
+      "description": "António José Seguro decidiu promulgar o Orçamento, mas vai enviar IVA Zero, IRS das rendas e obrigação de a RTP transmitir touradas para fiscalização sucessiva pelo Tribunal Constitucional.",
+      "image": "https://images.euronews.com/articles/stories/10/04/66/28/1200x675_cmsv2_702a828d-11dc-5ae2-9797-3f6e92f71e65-10046628.jpg"
+    },
+    {
+      "title": "Espanha volta a dizer \"não\" à Eurovisão",
+      "url": "https://www.rtp.pt/noticias/mundo/espanha-volta-a-dizer-nao-a-eurovisao_n1787462",
+      "source": "RTP Notícias",
+      "publishedAt": "2026-12-23T14:48:59Z",
+      "description": "É o segundo ano consecutivo de ausência espanhola do certame, como forma de protesto contra a presença de Israel. Irlanda e Países Baixos também já anunciaram que não vão participar no Festival Eurovisão da Canção 2027 que acontece em maio, na Bulgária. Em comunicado, o diretor do festival lamentou a decisão.",
+      "image": "https://cdn-images.rtp.pt/icm/noticias/images/16/163b2d804c12690431c0cef6d77fbd75.jpg?w=350&q=50&auto=format"
+    },
+    {
+      "title": "Natal na Lapónia. Pai Natal já viaja num trenó cheio de presentes",
+      "url": "https://www.rtp.pt/noticias/mundo/natal-na-laponia-pai-natal-ja-viaja-num-treno-cheio-de-presentes_v1787467",
+      "source": "RTP Notícias",
+      "publishedAt": "2026-12-23T14:32:48Z",
+      "description": "O trenó do Pai Natal já saiu da Lapónia carregado com presentes para distribuir em todo o mundo.",
+      "image": "https://cdn-images.rtp.pt/icm/images/63/63ecbdb3e0559fa0b5a5c95bc215e1bd_N.jpg?"
+    },
+    {
+      "title": "Nova presidente do Parlamento espanhol promete não ser \"prolongamento do governo\"",
+      "url": "https://www.rtp.pt/noticias/mundo/nova-presidente-do-parlamento-espanhol-promete-nao-ser-prolongamento-do-governo_n1787460",
+      "source": "RTP Notícias",
+      "publishedAt": "2026-12-23T14:06:37Z",
+      "description": "A nova presidente do parlamento espanhol, Cayetna Álvarez de Toledo, do Partido Popular (PP, direita), prometeu hoje não ser \"um prolongamento do Governo\" que deverá tomar posse nas próximas semanas.",
+      "image": "https://cdn-images.rtp.pt/icm/noticias/images/ec/ec243f2be2fe48e8884499791342cef0?w=350&q=50&rect=0,0,1499,822&auto=format"
+    },
+    {
+      "title": "Sérvia. Movimento de estudantes propõe ex-governador do banco central para primeiro-ministro",
+      "url": "https://www.rtp.pt/noticias/mundo/servia-movimento-de-estudantes-propoe-ex-governador-do-banco-central-para-primeiro-ministro_n1787436",
+      "source": "RTP Notícias",
+      "publishedAt": "2026-12-23T11:48:19Z",
+      "description": "O movimento estudantil sérvio propôs o antigo governador do banco central do país, Dejan Soskic, para o cargo de primeiro-ministro. Um dos primeiros desafios do novo chefe de Governo será lidar com as consequências da recente explosão devastadora que provocou 20 mortos e centenas de feridos.",
+      "image": "https://cdn-images.rtp.pt/icm/noticias/images/d4/d464087ef4d928a5b087e31e52210248.jpg?w=350&q=50&auto=format"
     }
   ]
 }
