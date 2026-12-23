@@ -1,13 +1,29 @@
 {
-  "updatedAt": "2026-12-23T17:20:09.892564Z",
+  "updatedAt": "2026-12-23T22:58:26.237667Z",
   "health": [
     {
-      "title": "14h Ministra culpa portal do SNS por \"perceção errada\" nas urgências",
-      "url": "https://www.rtp.pt/noticias/noticiario-antena1/14h-ministra-culpa-portal-do-sns-por-percecao-errada-nas-urgencias_a1_1787465",
+      "title": "Cascais tem a maior unidade de hospitalização domicliária do país",
+      "url": "https://www.rtp.pt/noticias/pais/cascais-tem-a-maior-unidade-de-hospitalizacao-domicliaria-do-pais_v1787564",
       "source": "RTP Notícias",
-      "publishedAt": "2026-12-23T14:30:04Z",
-      "description": "Notícia de RTP Notícias. Consulte o artigo na fonte original.",
-      "image": "https://cdn-images.rtp.pt/noticias/images/antena1_default.png?w=350&q=50&auto=format"
+      "publishedAt": "2026-12-23T22:45:48Z",
+      "description": "O Hospital de Cascais tem a maior unidade de hospitalização domicliária do país. Uma nova modalidade que permite a dezenas de doentes passar o Natal com a família.",
+      "image": "https://cdn-images.rtp.pt/icm/images/c7/c7876dccbed645074ae920e77187ae30_N.jpg?"
+    },
+    {
+      "title": "Esperados problemas nas urgências de obstetrícia na véspera e dia de Natal",
+      "url": "https://www.rtp.pt/noticias/politica/esperados-problemas-nas-urgencias-de-obstetricia-na-vespera-e-dia-de-natal_v1787555",
+      "source": "RTP Notícias",
+      "publishedAt": "2026-12-23T22:33:48Z",
+      "description": "As situações mais críticas estão na região de Lisboa e Vale do Tejo e no interior centro por falta de médicos do quadro, tarefeiros e férias. A ministra da Saúde admite estar bastante preocupada com a procura das urgências gerais logo após as festas.",
+      "image": "https://cdn-images.rtp.pt/icm/images/17/178257b02bac503b4be9805d0a8b3c95_N.jpg?"
+    },
+    {
+      "title": "Ministra da Saúde diz que Governo e Ordem dos Médicos “terão que se entender” sobre médicos tarefeiros",
+      "url": "https://healthnews.pt/2026/12/23/ministra-da-saude-diz-que-governo-e-ordem-dos-medicos-terao-que-se-entender-sobre-medicos-tarefeiros/",
+      "source": "HealthNews",
+      "publishedAt": "2026-12-23T14:33:34Z",
+      "description": "Ana Paula Martins afirmou este sábado, em Matosinhos, que o Governo e a Ordem dos Médicos terão de chegar a acordo sobre o estatuto dos prestadores de serviços nas urgências, garantindo que a OM nunca apresentou qualquer relatório sobre o tema",
+      "image": ""
     },
     {
       "title": "Diploma sobre tarefeiros. Ordem dos Médicos faz duras críticas a ajustes do Governo",
@@ -18,118 +34,166 @@
       "image": "https://cdn-images.rtp.pt/icm/noticias/images/01/01acd5c5fd01ae0dc18ac439a037551f.jpg?w=350&q=50&auto=format"
     },
     {
-      "title": "13H Urgências no Natal: Ministra afasta constrangimentos graves",
-      "url": "https://www.rtp.pt/noticias/noticiario-antena1/13h-urgencias-no-natal-ministra-afasta-constrangimentos-graves_a1_1787449",
-      "source": "RTP Notícias",
-      "publishedAt": "2026-12-23T13:27:03Z",
-      "description": "Notícia de RTP Notícias. Consulte o artigo na fonte original.",
-      "image": "https://cdn-images.rtp.pt/noticias/images/antena1_default.png?w=350&q=50&auto=format"
+      "title": "Hospitais privados multados por concertação de preços com a ADSE",
+      "url": "https://healthnews.pt/2026/12/23/hospitais-privados-multados-por-concertacao-de-precos-com-a-adse/",
+      "source": "HealthNews",
+      "publishedAt": "2026-12-23T08:11:27Z",
+      "description": "A Autoridade da Concorrência (AdC) aplicou coimas superiores a 133 milhões de euros a cinco grupos privados de saúde e à Associação Portuguesa de Hospitalização Privada (APHP), por terem coordenado, entre 2016 e 2019, as suas estratégias negociais com a ADSE, nomeadamente na definição de preços e de outras condições comerciais relativas à prestação de cuidados de saúde.",
+      "image": ""
     },
     {
-      "title": "Governo aprova ajuste ao regime dos tarefeiros para não perder \"centenas de médicos\"",
-      "url": "https://www.rtp.pt/noticias/pais/governo-aprova-ajuste-ao-regime-dos-tarefeiros-para-nao-perder-centenas-de-medicos_n1787157",
-      "source": "RTP Notícias",
-      "publishedAt": "2026-12-21T21:56:05Z",
-      "description": "O Governo aprovou hoje um ajustamento ao regime dos chamados médicos tarefeiros para que as unidades de saúde não percam esses profissionais, sobretudo, a sul de Lisboa, anunciou hoje o ministro da Presidência.",
-      "image": "https://cdn-images.rtp.pt/icm/noticias/images/03/0329165d0072a57713f915872c605e24.JPG?w=350&q=50&auto=format"
+      "title": "Urgências de Castro Verde encerradas no Natal e Ano Novo geram protesto da autarquia",
+      "url": "https://healthnews.pt/2026/12/23/urgencias-de-castro-verde-encerradas-no-natal-e-ano-novo-geram-protesto-da-autarquia/",
+      "source": "HealthNews",
+      "publishedAt": "2026-12-23T07:19:04Z",
+      "description": "A Câmara de Castro Verde classificou como \"inadmissível\" o encerramento das urgências do centro de saúde local na noite de segunda para terça-feira e os encerramentos previstos para o Natal e Ano Novo, alertando para o impacto na população do concelho e da região envolvente",
+      "image": ""
+    },
+    {
+      "title": "Neste Natal, que nenhum cuidado termine à porta do hospital",
+      "url": "https://healthnews.pt/2026/12/23/neste-natal-que-nenhum-cuidado-termine-a-porta-do-hospital/",
+      "source": "HealthNews",
+      "publishedAt": "2026-12-23T07:18:39Z",
+      "description": "Vera Braga: Professora Adjunta da ESSATLA, Escola Superior de Saúde Atlântica",
+      "image": ""
+    },
+    {
+      "title": "Hospital da Luz recruta primeiro doente para estudo sobre PRP em roturas do supraespinhoso",
+      "url": "https://healthnews.pt/2026/12/23/hospital-da-luz-recruta-primeiro-doente-para-estudo-sobre-prp-em-roturas-do-supraespinhoso/",
+      "source": "HealthNews",
+      "publishedAt": "2026-12-23T07:17:10Z",
+      "description": "O Hospital da Luz recrutou o primeiro dos 100 doentes que vão integrar o estudo OPTIMISE, ensaio clínico de iniciativa do investigador que avalia a eficácia do plasma rico em plaquetas associado à fisioterapia no tratamento de roturas parciais do tendão supraespinhoso",
+      "image": ""
+    },
+    {
+      "title": "Natal com peso na saúde mental: procura de Psiquiatria sobe 140% no fim do ano",
+      "url": "https://healthnews.pt/2026/12/23/natal-com-peso-na-saude-mental-procura-de-psiquiatria-sobe-140-no-fim-do-ano/",
+      "source": "HealthNews",
+      "publishedAt": "2026-12-23T07:16:28Z",
+      "description": "A Dr.Online registou um pico de procura de consultas de Psiquiatria a 30 de dezembro de 2025, 140% acima da média diária do ano. Solidão, saudade e pressão social ajudam a explicar o fenómeno, que também se reflete na Linha 1411",
+      "image": ""
+    },
+    {
+      "title": "Comissão Europeia abre consulta sobre plano para ondas de calor",
+      "url": "https://healthnews.pt/2026/12/23/comissao-europeia-abre-consulta-sobre-plano-para-ondas-de-calor/",
+      "source": "HealthNews",
+      "publishedAt": "2026-12-23T07:15:54Z",
+      "description": "A Comissão Europeia lançou um convite à apresentação de contributos para preparar o plano europeu para as ondas de calor, aberto até 27 de janeiro de 2027. O plano, anunciado por Ursula von der Leyen no estado da União de 2026, centra-se em alertas precoces, adaptação urbana e apoio a pessoas vulneráveis",
+      "image": ""
+    },
+    {
+      "title": "Portugal não pode continuar a adiar a reforma dos Serviços Médicos de Emergência",
+      "url": "https://healthnews.pt/2026/12/23/portugal-nao-pode-continuar-a-adiar-a-reforma-dos-servicos-medicos-de-emergencia/",
+      "source": "HealthNews",
+      "publishedAt": "2026-12-23T07:14:20Z",
+      "description": "A ANTEM reitera que a valorização de competências profissionais e a sustentabilidade do SNS são reivindicações suas desde a fundação, na sequência das declarações do Bastonário da Ordem dos Enfermeiros, Luís Filipe Barreira. A associação exige uma reforma estrutural do modelo de organização dos Serviços Médicos de Emergência",
+      "image": ""
+    },
+    {
+      "title": "Vila Nova da Barquinha exige mais médicos de família e consultas presenciais",
+      "url": "https://healthnews.pt/2026/12/23/vila-nova-da-barquinha-exige-mais-medicos-de-familia-e-consultas-presenciais/",
+      "source": "HealthNews",
+      "publishedAt": "2026-12-23T07:13:18Z",
+      "description": "A Assembleia Municipal de Vila Nova da Barquinha aprovou uma moção que exige a contratação de médicos de família e a reposição de consultas presenciais nas extensões de saúde, num concelho que dispõe de apenas um médico de família. O presidente da Câmara, Manuel Mourato (PS), esclareceu que dos restantes três médicos afetos ao concelho um é reformado e dois trabalham em regime…",
+      "image": ""
     }
   ],
   "world": [
     {
-      "title": "Espanha abre novo parlamento com negociações PP-Vox para coligação de direita",
-      "url": "https://pt.euronews.com/2026/12/23/espanha-abre-novo-parlamento-com-negociacoes-pp-vox-para-coligacao-de-direita",
-      "source": "Euronews",
-      "publishedAt": "2026-12-23T17:08:46Z",
-      "description": "Partido Popular e Vox alcançam primeiro acordo de partilha de poder desde as eleições, elegendo novo presidente do parlamento enquanto prosseguem as negociações para coligação.",
-      "image": "https://images.euronews.com/articles/stories/10/04/64/57/1200x675_cmsv2_7e36b857-22d4-52dc-a7ce-0ee0fab41e1f-10046457.jpg"
-    },
-    {
-      "title": "Chefe da diplomacia da UE exige que Rússia respeite trégua de natal após novos ataques",
-      "url": "https://www.rtp.pt/noticias/mundo/chefe-da-diplomacia-da-ue-exige-que-russia-respeite-tregua-de-natal-apos-novos-ataques_n1787492",
+      "title": "Papa espera que trégua de Natal permita cessar-fogo definitivo",
+      "url": "https://www.rtp.pt/noticias/mundo/papa-espera-que-tregua-de-natal-permita-cessar-fogo-definitivo_n1787515",
       "source": "RTP Notícias",
-      "publishedAt": "2026-12-23T16:56:22Z",
-      "description": "A chefe da diplomacia da União Europeia (UE), Kaja Kallas, exortou hoje a Rússia a respeitar a trégua de natal acordada para a Ucrânia, depois de novos ataques russos terem causado a morte a civis, na véspera natalícia.",
-      "image": "https://cdn-images.rtp.pt/icm/noticias/images/af/aff57cad3fbd7dcad3af8fc73d776dfa.JPG?w=350&q=50&auto=format"
+      "publishedAt": "2026-12-23T22:56:40Z",
+      "description": "O Papa Leão XIV transmitiu hoje ao Presidente da Ucrânia, Volodymyr Zelensky, a sua esperança de que a trégua de Natal com a Rússia possa conduzir a um cessar-fogo definitivo.",
+      "image": "https://cdn-images.rtp.pt/noticias/images/default_rtpnoticias.png?w=350&q=50&auto=format"
     },
     {
-      "title": "Ministra francesa Catherine Vautrin visita forças da operação Sentinelle em Paris",
-      "url": "https://pt.euronews.com/2026/12/23/ministra-francesa-catherine-vautrin-visita-forcas-da-operacao-sentinelle-em-paris",
-      "source": "Euronews",
-      "publishedAt": "2026-12-23T16:40:55Z",
-      "description": "Numa altura em que as festas de fim de ano atraem milhares de turistas a Paris, a ministra da Defesa e dos Antigos Combatentes visitou as forças militares responsáveis pela segurança na capital francesa.",
-      "image": "https://images.euronews.com/articles/stories/10/04/65/12/1200x675_cmsv2_e0d31018-1121-5c30-9fd1-744639ac9cd5-10046512.jpg"
-    },
-    {
-      "title": "França antecipa eleições presidenciais para 11 e 25 de abril",
-      "url": "https://www.rtp.pt/noticias/mundo/franca-antecipa-eleicoes-presidenciais-para-11-e-25-de-abril_n1787482",
+      "title": "Guterres \"profundamente preocupado\" com \"retórica violenta\" sobre Cuba",
+      "url": "https://www.rtp.pt/noticias/mundo/guterres-profundamente-preocupado-com-retorica-violenta-sobre-cuba_n1787536",
       "source": "RTP Notícias",
-      "publishedAt": "2026-12-23T16:32:50Z",
-      "description": "As eleições presidenciais francesas vão realizar-se em 11 e 25 de abril de 2027, uma semana antes das datas inicialmente previstas, para evitar a coincidência da segunda volta com as celebrações do Dia do Trabalhador.",
-      "image": "https://cdn-images.rtp.pt/icm/noticias/images/b9/b9cb6aaebb8ce3db613a33b328ba8492.JPG?w=350&q=50&auto=format"
+      "publishedAt": "2026-12-23T22:54:32Z",
+      "description": "O secretário-geral da ONU, António Guterres, manifestou hoje \"profunda preocupação com a retórica cada vez mais violenta\" sobre Cuba, palco de tensões entre o regime comunista e os Estados Unidos.",
+      "image": "https://cdn-images.rtp.pt/noticias/images/default_rtpnoticias.png?w=350&q=50&auto=format"
     },
     {
-      "title": "França antecipa presidenciais para 11 e 25 de abril de 2027",
-      "url": "https://pt.euronews.com/2026/12/23/franca-antecipa-presidenciais-para-11-e-25-de-abril-de-2027",
-      "source": "Euronews",
-      "publishedAt": "2026-12-23T16:02:56Z",
-      "description": "As datas das eleições foram adiadas para evitar que o segundo turno se realizasse logo a seguir aos tradicionais desfiles altamente políticos do dia 1 de maio.",
-      "image": "https://images.euronews.com/articles/stories/10/04/66/43/1200x675_cmsv2_0b7e7246-b446-5e9a-a2da-b2a6d3ee3a74-10046643.jpg"
-    },
-    {
-      "title": "Irão vai tentar manter controlo do estreito de Ormuz por muito tempo, diz ex-diplomata dos EUA",
-      "url": "https://pt.euronews.com/2026/12/23/irao-vai-tentar-manter-controlo-do-estreito-de-ormuz-por-muito-tempo-diz-ex-diplomata-dos-",
-      "source": "Euronews",
-      "publishedAt": "2026-12-23T15:47:51Z",
-      "description": "O antigo diplomata norte-americano para a energia Amos Hochstein disse à Euronews que o Irão não vai ceder esta via marítima crucial e que Ormuz está “aberto” apenas devido à forte presença militar dos EUA",
-      "image": "https://images.euronews.com/articles/stories/10/02/47/82/1200x675_cmsv2_42c162ba-4769-5bfa-8780-9d33dd9c7560-10024782.jpg"
-    },
-    {
-      "title": "Espanha: queda de helicóptero nos Pirenéus faz três mortos",
-      "url": "https://pt.euronews.com/2026/12/23/espanha-queda-de-helicoptero-nos-pireneus-faz-tres-mortos",
-      "source": "Euronews",
-      "publishedAt": "2026-12-23T15:42:38Z",
-      "description": "Aparelho contratado para operações de prevenção e monitorização de avalanches despenhou-se numa zona montanhosa de Alt Àneu, na província de Lérida. As causas do acidente estão a ser investigadas.",
-      "image": "https://images.euronews.com/articles/stories/10/04/65/59/1200x675_cmsv2_e7179b2e-e8a7-5da6-b077-3d97963e9850-10046559.jpg"
-    },
-    {
-      "title": "Presidente promulga Orçamento do Estado e requer fiscalização sucessiva ao TC do IVA Zero, rendas e touradas",
-      "url": "https://pt.euronews.com/2026/12/23/presidente-promulga-orcamento-do-estado-e-requer-fiscalizacao-sucessiva-ao-tc-do-iva-zero-",
-      "source": "Euronews",
-      "publishedAt": "2026-12-23T15:26:52Z",
-      "description": "António José Seguro decidiu promulgar o Orçamento, mas vai enviar IVA Zero, IRS das rendas e obrigação de a RTP transmitir touradas para fiscalização sucessiva pelo Tribunal Constitucional.",
-      "image": "https://images.euronews.com/articles/stories/10/04/66/28/1200x675_cmsv2_702a828d-11dc-5ae2-9797-3f6e92f71e65-10046628.jpg"
-    },
-    {
-      "title": "Espanha volta a dizer \"não\" à Eurovisão",
-      "url": "https://www.rtp.pt/noticias/mundo/espanha-volta-a-dizer-nao-a-eurovisao_n1787462",
+      "title": "Eisenkot promete a Londres pôr fim à violência \"nacionalista\" na Cisjordânia",
+      "url": "https://www.rtp.pt/noticias/mundo/eisenkot-promete-a-londres-por-fim-a-violencia-nacionalista-na-cisjordania_n1787546",
       "source": "RTP Notícias",
-      "publishedAt": "2026-12-23T14:48:59Z",
-      "description": "É o segundo ano consecutivo de ausência espanhola do certame, como forma de protesto contra a presença de Israel. Irlanda e Países Baixos também já anunciaram que não vão participar no Festival Eurovisão da Canção 2027 que acontece em maio, na Bulgária. Em comunicado, o diretor do festival lamentou a decisão.",
-      "image": "https://cdn-images.rtp.pt/icm/noticias/images/16/163b2d804c12690431c0cef6d77fbd75.jpg?w=350&q=50&auto=format"
+      "publishedAt": "2026-12-23T22:53:36Z",
+      "description": "O primeiro-ministro israelita, Gadi Eisenkot, prometeu hoje \"determinação\" para pôr fim à violência \"nacionalista\" na Cisjordânia, durante uma conversa telefónica com o seu homólogo britânico, Andy Burnham.",
+      "image": "https://cdn-images.rtp.pt/noticias/images/default_rtpnoticias.png?w=350&q=50&auto=format"
     },
     {
-      "title": "Natal na Lapónia. Pai Natal já viaja num trenó cheio de presentes",
-      "url": "https://www.rtp.pt/noticias/mundo/natal-na-laponia-pai-natal-ja-viaja-num-treno-cheio-de-presentes_v1787467",
+      "title": "Polícia iraniana ameaça reprimir \"com contundência\" possíveis protestos",
+      "url": "https://www.rtp.pt/noticias/mundo/policia-iraniana-ameaca-reprimir-com-contundencia-possiveis-protestos_n1787562",
       "source": "RTP Notícias",
-      "publishedAt": "2026-12-23T14:32:48Z",
-      "description": "O trenó do Pai Natal já saiu da Lapónia carregado com presentes para distribuir em todo o mundo.",
-      "image": "https://cdn-images.rtp.pt/icm/images/63/63ecbdb3e0559fa0b5a5c95bc215e1bd_N.jpg?"
+      "publishedAt": "2026-12-23T22:41:49Z",
+      "description": "A Polícia iraniana ameaçou hoje reprimir «com contundência» qualquer tentativa de protesto no país, a cinco dias do primeiro aniversário da eclosão das manifestações antigovernamentais cuja repressão pelas autoridades fez milhares de mortos.",
+      "image": "https://cdn-images.rtp.pt/noticias/images/default_rtpnoticias.png?w=350&q=50&auto=format"
     },
     {
-      "title": "Nova presidente do Parlamento espanhol promete não ser \"prolongamento do governo\"",
-      "url": "https://www.rtp.pt/noticias/mundo/nova-presidente-do-parlamento-espanhol-promete-nao-ser-prolongamento-do-governo_n1787460",
-      "source": "RTP Notícias",
-      "publishedAt": "2026-12-23T14:06:37Z",
-      "description": "A nova presidente do parlamento espanhol, Cayetna Álvarez de Toledo, do Partido Popular (PP, direita), prometeu hoje não ser \"um prolongamento do Governo\" que deverá tomar posse nas próximas semanas.",
-      "image": "https://cdn-images.rtp.pt/icm/noticias/images/ec/ec243f2be2fe48e8884499791342cef0?w=350&q=50&rect=0,0,1499,822&auto=format"
+      "title": "Finlândia: aldeia do Pai Natal no Ártico intensifica preparativos de Natal",
+      "url": "https://pt.euronews.com/video/2026/12/23/finlandia-aldeia-do-pai-natal-no-artico-intensifica-preparativos-de-natal",
+      "source": "Euronews",
+      "publishedAt": "2026-12-23T22:41:44Z",
+      "description": "Santa Claus faz os últimos preparativos para a sua viagem de véspera de Natal à volta do mundo. Em Rovaniemi, na Lapónia finlandesa, o Pai Natal alimenta as renas e testa passeios de trenó antes da grande noite.",
+      "image": "https://images.euronews.com/articles/stories/10/04/68/50/1200x675_cmsv2_f9c68eda-e40d-56f6-93f5-4fba97e6f07f-10046850.jpg"
     },
     {
-      "title": "Sérvia. Movimento de estudantes propõe ex-governador do banco central para primeiro-ministro",
-      "url": "https://www.rtp.pt/noticias/mundo/servia-movimento-de-estudantes-propoe-ex-governador-do-banco-central-para-primeiro-ministro_n1787436",
+      "title": "Zelensky distingue Rangel. \"Relevante contributo pessoal\" no apoio a Kiev",
+      "url": "https://www.rtp.pt/noticias/mundo/zelensky-distingue-rangel-relevante-contributo-pessoal-no-apoio-a-kiev_v1787561",
       "source": "RTP Notícias",
-      "publishedAt": "2026-12-23T11:48:19Z",
-      "description": "O movimento estudantil sérvio propôs o antigo governador do banco central do país, Dejan Soskic, para o cargo de primeiro-ministro. Um dos primeiros desafios do novo chefe de Governo será lidar com as consequências da recente explosão devastadora que provocou 20 mortos e centenas de feridos.",
-      "image": "https://cdn-images.rtp.pt/icm/noticias/images/d4/d464087ef4d928a5b087e31e52210248.jpg?w=350&q=50&auto=format"
+      "publishedAt": "2026-12-23T22:39:48Z",
+      "description": "O presidente da Ucrânia atribuiu ao ministro de Estado e dos Negócios Estrangeiros, Paulo Rangel, a Ordem \"por mérito\".",
+      "image": "https://cdn-images.rtp.pt/icm/images/22/22bce18cf21ecdfd4026d263827621fb_N.jpg?"
+    },
+    {
+      "title": "Ucrânia: bombeiros combatem incêndio no CICV em Kiev após ataque russo",
+      "url": "https://pt.euronews.com/video/2026/12/23/ucrania-bombeiros-combatem-incendio-no-cicv-em-kiev-apos-ataque-russo",
+      "source": "Euronews",
+      "publishedAt": "2026-12-23T22:24:26Z",
+      "description": "Ataques russos mataram pelo menos 17 pessoas na Ucrânia e deixaram mais de 330 mil sem eletricidade em Kiev, na quarta‑feira, horas antes de um cessar-fogo de Natal mediado pelos EUA. Um drone russo atingiu também os escritórios da Cruz Vermelha na capital, causando um incêndio e ferindo ligeiramente um funcionário",
+      "image": "https://images.euronews.com/articles/stories/10/04/68/49/1200x675_cmsv2_61f169f4-b4b0-58dc-8b67-93d6513f8d9e-10046849.jpg"
+    },
+    {
+      "title": "Entra em vigor 1.ª trégua de Natal após bombardeamentos mortais russos",
+      "url": "https://www.rtp.pt/noticias/mundo/entra-em-vigor-1a-tregua-de-natal-apos-bombardeamentos-mortais-russos_n1787547",
+      "source": "RTP Notícias",
+      "publishedAt": "2026-12-23T22:01:30Z",
+      "description": "A primeira de três tréguas de Natal acordadas entre Moscovo e Kiev com a mediação norte-americana entrou em vigor, após um dia intenso de bombardeamentos russos que resultaram na morte de 17 ucranianos.",
+      "image": "https://cdn-images.rtp.pt/noticias/images/default_rtpnoticias.png?w=350&q=50&auto=format"
+    },
+    {
+      "title": "Operação de resgate de 10 horas salva alpinista de 18 anos na Alemanha",
+      "url": "https://pt.euronews.com/2026/12/23/operacao-de-resgate-de-10-horas-salva-alpinista-de-18-anos-na-alemanha",
+      "source": "Euronews",
+      "publishedAt": "2026-12-23T21:12:45Z",
+      "description": "Uma jovem alpinista lesionou um joelho numa caminhada na Zugspitze e acionou o número de emergência. O resgate foi difícil, com as equipas de resgate a subirem a montanha sob mau tempo para socorrer a jovem de 18 anos.",
+      "image": "https://images.euronews.com/articles/stories/10/04/61/04/1200x675_cmsv2_90dda0f7-1e0e-5fac-b976-bee56208c0a2-10046104.jpg"
+    },
+    {
+      "title": "Venezuela: UE prevê reduzir tarifas ao cacau, café e camarão desde janeiro de 2027",
+      "url": "https://pt.euronews.com/2026/12/23/venezuela-ue-preve-reduzir-tarifas-ao-cacau-cafe-e-camarao-desde-janeiro-de-2027",
+      "source": "Euronews",
+      "publishedAt": "2026-12-23T21:04:49Z",
+      "description": "Prevê a União Europeia reduzir ou eliminar os direitos aduaneiros sobre produtos venezuelanos como cacau, café torrado ou camarão, no âmbito do regresso ao Sistema de Preferências Generalizadas, ainda em tramitação em Bruxelas.",
+      "image": "https://images.euronews.com/articles/stories/10/04/63/77/1200x675_cmsv2_af378f45-4657-5e40-adef-41bc03dda196-10046377.jpg"
+    },
+    {
+      "title": "Hezbollah planeia uma nova escalada, apesar dos avisos israelitas, segundo fontes citadas pela Euronews",
+      "url": "https://pt.euronews.com/2026/12/23/hezbollah-planeia-uma-nova-escalada-apesar-dos-avisos-israelitas-segundo-fontes-citadas-pe",
+      "source": "Euronews",
+      "publishedAt": "2026-12-23T20:04:10Z",
+      "description": "Fontes próximas do Hezbollah revelaram à Euronews que o grupo iniciou a sua mobilização contra as autoridades libanesas a 1 de dezembro, após ter recebido garantias do Irão de que Teerão não ficaria de braços cruzados no caso de uma intervenção militar israelita.",
+      "image": "https://images.euronews.com/articles/stories/10/04/65/29/1200x675_cmsv2_506c2785-48b4-5228-8b61-b6bd6fe236c2-10046529.jpg"
+    },
+    {
+      "title": "Canadá convoca embaixador russo após ataque com drone em Kiev a edifício diplomático canadiano",
+      "url": "https://pt.euronews.com/2026/12/23/canada-convoca-embaixador-russo-apos-ataque-com-drone-em-kiev-a-edificio-diplomatico-canad",
+      "source": "Euronews",
+      "publishedAt": "2026-12-23T19:20:19Z",
+      "description": "Os ataques atingiram também a sede da Cruz Vermelha na capital ucraniana, o que suscitou condenação internacional na véspera de um cessar-fogo previsto para o Natal.",
+      "image": "https://images.euronews.com/articles/stories/10/04/67/62/1200x675_cmsv2_09f13933-cc58-5e00-951c-8fca62144a28-10046762.jpg"
     }
   ]
 }
