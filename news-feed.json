@@ -1,6 +1,22 @@
 {
-  "updatedAt": "2026-12-24T10:40:52.189147Z",
+  "updatedAt": "2026-12-24T17:46:11.502271Z",
   "health": [
+    {
+      "title": "Pressão nas urgências hospitalares aumenta na véspera de Natal",
+      "url": "https://www.rtp.pt/noticias/pais/pressao-nas-urgencias-hospitalares-aumenta-na-vespera-de-natal_v1787630",
+      "source": "RTP Notícias",
+      "publishedAt": "2026-12-24T13:51:47Z",
+      "description": "Os serviços do Amadora-Sintra e do Garcia de Orta ultrapassaram esta manhã as oito horas de espera para doentes urgentes.",
+      "image": "https://cdn-images.rtp.pt/icm/noticias/images/94/9409a23465b890daebc7c3d183692c16.jpg?w=350&q=50&auto=format"
+    },
+    {
+      "title": "E se um dia os dados de saúde forem trocados? Os riscos reais do cibercrime",
+      "url": "https://healthnews.pt/2026/12/24/e-se-um-dia-os-dados-de-saude-forem-trocados-os-riscos-reais-do-cibercrime/",
+      "source": "HealthNews",
+      "publishedAt": "2026-12-24T12:09:37Z",
+      "description": "Cristina Vaz de Almeida: Presidente da Sociedade Portuguesa de Literacia em Saúde",
+      "image": ""
+    },
     {
       "title": "O Natal é todos os dias! Entre o bacalhau e a maca: o Natal que ninguém quer ver.",
       "url": "https://healthnews.pt/2026/12/24/o-natal-e-todos-os-dias-entre-o-bacalhau-e-a-maca-o-natal-que-ninguem-quer-ver/",
@@ -66,28 +82,12 @@
       "image": ""
     },
     {
-      "title": "Luz Saúde recorre de coima de 54,5 milhões da AdC por concertação com a ADSE",
-      "url": "https://healthnews.pt/2026/12/24/luz-saude-recorre-de-coima-de-545-milhoes-da-adc-por-concertacao-com-a-adse/",
-      "source": "HealthNews",
-      "publishedAt": "2026-12-24T07:11:17Z",
-      "description": "O grupo Luz Saúde vai apresentar recurso da decisão da Autoridade da Concorrência que lhe aplicou uma coima de 54,5 milhões de euros por coordenação da estratégia negocial com a ADSE entre 2016 e 2019. A CUF, também sancionada, já anunciou que fará o mesmo, contestando que a decisão incida sobre os mesmos factos de um processo anterior anulado em tribunal",
-      "image": ""
-    },
-    {
       "title": "Cascais tem a maior unidade de hospitalização domicliária do país",
       "url": "https://www.rtp.pt/noticias/pais/cascais-tem-a-maior-unidade-de-hospitalizacao-domicliaria-do-pais_v1787564",
       "source": "RTP Notícias",
       "publishedAt": "2026-12-23T22:45:48Z",
       "description": "O Hospital de Cascais tem a maior unidade de hospitalização domicliária do país. Uma nova modalidade que permite a dezenas de doentes passar o Natal com a família.",
       "image": "https://cdn-images.rtp.pt/icm/images/c7/c7876dccbed645074ae920e77187ae30_N.jpg?"
-    },
-    {
-      "title": "Esperados problemas nas urgências de obstetrícia na véspera e dia de Natal",
-      "url": "https://www.rtp.pt/noticias/politica/esperados-problemas-nas-urgencias-de-obstetricia-na-vespera-e-dia-de-natal_v1787555",
-      "source": "RTP Notícias",
-      "publishedAt": "2026-12-23T22:33:48Z",
-      "description": "As situações mais críticas estão na região de Lisboa e Vale do Tejo e no interior centro por falta de médicos do quadro, tarefeiros e férias. A ministra da Saúde admite estar bastante preocupada com a procura das urgências gerais logo após as festas.",
-      "image": "https://cdn-images.rtp.pt/icm/images/17/178257b02bac503b4be9805d0a8b3c95_N.jpg?"
     },
     {
       "title": "Diploma sobre tarefeiros. Ordem dos Médicos faz duras críticas a ajustes do Governo",
@@ -100,28 +100,92 @@
   ],
   "world": [
     {
-      "title": "França: detido suspeito de ciberataque a dados de jornalistas franceses",
-      "url": "https://pt.euronews.com/2026/12/24/franca-detido-suspeito-de-ciberataque-a-dados-de-jornalistas-franceses",
+      "title": "Paquistão: bombista suicida mata 27 pessoas em ataque a funeral no noroeste do país",
+      "url": "https://pt.euronews.com/2026/12/24/paquistao-bombista-suicida-mata-27-pessoas-em-ataque-a-funeral-no-noroeste-do-pais",
       "source": "Euronews",
-      "publishedAt": "2026-12-24T10:32:20Z",
-      "description": "Foram roubados dados de cerca de 157 000 jornalistas numa ciberataque contra a Comissão da carteira profissional de jornalista. O ataque insere-se numa série de ciberincidentes que visam instituições e infraestruturas francesas.",
-      "image": "https://images.euronews.com/articles/stories/10/04/70/88/1200x675_cmsv2_2a5a6430-3f71-5372-bf79-61230faaf4ec-10047088.jpg"
+      "publishedAt": "2026-12-24T17:17:53Z",
+      "description": "Lamentantes reuniram-se para orações fúnebres por um mediador de um comité local de paz quando um bombista suicida detonou o colete explosivo entre eles.",
+      "image": "https://images.euronews.com/articles/stories/10/04/75/70/1200x675_cmsv2_2af03269-acb8-537f-b633-e806f4d2fe6e-10047570.jpg"
     },
     {
-      "title": "África do Sul: incêndio em Cape Town deixa famílias sem casa no Natal",
-      "url": "https://pt.euronews.com/video/2026/12/24/africa-do-sul-incendio-em-cape-town-deixa-familias-sem-casa-no-natal",
+      "title": "Síria: terceiro Natal após queda de Assad entre medo em Damasco e festa em Idlib",
+      "url": "https://pt.euronews.com/2026/12/24/siria-terceiro-natal-apos-queda-de-assad-entre-medo-em-damasco-e-festa-em-idlib",
       "source": "Euronews",
-      "publishedAt": "2026-12-24T10:31:44Z",
-      "description": "Centenas de casas foram destruídas por um incêndio no bairro informal Joe Slovo, na Cidade do Cabo, na quarta-feira, 23 de dezembro de 2026. Famílias ficaram sem casa na véspera de Natal, enquanto equipas de emergência avaliam os danos",
-      "image": "https://images.euronews.com/articles/stories/10/04/72/83/1200x675_cmsv2_532fd22c-6585-55b2-92dc-3b3b0e5338bc-10047283.jpg"
+      "publishedAt": "2026-12-24T17:04:31Z",
+      "description": "Ao nível oficial, desapareceram as decorações que o governorato de Damasco costumava colocar nas praças, e as praças dos Omíadas e dos Abássidas e a zona da antiga feira junto à ópera ficaram este ano sem qualquer sinal de festa.",
+      "image": "https://images.euronews.com/articles/stories/10/04/74/18/1200x675_cmsv2_1e6d8679-ec72-5ab2-b294-0352753bcbbd-10047418.jpg"
     },
     {
-      "title": "Peru: deslizamento de terras na Estrada Interoceânica causa 56 mortos e 60 feridos",
-      "url": "https://pt.euronews.com/video/2026/12/24/peru-deslizamento-de-terras-na-estrada-interoceanica-causa-56-mortos-e-60-feridos",
+      "title": "Notícias do dia | 24 de dezembro 2026 - Noite",
+      "url": "https://pt.euronews.com/video/2026/12/24/noticias-do-dia-24-de-dezembro-2026-noite",
       "source": "Euronews",
-      "publishedAt": "2026-12-24T10:16:35Z",
-      "description": "O número de mortos num deslizamento de terra perto de San Gabán, na região de Puno, subiu para 61; 60 pessoas continuam desaparecidas, segundo a proteção civil, enquanto equipas de socorro e familiares procuram na lama, entre rochas e veículos esmagados.",
-      "image": "https://images.euronews.com/articles/stories/10/04/71/56/1200x675_cmsv2_c6d34d92-ea73-50c4-b0fa-cbea1d780d75-10047156.jpg"
+      "publishedAt": "2026-12-24T17:00:35Z",
+      "description": "Fique a par das notícias mais importantes de toda a Europa e não só, a 24 de dezembro de 2026 - últimas notícias, notícias de última hora, mundo, negócios, entretenimento, política, cultura, viagens.",
+      "image": "https://images.euronews.com/articles/stories/10/04/78/32/1200x675_cmsv2_497bfcc9-a102-5753-9a49-21254002070e-10047832.jpg"
+    },
+    {
+      "title": "Ucrânia e aliados pedem à Rússia extensão de tréguas de Natal até janeiro",
+      "url": "https://pt.euronews.com/2026/12/24/ucrania-e-aliados-pedem-a-russia-extensao-de-treguas-de-natal-ate-janeiro",
+      "source": "Euronews",
+      "publishedAt": "2026-12-24T16:57:01Z",
+      "description": "Ucrânia e Rússia acordaram três tréguas separadas de 48 horas entre 24 de dezembro e o Natal Ortodoxo, a 6 de janeiro.",
+      "image": "https://images.euronews.com/articles/stories/10/04/73/93/1200x675_cmsv2_50c5f044-0042-5cbf-9f6c-15f588b6c4f8-10047393.jpg"
+    },
+    {
+      "title": "Zelensky acusa Rússia de violar cessar-fogo de Natal",
+      "url": "https://www.rtp.pt/noticias/mundo/zelensky-acusa-russia-de-violar-cessar-fogo-de-natal_n1787636",
+      "source": "RTP Notícias",
+      "publishedAt": "2026-12-24T16:55:59Z",
+      "description": "Não houve ofensivas de grande escalas, garante o presidente ucraniano, que acusa a Rússia de violar o cessar-fogo de Natal, com ataques de drones, bombardeamentos e uso de armas ligeiras.",
+      "image": "https://cdn-images.rtp.pt/icm/noticias/images/00/002a3bec6f2af07f620dad6004346cd2?w=350&q=50&rect=0,112,1500,822&auto=format"
+    },
+    {
+      "title": "Zoo de Budapeste apresenta duas novas crias de leopardo-persa",
+      "url": "https://pt.euronews.com/2026/12/24/zoo-de-budapeste-apresenta-duas-novas-crias-de-leopardo-persa",
+      "source": "Euronews",
+      "publishedAt": "2026-12-24T16:33:10Z",
+      "description": "As duas fêmeas receberam as primeiras vacinas e foram, pela primeira vez, mostradas ao público. Crescimento das crias foi até agora acompanhado pelos mais curiosos apenas por vídeo.",
+      "image": "https://images.euronews.com/articles/stories/10/04/66/41/1200x675_cmsv2_757c44bd-6576-5c43-ae75-38cec7511a6c-10046641.jpg"
+    },
+    {
+      "title": "Natal leva Seguro de volta aos 20 anos e à tradição do Madeiro de Penamacor",
+      "url": "https://pt.euronews.com/2026/12/24/natal-leva-seguro-de-volta-aos-20-anos-e-a-tradicao-do-madeiro-de-penamacor",
+      "source": "Euronews",
+      "publishedAt": "2026-12-24T16:19:56Z",
+      "description": "Presidente da República regressou a Penamacor para cumprir uma das tradições mais emblemáticas do concelho, depois de ter dado luz verde à promulgação do Orçamento do Estado para 2027.",
+      "image": "https://images.euronews.com/articles/stories/10/04/77/28/1200x675_cmsv2_981411df-da3a-59c0-b570-2ec9991112de-10047728.jpg"
+    },
+    {
+      "title": "Catherine Pollard é a nova secretária-geral interina da ONU",
+      "url": "https://www.rtp.pt/noticias/mundo/catherine-pollard-e-a-nova-secretaria-geral-interina-da-onu_v1787634",
+      "source": "RTP Notícias",
+      "publishedAt": "2026-12-24T14:10:48Z",
+      "description": "Pollard vai ocupar o cargo por apenas dois meses, interinamente, numa altura em que os Estados-membros se encontram num impasse para eleger o sucessor de António Guterres.",
+      "image": "https://cdn-images.rtp.pt/icm/noticias/images/b4/b4335f41f0c65d480e374e0e7e91a714.jpg?w=350&q=50&auto=format"
+    },
+    {
+      "title": "Moscovo acusa Kiev de ter violado trégua por mais de 300 vezes",
+      "url": "https://www.rtp.pt/noticias/mundo/moscovo-acusa-kiev-de-ter-violado-tregua-por-mais-de-300-vezes_v1787633",
+      "source": "RTP Notícias",
+      "publishedAt": "2026-12-24T14:08:48Z",
+      "description": "A Rússia acusa a Ucrânia de ter violado mais de 300 vezes a trégua de Natal, em vigor desde a meia-noite.",
+      "image": "https://cdn-images.rtp.pt/icm/noticias/images/ff/ff388f947341a0fad47955a55ea8ff81.jpg?w=350&q=50&auto=format"
+    },
+    {
+      "title": "Rio de Janeiro ativa nível máximo de alerta de calor",
+      "url": "https://www.rtp.pt/noticias/mundo/rio-de-janeiro-ativa-nivel-maximo-de-alerta-de-calor_n1787619",
+      "source": "RTP Notícias",
+      "publishedAt": "2026-12-24T12:08:36Z",
+      "description": "O Rio de Janeiro está a enfrentar uma vaga de calor extremo, com temperaturas que podem chegar aos 44 graus durante vários dias consecutivos. As temperaturas elevadas sentem-se em grande parte do país.",
+      "image": "https://cdn-images.rtp.pt/icm/noticias/images/d8/d8af741ebcd2e70db3317c78b0aca186.jpg?w=350&q=50&auto=format"
+    },
+    {
+      "title": "Guerra na Ucrânia. Rússia acusa Kiev de \"346 violações\" do cessar-fogo",
+      "url": "https://www.rtp.pt/noticias/guerra-na-ucrania/guerra-na-ucrania-russia-acusa-kiev-de-346-violacoes-do-cessar-fogo_n1787615",
+      "source": "RTP Notícias",
+      "publishedAt": "2026-12-24T11:30:48Z",
+      "description": "A Rússia acusou hoje a Ucrânia de ter violado 346 vezes o cessar-fogo acordado entre os dois países por ocasião do Natal, dando conta de centenas de ataques com drones e artilharia desde a meia-noite. As autoridades pró-russas da região ucraniana de Kherson indicam que não registaram qualquer violação de tréguas.",
+      "image": "https://cdn-images.rtp.pt/icm/noticias/images/15/15d05a8f2645300e61a107b9b26e56ca.jpg?w=350&q=50&auto=format"
     },
     {
       "title": "Rio de Janeiro vai cobrar taxa de 3,31 euros por diária de turistas estrangeiros em 2027",
@@ -129,70 +193,6 @@
       "source": "RTP Notícias",
       "publishedAt": "2026-12-24T09:54:48Z",
       "description": "A cidade brasileira do Rio de Janeiro vai cobrar uma taxa diária de 20 reais (3,31 euros) aos turistas residentes no estrangeiro que se hospedarem no município, a partir de 2027, segundo uma lei sancionada na quarta-feira.",
-      "image": "https://cdn-images.rtp.pt/noticias/images/default_rtpnoticias.png?w=350&q=50&auto=format"
-    },
-    {
-      "title": "China ameaça retaliar se EUA avançarem com restrições à exportação de chips",
-      "url": "https://www.rtp.pt/noticias/mundo/china-ameaca-retaliar-se-eua-avancarem-com-restricoes-a-exportacao-de-chips_n1787601",
-      "source": "RTP Notícias",
-      "publishedAt": "2026-12-24T09:53:03Z",
-      "description": "A China advertiu hoje que vai adotar \"contramedidas\" caso os Estados Unidos avancem com a legislação que prevê reforçar as restrições à exportação de semicondutores para inteligência artificial (IA), apesar da prorrogação da trégua comercial entre as duas potências.",
-      "image": "https://cdn-images.rtp.pt/noticias/images/default_rtpnoticias.png?w=350&q=50&auto=format"
-    },
-    {
-      "title": "Quatro petroleiros atingidos por minas no estreito de Ormuz",
-      "url": "https://pt.euronews.com/2026/12/24/quatro-petroleiros-atingidos-por-minas-no-estreito-de-ormuz",
-      "source": "Euronews",
-      "publishedAt": "2026-12-24T08:49:55Z",
-      "description": "Segundo um relatório do Instituto para o Estudo da Guerra, o Irão ameaçou continuar a atacar navios com petróleo iraquiano se o primeiro-ministro do Iraque, Ali al-Zeidi, prosseguir a limitar a influência iraniana e das milícias iraquianas que apoia.",
-      "image": "https://images.euronews.com/articles/stories/10/04/69/72/1200x675_cmsv2_f30f7c25-2282-57d3-8db6-cdcc1fd580a5-10046972.jpg"
-    },
-    {
-      "title": "Alemanha: cantor Frank Zander serve ceia de Natal a 2500 pessoas sem-abrigo e carenciadas",
-      "url": "https://pt.euronews.com/2026/12/24/alemanha-cantor-frank-zander-serve-ceia-de-natal-a-2500-pessoas-sem-abrigo-e-carenciadas",
-      "source": "Euronews",
-      "publishedAt": "2026-12-24T08:46:25Z",
-      "description": "Desde 1995 que o cantor de música ligeira Frank Zander convida pessoas sem-abrigo de Berlim para um jantar de Natal. Inicialmente eram 300, mas atualmente já são 2500. Hoje em dia, os chefes de governo regionais servem pernas de ganso, mas o número de pessoas sem-abrigo continua a aumentar.",
-      "image": "https://images.euronews.com/articles/stories/10/04/51/15/1200x675_cmsv2_65adee0d-41ed-55e5-8bf8-b921d1ed08c1-10045115.jpg"
-    },
-    {
-      "title": "RD Congo: Natal leva raro momento de alegria à Goma em guerra",
-      "url": "https://pt.euronews.com/video/2026/12/24/rd-congo-natal-leva-raro-momento-de-alegria-a-goma-em-guerra",
-      "source": "Euronews",
-      "publishedAt": "2026-12-24T08:40:56Z",
-      "description": "Crianças em Goma, afetada pela guerra, viveram um raro momento de alegria festiva quando o Pai Natal chegou com doces, jogos e animação de Natal, oferecendo às famílias um breve alívio das dificuldades do conflito",
-      "image": "https://images.euronews.com/articles/stories/10/04/71/18/1200x675_cmsv2_92fc516f-20c7-56f3-af92-f151fab3411d-10047118.jpg"
-    },
-    {
-      "title": "Papa espera que trégua de Natal permita cessar-fogo definitivo",
-      "url": "https://www.rtp.pt/noticias/mundo/papa-espera-que-tregua-de-natal-permita-cessar-fogo-definitivo_n1787515",
-      "source": "RTP Notícias",
-      "publishedAt": "2026-12-23T22:56:40Z",
-      "description": "O Papa Leão XIV transmitiu hoje ao Presidente da Ucrânia, Volodymyr Zelensky, a sua esperança de que a trégua de Natal com a Rússia possa conduzir a um cessar-fogo definitivo.",
-      "image": "https://cdn-images.rtp.pt/noticias/images/default_rtpnoticias.png?w=350&q=50&auto=format"
-    },
-    {
-      "title": "Guterres \"profundamente preocupado\" com \"retórica violenta\" sobre Cuba",
-      "url": "https://www.rtp.pt/noticias/mundo/guterres-profundamente-preocupado-com-retorica-violenta-sobre-cuba_n1787536",
-      "source": "RTP Notícias",
-      "publishedAt": "2026-12-23T22:54:32Z",
-      "description": "O secretário-geral da ONU, António Guterres, manifestou hoje \"profunda preocupação com a retórica cada vez mais violenta\" sobre Cuba, palco de tensões entre o regime comunista e os Estados Unidos.",
-      "image": "https://cdn-images.rtp.pt/noticias/images/default_rtpnoticias.png?w=350&q=50&auto=format"
-    },
-    {
-      "title": "Eisenkot promete a Londres pôr fim à violência \"nacionalista\" na Cisjordânia",
-      "url": "https://www.rtp.pt/noticias/mundo/eisenkot-promete-a-londres-por-fim-a-violencia-nacionalista-na-cisjordania_n1787546",
-      "source": "RTP Notícias",
-      "publishedAt": "2026-12-23T22:53:36Z",
-      "description": "O primeiro-ministro israelita, Gadi Eisenkot, prometeu hoje \"determinação\" para pôr fim à violência \"nacionalista\" na Cisjordânia, durante uma conversa telefónica com o seu homólogo britânico, Andy Burnham.",
-      "image": "https://cdn-images.rtp.pt/noticias/images/default_rtpnoticias.png?w=350&q=50&auto=format"
-    },
-    {
-      "title": "Polícia iraniana ameaça reprimir \"com contundência\" possíveis protestos",
-      "url": "https://www.rtp.pt/noticias/mundo/policia-iraniana-ameaca-reprimir-com-contundencia-possiveis-protestos_n1787562",
-      "source": "RTP Notícias",
-      "publishedAt": "2026-12-23T22:41:49Z",
-      "description": "A Polícia iraniana ameaçou hoje reprimir «com contundência» qualquer tentativa de protesto no país, a cinco dias do primeiro aniversário da eclosão das manifestações antigovernamentais cuja repressão pelas autoridades fez milhares de mortos.",
       "image": "https://cdn-images.rtp.pt/noticias/images/default_rtpnoticias.png?w=350&q=50&auto=format"
     }
   ]
