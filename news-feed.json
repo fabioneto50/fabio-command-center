@@ -1,6 +1,30 @@
 {
-  "updatedAt": "2026-12-24T17:46:11.502271Z",
+  "updatedAt": "2026-12-24T22:57:46.510663Z",
   "health": [
+    {
+      "title": "Pressão urgências. Ministra admite que Amadora-Sintra precisa de atenção por parte do Governo",
+      "url": "https://www.rtp.pt/noticias/pais/pressao-urgencias-ministra-admite-que-amadora-sintra-precisa-de-atencao-por-parte-do-governo_n1787656",
+      "source": "RTP Notícias",
+      "publishedAt": "2026-12-24T18:25:53Z",
+      "description": "De visita ao Hospital de Amadora-Sintra, a ministra da Saúde admitiu que os constrangimentos nos serviços de urgência nas áreas de ginecologia-obstetrícia e pediatria nesta época natalícia serão os mesmos dos do ano passado.",
+      "image": "https://cdn-images.rtp.pt/icm/noticias/images/7a/7a361bd4ab6d0cd021981a92da914591?w=350&q=50&rect=0,0,1500,822&auto=format"
+    },
+    {
+      "title": "18h Ministra Saúde: Hospital Amadora/Sintra tem de ser prioridade",
+      "url": "https://www.rtp.pt/noticias/noticiario-antena1/18h-ministra-saude-hospital-amadorasintra-tem-de-ser-prioridade_a1_1787655",
+      "source": "RTP Notícias",
+      "publishedAt": "2026-12-24T18:21:03Z",
+      "description": "Notícia de RTP Notícias. Consulte o artigo na fonte original.",
+      "image": "https://cdn-images.rtp.pt/noticias/images/antena1_default.png?w=350&q=50&auto=format"
+    },
+    {
+      "title": "Pressão urgências. Ministra admite que Amadora-Sintra precisa de atenção por parte do Governo",
+      "url": "https://www.rtp.pt/noticias/pais/pressao-urgencias-ministra-admite-que-amadora-sintra-precisa-de-atencao-por-parte-do-governo_v1787654",
+      "source": "RTP Notícias",
+      "publishedAt": "2026-12-24T18:19:48Z",
+      "description": "Com equipas reduzidas durante a noite, na manhã desta quinta-feira, o tempo de espera na urgência do Hospital Amadora-Sintra ultrapassou as 10 horas.",
+      "image": "https://cdn-images.rtp.pt/icm/images/c0/c05f2c3468bbcd333d820995c9ab8623_N.jpg?"
+    },
     {
       "title": "Pressão nas urgências hospitalares aumenta na véspera de Natal",
       "url": "https://www.rtp.pt/noticias/pais/pressao-nas-urgencias-hospitalares-aumenta-na-vespera-de-natal_v1787630",
@@ -8,78 +32,6 @@
       "publishedAt": "2026-12-24T13:51:47Z",
       "description": "Os serviços do Amadora-Sintra e do Garcia de Orta ultrapassaram esta manhã as oito horas de espera para doentes urgentes.",
       "image": "https://cdn-images.rtp.pt/icm/noticias/images/94/9409a23465b890daebc7c3d183692c16.jpg?w=350&q=50&auto=format"
-    },
-    {
-      "title": "E se um dia os dados de saúde forem trocados? Os riscos reais do cibercrime",
-      "url": "https://healthnews.pt/2026/12/24/e-se-um-dia-os-dados-de-saude-forem-trocados-os-riscos-reais-do-cibercrime/",
-      "source": "HealthNews",
-      "publishedAt": "2026-12-24T12:09:37Z",
-      "description": "Cristina Vaz de Almeida: Presidente da Sociedade Portuguesa de Literacia em Saúde",
-      "image": ""
-    },
-    {
-      "title": "O Natal é todos os dias! Entre o bacalhau e a maca: o Natal que ninguém quer ver.",
-      "url": "https://healthnews.pt/2026/12/24/o-natal-e-todos-os-dias-entre-o-bacalhau-e-a-maca-o-natal-que-ninguem-quer-ver/",
-      "source": "HealthNews",
-      "publishedAt": "2026-12-24T08:31:27Z",
-      "description": "Susana Regadas RN, MScN, PhD, Docente na ESSJPVNG- Instituto Politécnico Jean Piaget do Norte",
-      "image": ""
-    },
-    {
-      "title": "Exposição pré-natal a catástrofes naturais pode alterar hormonas do ‘stress’",
-      "url": "https://healthnews.pt/2026/12/24/exposicao-pre-natal-a-catastrofes-naturais-pode-alterar-hormonas-do-stress/",
-      "source": "HealthNews",
-      "publishedAt": "2026-12-24T07:18:58Z",
-      "description": "Estudo norte-americano com 358 crianças expostas ao furacão Sandy no útero detetou níveis mais baixos de DHEA, hormona ligada à autorregulação do organismo, e maior propensão para ansiedade e timidez na primeira infância. Descobertas publicadas na Infant and Child Development",
-      "image": ""
-    },
-    {
-      "title": "IGAS investiga morte de mulher nas urgências do Hospital de São João",
-      "url": "https://healthnews.pt/2026/12/24/igas-investiga-morte-de-mulher-nas-urgencias-do-hospital-de-sao-joao/",
-      "source": "HealthNews",
-      "publishedAt": "2026-12-24T07:17:07Z",
-      "description": "A Inspeção-Geral das Atividades em Saúde abriu um processo de inspeção para avaliar a qualidade dos cuidados prestados a uma utente de 67 anos que morreu no Hospital de São João, no Porto, após ter recebido pulseira amarela na triagem. A denúncia partiu da filha da vítima",
-      "image": ""
-    },
-    {
-      "title": "Ministra da Saúde antevê “aumento significativo” nas urgências após as festas",
-      "url": "https://healthnews.pt/2026/12/24/ministra-da-saude-anteve-aumento-significativo-nas-urgencias-apos-as-festas/",
-      "source": "HealthNews",
-      "publishedAt": "2026-12-24T07:16:30Z",
-      "description": "Ana Paula Martins admite preocupação com a afluência aos serviços de urgência de adultos nas próximas semanas, apesar dos planos de contingência. A DGS alerta que Portugal está no início da curva ascendente da gripe e apela à vacinação",
-      "image": ""
-    },
-    {
-      "title": "Relógios inteligentes podem ajudar a detetar sinais de enfarte",
-      "url": "https://healthnews.pt/2026/12/24/relogios-inteligentes-podem-ajudar-a-detetar-sinais-de-enfarte/",
-      "source": "HealthNews",
-      "publishedAt": "2026-12-24T07:15:18Z",
-      "description": "Uma equipa de investigadores espanhóis desenvolveu uma aplicação para relógios inteligentes capaz de identificar alterações eletrocardiográficas compatíveis com isquemia miocárdica, abrindo novas perspetivas para a deteção precoce de sinais associados ao enfarte do miocárdio.",
-      "image": ""
-    },
-    {
-      "title": "Hospital de Matosinhos abre 19 camas numa nova unidade de transição entre a urgência e o internamento",
-      "url": "https://healthnews.pt/2026/12/24/hospital-de-matosinhos-abre-19-camas-numa-nova-unidade-de-transicao-entre-a-urgencia-e-o-internamento/",
-      "source": "HealthNews",
-      "publishedAt": "2026-12-24T07:14:18Z",
-      "description": "O Hospital Pedro Hispano, em Matosinhos, vai dispor de mais 19 camas numa unidade de transição entre a urgência e o internamento, num investimento de 132 mil euros. O espaço, instalado onde antes funcionava um arquivo, entra em funcionamento na primeira semana de janeiro e servirá também de apoio durante as obras do serviço de urgência",
-      "image": ""
-    },
-    {
-      "title": "Homem detido por agredir dois polícias nas urgências de Coimbra",
-      "url": "https://healthnews.pt/2026/12/24/homem-detido-por-agredir-dois-policias-nas-urgencias-de-coimbra/",
-      "source": "HealthNews",
-      "publishedAt": "2026-12-24T07:13:16Z",
-      "description": "Um homem de 53 anos foi detido pela PSP na madrugada de quarta-feira, no Serviço de Urgência dos Hospitais da Universidade de Coimbra, por suspeita de injúria e ofensa à integridade física contra dois agentes. A detenção ocorreu às 02:25, após pedido de auxílio dos Bombeiros Sapadores",
-      "image": ""
-    },
-    {
-      "title": "Gripe em subida: DGS pede vacinação e cuidado redobrado nas festas",
-      "url": "https://healthnews.pt/2026/12/24/gripe-em-subida-dgs-pede-vacinacao-e-cuidado-redobrado-nas-festas/",
-      "source": "HealthNews",
-      "publishedAt": "2026-12-24T07:12:36Z",
-      "description": "Portugal entrou na fase ascendente da curva da gripe, mas ainda não atingiu o pico epidémico. A diretora-geral da Saúde, Rita Sá Machado, apelou esta terça-feira à vacinação e à proteção dos mais vulneráveis durante as festas, período marcado pelo aumento dos convívios",
-      "image": ""
     },
     {
       "title": "Cascais tem a maior unidade de hospitalização domicliária do país",
@@ -99,6 +51,70 @@
     }
   ],
   "world": [
+    {
+      "title": "Papa Leão XIV deseja que a \"paz do Natal\" se espalhe por todo o mundo",
+      "url": "https://www.rtp.pt/noticias/mundo/papa-leao-xiv-deseja-que-a-paz-do-natal-se-espalhe-por-todo-o-mundo_n1787678",
+      "source": "RTP Notícias",
+      "publishedAt": "2026-12-24T22:40:48Z",
+      "description": "O Papa Leão XIV manifestou hoje o desejo de que a \"paz do Natal\" se espalhe por todo o mundo, durante a homilia da missa da véspera de Natal, celebrada na Basílica de São Pedro, no Vaticano.",
+      "image": "https://cdn-images.rtp.pt/icm/noticias/images/e6/e6a28274eb8c9698155229cb0410fee6?w=350&q=50&rect=0,42,1500,822&auto=format"
+    },
+    {
+      "title": "Rei Felipe VI alerta para clima de confronto em Espanha e pede serenidade",
+      "url": "https://www.rtp.pt/noticias/mundo/rei-felipe-vi-alerta-para-clima-de-confronto-em-espanha-e-pede-serenidade_n1787676",
+      "source": "RTP Notícias",
+      "publishedAt": "2026-12-24T22:13:43Z",
+      "description": "O Rei Felipe VI alertou hoje, na tradicional mensagem de Natal, para um \"clima de confronto\" e pediu serenidade em Espanha, quando a direita vai assumir o poder no país previsivelmente com o apoio da extrema-direita.",
+      "image": "https://cdn-images.rtp.pt/noticias/images/default_rtpnoticias.png?w=350&q=50&auto=format"
+    },
+    {
+      "title": "Trump diz que decide nas \"próximas semanas\" eventual intervenção militar em Cuba",
+      "url": "https://www.rtp.pt/noticias/mundo/trump-diz-que-decide-nas-proximas-semanas-eventual-intervencao-militar-em-cuba_n1787661",
+      "source": "RTP Notícias",
+      "publishedAt": "2026-12-24T21:29:19Z",
+      "description": "O Presidente dos Estados Unidos, Donald Trump, afirmou hoje que decidirá nas \"próximas semanas\" sobre a necessidade de uma intervenção militar em Cuba, num contexto de crescente tensão entre Washington e Havana.",
+      "image": "https://cdn-images.rtp.pt/noticias/images/default_rtpnoticias.png?w=350&q=50&auto=format"
+    },
+    {
+      "title": "Acolhimento no Catar. Crianças de Gaza tentam reconstruir vida",
+      "url": "https://www.rtp.pt/noticias/mundo/acolhimento-no-catar-criancas-de-gaza-tentam-reconstruir-vida_v1787674",
+      "source": "RTP Notícias",
+      "publishedAt": "2026-12-24T20:47:49Z",
+      "description": "Centenas de crianças palestinianas tentam reconstruir a vida no Catar, depois dos ataques israelitas à Faixa de Gaza. Muitas chegaram para tratamentos médicos urgentes e deixam histórias de sobrevivência e coragem que não cabem num só retrato.",
+      "image": "https://cdn-images.rtp.pt/icm/images/47/4753c71575ab7273f46ce7a3c34e2534_N.jpg?"
+    },
+    {
+      "title": "Natal no Médio Oriente. Belém foi palco de celebrações",
+      "url": "https://www.rtp.pt/noticias/guerra-no-medio-oriente/natal-no-medio-oriente-belem-foi-palco-de-celebracoes_v1787673",
+      "source": "RTP Notícias",
+      "publishedAt": "2026-12-24T20:44:49Z",
+      "description": "O patriarca de Jerusalém esteve esta quinta-feira na cidade de Belém, na Cisjordânia, para passar uma mensagem de paz e união. Mas no Natal, na Faixa de Gaza, a noite voltou a ser de ataques israelitas.",
+      "image": "https://cdn-images.rtp.pt/icm/images/ab/aba6888d1898ac513ccf93774bccb3f7_N.jpg?"
+    },
+    {
+      "title": "Cuba à espera. Cresce receio de intervenção militar norte-americana",
+      "url": "https://www.rtp.pt/noticias/mundo/cuba-a-espera-cresce-receio-de-intervencao-militar-norte-americana_v1787672",
+      "source": "RTP Notícias",
+      "publishedAt": "2026-12-24T20:40:49Z",
+      "description": "Cuba prepara-se para um natal e fim de ano marcadas pela escassez de bens e pela incerteza.",
+      "image": "https://cdn-images.rtp.pt/icm/images/28/288878f3ece09bf3625a434c0a017610_N.jpg?"
+    },
+    {
+      "title": "Rússia acusa Vaticano de ato hostil após concerto russo ser mudado de igreja em Roma",
+      "url": "https://pt.euronews.com/2026/12/24/russia-acusa-vaticano-de-ato-hostil-apos-concerto-russo-ser-mudado-de-igreja-em-roma",
+      "source": "Euronews",
+      "publishedAt": "2026-12-24T19:23:15Z",
+      "description": "Novas tensões com a Rússia após a mudança para outro local do concerto do Coro Sretensky, em Roma, contestado por associações ucranianas devido a ligações ao exército russo. A porta-voz do Ministério dos Negócios Estrangeiros de Moscovo denuncia a “cultura de cancelamento” contra a Rússia",
+      "image": "https://images.euronews.com/articles/stories/10/04/77/43/1200x675_cmsv2_ffbd1c18-957f-5dad-b6fd-f1601f3bcaef-10047743.jpg"
+    },
+    {
+      "title": "Explosão de táxi na Síria mata três pessoas na véspera de Natal",
+      "url": "https://pt.euronews.com/2026/12/24/explosao-de-taxi-na-siria-mata-duas-pessoas-na-vespera-de-natal",
+      "source": "Euronews",
+      "publishedAt": "2026-12-24T18:36:16Z",
+      "description": "Atentado ocorre em plena véspera de Natal, sem que até agora qualquer grupo tenha reivindicado a responsabilidade. Há pelo menos sete feridos.",
+      "image": "https://images.euronews.com/articles/stories/10/04/76/16/1200x675_cmsv2_db88ef7f-3042-574f-a067-a68f3fd6d86d-10047616.jpg"
+    },
     {
       "title": "Paquistão: bombista suicida mata 27 pessoas em ataque a funeral no noroeste do país",
       "url": "https://pt.euronews.com/2026/12/24/paquistao-bombista-suicida-mata-27-pessoas-em-ataque-a-funeral-no-noroeste-do-pais",
@@ -130,70 +146,6 @@
       "publishedAt": "2026-12-24T16:57:01Z",
       "description": "Ucrânia e Rússia acordaram três tréguas separadas de 48 horas entre 24 de dezembro e o Natal Ortodoxo, a 6 de janeiro.",
       "image": "https://images.euronews.com/articles/stories/10/04/73/93/1200x675_cmsv2_50c5f044-0042-5cbf-9f6c-15f588b6c4f8-10047393.jpg"
-    },
-    {
-      "title": "Zelensky acusa Rússia de violar cessar-fogo de Natal",
-      "url": "https://www.rtp.pt/noticias/mundo/zelensky-acusa-russia-de-violar-cessar-fogo-de-natal_n1787636",
-      "source": "RTP Notícias",
-      "publishedAt": "2026-12-24T16:55:59Z",
-      "description": "Não houve ofensivas de grande escalas, garante o presidente ucraniano, que acusa a Rússia de violar o cessar-fogo de Natal, com ataques de drones, bombardeamentos e uso de armas ligeiras.",
-      "image": "https://cdn-images.rtp.pt/icm/noticias/images/00/002a3bec6f2af07f620dad6004346cd2?w=350&q=50&rect=0,112,1500,822&auto=format"
-    },
-    {
-      "title": "Zoo de Budapeste apresenta duas novas crias de leopardo-persa",
-      "url": "https://pt.euronews.com/2026/12/24/zoo-de-budapeste-apresenta-duas-novas-crias-de-leopardo-persa",
-      "source": "Euronews",
-      "publishedAt": "2026-12-24T16:33:10Z",
-      "description": "As duas fêmeas receberam as primeiras vacinas e foram, pela primeira vez, mostradas ao público. Crescimento das crias foi até agora acompanhado pelos mais curiosos apenas por vídeo.",
-      "image": "https://images.euronews.com/articles/stories/10/04/66/41/1200x675_cmsv2_757c44bd-6576-5c43-ae75-38cec7511a6c-10046641.jpg"
-    },
-    {
-      "title": "Natal leva Seguro de volta aos 20 anos e à tradição do Madeiro de Penamacor",
-      "url": "https://pt.euronews.com/2026/12/24/natal-leva-seguro-de-volta-aos-20-anos-e-a-tradicao-do-madeiro-de-penamacor",
-      "source": "Euronews",
-      "publishedAt": "2026-12-24T16:19:56Z",
-      "description": "Presidente da República regressou a Penamacor para cumprir uma das tradições mais emblemáticas do concelho, depois de ter dado luz verde à promulgação do Orçamento do Estado para 2027.",
-      "image": "https://images.euronews.com/articles/stories/10/04/77/28/1200x675_cmsv2_981411df-da3a-59c0-b570-2ec9991112de-10047728.jpg"
-    },
-    {
-      "title": "Catherine Pollard é a nova secretária-geral interina da ONU",
-      "url": "https://www.rtp.pt/noticias/mundo/catherine-pollard-e-a-nova-secretaria-geral-interina-da-onu_v1787634",
-      "source": "RTP Notícias",
-      "publishedAt": "2026-12-24T14:10:48Z",
-      "description": "Pollard vai ocupar o cargo por apenas dois meses, interinamente, numa altura em que os Estados-membros se encontram num impasse para eleger o sucessor de António Guterres.",
-      "image": "https://cdn-images.rtp.pt/icm/noticias/images/b4/b4335f41f0c65d480e374e0e7e91a714.jpg?w=350&q=50&auto=format"
-    },
-    {
-      "title": "Moscovo acusa Kiev de ter violado trégua por mais de 300 vezes",
-      "url": "https://www.rtp.pt/noticias/mundo/moscovo-acusa-kiev-de-ter-violado-tregua-por-mais-de-300-vezes_v1787633",
-      "source": "RTP Notícias",
-      "publishedAt": "2026-12-24T14:08:48Z",
-      "description": "A Rússia acusa a Ucrânia de ter violado mais de 300 vezes a trégua de Natal, em vigor desde a meia-noite.",
-      "image": "https://cdn-images.rtp.pt/icm/noticias/images/ff/ff388f947341a0fad47955a55ea8ff81.jpg?w=350&q=50&auto=format"
-    },
-    {
-      "title": "Rio de Janeiro ativa nível máximo de alerta de calor",
-      "url": "https://www.rtp.pt/noticias/mundo/rio-de-janeiro-ativa-nivel-maximo-de-alerta-de-calor_n1787619",
-      "source": "RTP Notícias",
-      "publishedAt": "2026-12-24T12:08:36Z",
-      "description": "O Rio de Janeiro está a enfrentar uma vaga de calor extremo, com temperaturas que podem chegar aos 44 graus durante vários dias consecutivos. As temperaturas elevadas sentem-se em grande parte do país.",
-      "image": "https://cdn-images.rtp.pt/icm/noticias/images/d8/d8af741ebcd2e70db3317c78b0aca186.jpg?w=350&q=50&auto=format"
-    },
-    {
-      "title": "Guerra na Ucrânia. Rússia acusa Kiev de \"346 violações\" do cessar-fogo",
-      "url": "https://www.rtp.pt/noticias/guerra-na-ucrania/guerra-na-ucrania-russia-acusa-kiev-de-346-violacoes-do-cessar-fogo_n1787615",
-      "source": "RTP Notícias",
-      "publishedAt": "2026-12-24T11:30:48Z",
-      "description": "A Rússia acusou hoje a Ucrânia de ter violado 346 vezes o cessar-fogo acordado entre os dois países por ocasião do Natal, dando conta de centenas de ataques com drones e artilharia desde a meia-noite. As autoridades pró-russas da região ucraniana de Kherson indicam que não registaram qualquer violação de tréguas.",
-      "image": "https://cdn-images.rtp.pt/icm/noticias/images/15/15d05a8f2645300e61a107b9b26e56ca.jpg?w=350&q=50&auto=format"
-    },
-    {
-      "title": "Rio de Janeiro vai cobrar taxa de 3,31 euros por diária de turistas estrangeiros em 2027",
-      "url": "https://www.rtp.pt/noticias/mundo/rio-de-janeiro-vai-cobrar-taxa-de-3-31-euros-por-diaria-de-turistas-estrangeiros-em-2027_n1787570",
-      "source": "RTP Notícias",
-      "publishedAt": "2026-12-24T09:54:48Z",
-      "description": "A cidade brasileira do Rio de Janeiro vai cobrar uma taxa diária de 20 reais (3,31 euros) aos turistas residentes no estrangeiro que se hospedarem no município, a partir de 2027, segundo uma lei sancionada na quarta-feira.",
-      "image": "https://cdn-images.rtp.pt/noticias/images/default_rtpnoticias.png?w=350&q=50&auto=format"
     }
   ]
 }
