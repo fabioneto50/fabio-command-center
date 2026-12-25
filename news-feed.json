@@ -1,6 +1,78 @@
 {
-  "updatedAt": "2026-12-25T03:09:12.607170Z",
+  "updatedAt": "2026-12-25T10:36:46.237382Z",
   "health": [
+    {
+      "title": "Cinco urgências de ginecologia e obstetrícia encerradas no dia de Natal",
+      "url": "https://www.rtp.pt/noticias/pais/cinco-urgencias-de-ginecologia-e-obstetricia-encerradas-no-dia-de-natal_n1787707",
+      "source": "RTP Notícias",
+      "publishedAt": "2026-12-25T09:24:54Z",
+      "description": "De acordo com a informação disponível na página do Serviço Nacional de Saúde, estão encerradas as urgências de ginecologia e obstetrícia de Portimão, Portalegre, Santarém, Abrantes e Caldas da Rainha.",
+      "image": "https://cdn-images.rtp.pt/icm/noticias/images/74/74b5fdc8f4b82fa4314e418fcce95fde.jpg?w=350&q=50&auto=format"
+    },
+    {
+      "title": "Médicos do Algarve colocam cargos à disposição e contestam demissão de Tiago Botelho",
+      "url": "https://healthnews.pt/2026/12/25/medicos-do-algarve-colocam-cargos-a-disposicao-e-contestam-demissao-de-tiago-botelho/",
+      "source": "HealthNews",
+      "publishedAt": "2026-12-25T07:18:40Z",
+      "description": "Mais de uma dezena de médicos dirigentes dos hospitais de Faro, Portimão e Lagos colocou simbolicamente os lugares à disposição da ministra da Saúde, contestando a demissão do presidente da ULS do Algarve, anunciada em novembro. Numa carta aberta, acusam a tutela de sacrificar a liderança da instituição perante a pressão mediática",
+      "image": ""
+    },
+    {
+      "title": "Clínica de Almeirim acusada de atos médicos sem habilitação",
+      "url": "https://healthnews.pt/2026/12/25/clinica-de-almeirim-acusada-de-atos-medicos-sem-habilitacao/",
+      "source": "HealthNews",
+      "publishedAt": "2026-12-25T07:17:52Z",
+      "description": "O Movimento Iustitia apresentou uma denúncia criminal contra a sócia-gerente de uma clínica de estética de Almeirim e a sociedade que explora o estabelecimento, por suspeitas de usurpação de funções e ofensa à integridade física qualificada, na sequência de uma reportagem do programa Repórter Sábado, emitida no canal NOW",
+      "image": ""
+    },
+    {
+      "title": "Urgências de Obstetrícia no Oeste funcionam em rotação, esclarece ministra",
+      "url": "https://healthnews.pt/2026/12/25/urgencias-de-obstetricia-no-oeste-funcionam-em-rotacao-esclarece-ministra/",
+      "source": "HealthNews",
+      "publishedAt": "2026-12-25T07:16:50Z",
+      "description": "A ministra da Saúde explicou esta quarta-feira que as três urgências de obstetrícia dos hospitais do Oeste funcionam em rotação e que, por isso, algumas surgem como fechadas no portal do SNS, informação da responsabilidade do Ministério da Saúde",
+      "image": ""
+    },
+    {
+      "title": "EUA: um em cada dez adultos foi ameaçado com arma de fogo por parceiro, revela estudo",
+      "url": "https://healthnews.pt/2026/12/25/eua-um-em-cada-dez-adultos-foi-ameacado-com-arma-de-fogo-por-parceiro-revela-estudo/",
+      "source": "HealthNews",
+      "publishedAt": "2026-12-25T07:15:58Z",
+      "description": "Cerca de 10,6% dos adultos norte-americanos que já tiveram uma relação amorosa relatam ter sido ameaçados ou controlados com arma de fogo por um parceiro, sem que nenhum tiro tenha sido disparado. O estudo, publicado no JAMA Network Open e co-liderado por Krista Mehari, da Michigan State University, associa estas experiências a níveis mais elevados de trauma grave e…",
+      "image": ""
+    },
+    {
+      "title": "Plasticidade sináptica rápida no córtex adulto explicada por novo estudo do MIT",
+      "url": "https://healthnews.pt/2026/12/25/plasticidade-sinaptica-rapida-no-cortex-adulto-explicada-por-novo-estudo-do-mit/",
+      "source": "HealthNews",
+      "publishedAt": "2026-12-25T07:14:49Z",
+      "description": "Cientistas do MIT identificaram uma forma rápida de plasticidade sináptica no neocórtex adulto, mediada por potenciais de platô, que permite aprender informação nova em poucas experiências e não depende do timing preciso dos potenciais de ação.",
+      "image": ""
+    },
+    {
+      "title": "Córtex adulto aprende com um só disparo, sugere estudo do MIT",
+      "url": "https://healthnews.pt/2026/12/25/cortex-adulto-aprende-com-um-so-disparo-sugere-estudo-do-mit/",
+      "source": "HealthNews",
+      "publishedAt": "2026-12-25T07:13:31Z",
+      "description": "Cientistas do MIT identificaram no neocórtex adulto uma forma rápida de plasticidade sináptica mediada por potenciais de platô, capaz de explicar como o cérebro aprende informação nova em poucas experiências. O trabalho foi publicado na Nature",
+      "image": ""
+    },
+    {
+      "title": "Bactérias geneticamente modificadas transformam resíduos de plástico em ingredientes alimentares",
+      "url": "https://healthnews.pt/2026/12/25/bacterias-geneticamente-modificadas-transformam-residuos-de-plastico-em-ingredientes-alimentares/",
+      "source": "HealthNews",
+      "publishedAt": "2026-12-25T07:11:36Z",
+      "description": "Investigadores do MIT conceberam bactérias capazes de converter compostos derivados de resíduos de plástico em riboflavina, betacaroteno e proteína bovina. Após purificação, os microrganismos e os nutrientes que produzem podem integrar um ingrediente alimentar, demonstrado com barras de proteína comestíveis",
+      "image": ""
+    },
+    {
+      "title": "Diferenças na saúde durante o envelhecimento alargam-se para 35 anos, revela estudo da Lancet",
+      "url": "https://healthnews.pt/2026/12/25/diferencas-na-saude-durante-o-envelhecimento-alargam-se-para-35-anos-revela-estudo-da-lancet/",
+      "source": "HealthNews",
+      "publishedAt": "2026-12-25T07:10:21Z",
+      "description": "Um novo estudo do Global Burden of Disease (GBD) 2023, publicado na The Lancet Public Health, revela que as desigualdades entre países nos níveis de saúde durante o envelhecimento aumentaram nas últimas três décadas, com a diferença entre os países com melhor e pior desempenho a passar de 25,4 anos em 1990 para 35,4 anos em 2023. A investigação, que abrange 140 doenças…",
+      "image": ""
+    },
     {
       "title": "Pressão urgências. Ministra admite que Amadora-Sintra precisa de atenção por parte do Governo",
       "url": "https://www.rtp.pt/noticias/pais/pressao-urgencias-ministra-admite-que-amadora-sintra-precisa-de-atencao-por-parte-do-governo_n1787656",
@@ -24,81 +96,73 @@
       "publishedAt": "2026-12-24T13:51:47Z",
       "description": "Os serviços do Amadora-Sintra e do Garcia de Orta ultrapassaram esta manhã as oito horas de espera para doentes urgentes.",
       "image": "https://cdn-images.rtp.pt/icm/noticias/images/94/9409a23465b890daebc7c3d183692c16.jpg?w=350&q=50&auto=format"
-    },
-    {
-      "title": "E se um dia os dados de saúde forem trocados? Os riscos reais do cibercrime",
-      "url": "https://healthnews.pt/2026/12/24/e-se-um-dia-os-dados-de-saude-forem-trocados-os-riscos-reais-do-cibercrime/",
-      "source": "HealthNews",
-      "publishedAt": "2026-12-24T12:09:37Z",
-      "description": "Cristina Vaz de Almeida: Presidente da Sociedade Portuguesa de Literacia em Saúde",
-      "image": ""
-    },
-    {
-      "title": "O Natal é todos os dias! Entre o bacalhau e a maca: o Natal que ninguém quer ver.",
-      "url": "https://healthnews.pt/2026/12/24/o-natal-e-todos-os-dias-entre-o-bacalhau-e-a-maca-o-natal-que-ninguem-quer-ver/",
-      "source": "HealthNews",
-      "publishedAt": "2026-12-24T08:31:27Z",
-      "description": "Susana Regadas RN, MScN, PhD, Docente na ESSJPVNG- Instituto Politécnico Jean Piaget do Norte",
-      "image": ""
-    },
-    {
-      "title": "Exposição pré-natal a catástrofes naturais pode alterar hormonas do ‘stress’",
-      "url": "https://healthnews.pt/2026/12/24/exposicao-pre-natal-a-catastrofes-naturais-pode-alterar-hormonas-do-stress/",
-      "source": "HealthNews",
-      "publishedAt": "2026-12-24T07:18:58Z",
-      "description": "Estudo norte-americano com 358 crianças expostas ao furacão Sandy no útero detetou níveis mais baixos de DHEA, hormona ligada à autorregulação do organismo, e maior propensão para ansiedade e timidez na primeira infância. Descobertas publicadas na Infant and Child Development",
-      "image": ""
-    },
-    {
-      "title": "IGAS investiga morte de mulher nas urgências do Hospital de São João",
-      "url": "https://healthnews.pt/2026/12/24/igas-investiga-morte-de-mulher-nas-urgencias-do-hospital-de-sao-joao/",
-      "source": "HealthNews",
-      "publishedAt": "2026-12-24T07:17:07Z",
-      "description": "A Inspeção-Geral das Atividades em Saúde abriu um processo de inspeção para avaliar a qualidade dos cuidados prestados a uma utente de 67 anos que morreu no Hospital de São João, no Porto, após ter recebido pulseira amarela na triagem. A denúncia partiu da filha da vítima",
-      "image": ""
-    },
-    {
-      "title": "Ministra da Saúde antevê “aumento significativo” nas urgências após as festas",
-      "url": "https://healthnews.pt/2026/12/24/ministra-da-saude-anteve-aumento-significativo-nas-urgencias-apos-as-festas/",
-      "source": "HealthNews",
-      "publishedAt": "2026-12-24T07:16:30Z",
-      "description": "Ana Paula Martins admite preocupação com a afluência aos serviços de urgência de adultos nas próximas semanas, apesar dos planos de contingência. A DGS alerta que Portugal está no início da curva ascendente da gripe e apela à vacinação",
-      "image": ""
-    },
-    {
-      "title": "Relógios inteligentes podem ajudar a detetar sinais de enfarte",
-      "url": "https://healthnews.pt/2026/12/24/relogios-inteligentes-podem-ajudar-a-detetar-sinais-de-enfarte/",
-      "source": "HealthNews",
-      "publishedAt": "2026-12-24T07:15:18Z",
-      "description": "Uma equipa de investigadores espanhóis desenvolveu uma aplicação para relógios inteligentes capaz de identificar alterações eletrocardiográficas compatíveis com isquemia miocárdica, abrindo novas perspetivas para a deteção precoce de sinais associados ao enfarte do miocárdio.",
-      "image": ""
-    },
-    {
-      "title": "Hospital de Matosinhos abre 19 camas numa nova unidade de transição entre a urgência e o internamento",
-      "url": "https://healthnews.pt/2026/12/24/hospital-de-matosinhos-abre-19-camas-numa-nova-unidade-de-transicao-entre-a-urgencia-e-o-internamento/",
-      "source": "HealthNews",
-      "publishedAt": "2026-12-24T07:14:18Z",
-      "description": "O Hospital Pedro Hispano, em Matosinhos, vai dispor de mais 19 camas numa unidade de transição entre a urgência e o internamento, num investimento de 132 mil euros. O espaço, instalado onde antes funcionava um arquivo, entra em funcionamento na primeira semana de janeiro e servirá também de apoio durante as obras do serviço de urgência",
-      "image": ""
-    },
-    {
-      "title": "Homem detido por agredir dois polícias nas urgências de Coimbra",
-      "url": "https://healthnews.pt/2026/12/24/homem-detido-por-agredir-dois-policias-nas-urgencias-de-coimbra/",
-      "source": "HealthNews",
-      "publishedAt": "2026-12-24T07:13:16Z",
-      "description": "Um homem de 53 anos foi detido pela PSP na madrugada de quarta-feira, no Serviço de Urgência dos Hospitais da Universidade de Coimbra, por suspeita de injúria e ofensa à integridade física contra dois agentes. A detenção ocorreu às 02:25, após pedido de auxílio dos Bombeiros Sapadores",
-      "image": ""
-    },
-    {
-      "title": "Cascais tem a maior unidade de hospitalização domicliária do país",
-      "url": "https://www.rtp.pt/noticias/pais/cascais-tem-a-maior-unidade-de-hospitalizacao-domicliaria-do-pais_v1787564",
-      "source": "RTP Notícias",
-      "publishedAt": "2026-12-23T22:45:48Z",
-      "description": "O Hospital de Cascais tem a maior unidade de hospitalização domicliária do país. Uma nova modalidade que permite a dezenas de doentes passar o Natal com a família.",
-      "image": "https://cdn-images.rtp.pt/icm/images/c7/c7876dccbed645074ae920e77187ae30_N.jpg?"
     }
   ],
   "world": [
+    {
+      "title": "Urgências encerradas e elevados tempos de espera: dia de Natal marcado por constrangimentos no SNS",
+      "url": "https://pt.euronews.com/2026/12/25/urgencias-encerradas-e-elevados-tempos-de-espera-dia-de-natal-marcado-por-constrangimentos",
+      "source": "Euronews",
+      "publishedAt": "2026-12-25T10:32:02Z",
+      "description": "Cinco urgências de ginecologia e obstetrícia estão encerradas neste dia festivo marcado ainda pelos elevados tempos de espera: o hospital Amadora-Sintra regista a situação mais complicada com um tempo médio de espera superior a cinco horas para primeira observação.",
+      "image": "https://images.euronews.com/articles/stories/10/04/82/35/1200x675_cmsv2_dbc162eb-1052-52ce-837e-aa539cdd7d7c-10048235.jpg"
+    },
+    {
+      "title": "Trump espera que nenhuma das partes viole cessar-fogo temporário",
+      "url": "https://www.rtp.pt/noticias/mundo/trump-espera-que-nenhuma-das-partes-viole-cessar-fogo-temporario_n1787681",
+      "source": "RTP Notícias",
+      "publishedAt": "2026-12-25T10:28:10Z",
+      "description": "O Presidente dos Estados Unidos, Donald Trump, expressou na quinta-feira o desejo de que nem a Rússia nem a Ucrânia violem o cessar-fogo da época festiva de Natal acordado com a mediação de Washington.",
+      "image": "https://cdn-images.rtp.pt/icm/noticias/images/5a/5a411938292156312ed852141e98b317.jpg?w=350&q=50&auto=format"
+    },
+    {
+      "title": "RD Congo. Mais de 100 mortos após chuvas torrenciais em Kinshasa",
+      "url": "https://www.rtp.pt/noticias/mundo/rd-congo-mais-de-100-mortos-apos-chuvas-torrenciais-em-kinshasa_n1787710",
+      "source": "RTP Notícias",
+      "publishedAt": "2026-12-25T10:14:14Z",
+      "description": "Pelo menos 115 pessoas morreram e 12 estão desaparecidas após as chuvas torrenciais que atingiram a capital congolesa nos últimos dias. A informação foi confirmada por um porta-voz do Governo congolês na noite de quinta-feira.",
+      "image": "https://cdn-images.rtp.pt/icm/noticias/images/31/31cc51a78b542b99cca5ed35a0ae8ec6.jpg?w=350&q=50&auto=format"
+    },
+    {
+      "title": "Itália e ONU lançam programa experimental de formação profissional para refugiados",
+      "url": "https://pt.euronews.com/2026/12/25/italia-e-onu-lancam-programa-experimental-de-formacao-profissional-para-refugiados",
+      "source": "Euronews",
+      "publishedAt": "2026-12-25T09:39:55Z",
+      "description": "Ao abrigo destes programas laborais, os refugiados que vivem em países de primeiro asilo podem receber formação profissional e aulas de línguas antes de viajarem para Itália para trabalharem com empregadores participantes.",
+      "image": "https://images.euronews.com/articles/stories/10/04/78/80/1200x675_cmsv2_fdc7835e-f99f-5a54-b55d-c455782a6192-10047880.jpg"
+    },
+    {
+      "title": "Surto de sarampo na Suíça põe 73 pessoas em quarentena, incluindo nove bebés",
+      "url": "https://pt.euronews.com/2026/12/25/surto-de-sarampo-na-suica-poe-73-pessoas-em-quarentena-incluindo-nove-bebes",
+      "source": "Euronews",
+      "publishedAt": "2026-12-25T09:34:41Z",
+      "description": "Um surto de sarampo na região de Basileia está a preocupar as autoridades suíças de saúde. Apesar de não terem sido detetadas mais infeções, o risco de novos casos permanece alto, sobretudo entre os bebés.",
+      "image": "https://images.euronews.com/articles/stories/10/04/81/10/1200x675_cmsv2_a5f50c51-fb43-50ad-96c3-ed6c24bb2aac-10048110.jpg"
+    },
+    {
+      "title": "Venezuela: velas e balões brancos entre escombros na dor do Natal pós-terramoto",
+      "url": "https://pt.euronews.com/video/2026/12/25/venezuela-velas-e-baloes-brancos-entre-escombros-na-dor-do-natal-pos-terramoto",
+      "source": "Euronews",
+      "publishedAt": "2026-12-25T09:04:16Z",
+      "description": "Famílias em Caraballeda, na Venezuela, assinalam o Natal entre escombros, homenageando familiares mortos nos terramotos de junho, que causaram pelo menos 6 500 vítimas",
+      "image": "https://images.euronews.com/articles/stories/10/04/80/90/1200x675_cmsv2_4cebb086-e928-5253-813f-36401f53be14-10048090.jpg"
+    },
+    {
+      "title": "Superar as injustiças e construir a paz: Papa Leão XIV celebra missa da noite de Natal",
+      "url": "https://pt.euronews.com/2026/12/25/superar-as-injusticas-e-construir-a-paz-papa-leao-xiv-celebra-missa-da-noite-de-natal",
+      "source": "Euronews",
+      "publishedAt": "2026-12-25T09:01:54Z",
+      "description": "Na homilia da missa da noite de Natal, o sumo pontífice recordou a responsabilidade humana face às injustiças e conflitos, pedindo paz no mundo.",
+      "image": "https://images.euronews.com/articles/stories/10/04/81/08/1200x675_cmsv2_acba85d6-4376-5b7f-ae80-af9cc8921319-10048108.jpg"
+    },
+    {
+      "title": "Estados Unidos enfrentam tempestade de inverno que cancela centenas de voos natalícios",
+      "url": "https://pt.euronews.com/2026/12/25/estados-unidos-enfrentam-tempestade-de-inverno-que-cancela-centenas-de-voos-natalicios",
+      "source": "Euronews",
+      "publishedAt": "2026-12-25T08:25:46Z",
+      "description": "Mais de 7 400 voos sofreram atrasos e 749 foram cancelados em todo o país na quinta‑feira. Os meteorologistas avisam que a neve intensa, a chuva e as cheias vão continuar nos Grandes Lagos e no leste do país.",
+      "image": "https://images.euronews.com/articles/stories/10/04/80/55/1200x675_cmsv2_51a8195f-9a19-547d-a7b0-8b91a22f1bc3-10048055.jpg"
+    },
     {
       "title": "Papa Leão XIV deseja que a \"paz do Natal\" se espalhe por todo o mundo",
       "url": "https://www.rtp.pt/noticias/mundo/papa-leao-xiv-deseja-que-a-paz-do-natal-se-espalhe-por-todo-o-mundo_n1787678",
@@ -130,70 +194,6 @@
       "publishedAt": "2026-12-24T20:47:49Z",
       "description": "Centenas de crianças palestinianas tentam reconstruir a vida no Catar, depois dos ataques israelitas à Faixa de Gaza. Muitas chegaram para tratamentos médicos urgentes e deixam histórias de sobrevivência e coragem que não cabem num só retrato.",
       "image": "https://cdn-images.rtp.pt/icm/images/47/4753c71575ab7273f46ce7a3c34e2534_N.jpg?"
-    },
-    {
-      "title": "Natal no Médio Oriente. Belém foi palco de celebrações",
-      "url": "https://www.rtp.pt/noticias/guerra-no-medio-oriente/natal-no-medio-oriente-belem-foi-palco-de-celebracoes_v1787673",
-      "source": "RTP Notícias",
-      "publishedAt": "2026-12-24T20:44:49Z",
-      "description": "O patriarca de Jerusalém esteve esta quinta-feira na cidade de Belém, na Cisjordânia, para passar uma mensagem de paz e união. Mas no Natal, na Faixa de Gaza, a noite voltou a ser de ataques israelitas.",
-      "image": "https://cdn-images.rtp.pt/icm/images/ab/aba6888d1898ac513ccf93774bccb3f7_N.jpg?"
-    },
-    {
-      "title": "Cuba à espera. Cresce receio de intervenção militar norte-americana",
-      "url": "https://www.rtp.pt/noticias/mundo/cuba-a-espera-cresce-receio-de-intervencao-militar-norte-americana_v1787672",
-      "source": "RTP Notícias",
-      "publishedAt": "2026-12-24T20:40:49Z",
-      "description": "Cuba prepara-se para um natal e fim de ano marcadas pela escassez de bens e pela incerteza.",
-      "image": "https://cdn-images.rtp.pt/icm/images/28/288878f3ece09bf3625a434c0a017610_N.jpg?"
-    },
-    {
-      "title": "Rússia acusa Vaticano de ato hostil após concerto russo ser mudado de igreja em Roma",
-      "url": "https://pt.euronews.com/2026/12/24/russia-acusa-vaticano-de-ato-hostil-apos-concerto-russo-ser-mudado-de-igreja-em-roma",
-      "source": "Euronews",
-      "publishedAt": "2026-12-24T19:23:15Z",
-      "description": "Novas tensões com a Rússia após a mudança para outro local do concerto do Coro Sretensky, em Roma, contestado por associações ucranianas devido a ligações ao exército russo. A porta-voz do Ministério dos Negócios Estrangeiros de Moscovo denuncia a “cultura de cancelamento” contra a Rússia",
-      "image": "https://images.euronews.com/articles/stories/10/04/77/43/1200x675_cmsv2_ffbd1c18-957f-5dad-b6fd-f1601f3bcaef-10047743.jpg"
-    },
-    {
-      "title": "Explosão de táxi na Síria mata três pessoas na véspera de Natal",
-      "url": "https://pt.euronews.com/2026/12/24/explosao-de-taxi-na-siria-mata-duas-pessoas-na-vespera-de-natal",
-      "source": "Euronews",
-      "publishedAt": "2026-12-24T18:36:16Z",
-      "description": "Atentado ocorre em plena véspera de Natal, sem que até agora qualquer grupo tenha reivindicado a responsabilidade. Há pelo menos sete feridos.",
-      "image": "https://images.euronews.com/articles/stories/10/04/76/16/1200x675_cmsv2_db88ef7f-3042-574f-a067-a68f3fd6d86d-10047616.jpg"
-    },
-    {
-      "title": "Paquistão: bombista suicida mata 27 pessoas em ataque a funeral no noroeste do país",
-      "url": "https://pt.euronews.com/2026/12/24/paquistao-bombista-suicida-mata-27-pessoas-em-ataque-a-funeral-no-noroeste-do-pais",
-      "source": "Euronews",
-      "publishedAt": "2026-12-24T17:17:53Z",
-      "description": "Lamentantes reuniram-se para orações fúnebres por um mediador de um comité local de paz quando um bombista suicida detonou o colete explosivo entre eles.",
-      "image": "https://images.euronews.com/articles/stories/10/04/75/70/1200x675_cmsv2_2af03269-acb8-537f-b633-e806f4d2fe6e-10047570.jpg"
-    },
-    {
-      "title": "Síria: terceiro Natal após queda de Assad entre medo em Damasco e festa em Idlib",
-      "url": "https://pt.euronews.com/2026/12/24/siria-terceiro-natal-apos-queda-de-assad-entre-medo-em-damasco-e-festa-em-idlib",
-      "source": "Euronews",
-      "publishedAt": "2026-12-24T17:04:31Z",
-      "description": "Ao nível oficial, desapareceram as decorações que o governorato de Damasco costumava colocar nas praças, e as praças dos Omíadas e dos Abássidas e a zona da antiga feira junto à ópera ficaram este ano sem qualquer sinal de festa.",
-      "image": "https://images.euronews.com/articles/stories/10/04/74/18/1200x675_cmsv2_1e6d8679-ec72-5ab2-b294-0352753bcbbd-10047418.jpg"
-    },
-    {
-      "title": "Notícias do dia | 24 de dezembro 2026 - Noite",
-      "url": "https://pt.euronews.com/video/2026/12/24/noticias-do-dia-24-de-dezembro-2026-noite",
-      "source": "Euronews",
-      "publishedAt": "2026-12-24T17:00:35Z",
-      "description": "Fique a par das notícias mais importantes de toda a Europa e não só, a 24 de dezembro de 2026 - últimas notícias, notícias de última hora, mundo, negócios, entretenimento, política, cultura, viagens.",
-      "image": "https://images.euronews.com/articles/stories/10/04/78/32/1200x675_cmsv2_497bfcc9-a102-5753-9a49-21254002070e-10047832.jpg"
-    },
-    {
-      "title": "Ucrânia e aliados pedem à Rússia extensão de tréguas de Natal até janeiro",
-      "url": "https://pt.euronews.com/2026/12/24/ucrania-e-aliados-pedem-a-russia-extensao-de-treguas-de-natal-ate-janeiro",
-      "source": "Euronews",
-      "publishedAt": "2026-12-24T16:57:01Z",
-      "description": "Ucrânia e Rússia acordaram três tréguas separadas de 48 horas entre 24 de dezembro e o Natal Ortodoxo, a 6 de janeiro.",
-      "image": "https://images.euronews.com/articles/stories/10/04/73/93/1200x675_cmsv2_50c5f044-0042-5cbf-9f6c-15f588b6c4f8-10047393.jpg"
     }
   ]
 }
