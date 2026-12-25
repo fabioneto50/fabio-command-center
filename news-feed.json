@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-24T22:57:46.510663Z",
+  "updatedAt": "2026-12-25T03:09:12.607170Z",
   "health": [
     {
       "title": "Pressão urgências. Ministra admite que Amadora-Sintra precisa de atenção por parte do Governo",
@@ -8,14 +8,6 @@
       "publishedAt": "2026-12-24T18:25:53Z",
       "description": "De visita ao Hospital de Amadora-Sintra, a ministra da Saúde admitiu que os constrangimentos nos serviços de urgência nas áreas de ginecologia-obstetrícia e pediatria nesta época natalícia serão os mesmos dos do ano passado.",
       "image": "https://cdn-images.rtp.pt/icm/noticias/images/7a/7a361bd4ab6d0cd021981a92da914591?w=350&q=50&rect=0,0,1500,822&auto=format"
-    },
-    {
-      "title": "18h Ministra Saúde: Hospital Amadora/Sintra tem de ser prioridade",
-      "url": "https://www.rtp.pt/noticias/noticiario-antena1/18h-ministra-saude-hospital-amadorasintra-tem-de-ser-prioridade_a1_1787655",
-      "source": "RTP Notícias",
-      "publishedAt": "2026-12-24T18:21:03Z",
-      "description": "Notícia de RTP Notícias. Consulte o artigo na fonte original.",
-      "image": "https://cdn-images.rtp.pt/noticias/images/antena1_default.png?w=350&q=50&auto=format"
     },
     {
       "title": "Pressão urgências. Ministra admite que Amadora-Sintra precisa de atenção por parte do Governo",
@@ -34,20 +26,76 @@
       "image": "https://cdn-images.rtp.pt/icm/noticias/images/94/9409a23465b890daebc7c3d183692c16.jpg?w=350&q=50&auto=format"
     },
     {
+      "title": "E se um dia os dados de saúde forem trocados? Os riscos reais do cibercrime",
+      "url": "https://healthnews.pt/2026/12/24/e-se-um-dia-os-dados-de-saude-forem-trocados-os-riscos-reais-do-cibercrime/",
+      "source": "HealthNews",
+      "publishedAt": "2026-12-24T12:09:37Z",
+      "description": "Cristina Vaz de Almeida: Presidente da Sociedade Portuguesa de Literacia em Saúde",
+      "image": ""
+    },
+    {
+      "title": "O Natal é todos os dias! Entre o bacalhau e a maca: o Natal que ninguém quer ver.",
+      "url": "https://healthnews.pt/2026/12/24/o-natal-e-todos-os-dias-entre-o-bacalhau-e-a-maca-o-natal-que-ninguem-quer-ver/",
+      "source": "HealthNews",
+      "publishedAt": "2026-12-24T08:31:27Z",
+      "description": "Susana Regadas RN, MScN, PhD, Docente na ESSJPVNG- Instituto Politécnico Jean Piaget do Norte",
+      "image": ""
+    },
+    {
+      "title": "Exposição pré-natal a catástrofes naturais pode alterar hormonas do ‘stress’",
+      "url": "https://healthnews.pt/2026/12/24/exposicao-pre-natal-a-catastrofes-naturais-pode-alterar-hormonas-do-stress/",
+      "source": "HealthNews",
+      "publishedAt": "2026-12-24T07:18:58Z",
+      "description": "Estudo norte-americano com 358 crianças expostas ao furacão Sandy no útero detetou níveis mais baixos de DHEA, hormona ligada à autorregulação do organismo, e maior propensão para ansiedade e timidez na primeira infância. Descobertas publicadas na Infant and Child Development",
+      "image": ""
+    },
+    {
+      "title": "IGAS investiga morte de mulher nas urgências do Hospital de São João",
+      "url": "https://healthnews.pt/2026/12/24/igas-investiga-morte-de-mulher-nas-urgencias-do-hospital-de-sao-joao/",
+      "source": "HealthNews",
+      "publishedAt": "2026-12-24T07:17:07Z",
+      "description": "A Inspeção-Geral das Atividades em Saúde abriu um processo de inspeção para avaliar a qualidade dos cuidados prestados a uma utente de 67 anos que morreu no Hospital de São João, no Porto, após ter recebido pulseira amarela na triagem. A denúncia partiu da filha da vítima",
+      "image": ""
+    },
+    {
+      "title": "Ministra da Saúde antevê “aumento significativo” nas urgências após as festas",
+      "url": "https://healthnews.pt/2026/12/24/ministra-da-saude-anteve-aumento-significativo-nas-urgencias-apos-as-festas/",
+      "source": "HealthNews",
+      "publishedAt": "2026-12-24T07:16:30Z",
+      "description": "Ana Paula Martins admite preocupação com a afluência aos serviços de urgência de adultos nas próximas semanas, apesar dos planos de contingência. A DGS alerta que Portugal está no início da curva ascendente da gripe e apela à vacinação",
+      "image": ""
+    },
+    {
+      "title": "Relógios inteligentes podem ajudar a detetar sinais de enfarte",
+      "url": "https://healthnews.pt/2026/12/24/relogios-inteligentes-podem-ajudar-a-detetar-sinais-de-enfarte/",
+      "source": "HealthNews",
+      "publishedAt": "2026-12-24T07:15:18Z",
+      "description": "Uma equipa de investigadores espanhóis desenvolveu uma aplicação para relógios inteligentes capaz de identificar alterações eletrocardiográficas compatíveis com isquemia miocárdica, abrindo novas perspetivas para a deteção precoce de sinais associados ao enfarte do miocárdio.",
+      "image": ""
+    },
+    {
+      "title": "Hospital de Matosinhos abre 19 camas numa nova unidade de transição entre a urgência e o internamento",
+      "url": "https://healthnews.pt/2026/12/24/hospital-de-matosinhos-abre-19-camas-numa-nova-unidade-de-transicao-entre-a-urgencia-e-o-internamento/",
+      "source": "HealthNews",
+      "publishedAt": "2026-12-24T07:14:18Z",
+      "description": "O Hospital Pedro Hispano, em Matosinhos, vai dispor de mais 19 camas numa unidade de transição entre a urgência e o internamento, num investimento de 132 mil euros. O espaço, instalado onde antes funcionava um arquivo, entra em funcionamento na primeira semana de janeiro e servirá também de apoio durante as obras do serviço de urgência",
+      "image": ""
+    },
+    {
+      "title": "Homem detido por agredir dois polícias nas urgências de Coimbra",
+      "url": "https://healthnews.pt/2026/12/24/homem-detido-por-agredir-dois-policias-nas-urgencias-de-coimbra/",
+      "source": "HealthNews",
+      "publishedAt": "2026-12-24T07:13:16Z",
+      "description": "Um homem de 53 anos foi detido pela PSP na madrugada de quarta-feira, no Serviço de Urgência dos Hospitais da Universidade de Coimbra, por suspeita de injúria e ofensa à integridade física contra dois agentes. A detenção ocorreu às 02:25, após pedido de auxílio dos Bombeiros Sapadores",
+      "image": ""
+    },
+    {
       "title": "Cascais tem a maior unidade de hospitalização domicliária do país",
       "url": "https://www.rtp.pt/noticias/pais/cascais-tem-a-maior-unidade-de-hospitalizacao-domicliaria-do-pais_v1787564",
       "source": "RTP Notícias",
       "publishedAt": "2026-12-23T22:45:48Z",
       "description": "O Hospital de Cascais tem a maior unidade de hospitalização domicliária do país. Uma nova modalidade que permite a dezenas de doentes passar o Natal com a família.",
       "image": "https://cdn-images.rtp.pt/icm/images/c7/c7876dccbed645074ae920e77187ae30_N.jpg?"
-    },
-    {
-      "title": "Diploma sobre tarefeiros. Ordem dos Médicos faz duras críticas a ajustes do Governo",
-      "url": "https://www.rtp.pt/noticias/pais/diploma-sobre-tarefeiros-ordem-dos-medicos-faz-duras-criticas-a-ajustes-do-governo_v1787450",
-      "source": "RTP Notícias",
-      "publishedAt": "2026-12-23T13:28:47Z",
-      "description": "O bastonário da Ordem dos Médicos teme que o Governo se prepare para dar títulos de especialistas a médicos sem competências e considera isso inaceitável.",
-      "image": "https://cdn-images.rtp.pt/icm/noticias/images/01/01acd5c5fd01ae0dc18ac439a037551f.jpg?w=350&q=50&auto=format"
     }
   ],
   "world": [
