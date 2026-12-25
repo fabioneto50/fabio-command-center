@@ -1,6 +1,22 @@
 {
-  "updatedAt": "2026-12-25T10:36:46.237382Z",
+  "updatedAt": "2026-12-25T17:47:48.630927Z",
   "health": [
+    {
+      "title": "Natal no São Francisco Xavier. Utentes passam a quadra internados no hospital",
+      "url": "https://www.rtp.pt/noticias/pais/natal-no-sao-francisco-xavier-utentes-passam-a-quadra-internados-no-hospital_v1787723",
+      "source": "RTP Notícias",
+      "publishedAt": "2026-12-25T13:40:49Z",
+      "description": "A noite de Natal é também de trabalho para muitos profissionais de saúde.",
+      "image": "https://cdn-images.rtp.pt/icm/noticias/images/1e/1ec05285361473edb4ab6665a2ffeb86.jpg?w=350&q=50&auto=format"
+    },
+    {
+      "title": "Cardeal Américo Aguiar pede atenção “aos que precisam de ser cuidados” no Natal",
+      "url": "https://healthnews.pt/2026/12/25/cardeal-americo-aguiar-pede-atencao-aos-que-precisam-de-ser-cuidados-no-natal/",
+      "source": "HealthNews",
+      "publishedAt": "2026-12-25T10:41:14Z",
+      "description": "O cardeal Américo Aguiar, bispo de Setúbal, pediu hoje aos fiéis católicos, na mensagem de Natal, que ajudem quem precisa e apelou à tolerância e gratidão",
+      "image": ""
+    },
     {
       "title": "Cinco urgências de ginecologia e obstetrícia encerradas no dia de Natal",
       "url": "https://www.rtp.pt/noticias/pais/cinco-urgencias-de-ginecologia-e-obstetricia-encerradas-no-dia-de-natal_n1787707",
@@ -66,14 +82,6 @@
       "image": ""
     },
     {
-      "title": "Diferenças na saúde durante o envelhecimento alargam-se para 35 anos, revela estudo da Lancet",
-      "url": "https://healthnews.pt/2026/12/25/diferencas-na-saude-durante-o-envelhecimento-alargam-se-para-35-anos-revela-estudo-da-lancet/",
-      "source": "HealthNews",
-      "publishedAt": "2026-12-25T07:10:21Z",
-      "description": "Um novo estudo do Global Burden of Disease (GBD) 2023, publicado na The Lancet Public Health, revela que as desigualdades entre países nos níveis de saúde durante o envelhecimento aumentaram nas últimas três décadas, com a diferença entre os países com melhor e pior desempenho a passar de 25,4 anos em 1990 para 35,4 anos em 2023. A investigação, que abrange 140 doenças…",
-      "image": ""
-    },
-    {
       "title": "Pressão urgências. Ministra admite que Amadora-Sintra precisa de atenção por parte do Governo",
       "url": "https://www.rtp.pt/noticias/pais/pressao-urgencias-ministra-admite-que-amadora-sintra-precisa-de-atencao-por-parte-do-governo_n1787656",
       "source": "RTP Notícias",
@@ -88,112 +96,104 @@
       "publishedAt": "2026-12-24T18:19:48Z",
       "description": "Com equipas reduzidas durante a noite, na manhã desta quinta-feira, o tempo de espera na urgência do Hospital Amadora-Sintra ultrapassou as 10 horas.",
       "image": "https://cdn-images.rtp.pt/icm/images/c0/c05f2c3468bbcd333d820995c9ab8623_N.jpg?"
-    },
-    {
-      "title": "Pressão nas urgências hospitalares aumenta na véspera de Natal",
-      "url": "https://www.rtp.pt/noticias/pais/pressao-nas-urgencias-hospitalares-aumenta-na-vespera-de-natal_v1787630",
-      "source": "RTP Notícias",
-      "publishedAt": "2026-12-24T13:51:47Z",
-      "description": "Os serviços do Amadora-Sintra e do Garcia de Orta ultrapassaram esta manhã as oito horas de espera para doentes urgentes.",
-      "image": "https://cdn-images.rtp.pt/icm/noticias/images/94/9409a23465b890daebc7c3d183692c16.jpg?w=350&q=50&auto=format"
     }
   ],
   "world": [
     {
-      "title": "Urgências encerradas e elevados tempos de espera: dia de Natal marcado por constrangimentos no SNS",
-      "url": "https://pt.euronews.com/2026/12/25/urgencias-encerradas-e-elevados-tempos-de-espera-dia-de-natal-marcado-por-constrangimentos",
+      "title": "Frio extremo não afasta tradições natalícias na Alemanha e Austrália",
+      "url": "https://pt.euronews.com/2026/12/25/frio-extremo-nao-afasta-tradicoes-natalicias-na-alemanha-e-australia",
       "source": "Euronews",
-      "publishedAt": "2026-12-25T10:32:02Z",
-      "description": "Cinco urgências de ginecologia e obstetrícia estão encerradas neste dia festivo marcado ainda pelos elevados tempos de espera: o hospital Amadora-Sintra regista a situação mais complicada com um tempo médio de espera superior a cinco horas para primeira observação.",
-      "image": "https://images.euronews.com/articles/stories/10/04/82/35/1200x675_cmsv2_dbc162eb-1052-52ce-837e-aa539cdd7d7c-10048235.jpg"
+      "publishedAt": "2026-12-25T17:47:46Z",
+      "description": "Os moradores de Sydney, a maior cidade da Austrália, enfrentaram na sexta-feira o Natal mais frio em anos, com avisos de ventos perigosos e chuva intensa.",
+      "image": "https://images.euronews.com/articles/stories/10/04/83/73/1200x675_cmsv2_b739b7e0-e63f-51ef-b59a-6acc0ce44181-10048373.jpg"
     },
     {
-      "title": "Trump espera que nenhuma das partes viole cessar-fogo temporário",
-      "url": "https://www.rtp.pt/noticias/mundo/trump-espera-que-nenhuma-das-partes-viole-cessar-fogo-temporario_n1787681",
-      "source": "RTP Notícias",
-      "publishedAt": "2026-12-25T10:28:10Z",
-      "description": "O Presidente dos Estados Unidos, Donald Trump, expressou na quinta-feira o desejo de que nem a Rússia nem a Ucrânia violem o cessar-fogo da época festiva de Natal acordado com a mediação de Washington.",
-      "image": "https://cdn-images.rtp.pt/icm/noticias/images/5a/5a411938292156312ed852141e98b317.jpg?w=350&q=50&auto=format"
-    },
-    {
-      "title": "RD Congo. Mais de 100 mortos após chuvas torrenciais em Kinshasa",
-      "url": "https://www.rtp.pt/noticias/mundo/rd-congo-mais-de-100-mortos-apos-chuvas-torrenciais-em-kinshasa_n1787710",
-      "source": "RTP Notícias",
-      "publishedAt": "2026-12-25T10:14:14Z",
-      "description": "Pelo menos 115 pessoas morreram e 12 estão desaparecidas após as chuvas torrenciais que atingiram a capital congolesa nos últimos dias. A informação foi confirmada por um porta-voz do Governo congolês na noite de quinta-feira.",
-      "image": "https://cdn-images.rtp.pt/icm/noticias/images/31/31cc51a78b542b99cca5ed35a0ae8ec6.jpg?w=350&q=50&auto=format"
-    },
-    {
-      "title": "Itália e ONU lançam programa experimental de formação profissional para refugiados",
-      "url": "https://pt.euronews.com/2026/12/25/italia-e-onu-lancam-programa-experimental-de-formacao-profissional-para-refugiados",
+      "title": "Japão aprova orçamento recorde de 77,3 mil milhões de euros para a defesa",
+      "url": "https://pt.euronews.com/2026/12/25/japao-aprova-orcamento-recorde-de-773-mil-milhoes-de-euros-para-a-defesa",
       "source": "Euronews",
-      "publishedAt": "2026-12-25T09:39:55Z",
-      "description": "Ao abrigo destes programas laborais, os refugiados que vivem em países de primeiro asilo podem receber formação profissional e aulas de línguas antes de viajarem para Itália para trabalharem com empregadores participantes.",
-      "image": "https://images.euronews.com/articles/stories/10/04/78/80/1200x675_cmsv2_fdc7835e-f99f-5a54-b55d-c455782a6192-10047880.jpg"
+      "publishedAt": "2026-12-25T17:19:47Z",
+      "description": "O aumento da atividade militar da China perto do sudoeste do Japão e no Pacífico está a alarmar os responsáveis da defesa japonesa e a motivar apelos ao reforço da defesa.",
+      "image": "https://images.euronews.com/articles/stories/10/04/84/63/1200x675_cmsv2_3a6112b4-f6e6-5f33-8059-d890adeaa67f-10048463.jpg"
     },
     {
-      "title": "Surto de sarampo na Suíça põe 73 pessoas em quarentena, incluindo nove bebés",
-      "url": "https://pt.euronews.com/2026/12/25/surto-de-sarampo-na-suica-poe-73-pessoas-em-quarentena-incluindo-nove-bebes",
+      "title": "Ministério do Interior francês alvo de novos ciberataques",
+      "url": "https://pt.euronews.com/2026/12/25/ministerio-do-interior-frances-alvo-de-novos-ciberataques",
       "source": "Euronews",
-      "publishedAt": "2026-12-25T09:34:41Z",
-      "description": "Um surto de sarampo na região de Basileia está a preocupar as autoridades suíças de saúde. Apesar de não terem sido detetadas mais infeções, o risco de novos casos permanece alto, sobretudo entre os bebés.",
-      "image": "https://images.euronews.com/articles/stories/10/04/81/10/1200x675_cmsv2_a5f50c51-fb43-50ad-96c3-ed6c24bb2aac-10048110.jpg"
+      "publishedAt": "2026-12-25T17:06:07Z",
+      "description": "Em França, o site de pagamento online de multas foi suspenso na sequência de uma suspeita de pirataria informática. Anteriormente, o Ministério do Interior tinha anunciado a abertura de um inquérito depois de um ciberataque ter afetado um sistema de correio eletrónico utilizado pelos seus agentes.",
+      "image": "https://images.euronews.com/articles/stories/10/04/83/33/1200x675_cmsv2_a9dcfed5-0ed0-5bf8-bb37-6a2b2aea17e2-10048333.jpg"
     },
     {
-      "title": "Venezuela: velas e balões brancos entre escombros na dor do Natal pós-terramoto",
-      "url": "https://pt.euronews.com/video/2026/12/25/venezuela-velas-e-baloes-brancos-entre-escombros-na-dor-do-natal-pos-terramoto",
+      "title": "Notícias do dia | 25 de dezembro 2026 - Noite",
+      "url": "https://pt.euronews.com/video/2026/12/25/noticias-do-dia-25-de-dezembro-2026-noite",
       "source": "Euronews",
-      "publishedAt": "2026-12-25T09:04:16Z",
-      "description": "Famílias em Caraballeda, na Venezuela, assinalam o Natal entre escombros, homenageando familiares mortos nos terramotos de junho, que causaram pelo menos 6 500 vítimas",
-      "image": "https://images.euronews.com/articles/stories/10/04/80/90/1200x675_cmsv2_4cebb086-e928-5253-813f-36401f53be14-10048090.jpg"
+      "publishedAt": "2026-12-25T17:00:35Z",
+      "description": "Fique a par das notícias mais importantes de toda a Europa e não só, a 25 de dezembro de 2026 - últimas notícias, notícias de última hora, mundo, negócios, entretenimento, política, cultura, viagens.",
+      "image": "https://images.euronews.com/articles/stories/10/04/85/36/1200x675_cmsv2_1579a1c8-c971-543b-9c15-5622382b6706-10048536.jpg"
     },
     {
-      "title": "Superar as injustiças e construir a paz: Papa Leão XIV celebra missa da noite de Natal",
-      "url": "https://pt.euronews.com/2026/12/25/superar-as-injusticas-e-construir-a-paz-papa-leao-xiv-celebra-missa-da-noite-de-natal",
+      "title": "Rei Carlos III pede que não se deixe a IA ofuscar \"luz da humanidade\"",
+      "url": "https://www.rtp.pt/noticias/mundo/rei-carlos-iii-pede-que-nao-se-deixe-a-ia-ofuscar-luz-da-humanidade_n1787741",
+      "source": "RTP Notícias",
+      "publishedAt": "2026-12-25T16:33:04Z",
+      "description": "Numa mensagem de Natal, o rei de Inglaterra apelou a que não se deixe que os avanços tecnológicos \"ofusquem\" a humanidade. Carlos III alertou para as mudanças provocadas pela inteligência artificial (IA) e as preocupações que suscitam.",
+      "image": "https://cdn-images.rtp.pt/icm/noticias/images/ca/ca5ca4a1e627025c44161cb124f52417?w=350&q=50&rect=0,105,1500,822&auto=format"
+    },
+    {
+      "title": "Nove mortos nas estradas portuguesas durante a operação de Natal",
+      "url": "https://pt.euronews.com/2026/12/25/nove-mortos-nas-estradas-portuguesas-durante-a-operacao-de-natal",
       "source": "Euronews",
-      "publishedAt": "2026-12-25T09:01:54Z",
-      "description": "Na homilia da missa da noite de Natal, o sumo pontífice recordou a responsabilidade humana face às injustiças e conflitos, pedindo paz no mundo.",
-      "image": "https://images.euronews.com/articles/stories/10/04/81/08/1200x675_cmsv2_acba85d6-4376-5b7f-ae80-af9cc8921319-10048108.jpg"
+      "publishedAt": "2026-12-25T15:50:03Z",
+      "description": "Durante a operação especial de Natal, morreram nove pessoas nas estradas portuguesas, menos três do que no mesmo período do ano passado. Álcool, excesso de velocidade e falta de documentos continuam a ser principais preocupações.",
+      "image": "https://images.euronews.com/articles/stories/10/04/84/55/1200x675_cmsv2_ad303b64-423a-565f-ae4f-26c7310c35d0-10048455.jpg"
     },
     {
-      "title": "Estados Unidos enfrentam tempestade de inverno que cancela centenas de voos natalícios",
-      "url": "https://pt.euronews.com/2026/12/25/estados-unidos-enfrentam-tempestade-de-inverno-que-cancela-centenas-de-voos-natalicios",
+      "title": "Reino Unido: Carlos III e família real marcam presença em missa de Natal em Sandringham",
+      "url": "https://pt.euronews.com/video/2026/12/25/reino-unido-carlos-iii-e-familia-real-marcam-presenca-em-missa-de-natal-em-sandringham",
       "source": "Euronews",
-      "publishedAt": "2026-12-25T08:25:46Z",
-      "description": "Mais de 7 400 voos sofreram atrasos e 749 foram cancelados em todo o país na quinta‑feira. Os meteorologistas avisam que a neve intensa, a chuva e as cheias vão continuar nos Grandes Lagos e no leste do país.",
-      "image": "https://images.euronews.com/articles/stories/10/04/80/55/1200x675_cmsv2_51a8195f-9a19-547d-a7b0-8b91a22f1bc3-10048055.jpg"
+      "publishedAt": "2026-12-25T15:02:13Z",
+      "description": "Carlos III lidera a família real na missa de Natal em Sandringham, enquanto a rainha Camila falta ao evento por estar a recuperar de uma gripe sazonal",
+      "image": "https://images.euronews.com/articles/stories/10/04/83/56/1200x675_cmsv2_29308fa4-1610-5329-b3c5-37a5cc3afa1e-10048356.jpg"
     },
     {
-      "title": "Papa Leão XIV deseja que a \"paz do Natal\" se espalhe por todo o mundo",
-      "url": "https://www.rtp.pt/noticias/mundo/papa-leao-xiv-deseja-que-a-paz-do-natal-se-espalhe-por-todo-o-mundo_n1787678",
+      "title": "Com folha de banana. Artesão da RD Congo recria figuras do presépio",
+      "url": "https://www.rtp.pt/noticias/mundo/com-folha-de-banana-artesao-da-rd-congo-recria-figuras-do-presepio_v1787735",
       "source": "RTP Notícias",
-      "publishedAt": "2026-12-24T22:40:48Z",
-      "description": "O Papa Leão XIV manifestou hoje o desejo de que a \"paz do Natal\" se espalhe por todo o mundo, durante a homilia da missa da véspera de Natal, celebrada na Basílica de São Pedro, no Vaticano.",
-      "image": "https://cdn-images.rtp.pt/icm/noticias/images/e6/e6a28274eb8c9698155229cb0410fee6?w=350&q=50&rect=0,42,1500,822&auto=format"
+      "publishedAt": "2026-12-25T14:34:49Z",
+      "description": "Em Bukavu, na República Democrática do Congo, um artesão transforma folhas de bananeira em presépios repletos de simbolismo que ornamentam muitas casas nesta época de Natal.",
+      "image": "https://cdn-images.rtp.pt/icm/images/96/96c3dab4af30590c60ac1a809ad9d737_N.jpg?"
     },
     {
-      "title": "Rei Felipe VI alerta para clima de confronto em Espanha e pede serenidade",
-      "url": "https://www.rtp.pt/noticias/mundo/rei-felipe-vi-alerta-para-clima-de-confronto-em-espanha-e-pede-serenidade_n1787676",
+      "title": "Urbi et Orbi. Papa lembra os esquecidos das guerras",
+      "url": "https://www.rtp.pt/noticias/mundo/urbi-et-orbi-papa-lembra-os-esquecidos-das-guerras_v1787727",
       "source": "RTP Notícias",
-      "publishedAt": "2026-12-24T22:13:43Z",
-      "description": "O Rei Felipe VI alertou hoje, na tradicional mensagem de Natal, para um \"clima de confronto\" e pediu serenidade em Espanha, quando a direita vai assumir o poder no país previsivelmente com o apoio da extrema-direita.",
-      "image": "https://cdn-images.rtp.pt/noticias/images/default_rtpnoticias.png?w=350&q=50&auto=format"
+      "publishedAt": "2026-12-25T13:49:49Z",
+      "description": "O Papa voltou a chamar a atenção do mundo para o sofrimento de milhões de vítimas da guerra, da fome e das crises humanitárias.",
+      "image": "https://cdn-images.rtp.pt/icm/images/ff/ff2c9983504f6daddff9582306015fbd_N.jpg?"
     },
     {
-      "title": "Trump diz que decide nas \"próximas semanas\" eventual intervenção militar em Cuba",
-      "url": "https://www.rtp.pt/noticias/mundo/trump-diz-que-decide-nas-proximas-semanas-eventual-intervencao-militar-em-cuba_n1787661",
+      "title": "Ucrânia, Palestina, Venezuela. O Natal entre guerras e desastres naturais",
+      "url": "https://www.rtp.pt/noticias/mundo/ucrania-palestina-venezuela-o-natal-entre-guerras-e-desastres-naturais_v1787726",
       "source": "RTP Notícias",
-      "publishedAt": "2026-12-24T21:29:19Z",
-      "description": "O Presidente dos Estados Unidos, Donald Trump, afirmou hoje que decidirá nas \"próximas semanas\" sobre a necessidade de uma intervenção militar em Cuba, num contexto de crescente tensão entre Washington e Havana.",
-      "image": "https://cdn-images.rtp.pt/noticias/images/default_rtpnoticias.png?w=350&q=50&auto=format"
+      "publishedAt": "2026-12-25T13:47:49Z",
+      "description": "Na Ucrânia, na Palestina ou na Venezuela, o Natal é celebrado a pensar nas vítimas de guerras e de desastres naturais.",
+      "image": "https://cdn-images.rtp.pt/icm/images/f9/f9a4142706d47bf0f46a101cf23453dc_N.jpg?"
     },
     {
-      "title": "Acolhimento no Catar. Crianças de Gaza tentam reconstruir vida",
-      "url": "https://www.rtp.pt/noticias/mundo/acolhimento-no-catar-criancas-de-gaza-tentam-reconstruir-vida_v1787674",
+      "title": "Guerra na Ucrânia. Quatro feridos em Zaporizhia na última madrugada",
+      "url": "https://www.rtp.pt/noticias/mundo/guerra-na-ucrania-quatro-feridos-em-zaporizhia-na-ultima-madrugada_v1787725",
       "source": "RTP Notícias",
-      "publishedAt": "2026-12-24T20:47:49Z",
-      "description": "Centenas de crianças palestinianas tentam reconstruir a vida no Catar, depois dos ataques israelitas à Faixa de Gaza. Muitas chegaram para tratamentos médicos urgentes e deixam histórias de sobrevivência e coragem que não cabem num só retrato.",
-      "image": "https://cdn-images.rtp.pt/icm/images/47/4753c71575ab7273f46ce7a3c34e2534_N.jpg?"
+      "publishedAt": "2026-12-25T13:45:49Z",
+      "description": "Moscovo diz que as forças ucranianas fizeram mais de três mil ataques, e Kiev contabiliza mais de quinhentos feitos pela Rússia. Rússia e Ucrânia acusam-se mutuamente de violar o primeiro cessar-fogo de 48 horas entre a Ucrânia e a Rússia.",
+      "image": "https://cdn-images.rtp.pt/icm/noticias/images/2d/2d6b27b3c2c0a17680c583ec8e90537f.jpg?w=350&q=50&auto=format"
+    },
+    {
+      "title": "Finlândia. Objeto abatido há dois dias era \"muito provavelmente\" um míssil de cruzeiro russo",
+      "url": "https://www.rtp.pt/noticias/mundo/finlandia-objeto-abatido-ha-dois-dias-era-muito-provavelmente-um-missil-de-cruzeiro-russo_n1787714",
+      "source": "RTP Notícias",
+      "publishedAt": "2026-12-25T11:54:34Z",
+      "description": "O presidente da Finlândia adiantou esta sexta-feira que o objeto voador não tripulado que entrou em espaço aéreo finlandês era, ao que tudo indica, um míssil de cruzeiro russo. Alexander Stubb adiantou, no entanto, que não há ainda evidências de que tenha sido \"um ato deliberado\".",
+      "image": "https://cdn-images.rtp.pt/icm/noticias/images/62/6296a5182e23378792cf23e80ae12750.JPG?w=350&q=50&auto=format"
     }
   ]
 }
