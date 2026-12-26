@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-26T03:02:55.650772Z",
+  "updatedAt": "2026-12-26T10:02:56.861656Z",
   "health": [
     {
       "title": "Natal no São Francisco Xavier. Utentes passam a quadra internados no hospital",
@@ -100,6 +100,46 @@
   ],
   "world": [
     {
+      "title": "Incêndio em lar de idosos provoca pelo menos 14 mortos no Brasil",
+      "url": "https://www.rtp.pt/noticias/mundo/incendio-em-lar-de-idosos-provoca-pelo-menos-14-mortos-no-brasil_n1787801",
+      "source": "RTP Notícias",
+      "publishedAt": "2026-12-26T09:39:20Z",
+      "description": "Um fogo num lar de idosos em Porto Belo, no Estado de Santa Catarina, no sul do Brasil, fez pelo menos 14 mortos e oito feridos.",
+      "image": "https://cdn-images.rtp.pt/icm/noticias/images/24/2494b06831c41a1531709cc2375a0833.jpg?w=350&q=50&auto=format"
+    },
+    {
+      "title": "Estados Unidos posicionam navio de guerra ao largo de Cuba, visto por cruzeiro turístico",
+      "url": "https://pt.euronews.com/2026/12/26/estados-unidos-posiciona-navio-de-guerra-ao-largo-de-cuba-visto-por-cruzeiro-turistico",
+      "source": "Euronews",
+      "publishedAt": "2026-12-26T09:22:47Z",
+      "description": "Aumenta a pressão sobre Cuba: um navio de guerra norte-americano está a poucos quilómetros da ilha. Testemunhas identificam o USS Hershel “Woody” Williams.",
+      "image": "https://images.euronews.com/articles/stories/10/04/88/01/1200x675_cmsv2_9d6cb417-8deb-577c-aaea-a6ae32d2d4fe-10048801.jpg"
+    },
+    {
+      "title": "Rússia lança mísseis balísticos sobre Kiev após fim da trégua de Natal",
+      "url": "https://pt.euronews.com/2026/12/26/russia-lanca-misseis-balisticos-sobre-kiev-apos-fim-da-tregua-de-natal",
+      "source": "Euronews",
+      "publishedAt": "2026-12-26T08:31:45Z",
+      "description": "O cessar-fogo de Natal de 48 horas, iniciado tarde na quarta-feira, reduziu claramente os ataques em grande escala, embora ambos os lados se acusassem de violações.",
+      "image": "https://images.euronews.com/articles/stories/10/04/87/95/1200x675_cmsv2_1d101c8e-9235-5375-aa88-d189ec881d0e-10048795.jpg"
+    },
+    {
+      "title": "Finlândia aponta suspeita violação do espaço aéreo por avião militar russo",
+      "url": "https://pt.euronews.com/2026/12/26/finlandia-aponta-suspeita-violacao-do-espaco-aereo-por-aviao-militar-russo",
+      "source": "Euronews",
+      "publishedAt": "2026-12-26T08:24:54Z",
+      "description": "O Ministério da Defesa da Finlândia informou que um avião foi monitorizado sobre o Golfo da Finlândia, perto da cidade meridional de Porvoo.",
+      "image": "https://images.euronews.com/articles/stories/10/04/88/04/1200x675_cmsv2_846da1ff-7d7c-53c8-9d66-827cf162cf08-10048804.jpg"
+    },
+    {
+      "title": "Notícias do dia | 26 de dezembro 2026 - Manhã",
+      "url": "https://pt.euronews.com/video/2026/12/26/noticias-do-dia-26-de-dezembro-2026-manha",
+      "source": "Euronews",
+      "publishedAt": "2026-12-26T06:00:20Z",
+      "description": "Fique a par das notícias mais importantes de toda a Europa e não só, a 26 de dezembro de 2026 - últimas notícias, notícias de última hora, mundo, negócios, entretenimento, política, cultura, viagens.",
+      "image": "https://images.euronews.com/articles/stories/10/04/85/36/1200x675_cmsv2_1579a1c8-c971-543b-9c15-5622382b6706-10048536.jpg"
+    },
+    {
       "title": "Nova violação. Avião militar russo suspeito de sobrevoar espaço aéreo da Finlândia no Natal",
       "url": "https://www.rtp.pt/noticias/mundo/nova-violacao-aviao-militar-russo-suspeito-de-sobrevoar-espaco-aereo-da-finlandia-no-natal_n1787767",
       "source": "RTP Notícias",
@@ -109,7 +149,7 @@
     },
     {
       "title": "Explosões e alerta de mísseis em Kiev pouco depois do fim da trégua de Natal",
-      "url": "https://www.rtp.pt/noticias/guerra-na-ucrania/explosoes-e-alerta-de-misseis-em-kiev-pouco-depois-do-fim-da-tregua-de-natal_n1787766",
+      "url": "https://www.rtp.pt/noticias/mundo/explosoes-e-alerta-de-misseis-em-kiev-pouco-depois-do-fim-da-tregua-de-natal_n1787766",
       "source": "RTP Notícias",
       "publishedAt": "2026-12-25T22:49:08Z",
       "description": "Explosões foram ouvidas esta noite em Kiev após um alerta de mísseis russos, constataram os jornalistas da France-Presse na capital ucraniana, pouco mais de uma hora depois do fim do cessar-fogo de Natal entre a Rússia e a Ucrânia.",
@@ -140,14 +180,6 @@
       "image": "https://cdn-images.rtp.pt/icm/images/1f/1f757ad5f1e9df801fc1a86d6701953c_N.jpg?"
     },
     {
-      "title": "Irão ameaça investimentos dos EUA",
-      "url": "https://www.rtp.pt/noticias/mundo/irao-ameaca-investimentos-dos-eua_v1787760",
-      "source": "RTP Notícias",
-      "publishedAt": "2026-12-25T21:32:50Z",
-      "description": "O Irão ameaça todos os investimentos norte-americanos no Médio Oriente e avisa que os cidadãos dos Estados Unidos podem pagar um preço alto se forem retomadas as hostilidades.",
-      "image": "https://cdn-images.rtp.pt/icm/images/ea/eabba4716d2b32835223c4fba399124b_N.jpg?"
-    },
-    {
       "title": "Lei agrícola dos EUA gera tensão com a Europa e ameaça a proteção de produtos tradicionais",
       "url": "https://pt.euronews.com/2026/12/25/lei-agricola-dos-eua-gera-tensao-com-a-europa-e-ameaca-a-protecao-de-produtos-tradicionais",
       "source": "Euronews",
@@ -162,38 +194,6 @@
       "publishedAt": "2026-12-25T20:39:14Z",
       "description": "Tiros foram disparados em plena rua em Villejuif na sexta-feira, 25 de dezembro. Três pessoas estão a ser procuradas pelas autoridades.",
       "image": "https://images.euronews.com/articles/stories/10/04/85/05/1200x675_cmsv2_5d1946c4-f641-535d-aebd-91818a786da7-10048505.jpg"
-    },
-    {
-      "title": "Alpes da Baviera sob elevado risco de avalanches durante as férias de Natal",
-      "url": "https://pt.euronews.com/2026/12/25/alpes-da-baviera-sob-elevado-risco-de-avalanches-durante-as-ferias-de-natal",
-      "source": "Euronews",
-      "publishedAt": "2026-12-25T20:35:01Z",
-      "description": "Mais de um metro de neve fresca, rajadas de vento fortes e o segundo nível mais elevado de alerta de avalanches: em grande parte dos Alpes, o Natal faz‑se sob condições perigosas. Algumas estradas já foram cortadas e a melhoria do tempo no fim de semana não traz alívio.",
-      "image": "https://images.euronews.com/articles/stories/10/04/85/35/1200x675_cmsv2_cb8b46cd-f202-5412-8684-abbe81bd39af-10048535.jpg"
-    },
-    {
-      "title": "Partidos pró-reunificação de Chipre chegam a acordo para formar novo \"governo\" nos territórios ocupados",
-      "url": "https://pt.euronews.com/2026/12/25/partidos-pro-reunificacao-de-chipre-chegam-a-acordo-para-formar-novo-governo-nos-territori",
-      "source": "Euronews",
-      "publishedAt": "2026-12-25T20:17:16Z",
-      "description": "Os partidos da centro-esquerda que apoiam o novo líder turco-cipriota Tufan Erhürman nas zonas ocupadas chegam a acordo para formar um novo \"governo\".",
-      "image": "https://images.euronews.com/articles/stories/10/04/85/85/1200x675_cmsv2_7067d78d-4996-59e4-a65b-1742318b48b7-10048585.jpg"
-    },
-    {
-      "title": "Aldeia de Fuentes Claras procura gestor para bar municipal por 600 euros anuais",
-      "url": "https://pt.euronews.com/2026/12/25/aldeia-de-fuentes-claras-procura-gestor-para-bar-municipal-por-600-euros-anuais",
-      "source": "Euronews",
-      "publishedAt": "2026-12-25T20:08:53Z",
-      "description": "Fuentes Claras, uma localidade com pouco mais de 400 habitantes no interior do país, colocou a concurso a gestão do seu gastrobar municipal, com uma renda mensal mínima de 50 euros por mês.",
-      "image": "https://images.euronews.com/articles/stories/10/04/83/94/1200x675_cmsv2_c0b09186-c226-5a2e-aac2-3d05c33205a5-10048394.jpg"
-    },
-    {
-      "title": "Alemanha: nadadores de gelo em Berlim mantêm mergulho natalício a 3,5 ºC",
-      "url": "https://pt.euronews.com/video/2026/12/25/alemanha-nadadores-de-gelo-em-berlim-mantem-mergulho-natalicio-a-35-c",
-      "source": "Euronews",
-      "publishedAt": "2026-12-25T19:37:24Z",
-      "description": "No lago Orankesee, em Berlim, o clube “Seals” mantém a tradição do mergulho gelado de Natal, com um médico de 90 anos e estreantes a enfrentar água a 3,5 ºC",
-      "image": "https://images.euronews.com/articles/stories/10/04/83/77/1200x675_cmsv2_2679ffa9-a236-5f6f-8f44-f02c3ce0875e-10048377.jpg"
     }
   ]
 }
