@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-27T00:51:17.979572Z",
+  "updatedAt": "2026-12-27T07:17:23.349140Z",
   "health": [
     {
       "title": "Hospital Amadora-Sintra. Doentes urgentes chegam a esperar 6 horas",
@@ -100,6 +100,30 @@
   ],
   "world": [
     {
+      "title": "Nostradamus terá previsto incêndios, crise financeira e abalos políticos para 2027",
+      "url": "https://pt.euronews.com/2026/12/27/nostradamus-tera-previsto-incendios-crise-financeira-e-abalos-politicos-para-2027",
+      "source": "Euronews",
+      "publishedAt": "2026-12-27T06:58:40Z",
+      "description": "Paisagens em chamas, uma crise global da dívida, lutas de poder político e um tesouro secular sob uma maldição mortal: segundo interpretações recentes de Nostradamus, 2027 pode tornar‑se um ano de mudanças dramáticas.",
+      "image": "https://images.euronews.com/articles/stories/10/04/88/70/1200x675_cmsv2_79bcbf1b-68c4-5ac2-b3f2-f7cc1d7d3856-10048870.jpg"
+    },
+    {
+      "title": "Cazaquistão avança com projeto do Data Center Valley de 1 GW entre alertas energéticos e ambientais",
+      "url": "https://pt.euronews.com/2026/12/27/cazaquistao-avanca-com-projeto-do-data-center-valley-de-1-gw-entre-alertas-energeticos-e-a",
+      "source": "Euronews",
+      "publishedAt": "2026-12-27T06:15:19Z",
+      "description": "O Cazaquistão planeia construir em Ekibastuz, principal polo termoelétrico do país, o maior campus de centros de dados da Ásia Central. O projeto promete eletricidade barata e receitas de exportação de milhares de milhões.",
+      "image": "https://images.euronews.com/articles/stories/10/02/85/54/1200x675_cmsv2_ac229363-a881-5be8-9668-851a25dfec88-10028554.jpg"
+    },
+    {
+      "title": "Notícias do dia | 27 de dezembro 2026 - Manhã",
+      "url": "https://pt.euronews.com/video/2026/12/27/noticias-do-dia-27-de-dezembro-2026-manha",
+      "source": "Euronews",
+      "publishedAt": "2026-12-27T06:00:19Z",
+      "description": "Fique a par das notícias mais importantes de toda a Europa e não só, a 27 de dezembro de 2026 - últimas notícias, notícias de última hora, mundo, negócios, entretenimento, política, cultura, viagens.",
+      "image": "https://images.euronews.com/articles/stories/10/04/92/56/1200x675_cmsv2_c7c480b3-fe28-53a1-9dea-736ae1370c71-10049256.jpg"
+    },
+    {
       "title": "Netanyahu encoraja protestos e manifestantes geram confrontos violentos com forças policiais",
       "url": "https://www.rtp.pt/noticias/mundo/netanyahu-encoraja-protestos-e-manifestantes-geram-confrontos-violentos-com-forcas-policiais_n1787868",
       "source": "RTP Notícias",
@@ -170,30 +194,6 @@
       "publishedAt": "2026-12-26T15:50:35Z",
       "description": "O partido do presidente cessante Aleksandar Vučić ficou fora da corrida presidencial, invocando “terror revolucionário” em plena vaga de detenções e de investigações por corrupção que visam os seus membros.",
       "image": "https://images.euronews.com/articles/stories/10/04/89/12/1200x675_cmsv2_78a0f7f6-b056-59c1-a336-6058660e3243-10048912.jpg"
-    },
-    {
-      "title": "Equador enfrenta inundações e deslizamentos que causam pelo menos 17 mortos",
-      "url": "https://pt.euronews.com/2026/12/26/equador-enfrenta-inundacoes-e-deslizamentos-que-causam-pelo-menos-17-mortos",
-      "source": "Euronews",
-      "publishedAt": "2026-12-26T15:12:25Z",
-      "description": "As chuvas levam à suspensão das operações na maior refinaria do país. O Peru e o Paraguai também sofrem graves inundações.",
-      "image": "https://images.euronews.com/articles/stories/10/04/53/37/1200x675_cmsv2_6f89d13f-d842-5456-b056-f38bf34fc73d-10045337.jpg"
-    },
-    {
-      "title": "Chade: ataque do Boko Haram mata 56 soldados e fere 145 na região do Lago Chade",
-      "url": "https://pt.euronews.com/2026/12/26/chade-ataque-do-boko-haram-mata-56-soldados-e-fere-145-na-regiao-do-lago-chade",
-      "source": "Euronews",
-      "publishedAt": "2026-12-26T13:59:18Z",
-      "description": "Mais de 200 combatentes do Boko Haram foram mortos no confronto, incluindo quatro oficiais superiores, e dezenas ficaram feridos.",
-      "image": "https://images.euronews.com/articles/stories/10/04/89/81/1200x675_cmsv2_9d6fd03d-84b9-5930-a6e0-f0673eb0399d-10048981.jpg"
-    },
-    {
-      "title": "\"Inferno do Dia de Natal\": Incêndio em lar de idosos mata 14 pessoas no Brasil",
-      "url": "https://pt.euronews.com/2026/12/26/inferno-do-dia-de-natal-incendio-em-lar-de-idosos-mata-14-pessoas-no-brasil",
-      "source": "Euronews",
-      "publishedAt": "2026-12-26T13:52:13Z",
-      "description": "O incêndio no lar Lírios do Campo, na cidade de Porto Belo (Santa Catarina) matou pelo menos 14 pessoas. Governo estadual prometeu investigar e apurar responsabilidades.",
-      "image": "https://images.euronews.com/articles/stories/10/04/90/65/1200x675_cmsv2_20f1d818-fbf6-54d1-880c-a087bcf6e943-10049065.jpg"
     }
   ]
 }
