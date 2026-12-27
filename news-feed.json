@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-27T15:21:57.731607Z",
+  "updatedAt": "2026-12-27T20:40:58.871435Z",
   "health": [
     {
       "title": "Urgências. Hospitais Santa Maria e Cascais têm os maiores tempos de espera",
@@ -10,68 +10,44 @@
       "image": "https://cdn-images.rtp.pt/icm/noticias/images/bb/bb143f4a39211969895f73e845e07170.jpg?w=350&q=50&auto=format"
     },
     {
-      "title": "Bloco de Esquerda interroga Ministério da Saúde sobre atrasos salariais no IPO do Porto",
-      "url": "https://healthnews.pt/2026/12/27/bloco-de-esquerda-interroga-ministerio-da-saude-sobre-atrasos-salariais-no-ipo-do-porto/",
-      "source": "HealthNews",
-      "publishedAt": "2026-12-27T07:19:40Z",
-      "description": "O Bloco de Esquerda questionou o Ministério da Saúde sobre alegadas falhas de pagamento de trabalho suplementar, retroativos de progressões e retenções indevidas do IRS no Instituto Português de Oncologia (IPO) Porto",
-      "image": ""
+      "title": "09h Muito urgentes esperam mais de dez horas no Hospital de Sta Maria",
+      "url": "https://www.rtp.pt/noticias/noticiario-antena1/09h-muito-urgentes-esperam-mais-de-dez-horas-no-hospital-de-sta-maria_a1_1787893",
+      "source": "RTP Notícias",
+      "publishedAt": "2026-12-27T09:24:03Z",
+      "description": "Notícia de RTP Notícias. Consulte o artigo na fonte original.",
+      "image": "https://cdn-images.rtp.pt/noticias/images/antena1_default.png?w=350&q=50&auto=format"
     },
     {
-      "title": "Ébola no Congo: surto mais rápido de sempre faz mais de 7.000 mortos",
-      "url": "https://healthnews.pt/2026/12/27/ebola-no-congo-surto-mais-rapido-de-sempre-faz-mais-de-7-000-mortos/",
-      "source": "HealthNews",
-      "publishedAt": "2026-12-27T07:18:01Z",
-      "description": "O surto de Ébola que assola o nordeste do país já provocou 7.021 mortes entre 13.946 casos confirmados, segundo o Ministério da Saúde congolês. As autoridades classificam-no como a propagação mais rápida de que há registo, num contexto agravado pela violência armada na região",
-      "image": ""
+      "title": "07h Urgências do Hospital de Sintra com tempo médio de espera superior a 14 horas",
+      "url": "https://www.rtp.pt/noticias/noticiario-antena1/07h-urgencias-do-hospital-de-sintra-com-tempo-medio-de-espera-superior-a-14-horas_a1_1787890",
+      "source": "RTP Notícias",
+      "publishedAt": "2026-12-27T07:14:01Z",
+      "description": "Notícia de RTP Notícias. Consulte o artigo na fonte original.",
+      "image": "https://cdn-images.rtp.pt/noticias/images/antena1_default.png?w=350&q=50&auto=format"
     },
     {
-      "title": "Quando a IA entra na dança do pensamento: parceiros cognitivos e os caminhos invisíveis da memória",
-      "url": "https://healthnews.pt/2026/12/27/quando-a-ia-entra-na-danca-do-pensamento-parceiros-cognitivos-e-os-caminhos-invisiveis-da-memoria/",
-      "source": "HealthNews",
-      "publishedAt": "2026-12-27T07:17:56Z",
-      "description": "Um estudo publicado na Proceedings of the National Academy of Sciences revela que modelos de linguagem de grande escala conseguem antecipar o percurso mental de uma pessoa melhor do que outros humanos — e que, em colaboração, alteram a forma como exploramos a memória semântica, abrindo caminho para \"próteses cognitivas\" e novas formas de sinergia entre inteligências diversas",
-      "image": ""
+      "title": "03h Urgências. Mais de seis horas de espera no Amadora-Sintra para primeira observação",
+      "url": "https://www.rtp.pt/noticias/noticiario-antena1/03h-urgencias-mais-de-seis-horas-de-espera-no-amadora-sintra-para-primeira-observacao_a1_1787878",
+      "source": "RTP Notícias",
+      "publishedAt": "2026-12-27T03:33:02Z",
+      "description": "Notícia de RTP Notícias. Consulte o artigo na fonte original.",
+      "image": "https://cdn-images.rtp.pt/noticias/images/antena1_default.png?w=350&q=50&auto=format"
     },
     {
-      "title": "Cientista que viu pacientes temerem a agulha investiga fármaco contra a depressão",
-      "url": "https://healthnews.pt/2026/12/27/cientista-que-viu-pacientes-temerem-a-agulha-investiga-farmaco-contra-a-depressao/",
-      "source": "HealthNews",
-      "publishedAt": "2026-12-27T07:16:24Z",
-      "description": "Formado no Paquistão, em Guangzhou e em Hong Kong, Muhammad Asim investiga em Stanford como a psilocibina pode devolver a motivação perdida. O seu percurso levou-o ao desenvolvimento pré-clínico do GK001, candidato a tratamento da depressão já liberado para ensaios clínicos nos EUA e na China",
-      "image": ""
+      "title": "23h Tempo de espera na urgência do Hospital Amadora-Sintra chega às 10 horas",
+      "url": "https://www.rtp.pt/noticias/noticiario-antena1/23h-tempo-de-espera-na-urgencia-do-hospital-amadora-sintra-chega-as-10-horas_a1_1787870",
+      "source": "RTP Notícias",
+      "publishedAt": "2026-12-27T00:00:04Z",
+      "description": "Notícia de RTP Notícias. Consulte o artigo na fonte original.",
+      "image": "https://cdn-images.rtp.pt/noticias/images/antena1_default.png?w=350&q=50&auto=format"
     },
     {
-      "title": "Chocolate sob ameaça: genes selvagens da Amazónia podem salvar o cacau",
-      "url": "https://healthnews.pt/2026/12/27/chocolate-sob-ameaca-genes-selvagens-da-amazonia-podem-salvar-o-cacau/",
-      "source": "HealthNews",
-      "publishedAt": "2026-12-27T07:15:27Z",
-      "description": "Cacau cultivado nos trópicos enfrenta clima instável e doenças persistentes. Investigadores da Universidade de Göttingen identificaram variação genética em árvores selvagens da Amazónia capaz de reforçar a resiliência das plantações. Estudo publicado no European Journal of Forest Research.",
-      "image": ""
-    },
-    {
-      "title": "Abuso na infância ligado a artrite décadas depois, revela estudo canadiano",
-      "url": "https://healthnews.pt/2026/12/27/abuso-na-infancia-ligado-a-artrite-decadas-depois-revela-estudo-canadiano/",
-      "source": "HealthNews",
-      "publishedAt": "2026-12-27T07:14:44Z",
-      "description": "Adultos que sofreram abuso sexual na infância têm mais do dobro da prevalência de artrite face a quem não viveu essas experiências, indica investigação da Universidade de Toronto. Violência física também surge associada à doença, mesmo após controlo de fatores como tabagismo, rendimento e saúde mental",
-      "image": ""
-    },
-    {
-      "title": "Ressonância de modelos preditivos não basta para deixar a IA tocar em amostras",
-      "url": "https://healthnews.pt/2026/12/27/ressonancia-de-modelos-preditivos-nao-basta-para-deixar-a-ia-tocar-em-amostras/",
-      "source": "HealthNews",
-      "publishedAt": "2026-12-27T07:13:31Z",
-      "description": "Revisão da LabMed Discovery, assinada por Damien Gruson, do Saint-Luc e da UCLouvain, Bruxelas, defende que a inteligência artificial agêntica só chegue a resultados, amostras e registos laboratoriais depois de evidência independente, validação multicêntrica e orçamento recorrente para um plano manual de recurso",
-      "image": ""
-    },
-    {
-      "title": "Quando um valor “normal” esconde um sinal de alarme",
-      "url": "https://healthnews.pt/2026/12/27/quando-um-valor-normal-esconde-um-sinal-de-alarme/",
-      "source": "HealthNews",
-      "publishedAt": "2026-12-27T07:12:38Z",
-      "description": "A albumina sérica de 37 g/L parece irrelevante face ao intervalo habitual de 35 a 50 g/L. Mas, num doente que media 44 g/L dois anos antes, representa uma queda de quase 16% — precisamente o tipo de alteração que os relatórios de rotina deixam passar, sustentam Oswald Sonntag e Giuseppe Lippi num artigo de opinião publicado na LabMed Discovery",
-      "image": ""
+      "title": "22h Urgências hospitalares, os tempos de espera são elevados",
+      "url": "https://www.rtp.pt/noticias/noticiario-antena1/22h-urgencias-hospitalares-os-tempos-de-espera-sao-elevados_a1_1787866",
+      "source": "RTP Notícias",
+      "publishedAt": "2026-12-26T22:25:02Z",
+      "description": "Notícia de RTP Notícias. Consulte o artigo na fonte original.",
+      "image": "https://cdn-images.rtp.pt/noticias/images/antena1_default.png?w=350&q=50&auto=format"
     },
     {
       "title": "Hospital Amadora-Sintra. Doentes urgentes chegam a esperar 6 horas",
@@ -96,9 +72,97 @@
       "publishedAt": "2026-12-26T14:24:49Z",
       "description": "Há dois anos que os medicamentos só dispensados em hospitais passaram a chegar aos doentes nas farmácias e nos centros de saúde.",
       "image": "https://cdn-images.rtp.pt/icm/images/0f/0f07444eb50ecceac9dde94b3b8f8aee_N.jpg?"
+    },
+    {
+      "title": "Pressão nas urgências. Mais doentes graves estão a esperar mais tempo",
+      "url": "https://www.rtp.pt/noticias/pais/pressao-nas-urgencias-mais-doentes-graves-estao-a-esperar-mais-tempo_v1787811",
+      "source": "RTP Notícias",
+      "publishedAt": "2026-12-26T13:24:49Z",
+      "description": "Durante a manhã de sábado, no Amadora-Sintra, o tempo para primeira observação de 12 doentes muito urgentes passava as seis horas. Estes doentes devem ser vistos em 10 minutos",
+      "image": "https://cdn-images.rtp.pt/icm/noticias/images/ba/ba6db17d89c61a8375f6b54f20922b44.JPEG?w=350&q=50&auto=format"
+    },
+    {
+      "title": "Natal no São Francisco Xavier. Utentes passam a quadra internados no hospital",
+      "url": "https://www.rtp.pt/noticias/pais/natal-no-sao-francisco-xavier-utentes-passam-a-quadra-internados-no-hospital_v1787723",
+      "source": "RTP Notícias",
+      "publishedAt": "2026-12-25T13:40:49Z",
+      "description": "A noite de Natal é também de trabalho para muitos profissionais de saúde.",
+      "image": "https://cdn-images.rtp.pt/icm/noticias/images/1e/1ec05285361473edb4ab6665a2ffeb86.jpg?w=350&q=50&auto=format"
+    },
+    {
+      "title": "Cinco urgências de ginecologia e obstetrícia encerradas no dia de Natal",
+      "url": "https://www.rtp.pt/noticias/pais/cinco-urgencias-de-ginecologia-e-obstetricia-encerradas-no-dia-de-natal_n1787707",
+      "source": "RTP Notícias",
+      "publishedAt": "2026-12-25T09:24:54Z",
+      "description": "De acordo com a informação disponível na página do Serviço Nacional de Saúde, estão encerradas as urgências de ginecologia e obstetrícia de Portimão, Portalegre, Santarém, Abrantes e Caldas da Rainha.",
+      "image": "https://cdn-images.rtp.pt/icm/noticias/images/74/74b5fdc8f4b82fa4314e418fcce95fde.jpg?w=350&q=50&auto=format"
     }
   ],
   "world": [
+    {
+      "title": "Pressão a Cuba. Concentradas na Florida unidades militares dos EUA que intervieram na Venezuela",
+      "url": "https://www.rtp.pt/noticias/mundo/pressao-a-cuba-concentradas-na-florida-unidades-militares-dos-eua-que-intervieram-na-venezuela_n1787937",
+      "source": "RTP Notícias",
+      "publishedAt": "2026-12-27T20:32:09Z",
+      "description": "As forças armadas dos Estados Unidos continuam a concentrar pessoal militar no estado da Florida, próximo de Cuba, incluindo unidades que participaram há quase um ano na operação militar que capturou o presidente venezuelano Nicolás Maduro, segundo a EuropaPress.",
+      "image": "https://cdn-images.rtp.pt/icm/noticias/images/33/332dd85f6bf864fe1ea844f0fc4d4557?w=350&q=50&rect=0,155,1500,822&auto=format"
+    },
+    {
+      "title": "Explosivos e munições da Segunda Guerra Mundial encontrados em garagens levam a evacuações na Polónia",
+      "url": "https://pt.euronews.com/2026/12/27/explosivos-e-municoes-da-segunda-guerra-mundial-encontrados-em-garagens-levam-a-evacuacoes",
+      "source": "Euronews",
+      "publishedAt": "2026-12-27T19:59:01Z",
+      "description": "Foram descobertos projéteis e explosivos da Segunda Guerra Mundial, com um peso que chegava a uma tonelada, em três garagens em Toruń, uma cidade no norte da Polónia. Pelo menos 50 residentes tiveram de ser retirados.",
+      "image": "https://images.euronews.com/articles/stories/10/04/97/76/1200x675_cmsv2_f2dafca2-c58c-5881-91a6-7db71dd9ed18-10049776.jpg"
+    },
+    {
+      "title": "Ébola: República Democrática do Congo regista mais de sete mil mortos em quase 14 mil casos",
+      "url": "https://pt.euronews.com/2026/12/27/ebola-republica-democratica-do-congo-regista-mais-de-sete-mil-mortos-em-quase-14-mil-casos",
+      "source": "Euronews",
+      "publishedAt": "2026-12-27T18:45:09Z",
+      "description": "A epidemia é a mais mortífera da história do país, com os conflitos e a insegurança a complicarem os esforços para conter o vírus na região leste.",
+      "image": "https://images.euronews.com/articles/stories/10/04/97/90/1200x675_cmsv2_97c99fa8-3c2a-5e11-9ca6-fe3c6b7dc58a-10049790.jpg"
+    },
+    {
+      "title": "Gadi Eisenkot promete \"postura firme\" após noite de protestos violentos",
+      "url": "https://pt.euronews.com/2026/12/27/gadi-eisenkot-promete-postura-firme-apos-noite-de-protestos-violentos",
+      "source": "Euronews",
+      "publishedAt": "2026-12-27T18:41:38Z",
+      "description": "O primeiro-ministro israelita prometeu, no domingo, uma \"postura firme\" contra os manifestantes violentos. A noite de protestos antigovernamentais terminou com mais de 100 detidos e dezenas de feridos, incluindo 20 menores.",
+      "image": "https://images.euronews.com/articles/stories/10/04/95/23/1200x675_cmsv2_9af936b6-58b5-509b-9bff-2f7c335330f3-10049523.jpg"
+    },
+    {
+      "title": "Na Grécia compensa ir ao supermercado à sexta-feira: preços variam consoante dia da semana",
+      "url": "https://pt.euronews.com/2026/12/27/na-grecia-compensa-ir-ao-supermercado-a-sexta-feira-precos-variam-consoante-dia-da-semana",
+      "source": "Euronews",
+      "publishedAt": "2026-12-27T18:11:00Z",
+      "description": "A análise dos dados de uma plataforma comparativa de preços revela diferenças assinaláveis nos mesmos produtos, na mesma cadeia de supermercados, conforme o dia da semana.",
+      "image": "https://images.euronews.com/articles/stories/10/04/95/67/1200x675_cmsv2_31dad19d-b388-578d-be06-892b8069f913-10049567.jpg"
+    },
+    {
+      "title": "Finlândia confirma violação do espaço aéreo por míssil de cruzeiro russo",
+      "url": "https://www.rtp.pt/noticias/mundo/finlandia-confirma-violacao-do-espaco-aereo-por-missil-de-cruzeiro-russo_n1787930",
+      "source": "RTP Notícias",
+      "publishedAt": "2026-12-27T17:29:20Z",
+      "description": "Após a primeira suspeita de violação do espaço aéreo, na quarta-feira, as autoridades finlandesas deram início às investigações. Este domingo confirmaram tratar-se de um míssil de cruzeiro russo Kh-101.",
+      "image": "https://cdn-images.rtp.pt/icm/noticias/images/d6/d6a52e5764eea301ce062ff54fd04bb4?w=350&q=50&rect=0,76,1500,822&auto=format"
+    },
+    {
+      "title": "Cuba preparada para enfrentar possível agressão militar dos Estados Unidos, afirma Díaz-Canel",
+      "url": "https://pt.euronews.com/2026/12/27/cuba-preparada-para-enfrentar-possivel-agressao-militar-dos-estados-unidos-afirma-diaz-can",
+      "source": "Euronews",
+      "publishedAt": "2026-12-27T17:07:00Z",
+      "description": "Líder cubano reage ao aumento da pressão de Washington e a notícias sobre possíveis planos de intervenção militar. A chegada de pelo menos 22 aviões-cisterna à Florida e recentes manobras militares dos EUA agravam a tensão entre os dois países.",
+      "image": "https://images.euronews.com/articles/stories/10/04/95/49/1200x675_cmsv2_805c7da9-2bd0-5bee-9a16-0938ddb81ce0-10049549.jpg"
+    },
+    {
+      "title": "Notícias do dia | 27 de dezembro 2026 - Noite",
+      "url": "https://pt.euronews.com/video/2026/12/27/noticias-do-dia-27-de-dezembro-2026-noite",
+      "source": "Euronews",
+      "publishedAt": "2026-12-27T17:00:35Z",
+      "description": "Fique a par das notícias mais importantes de toda a Europa e não só, a 27 de dezembro de 2026 - últimas notícias, notícias de última hora, mundo, negócios, entretenimento, política, cultura, viagens.",
+      "image": "https://images.euronews.com/articles/stories/10/04/98/35/1200x675_cmsv2_30873081-a75e-56e7-bf4d-a995a6491c26-10049835.jpg"
+    },
     {
       "title": "Brasil. Autoridades investigam causas do incêndio em lar de idosos",
       "url": "https://www.rtp.pt/noticias/mundo/brasil-autoridades-investigam-causas-do-incendio-em-lar-de-idosos_v1787915",
@@ -116,14 +180,6 @@
       "image": "https://cdn-images.rtp.pt/icm/noticias/images/ed/ed5693b0bc74dfae0f143c5e41cabce7.jpg?w=350&q=50&auto=format"
     },
     {
-      "title": "Sérvios elegem próximo presidente com Lista dos Estudantes a querer consolidar vitória",
-      "url": "https://pt.euronews.com/2026/12/27/servios-elegem-proximo-presidente-com-lista-dos-estudantes-a-querer-consolidar-vitoria",
-      "source": "Euronews",
-      "publishedAt": "2026-12-27T12:07:22Z",
-      "description": "A votação ocorre duas semanas depois de uma explosão mortal numa fábrica de explosivos ter matado pelo menos 20 pessoas e ferido mais de 1700 outras e após as legislativas que deram vitória à Lista dos Estudantes sobre o partido do ex-presidente Vučić .",
-      "image": "https://images.euronews.com/articles/stories/10/04/95/65/1200x675_cmsv2_1ef79b2c-f562-556a-a933-30e4cc32597f-10049565.jpg"
-    },
-    {
       "title": "Mais de 50 mil pessoas retiradas e 28 mortos devido a inundações no Paraguai",
       "url": "https://www.rtp.pt/noticias/mundo/mais-de-50-mil-pessoas-retiradas-e-28-mortos-devido-a-inundacoes-no-paraguai_n1787886",
       "source": "RTP Notícias",
@@ -132,68 +188,12 @@
       "image": "https://cdn-images.rtp.pt/icm/noticias/images/79/796de1749d81d4a13aefb037f253de21.jpg?w=350&q=50&auto=format"
     },
     {
-      "title": "Notícias do dia | 27 de dezembro 2026 - Tarde",
-      "url": "https://pt.euronews.com/video/2026/12/27/noticias-do-dia-27-de-dezembro-2026-tarde",
-      "source": "Euronews",
-      "publishedAt": "2026-12-27T11:00:08Z",
-      "description": "Fique a par das notícias mais importantes de toda a Europa e não só, a 27 de dezembro de 2026 - últimas notícias, notícias de última hora, mundo, negócios, entretenimento, política, cultura, viagens.",
-      "image": "https://images.euronews.com/articles/stories/10/04/92/56/1200x675_cmsv2_c7c480b3-fe28-53a1-9dea-736ae1370c71-10049256.jpg"
-    },
-    {
-      "title": "Polónia investiga queda de suspeito drone russo sem riscos detectados",
-      "url": "https://pt.euronews.com/2026/12/27/polonia-investiga-queda-de-suspeito-drone-russo-sem-riscos-detectados",
-      "source": "Euronews",
-      "publishedAt": "2026-12-27T10:30:10Z",
-      "description": "Na noite de 26 de dezembro, um drone russo violou o espaço aéreo polaco e caiu em Miętkie-Kolonia, na voivodia de Lublin, no sudeste do país. Na manhã de domingo, a procuradoria divulgou novas informações.",
-      "image": "https://images.euronews.com/articles/stories/10/04/94/83/1200x675_cmsv2_db684c9e-53df-522a-bd71-c15ccdeaff32-10049483.jpg"
-    },
-    {
       "title": "Hezbollah confirma morte de chefe militar em ataque israelita",
       "url": "https://www.rtp.pt/noticias/mundo/hezbollah-confirma-morte-de-chefe-militar-em-ataque-israelita_n1787885",
       "source": "RTP Notícias",
       "publishedAt": "2026-12-27T09:55:17Z",
       "description": "O Hezbollah confirmou este domingo a morte do chefe militar do movimento xiita pró-iraniano, Bilal Abu Issa, num ataque israelita a sul de Beirute.",
       "image": "https://cdn-images.rtp.pt/icm/noticias/images/ed/ed5693b0bc74dfae0f143c5e41cabce7.jpg?w=350&q=50&auto=format"
-    },
-    {
-      "title": "Israel. Mais de 30 polícias feridos e 100 manifestantes detidos em protesto pró-Netanyahu",
-      "url": "https://www.rtp.pt/noticias/mundo/israel-mais-de-30-policias-feridos-e-100-manifestantes-detidos-em-protesto-pro-netanyahu_n1787894",
-      "source": "RTP Notícias",
-      "publishedAt": "2026-12-27T09:24:13Z",
-      "description": "Pelo menos 31 polícias ficaram feridos este sábado nos protestos de apoio ao antigo primeiro-ministro de Israel, Benjamin Netanyahu. Cerca de 100 pessoas foram detidas. O atual chefe de Governo, Gadi Eisenkot, garantiu que irá assegurar o direito à manifestação, mas prometeu reprimir atos de violência.",
-      "image": "https://cdn-images.rtp.pt/icm/noticias/images/52/523ae21ab37fa0f989bc66dd20cc336d.JPG?w=350&q=50&auto=format"
-    },
-    {
-      "title": "Bolívia e Paraguai: El Niño causa 13 mortos e obriga à evacuação de uma localidade",
-      "url": "https://pt.euronews.com/2026/12/27/bolivia-e-paraguai-el-nino-causa-13-mortos-e-obriga-a-evacuacao-de-uma-localidade",
-      "source": "Euronews",
-      "publishedAt": "2026-12-27T08:57:51Z",
-      "description": "Fenómeno climático provoca mais de 200 mortos na América Latina e milhares de deslocados, com impactos que vão de chuvas torrenciais a secas e temperaturas recorde.",
-      "image": "https://images.euronews.com/articles/stories/10/04/94/96/1200x675_cmsv2_f68a98be-d0b6-5dd8-b414-868c17872ee5-10049496.jpg"
-    },
-    {
-      "title": "Ucrânia: Zelenskyy alerta para possível ataque russo “maciço” antes do Ano Novo",
-      "url": "https://pt.euronews.com/2026/12/27/ucrania-zelenskyy-alerta-para-possivel-ataque-russo-macico-antes-do-ano-novo",
-      "source": "Euronews",
-      "publishedAt": "2026-12-27T08:39:17Z",
-      "description": "O segundo de três cessar-fogos de 48 horas entre forças ucranianas e russas deverá decorrer de 31 de dezembro a 2 de janeiro.",
-      "image": "https://images.euronews.com/articles/stories/10/04/94/84/1200x675_cmsv2_33ae4314-0418-5ba3-a210-45e0fb915604-10049484.jpg"
-    },
-    {
-      "title": "Ataque israelita mata comandante sénior do Hezbollah no Líbano",
-      "url": "https://pt.euronews.com/2026/12/27/ataque-israelita-mata-comandante-senior-do-hezbollah-no-libano",
-      "source": "Euronews",
-      "publishedAt": "2026-12-27T08:31:38Z",
-      "description": "O Hezbollah confirmou que Abu Issa foi morto num ataque na zona de Doha al-Hoss, a sul de Beirute, e que o funeral decorrere na tarde deste domingo.",
-      "image": "https://images.euronews.com/articles/stories/10/04/94/52/1200x675_cmsv2_5cb38eec-b299-5cfb-9df1-47da56e94fc9-10049452.jpg"
-    },
-    {
-      "title": "Netanyahu encoraja protestos e manifestantes geram confrontos violentos com forças policiais",
-      "url": "https://www.rtp.pt/noticias/mundo/netanyahu-encoraja-protestos-e-manifestantes-geram-confrontos-violentos-com-forcas-policiais_n1787868",
-      "source": "RTP Notícias",
-      "publishedAt": "2026-12-26T22:56:15Z",
-      "description": "O ex-primeiro-ministro de Israel Benjamin Netanyahu voltou hoje a encorajar manifestações \"até que caia o Governo do engano e do desastre\", no início de um protesto em Telavive, marcado pela violência e do qual já resultaram 13 polícias feridos.",
-      "image": "https://cdn-images.rtp.pt/noticias/images/default_rtpnoticias.png?w=350&q=50&auto=format"
     }
   ]
 }
