@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-26T20:55:19.542774Z",
+  "updatedAt": "2026-12-27T00:51:17.979572Z",
   "health": [
     {
       "title": "Hospital Amadora-Sintra. Doentes urgentes chegam a esperar 6 horas",
@@ -100,6 +100,30 @@
   ],
   "world": [
     {
+      "title": "Netanyahu encoraja protestos e manifestantes geram confrontos violentos com forças policiais",
+      "url": "https://www.rtp.pt/noticias/mundo/netanyahu-encoraja-protestos-e-manifestantes-geram-confrontos-violentos-com-forcas-policiais_n1787868",
+      "source": "RTP Notícias",
+      "publishedAt": "2026-12-26T22:56:15Z",
+      "description": "O ex-primeiro-ministro de Israel Benjamin Netanyahu voltou hoje a encorajar manifestações \"até que caia o Governo do engano e do desastre\", no início de um protesto em Telavive, marcado pela violência e do qual já resultaram 13 polícias feridos.",
+      "image": "https://cdn-images.rtp.pt/noticias/images/default_rtpnoticias.png?w=350&q=50&auto=format"
+    },
+    {
+      "title": "Exército israelita anuncia ataque contra alto responsável militar do Hezbollah no Líbano",
+      "url": "https://www.rtp.pt/noticias/guerra-no-medio-oriente/exercito-israelita-anuncia-ataque-contra-alto-responsavel-militar-do-hezbollah-no-libano_n1787869",
+      "source": "RTP Notícias",
+      "publishedAt": "2026-12-26T22:54:36Z",
+      "description": "O exército israelita anunciou, este sábado, ter tido como alvo um alto oficial militar do Hezbollah, o movimento islâmico apoiado pelo Irão, durante um ataque aéreo no centro do Líbano.",
+      "image": "https://cdn-images.rtp.pt/icm/noticias/images/13/133fa37bf2cfc5e0727fb43d0755ac46?w=350&q=50&rect=0,176,1500,822&auto=format"
+    },
+    {
+      "title": "Milhares de manifestantes em Telavive em novo protesto antigovernamental",
+      "url": "https://www.rtp.pt/noticias/mundo/milhares-de-manifestantes-em-telavive-em-novo-protesto-antigovernamental_n1787862",
+      "source": "RTP Notícias",
+      "publishedAt": "2026-12-26T22:30:09Z",
+      "description": "Milhares de pessoas responderam ao apelo do antigo primeiro-ministro israelita Benjamin Netanyahu e participam hoje em Telavive em mais um protesto contra o novo Governo de Gadi Eisenkot, uma semana depois de uma manifestação marcada por incidentes particularmente violentos.",
+      "image": "https://cdn-images.rtp.pt/icm/noticias/images/7b/7ba1d469b4324557ff79a03fa022e478?w=350&q=50&rect=0,120,1500,822&auto=format"
+    },
+    {
       "title": "Protestos no Líbano. Hezbollah bloqueia acessos ao aeroporto de Beirute",
       "url": "https://www.rtp.pt/noticias/mundo/protestos-no-libano-hezbollah-bloqueia-acessos-ao-aeroporto-de-beirute_v1787858",
       "source": "RTP Notícias",
@@ -148,28 +172,12 @@
       "image": "https://images.euronews.com/articles/stories/10/04/89/12/1200x675_cmsv2_78a0f7f6-b056-59c1-a336-6058660e3243-10048912.jpg"
     },
     {
-      "title": "Navio de guerra dos EUA avistado ao largo de Cuba",
-      "url": "https://www.rtp.pt/noticias/mundo/navio-de-guerra-dos-eua-avistado-ao-largo-de-cuba_n1787829",
-      "source": "RTP Notícias",
-      "publishedAt": "2026-12-26T15:14:03Z",
-      "description": "O navio de guerra da Marinha dos EUA \"Hershel \"Woody\" Williams\" foi avistado nos últimos dias ao largo da costa de Cuba por passageiros de um cruzeiro, numa altura em que o receio de um possível ataque militar norte-americano paira sobre a ilha governada pelo regime comunista.",
-      "image": "https://cdn-images.rtp.pt/icm/noticias/images/59/594faac8215d2f2f1c17367f10a32508.jpg?w=350&q=75_&auto=format&q=50"
-    },
-    {
       "title": "Equador enfrenta inundações e deslizamentos que causam pelo menos 17 mortos",
       "url": "https://pt.euronews.com/2026/12/26/equador-enfrenta-inundacoes-e-deslizamentos-que-causam-pelo-menos-17-mortos",
       "source": "Euronews",
       "publishedAt": "2026-12-26T15:12:25Z",
       "description": "As chuvas levam à suspensão das operações na maior refinaria do país. O Peru e o Paraguai também sofrem graves inundações.",
       "image": "https://images.euronews.com/articles/stories/10/04/53/37/1200x675_cmsv2_6f89d13f-d842-5456-b056-f38bf34fc73d-10045337.jpg"
-    },
-    {
-      "title": "Arábia Saudita. Dois mortos e 24 feridos após interceção de míssil houthi",
-      "url": "https://www.rtp.pt/noticias/mundo/arabia-saudita-dois-mortos-e-24-feridos-apos-intercecao-de-missil-houthi_n1787823",
-      "source": "RTP Notícias",
-      "publishedAt": "2026-12-26T15:00:03Z",
-      "description": "Pelo menos duas pessoas morreram e outras 24 ficaram após a queda de estilhaços de um míssil de cruzeiro lançado pelos Houthis, indicaram as autoridades sauditas.",
-      "image": "https://cdn-images.rtp.pt/icm/noticias/images/7b/7b8c3c5b28abe29e03a2106453152d22.jpg?w=350&q=50&auto=format"
     },
     {
       "title": "Chade: ataque do Boko Haram mata 56 soldados e fere 145 na região do Lago Chade",
@@ -186,14 +194,6 @@
       "publishedAt": "2026-12-26T13:52:13Z",
       "description": "O incêndio no lar Lírios do Campo, na cidade de Porto Belo (Santa Catarina) matou pelo menos 14 pessoas. Governo estadual prometeu investigar e apurar responsabilidades.",
       "image": "https://images.euronews.com/articles/stories/10/04/90/65/1200x675_cmsv2_20f1d818-fbf6-54d1-880c-a087bcf6e943-10049065.jpg"
-    },
-    {
-      "title": "China prevê caos se Trump promulgar restrições às exportações de semicondutores",
-      "url": "https://www.rtp.pt/noticias/mundo/china-preve-caos-se-trump-promulgar-restricoes-as-exportacoes-de-semicondutores_n1787784",
-      "source": "RTP Notícias",
-      "publishedAt": "2026-12-26T11:30:35Z",
-      "description": "A nova legislação norte-americana que restringe as exportações de `chips` avançados \"provocará enormes abalos e caos nas cadeias internacionais de produção e fornecimento\", caso o Presidente Donald Trump promulgar a medida, alertou hoje a China.",
-      "image": "https://cdn-images.rtp.pt/icm/noticias/images/65/65cbe005b6fcadc90eeebb2138ca2206.jpg?w=350&q=50&auto=format"
     }
   ]
 }
