@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-27T20:40:58.871435Z",
+  "updatedAt": "2026-12-28T01:07:23.386106Z",
   "health": [
     {
       "title": "Urgências. Hospitais Santa Maria e Cascais têm os maiores tempos de espera",
@@ -10,44 +10,68 @@
       "image": "https://cdn-images.rtp.pt/icm/noticias/images/bb/bb143f4a39211969895f73e845e07170.jpg?w=350&q=50&auto=format"
     },
     {
-      "title": "09h Muito urgentes esperam mais de dez horas no Hospital de Sta Maria",
-      "url": "https://www.rtp.pt/noticias/noticiario-antena1/09h-muito-urgentes-esperam-mais-de-dez-horas-no-hospital-de-sta-maria_a1_1787893",
-      "source": "RTP Notícias",
-      "publishedAt": "2026-12-27T09:24:03Z",
-      "description": "Notícia de RTP Notícias. Consulte o artigo na fonte original.",
-      "image": "https://cdn-images.rtp.pt/noticias/images/antena1_default.png?w=350&q=50&auto=format"
+      "title": "Bloco de Esquerda interroga Ministério da Saúde sobre atrasos salariais no IPO do Porto",
+      "url": "https://healthnews.pt/2026/12/27/bloco-de-esquerda-interroga-ministerio-da-saude-sobre-atrasos-salariais-no-ipo-do-porto/",
+      "source": "HealthNews",
+      "publishedAt": "2026-12-27T07:19:40Z",
+      "description": "O Bloco de Esquerda questionou o Ministério da Saúde sobre alegadas falhas de pagamento de trabalho suplementar, retroativos de progressões e retenções indevidas do IRS no Instituto Português de Oncologia (IPO) Porto",
+      "image": ""
     },
     {
-      "title": "07h Urgências do Hospital de Sintra com tempo médio de espera superior a 14 horas",
-      "url": "https://www.rtp.pt/noticias/noticiario-antena1/07h-urgencias-do-hospital-de-sintra-com-tempo-medio-de-espera-superior-a-14-horas_a1_1787890",
-      "source": "RTP Notícias",
-      "publishedAt": "2026-12-27T07:14:01Z",
-      "description": "Notícia de RTP Notícias. Consulte o artigo na fonte original.",
-      "image": "https://cdn-images.rtp.pt/noticias/images/antena1_default.png?w=350&q=50&auto=format"
+      "title": "Ébola no Congo: surto mais rápido de sempre faz mais de 7.000 mortos",
+      "url": "https://healthnews.pt/2026/12/27/ebola-no-congo-surto-mais-rapido-de-sempre-faz-mais-de-7-000-mortos/",
+      "source": "HealthNews",
+      "publishedAt": "2026-12-27T07:18:01Z",
+      "description": "O surto de Ébola que assola o nordeste do país já provocou 7.021 mortes entre 13.946 casos confirmados, segundo o Ministério da Saúde congolês. As autoridades classificam-no como a propagação mais rápida de que há registo, num contexto agravado pela violência armada na região",
+      "image": ""
     },
     {
-      "title": "03h Urgências. Mais de seis horas de espera no Amadora-Sintra para primeira observação",
-      "url": "https://www.rtp.pt/noticias/noticiario-antena1/03h-urgencias-mais-de-seis-horas-de-espera-no-amadora-sintra-para-primeira-observacao_a1_1787878",
-      "source": "RTP Notícias",
-      "publishedAt": "2026-12-27T03:33:02Z",
-      "description": "Notícia de RTP Notícias. Consulte o artigo na fonte original.",
-      "image": "https://cdn-images.rtp.pt/noticias/images/antena1_default.png?w=350&q=50&auto=format"
+      "title": "Quando a IA entra na dança do pensamento: parceiros cognitivos e os caminhos invisíveis da memória",
+      "url": "https://healthnews.pt/2026/12/27/quando-a-ia-entra-na-danca-do-pensamento-parceiros-cognitivos-e-os-caminhos-invisiveis-da-memoria/",
+      "source": "HealthNews",
+      "publishedAt": "2026-12-27T07:17:56Z",
+      "description": "Um estudo publicado na Proceedings of the National Academy of Sciences revela que modelos de linguagem de grande escala conseguem antecipar o percurso mental de uma pessoa melhor do que outros humanos — e que, em colaboração, alteram a forma como exploramos a memória semântica, abrindo caminho para \"próteses cognitivas\" e novas formas de sinergia entre inteligências diversas",
+      "image": ""
     },
     {
-      "title": "23h Tempo de espera na urgência do Hospital Amadora-Sintra chega às 10 horas",
-      "url": "https://www.rtp.pt/noticias/noticiario-antena1/23h-tempo-de-espera-na-urgencia-do-hospital-amadora-sintra-chega-as-10-horas_a1_1787870",
-      "source": "RTP Notícias",
-      "publishedAt": "2026-12-27T00:00:04Z",
-      "description": "Notícia de RTP Notícias. Consulte o artigo na fonte original.",
-      "image": "https://cdn-images.rtp.pt/noticias/images/antena1_default.png?w=350&q=50&auto=format"
+      "title": "Cientista que viu pacientes temerem a agulha investiga fármaco contra a depressão",
+      "url": "https://healthnews.pt/2026/12/27/cientista-que-viu-pacientes-temerem-a-agulha-investiga-farmaco-contra-a-depressao/",
+      "source": "HealthNews",
+      "publishedAt": "2026-12-27T07:16:24Z",
+      "description": "Formado no Paquistão, em Guangzhou e em Hong Kong, Muhammad Asim investiga em Stanford como a psilocibina pode devolver a motivação perdida. O seu percurso levou-o ao desenvolvimento pré-clínico do GK001, candidato a tratamento da depressão já liberado para ensaios clínicos nos EUA e na China",
+      "image": ""
     },
     {
-      "title": "22h Urgências hospitalares, os tempos de espera são elevados",
-      "url": "https://www.rtp.pt/noticias/noticiario-antena1/22h-urgencias-hospitalares-os-tempos-de-espera-sao-elevados_a1_1787866",
-      "source": "RTP Notícias",
-      "publishedAt": "2026-12-26T22:25:02Z",
-      "description": "Notícia de RTP Notícias. Consulte o artigo na fonte original.",
-      "image": "https://cdn-images.rtp.pt/noticias/images/antena1_default.png?w=350&q=50&auto=format"
+      "title": "Chocolate sob ameaça: genes selvagens da Amazónia podem salvar o cacau",
+      "url": "https://healthnews.pt/2026/12/27/chocolate-sob-ameaca-genes-selvagens-da-amazonia-podem-salvar-o-cacau/",
+      "source": "HealthNews",
+      "publishedAt": "2026-12-27T07:15:27Z",
+      "description": "Cacau cultivado nos trópicos enfrenta clima instável e doenças persistentes. Investigadores da Universidade de Göttingen identificaram variação genética em árvores selvagens da Amazónia capaz de reforçar a resiliência das plantações. Estudo publicado no European Journal of Forest Research.",
+      "image": ""
+    },
+    {
+      "title": "Abuso na infância ligado a artrite décadas depois, revela estudo canadiano",
+      "url": "https://healthnews.pt/2026/12/27/abuso-na-infancia-ligado-a-artrite-decadas-depois-revela-estudo-canadiano/",
+      "source": "HealthNews",
+      "publishedAt": "2026-12-27T07:14:44Z",
+      "description": "Adultos que sofreram abuso sexual na infância têm mais do dobro da prevalência de artrite face a quem não viveu essas experiências, indica investigação da Universidade de Toronto. Violência física também surge associada à doença, mesmo após controlo de fatores como tabagismo, rendimento e saúde mental",
+      "image": ""
+    },
+    {
+      "title": "Ressonância de modelos preditivos não basta para deixar a IA tocar em amostras",
+      "url": "https://healthnews.pt/2026/12/27/ressonancia-de-modelos-preditivos-nao-basta-para-deixar-a-ia-tocar-em-amostras/",
+      "source": "HealthNews",
+      "publishedAt": "2026-12-27T07:13:31Z",
+      "description": "Revisão da LabMed Discovery, assinada por Damien Gruson, do Saint-Luc e da UCLouvain, Bruxelas, defende que a inteligência artificial agêntica só chegue a resultados, amostras e registos laboratoriais depois de evidência independente, validação multicêntrica e orçamento recorrente para um plano manual de recurso",
+      "image": ""
+    },
+    {
+      "title": "Quando um valor “normal” esconde um sinal de alarme",
+      "url": "https://healthnews.pt/2026/12/27/quando-um-valor-normal-esconde-um-sinal-de-alarme/",
+      "source": "HealthNews",
+      "publishedAt": "2026-12-27T07:12:38Z",
+      "description": "A albumina sérica de 37 g/L parece irrelevante face ao intervalo habitual de 35 a 50 g/L. Mas, num doente que media 44 g/L dois anos antes, representa uma queda de quase 16% — precisamente o tipo de alteração que os relatórios de rotina deixam passar, sustentam Oswald Sonntag e Giuseppe Lippi num artigo de opinião publicado na LabMed Discovery",
+      "image": ""
     },
     {
       "title": "Hospital Amadora-Sintra. Doentes urgentes chegam a esperar 6 horas",
@@ -72,40 +96,56 @@
       "publishedAt": "2026-12-26T14:24:49Z",
       "description": "Há dois anos que os medicamentos só dispensados em hospitais passaram a chegar aos doentes nas farmácias e nos centros de saúde.",
       "image": "https://cdn-images.rtp.pt/icm/images/0f/0f07444eb50ecceac9dde94b3b8f8aee_N.jpg?"
-    },
-    {
-      "title": "Pressão nas urgências. Mais doentes graves estão a esperar mais tempo",
-      "url": "https://www.rtp.pt/noticias/pais/pressao-nas-urgencias-mais-doentes-graves-estao-a-esperar-mais-tempo_v1787811",
-      "source": "RTP Notícias",
-      "publishedAt": "2026-12-26T13:24:49Z",
-      "description": "Durante a manhã de sábado, no Amadora-Sintra, o tempo para primeira observação de 12 doentes muito urgentes passava as seis horas. Estes doentes devem ser vistos em 10 minutos",
-      "image": "https://cdn-images.rtp.pt/icm/noticias/images/ba/ba6db17d89c61a8375f6b54f20922b44.JPEG?w=350&q=50&auto=format"
-    },
-    {
-      "title": "Natal no São Francisco Xavier. Utentes passam a quadra internados no hospital",
-      "url": "https://www.rtp.pt/noticias/pais/natal-no-sao-francisco-xavier-utentes-passam-a-quadra-internados-no-hospital_v1787723",
-      "source": "RTP Notícias",
-      "publishedAt": "2026-12-25T13:40:49Z",
-      "description": "A noite de Natal é também de trabalho para muitos profissionais de saúde.",
-      "image": "https://cdn-images.rtp.pt/icm/noticias/images/1e/1ec05285361473edb4ab6665a2ffeb86.jpg?w=350&q=50&auto=format"
-    },
-    {
-      "title": "Cinco urgências de ginecologia e obstetrícia encerradas no dia de Natal",
-      "url": "https://www.rtp.pt/noticias/pais/cinco-urgencias-de-ginecologia-e-obstetricia-encerradas-no-dia-de-natal_n1787707",
-      "source": "RTP Notícias",
-      "publishedAt": "2026-12-25T09:24:54Z",
-      "description": "De acordo com a informação disponível na página do Serviço Nacional de Saúde, estão encerradas as urgências de ginecologia e obstetrícia de Portimão, Portalegre, Santarém, Abrantes e Caldas da Rainha.",
-      "image": "https://cdn-images.rtp.pt/icm/noticias/images/74/74b5fdc8f4b82fa4314e418fcce95fde.jpg?w=350&q=50&auto=format"
     }
   ],
   "world": [
     {
-      "title": "Pressão a Cuba. Concentradas na Florida unidades militares dos EUA que intervieram na Venezuela",
-      "url": "https://www.rtp.pt/noticias/mundo/pressao-a-cuba-concentradas-na-florida-unidades-militares-dos-eua-que-intervieram-na-venezuela_n1787937",
+      "title": "Havana agradece solidariedade internacional e defende relação de \"respeito\" com EUA",
+      "url": "https://www.rtp.pt/noticias/mundo/havana-agradece-solidariedade-internacional-e-defende-relacao-de-respeito-com-eua_n1787945",
       "source": "RTP Notícias",
-      "publishedAt": "2026-12-27T20:32:09Z",
-      "description": "As forças armadas dos Estados Unidos continuam a concentrar pessoal militar no estado da Florida, próximo de Cuba, incluindo unidades que participaram há quase um ano na operação militar que capturou o presidente venezuelano Nicolás Maduro, segundo a EuropaPress.",
-      "image": "https://cdn-images.rtp.pt/icm/noticias/images/33/332dd85f6bf864fe1ea844f0fc4d4557?w=350&q=50&rect=0,155,1500,822&auto=format"
+      "publishedAt": "2026-12-27T22:59:15Z",
+      "description": "O Presidente cubano, Miguel Díaz-Canel, agradeceu hoje a solidariedade internacional perante as ameaças de uma intervenção militar dos Estados Unidos (EUA) e reiterou a disponibilidade de Havana para manter uma relação de \"benefício e respeito mútuos\" com Washington.",
+      "image": "https://cdn-images.rtp.pt/noticias/images/default_rtpnoticias.png?w=350&q=50&auto=format"
+    },
+    {
+      "title": "Trump diz que Estados Unidos têm \"oportunidade de libertar\" Cuba",
+      "url": "https://www.rtp.pt/noticias/mundo/trump-diz-que-estados-unidos-tem-oportunidade-de-libertar-cuba_n1787957",
+      "source": "RTP Notícias",
+      "publishedAt": "2026-12-27T22:57:09Z",
+      "description": "O Presidente dos Estados Unidos, Donald Trump, afirmou hoje que o país tem \"a oportunidade de libertar Cuba\", numa entrevista à estação televisiva Fox News, numa altura em que aumentam os rumores sobre um ataque norte-americano à ilha.",
+      "image": "https://cdn-images.rtp.pt/icm/noticias/images/a3/a3119952a1afe85978760f86d2e90b32?w=350&q=50&rect=0,249,1500,822&auto=format"
+    },
+    {
+      "title": "Presidenciais da Sérvia. Projeções apontam para vitória de professor universitário Radomir Saicic",
+      "url": "https://www.rtp.pt/noticias/mundo/presidenciais-da-servia-projecoes-apontam-para-vitoria-de-professor-universitario-radomir-saicic_n1787943",
+      "source": "RTP Notícias",
+      "publishedAt": "2026-12-27T22:49:17Z",
+      "description": "As primeiras projeções dão como certa a vitória de Radomir Saicic, nas presidenciais deste domingo, na Sérvia.",
+      "image": "https://cdn-images.rtp.pt/icm/noticias/images/f9/f9d181d3808c5824a069a5183832a49d?w=350&q=50&rect=0,115,1500,822&auto=format"
+    },
+    {
+      "title": "Kiev estreia míssil ucraniano em território russo",
+      "url": "https://www.rtp.pt/noticias/mundo/kiev-estreia-missil-ucraniano-em-territorio-russo_v1787955",
+      "source": "RTP Notícias",
+      "publishedAt": "2026-12-27T22:46:48Z",
+      "description": "A Ucrânia atingiu a Rússia com mísseis balísticos de tecnologia exclusivamente ucraniana. Foi a primeira vez que aconteceu.",
+      "image": "https://cdn-images.rtp.pt/icm/images/3f/3f5593f5b7fee40910b4c887aeffffd3_N.jpg?"
+    },
+    {
+      "title": "Subiu para 14 número de mortos em incêndio num lar de idosos no Brasil",
+      "url": "https://www.rtp.pt/noticias/mundo/subiu-para-14-numero-de-mortos-em-incendio-num-lar-de-idosos-no-brasil_v1787952",
+      "source": "RTP Notícias",
+      "publishedAt": "2026-12-27T22:41:48Z",
+      "description": "No Brasil, 14 pessoas morreram num incêndio que destruiu um lar de idosos, na cidade de Porto Belo. As autoridades estão a investigar.",
+      "image": "https://cdn-images.rtp.pt/icm/images/b5/b579ddf176ee4187907f48f53501f410_N.jpg?"
+    },
+    {
+      "title": "\"O Último Globalista\". Percurso de Guterres ao longo de 2 anos em documentário",
+      "url": "https://www.rtp.pt/noticias/mundo/o-ultimo-globalista-percurso-de-guterres-ao-longo-de-2-anos-em-documentario_v1787951",
+      "source": "RTP Notícias",
+      "publishedAt": "2026-12-27T22:38:49Z",
+      "description": "António Guterres acredita que não teria a vitória que obteve se fosse novamente candidato a secretário geral da ONU. No documentário \"O Último Globalista\", acompanhámos vários momentos da vida de Guterres ao longo dos dois últimos anos.",
+      "image": "https://cdn-images.rtp.pt/icm/images/64/644d8402f5a4b1f048b6478c4c378ec6_N.jpg?"
     },
     {
       "title": "Explosivos e munições da Segunda Guerra Mundial encontrados em garagens levam a evacuações na Polónia",
@@ -140,14 +180,6 @@
       "image": "https://images.euronews.com/articles/stories/10/04/95/67/1200x675_cmsv2_31dad19d-b388-578d-be06-892b8069f913-10049567.jpg"
     },
     {
-      "title": "Finlândia confirma violação do espaço aéreo por míssil de cruzeiro russo",
-      "url": "https://www.rtp.pt/noticias/mundo/finlandia-confirma-violacao-do-espaco-aereo-por-missil-de-cruzeiro-russo_n1787930",
-      "source": "RTP Notícias",
-      "publishedAt": "2026-12-27T17:29:20Z",
-      "description": "Após a primeira suspeita de violação do espaço aéreo, na quarta-feira, as autoridades finlandesas deram início às investigações. Este domingo confirmaram tratar-se de um míssil de cruzeiro russo Kh-101.",
-      "image": "https://cdn-images.rtp.pt/icm/noticias/images/d6/d6a52e5764eea301ce062ff54fd04bb4?w=350&q=50&rect=0,76,1500,822&auto=format"
-    },
-    {
       "title": "Cuba preparada para enfrentar possível agressão militar dos Estados Unidos, afirma Díaz-Canel",
       "url": "https://pt.euronews.com/2026/12/27/cuba-preparada-para-enfrentar-possivel-agressao-militar-dos-estados-unidos-afirma-diaz-can",
       "source": "Euronews",
@@ -162,38 +194,6 @@
       "publishedAt": "2026-12-27T17:00:35Z",
       "description": "Fique a par das notícias mais importantes de toda a Europa e não só, a 27 de dezembro de 2026 - últimas notícias, notícias de última hora, mundo, negócios, entretenimento, política, cultura, viagens.",
       "image": "https://images.euronews.com/articles/stories/10/04/98/35/1200x675_cmsv2_30873081-a75e-56e7-bf4d-a995a6491c26-10049835.jpg"
-    },
-    {
-      "title": "Brasil. Autoridades investigam causas do incêndio em lar de idosos",
-      "url": "https://www.rtp.pt/noticias/mundo/brasil-autoridades-investigam-causas-do-incendio-em-lar-de-idosos_v1787915",
-      "source": "RTP Notícias",
-      "publishedAt": "2026-12-27T13:46:49Z",
-      "description": "No Brasil, subiu para 14 o número de mortos no incêndio que destruiu um lar de idosos, na cidade de Porto Belo.",
-      "image": "https://cdn-images.rtp.pt/icm/images/bd/bda4144259397d09a0e043bbe6dd75e7_N.jpg?"
-    },
-    {
-      "title": "Ataque israelita no Líbano elimina chefe militar do Hezbollah",
-      "url": "https://www.rtp.pt/noticias/mundo/ataque-israelita-no-libano-elimina-chefe-militar-do-hezbollah_v1787914",
-      "source": "RTP Notícias",
-      "publishedAt": "2026-12-27T13:44:49Z",
-      "description": "É mais um chefe militar do Hezbollah morto por Israel. Foi num ataque perto de Beirute, o primeiro no Líbano desde que Gadi Eisenkot é primeiro-ministro.",
-      "image": "https://cdn-images.rtp.pt/icm/noticias/images/ed/ed5693b0bc74dfae0f143c5e41cabce7.jpg?w=350&q=50&auto=format"
-    },
-    {
-      "title": "Mais de 50 mil pessoas retiradas e 28 mortos devido a inundações no Paraguai",
-      "url": "https://www.rtp.pt/noticias/mundo/mais-de-50-mil-pessoas-retiradas-e-28-mortos-devido-a-inundacoes-no-paraguai_n1787886",
-      "source": "RTP Notícias",
-      "publishedAt": "2026-12-27T11:50:14Z",
-      "description": "Mais de 50 mil pessoas foram retiradas das habitações e 230 abrigos ativados no Paraguai, devido a inundações provocadas por fortes chuvas, que causaram pelo menos 28 mortos em nove dias, segundo o último balanço das autoridades.",
-      "image": "https://cdn-images.rtp.pt/icm/noticias/images/79/796de1749d81d4a13aefb037f253de21.jpg?w=350&q=50&auto=format"
-    },
-    {
-      "title": "Hezbollah confirma morte de chefe militar em ataque israelita",
-      "url": "https://www.rtp.pt/noticias/mundo/hezbollah-confirma-morte-de-chefe-militar-em-ataque-israelita_n1787885",
-      "source": "RTP Notícias",
-      "publishedAt": "2026-12-27T09:55:17Z",
-      "description": "O Hezbollah confirmou este domingo a morte do chefe militar do movimento xiita pró-iraniano, Bilal Abu Issa, num ataque israelita a sul de Beirute.",
-      "image": "https://cdn-images.rtp.pt/icm/noticias/images/ed/ed5693b0bc74dfae0f143c5e41cabce7.jpg?w=350&q=50&auto=format"
     }
   ]
 }
