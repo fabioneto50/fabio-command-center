@@ -1,12 +1,60 @@
 {
-  "updatedAt": "2026-12-29T11:00:55.171271Z",
+  "updatedAt": "2026-12-29T18:50:58.952827Z",
   "health": [
+    {
+      "title": "Presidente da República promulga alteração ao regime dos médicos tarefeiros",
+      "url": "https://www.rtp.pt/noticias/pais/presidente-da-republica-promulga-alteracao-ao-regime-dos-medicos-tarefeiros_n1788421",
+      "source": "RTP Notícias",
+      "publishedAt": "2026-12-29T17:32:48Z",
+      "description": "O Presidente da República promulgou hoje o decreto-lei que introduz ajustamentos ao regime dos chamados médicos tarefeiros, uma alteração que o Governo alegou ser necessária para o SNS não perder esses profissionais de saúde.",
+      "image": "https://cdn-images.rtp.pt/icm/noticias/images/03/0329165d0072a57713f915872c605e24.JPG?w=350&q=50&auto=format"
+    },
+    {
+      "title": "Madeira testa realidade virtual na vacinação",
+      "url": "https://www.rtp.pt/noticias/pais/madeira-testa-realidade-virtual-na-vacinacao_v1788387",
+      "source": "RTP Notícias",
+      "publishedAt": "2026-12-29T15:01:50Z",
+      "description": "A vacinação é administrada enquanto as crianças jogam com óculos virtuais.",
+      "image": "https://cdn-images.rtp.pt/icm/images/a7/a7fcc1bf9c6e37521f8ce064b103a948_N.jpg?"
+    },
+    {
+      "title": "Barreiro ultrapassa 12 horas de espera nas urgências",
+      "url": "https://healthnews.pt/2026/12/29/barreiro-ultrapassa-12-horas-de-espera-nas-urgencias/",
+      "source": "HealthNews",
+      "publishedAt": "2026-12-29T11:28:17Z",
+      "description": "O Hospital Nossa Senhora do Rosário, no Barreiro, chegou a mais de 12 horas de espera para a primeira observação médica de doentes com pulseira amarela, numa manhã em que Lisboa e Vale do Tejo concentrava a maior pressão do país e algumas unidades já ativaram o nível amarelo dos planos de contingência",
+      "image": ""
+    },
+    {
+      "title": "Cabo Verde deteta serotipo 2 da dengue na Praia e reforça vigilância",
+      "url": "https://healthnews.pt/2026/12/29/cabo-verde-deteta-serotipo-2-da-dengue-na-praia-e-reforca-vigilancia/",
+      "source": "HealthNews",
+      "publishedAt": "2026-12-29T11:23:32Z",
+      "description": "As autoridades sanitárias cabo-verdianas confirmaram quatro casos de dengue na cidade da Praia, dois dos quais do serotipo 2, até agora ausente do arquipélago. A diretora nacional da Saúde, Ana Paula Santos, garantiu que a situação está controlada e apelou à prevenção",
+      "image": ""
+    },
+    {
+      "title": "Lilly coloca à disposição nas farmácias portuguesas nova terapêutica oral para controlo de peso e diabetes tipo 2",
+      "url": "https://healthnews.pt/2026/12/29/lilly-coloca-a-disposicao-nas-farmacias-portuguesas-nova-terapeutica-oral-para-controlo-de-peso-e-diabetes-tipo-2/",
+      "source": "HealthNews",
+      "publishedAt": "2026-12-29T11:13:59Z",
+      "description": "Artigo acessível apenas a profissionais de saúde. Registe-se",
+      "image": ""
+    },
+    {
+      "title": "Pacto para a Saúde: não pode haver consenso para deixar portugueses sem cuidados",
+      "url": "https://healthnews.pt/2026/12/29/contributo-para-o-debate-publico/",
+      "source": "HealthNews",
+      "publishedAt": "2026-12-29T10:39:44Z",
+      "description": "António Alvim, Médico de Família, Presidente da APMF",
+      "image": ""
+    },
     {
       "title": "As “velhas coisas novas” do apoio sanitário",
       "url": "https://healthnews.pt/2026/12/29/as-velhas-coisas-novas-do-apoio-sanitario/",
       "source": "HealthNews",
       "publishedAt": "2026-12-29T09:38:40Z",
-      "description": "Tenente Maria João Carvalho Texto revisto por Coronel Catarina Bessa e Tenente Coronel Énio Chambel",
+      "description": "Tenente Maria João Carvalho",
       "image": ""
     },
     {
@@ -34,22 +82,6 @@
       "image": ""
     },
     {
-      "title": "Acordos com INEM reforçam profissionalização da emergência pré-hospitalar",
-      "url": "https://healthnews.pt/2026/12/29/acordos-com-inem-reforcam-profissionalizacao-da-emergencia-pre-hospitalar/",
-      "source": "HealthNews",
-      "publishedAt": "2026-12-29T09:20:22Z",
-      "description": "A Liga dos Bombeiros Portugueses (LBP) e a Cruz Vermelha Portuguesa (CVP) consideram que os acordos de financiamento celebrados com o Instituto Nacional de Emergência Médica (INEM) permitirão reforçar a profissionalização das equipas, melhorar a operacionalidade das ambulâncias e uniformizar a prestação de cuidados de emergência pré-hospitalar em todo o território nacional.",
-      "image": ""
-    },
-    {
-      "title": "Governo e SIM acordam integração dos médicos legistas na carreira especial médica",
-      "url": "https://healthnews.pt/2026/12/29/governo-e-sim-acordam-integracao-dos-medicos-legistas-na-carreira-especial-medica/",
-      "source": "HealthNews",
-      "publishedAt": "2026-12-29T09:17:43Z",
-      "description": "Os médicos de medicina legal vão passar a integrar a carreira especial médica, na sequência de um acordo celebrado entre o Ministério da Justiça e o Sindicato Independente dos Médicos (SIM), que responde a reivindicações profissionais com cerca de 17 anos e estabelece novas condições de progressão na carreira e de valorização remuneratória.",
-      "image": ""
-    },
-    {
       "title": "Portugal registou mais de 63 mil novos casos de cancro em 2023",
       "url": "https://www.rtp.pt/noticias/pais/portugal-registou-mais-de-63-mil-novos-casos-de-cancro-em-2023_n1788321",
       "source": "RTP Notícias",
@@ -58,142 +90,110 @@
       "image": "https://cdn-images.rtp.pt/noticias/images/default_rtpnoticias.png?w=350&q=50&auto=format"
     },
     {
-      "title": "Incidência do cancro aumenta e expõe assimetrias regionais",
-      "url": "https://healthnews.pt/2026/12/29/incidencia-do-cancro-aumenta-e-expoe-assimetrias-regionais/",
-      "source": "HealthNews",
-      "publishedAt": "2026-12-29T09:03:31Z",
-      "description": "Portugal registou 63.542 novos casos de cancro em 2023, um aumento de 4,2% relativamente ao ano anterior, segundo os dados do Registo Oncológico Nacional (RON), divulgados esta terça-feira. Os tumores da mama, colorretal e da próstata foram os mais frequentemente diagnosticados, num cenário marcado pelo envelhecimento da população e por diferenças significativas na…",
-      "image": ""
-    },
-    {
-      "title": "Bombeiros vão receber 16.880 euros mensais por ambulância em 2027",
-      "url": "https://healthnews.pt/2026/12/29/bombeiros-vao-receber-16-880-euros-mensais-por-ambulancia-em-2027/",
-      "source": "HealthNews",
-      "publishedAt": "2026-12-29T09:00:15Z",
-      "description": "Cada ambulância dos bombeiros integrada nos postos de emergência médica (PEM) vai receber um financiamento mensal de 16.880 euros a partir de 1 de janeiro de 2027, um aumento de 56,3% face a 2026 e um valor mais de duas vezes e meia superior ao praticado em 2024, anunciou segunda-feira a ministra da Saúde, Ana Paula Martins.",
-      "image": ""
-    },
-    {
       "title": "Três urgências de obstetrícia estão encerradas esta terça-feira",
       "url": "https://www.rtp.pt/noticias/pais/tres-urgencias-de-obstetricia-estao-encerradas-esta-terca-feira_n1788308",
       "source": "RTP Notícias",
       "publishedAt": "2026-12-29T08:23:21Z",
       "description": "São as urgências de Portimão, Portalegre e Santarém. Nas urgências gerais, na manhã desta terça-feira, mais de 500 pessoas aguardavam primeira observação.",
       "image": "https://cdn-images.rtp.pt/icm/noticias/images/cf/cf169613e1baf5bd7f3cc3cb974e028c.jpg?w=350&q=50&auto=format"
-    },
-    {
-      "title": "Bombeiros e Cruz Vermelha reforçam emergência pré-hospitalar em acordos com INEM",
-      "url": "https://www.rtp.pt/noticias/pais/bombeiros-e-cruz-vermelha-reforcam-emergencia-pre-hospitalar-em-acordos-com-inem_n1788187",
-      "source": "RTP Notícias",
-      "publishedAt": "2026-12-28T18:34:14Z",
-      "description": "A Liga dos Bombeiros Portugueses e a Cruz Vermelha Portuguesa defenderam hoje que os acordos assinados com o INEM permitirão reforçar a profissionalização das equipas da emergência pré-hospitalar, melhorar o funcionamento das ambulâncias e uniformizar os cuidados aos doentes.",
-      "image": "https://cdn-images.rtp.pt/icm/noticias/images/26/26edeb5b05cb76671068b287141292a5.jpg?w=350&q=50&auto=format"
-    },
-    {
-      "title": "Ministra da Saúde alerta para utentes que ficam nas urgências porque \"ninguém os vai buscar\"",
-      "url": "https://www.rtp.pt/noticias/pais/ministra-da-saude-alerta-para-utentes-que-ficam-nas-urgencias-porque-ninguem-os-vai-buscar_n1788168",
-      "source": "RTP Notícias",
-      "publishedAt": "2026-12-28T17:16:19Z",
-      "description": "A ministra da Saúde alertou hoje que há pessoas em situação de vulnerabilidade que ficam abandonadas nas urgências durante a época festiva porque \"ninguém as vai buscar\", enquanto outras chegam malnutridas e com hipotermia, vítimas da pobreza energética.",
-      "image": "https://cdn-images.rtp.pt/icm/noticias/images/99/99be8725339706a2812d2d7949d0f02f.JPG?w=350&q=50&auto=format"
     }
   ],
   "world": [
     {
-      "title": "Chile: manifestantes em Santiago enfrentam polícia por poluição do rio Mapocho",
-      "url": "https://pt.euronews.com/video/2026/12/29/chile-manifestantes-em-santiago-enfrentam-policia-por-poluicao-do-rio-mapocho",
-      "source": "Euronews",
-      "publishedAt": "2026-12-29T10:21:47Z",
-      "description": "Milhares manifestam-se em Santiago contra a Anglo American, acusando as minas de cobre de poluir o rio Mapocho e exigindo encerramento e limpeza.",
-      "image": "https://images.euronews.com/articles/stories/10/05/13/75/1200x675_cmsv2_ad592373-6355-59a4-a057-0e58948c5b10-10051375.jpg"
-    },
-    {
-      "title": "Mongólia entroniza menino de 11 anos como líder espiritual",
-      "url": "https://pt.euronews.com/2026/12/29/mongolia-entroniza-menino-de-11-anos-como-lider-espiritual",
-      "source": "Euronews",
-      "publishedAt": "2026-12-29T10:18:59Z",
-      "description": "O Bogd é o líder mongol do budismo tibetano, a principal religião do país. O processo de escolha é muitas vezes marcado por tensões geopolíticas, com a China de um lado e o Dalai Lama do outro.",
-      "image": "https://images.euronews.com/articles/stories/10/05/14/08/1200x675_cmsv2_281198ec-41e7-5fe9-bb69-7f6758a058fe-10051408.jpg"
-    },
-    {
-      "title": "Nigéria: carnaval de Calabar anima ruas entre o Natal e o Ano Novo",
-      "url": "https://pt.euronews.com/video/2026/12/29/nigeria-carnaval-de-calabar-anima-ruas-entre-o-natal-e-o-ano-novo",
-      "source": "Euronews",
-      "publishedAt": "2026-12-29T10:18:48Z",
-      "description": "Bailarinos com trajes vistosos enchem Calabar no Carnaval de Calabar da Nigéria, celebrando música, dança e cultura na “maior festa de rua” de África",
-      "image": "https://images.euronews.com/articles/stories/10/05/13/31/1200x675_cmsv2_5e1b952f-4a44-5fc2-9ffe-8c86666ed910-10051331.jpg"
-    },
-    {
-      "title": "Cuba desafia Trump após ameaça do presidente dos EUA de intensificar ataques aéreos militares",
-      "url": "https://pt.euronews.com/2026/12/29/cuba-desafia-trump-apos-ameaca-do-presidente-dos-eua-de-intensificar-ataques-aereos-milita",
-      "source": "Euronews",
-      "publishedAt": "2026-12-29T10:17:20Z",
-      "description": "Estados Unidos afirmaram ter conseguido destruir, na segunda-feira, uma instalação militar e alegados depósitos de drones que consideram uma ameaça à segurança nacional dos EUA.",
-      "image": "https://images.euronews.com/articles/stories/10/05/14/87/1200x675_cmsv2_9a59d34f-37fd-5339-b5a6-7db7669e4bdc-10051487.jpg"
-    },
-    {
-      "title": "EUA recomendam aos norte-americanos que reconsiderem viagens a Cuba",
-      "url": "https://www.rtp.pt/noticias/mundo/eua-recomendam-aos-norte-americanos-que-reconsiderem-viagens-a-cuba_e1788298",
+      "title": "Moçambique. Quase 6.000 deslocados no Niassa após ataques do Natal",
+      "url": "https://www.rtp.pt/noticias/mundo/mocambique-quase-6-000-deslocados-no-niassa-apos-ataques-do-natal_n1788436",
       "source": "RTP Notícias",
-      "publishedAt": "2026-12-29T10:10:05Z",
-      "description": "O Conselho de Segurança da ONU vai reunir esta terça-feira de emergência para debater o ataque dos EUA a Cuba. Os Estados Unidos recomendam aos norte-americanos que reconsiderem viagens ao país. Acompanhamos aqui ao minuto a situação.",
-      "image": "https://cdn-images.rtp.pt/icm/noticias/images/10/109efb329b24de44639d3cd8e101ec80.jpg?w=350&q=50&auto=format"
-    },
-    {
-      "title": "Grécia: milhares lançam lanternas no céu de Atenas na Noite dos Desejos",
-      "url": "https://pt.euronews.com/video/2026/12/29/grecia-milhares-lancam-lanternas-no-ceu-de-atenas-na-noite-dos-desejos",
-      "source": "Euronews",
-      "publishedAt": "2026-12-29T10:04:09Z",
-      "description": "Multidões encheram a Praça Kotzia, em Atenas, na Noite dos Desejos, lançando lanternas ao céu com mensagens de saúde, paz e unidade, antes das celebrações de Ano Novo",
-      "image": "https://images.euronews.com/articles/stories/10/05/12/03/1200x675_cmsv2_ef43bef5-3695-5e45-bd95-a1c34bc1ff8c-10051203.jpg"
-    },
-    {
-      "title": "Finlândia compra radar anti-drones de 80 milhões após míssil russo entrar no espaço aéreo do país",
-      "url": "https://pt.euronews.com/2026/12/29/finlandia-compra-radar-anti-drones-de-80-milhoes-apos-missil-russo-entrar-no-espaco-aereo-",
-      "source": "Euronews",
-      "publishedAt": "2026-12-29T09:26:06Z",
-      "description": "A Finlândia partilha uma fronteira de 1.340 quilómetros com a Rússia e pôs fim a décadas de neutralidade ao aderir à aliança militar da NATO em 2023.",
-      "image": "https://images.euronews.com/articles/stories/10/05/14/29/1200x675_cmsv2_d198c5fd-6a74-5f2c-9021-17062b24c9f7-10051429.jpg"
-    },
-    {
-      "title": "\"Falha técnica\". Rússia assume entrada de míssil de cruzeiro no espaço aéreo finlandês",
-      "url": "https://www.rtp.pt/noticias/guerra-na-ucrania/falha-tecnica-russia-assume-entrada-de-missil-de-cruzeiro-no-espaco-aereo-finlandes_n1788310",
-      "source": "RTP Notícias",
-      "publishedAt": "2026-12-29T09:11:29Z",
-      "description": "Vladimir Putin assumiu a \"responsabilidade\" de Moscovo durante uma conversa telefónica com o Presidente da Finlândia e fez questão de referir que \"não é segredo que este [o míssil] pode também ser equipado com uma ogiva especial. Neste caso, naturalmente, não foi nada disso.\"",
-      "image": "https://cdn-images.rtp.pt/icm/noticias/images/f6/f67e6eb3c589d918982439d0544561e8?w=350&q=50&rect=0,65,1500,822&auto=format"
-    },
-    {
-      "title": "Adolescente palestiniano morto em ataque na Cisjordânia",
-      "url": "https://www.rtp.pt/noticias/mundo/adolescente-palestiniano-morto-em-ataque-na-cisjordania_n1788316",
-      "source": "RTP Notícias",
-      "publishedAt": "2026-12-29T09:07:48Z",
-      "description": "Um adolescente palestiniano de 16 anos foi morto na segunda-feira à noite pelo exército israelita na cidade de Tubas, no norte da Cisjordânia ocupada, informou o Ministério da Saúde palestiniano.",
+      "publishedAt": "2026-12-29T18:41:43Z",
+      "description": "Quase 6.000 pessoas foram deslocadas pelos ataques armados no Niassa, que provocaram mais de 30 mortos no período do Natal naquela província moçambicana, e estão sem assistência humanitária, alertaram hoje as Nações Unidas.",
       "image": "https://cdn-images.rtp.pt/noticias/images/default_rtpnoticias.png?w=350&q=50&auto=format"
     },
     {
-      "title": "EUA. Democratas querem travar ação militar contra Cuba",
-      "url": "https://www.rtp.pt/noticias/mundo/eua-democratas-querem-travar-acao-militar-contra-cuba_v1788320",
+      "title": "Guterres condena ataque a Cuba e pede diálogo entre Washington e Havana",
+      "url": "https://www.rtp.pt/noticias/mundo/guterres-condena-ataque-a-cuba-e-pede-dialogo-entre-washington-e-havana_e1788298",
       "source": "RTP Notícias",
-      "publishedAt": "2026-12-29T08:53:49Z",
-      "description": "Nos Estados Unidos, cresce a contestação democrata a uma eventual escalada militar contra Cuba.",
-      "image": "https://cdn-images.rtp.pt/icm/images/cc/ccf03825e3a7668af6aebb3d6e5981c9_N.jpg?"
+      "publishedAt": "2026-12-29T18:03:35Z",
+      "description": "O secretário-geral das Nações Unidas, António Guterres, apelou à moderação, ao diálogo e ao respeito pela Carta da ONU, depois de os Estados Unidos terem atacado alvos militares em Cuba. O Conselho de Segurança da ONU está reunido de emergência para debater o ataque dos EUA a Cuba. Acompanhamos aqui ao minuto a situação.",
+      "image": "https://cdn-images.rtp.pt/icm/noticias/images/9a/9ae87af1820b8d79e3ad56da3c63eeb1.jpg?w=350&q=50&auto=format"
     },
     {
-      "title": "Chegada de migrantes em embarcações ao Reino Unido cai quase 40% em 2026",
-      "url": "https://www.rtp.pt/noticias/mundo/chegada-de-migrantes-em-embarcacoes-ao-reino-unido-cai-quase-40-em-2026_n1788307",
+      "title": "EUA não permitirão que \"Estado falhado\" se torne em \"Huthis das Caraíbas\"",
+      "url": "https://www.rtp.pt/noticias/mundo/eua-nao-permitirao-que-estado-falhado-se-torne-em-huthis-das-caraibas_n1788427",
       "source": "RTP Notícias",
-      "publishedAt": "2026-12-29T08:07:38Z",
-      "description": "O número de migrantes que chegaram ao Reino Unido em embarcações diminuiu quase 40% em 2026, atingindo o nível mais baixo dos últimos cinco anos, segundo os dados oficiais mais recentes divulgados pelo Ministério do Interior britânico.",
-      "image": "https://cdn-images.rtp.pt/icm/noticias/images/24/24700ae617a8f197d584494628cca64d?w=350&q=50&rect=0,0,1200,658&auto=format"
+      "publishedAt": "2026-12-29T17:47:27Z",
+      "description": "Notícia de RTP Notícias. Consulte o artigo na fonte original.",
+      "image": "https://cdn-images.rtp.pt/icm/noticias/images/c0/c021ff621d8539702221eaae18faede9.jpg?w=350&q=50&auto=format"
     },
     {
-      "title": "Clínicas privadas em Moçambique proibidas de exigir caução para atender urgências",
-      "url": "https://www.rtp.pt/noticias/mundo/clinicas-privadas-em-mocambique-proibidas-de-exigir-caucao-para-atender-urgencias_n1788306",
+      "title": "Alemanha: autoridades investigam morador após desabamento de um edifício em Leverkusen",
+      "url": "https://pt.euronews.com/2026/12/29/alemanha-autoridades-investigam-morador-apos-desabamento-de-um-edificio-em-leverkusen",
+      "source": "Euronews",
+      "publishedAt": "2026-12-29T17:46:57Z",
+      "description": "Um dia após o colapso de um prédio residencial em Leverkusen, a polícia e o Ministério Público estão a investigar um dos moradores, que é suspeito de ter provocado a explosão.",
+      "image": "https://images.euronews.com/articles/stories/10/05/19/45/1200x675_cmsv2_fd0c9ec4-40d5-5bf3-bd82-9e4c90be0dc9-10051945.jpg"
+    },
+    {
+      "title": "“Cuba e Venezuela fazem parte do mesmo pacote\", investigador diz que Trump ignora diferenças",
+      "url": "https://pt.euronews.com/2026/12/29/estados-unidos-ataca-cuba-em-incursao-militar-similar-a-da-venezuela",
+      "source": "Euronews",
+      "publishedAt": "2026-12-29T17:28:27Z",
+      "description": "Depois de os EUA lançarem na segunda-feira um ataque em Havana, muitos veem Trump a tentar uma tutela semelhante à imposta na Venezuela. Mas Carlos Malamud, do Real Instituto Elcano, alerta para diferenças entre os dois cenários.",
+      "image": "https://images.euronews.com/articles/stories/10/05/14/89/1200x675_cmsv2_6ab0ad84-74ad-5f8d-8fc2-a913174cc202-10051489.jpg"
+    },
+    {
+      "title": "Putin manifesta “firme solidariedade” para com Cuba após ataque dos EUA a Havana",
+      "url": "https://pt.euronews.com/2026/12/29/putin-manifesta-firme-solidariedade-para-com-cuba-apos-ataque-dos-eua-a-havana",
+      "source": "Euronews",
+      "publishedAt": "2026-12-29T17:10:22Z",
+      "description": "Presidente russo condena operação militar dos EUA contra a ilha e reafirma apoio ao governo de Díaz-Canel, enquanto Moscovo acusa Washington de procurar mudança de regime.",
+      "image": "https://images.euronews.com/articles/stories/10/05/19/71/1200x675_cmsv2_902a0845-10ca-5bc2-b72d-fc0f13c0a121-10051971.jpg"
+    },
+    {
+      "title": "Notícias do dia | 29 de dezembro 2026 - Noite",
+      "url": "https://pt.euronews.com/video/2026/12/29/noticias-do-dia-29-de-dezembro-2026-noite",
+      "source": "Euronews",
+      "publishedAt": "2026-12-29T17:00:35Z",
+      "description": "Fique a par das notícias mais importantes de toda a Europa e não só, a 29 de dezembro de 2026 - últimas notícias, notícias de última hora, mundo, negócios, entretenimento, política, cultura, viagens.",
+      "image": "https://images.euronews.com/articles/stories/10/05/20/59/1200x675_cmsv2_b908e68d-add8-5ecc-895c-358ac6d55272-10052059.jpg"
+    },
+    {
+      "title": "Guterres afirma que ataques dos EUA a Cuba violam o direito internacional",
+      "url": "https://pt.euronews.com/2026/12/29/guterres-afirma-que-ataques-dos-eua-a-cuba-violam-o-direito-internacional",
+      "source": "Euronews",
+      "publishedAt": "2026-12-29T16:22:18Z",
+      "description": "O ataque a Havana desencadeou condenação generalizada da comunidade internacional e protestos em várias grandes cidades europeias, entre elas Paris, Berlim e Madrid.",
+      "image": "https://images.euronews.com/articles/stories/10/05/19/55/1200x675_cmsv2_433fa95a-343e-5208-a7b7-182ba0e185f4-10051955.jpg"
+    },
+    {
+      "title": "Maioria dos portugueses vai celebrar a Passagem de Ano em casa e gastar, em média, 107 euros",
+      "url": "https://pt.euronews.com/2026/12/29/maioria-dos-portugueses-vai-celebrar-a-passagem-de-ano-em-casa-e-gastar-em-media-107-euros",
+      "source": "Euronews",
+      "publishedAt": "2026-12-29T16:08:47Z",
+      "description": "85% dos portugueses vão celebrar a Passagem de Ano em casa, entre a própria residência e a de familiares e amigos, segundo um estudo. O gasto médio esperado na noite de Réveillon é de 107 euros.",
+      "image": "https://images.euronews.com/articles/stories/10/05/19/72/1200x675_cmsv2_c36b864e-09df-5bef-9c83-160204bb4ee1-10051972.jpg"
+    },
+    {
+      "title": "PR cabo-verdiano apela à serenidade após abertura de investigação ao PM",
+      "url": "https://www.rtp.pt/noticias/mundo/pr-cabo-verdiano-apela-a-serenidade-apos-abertura-de-investigacao-ao-pm_n1788395",
       "source": "RTP Notícias",
-      "publishedAt": "2026-12-29T08:05:26Z",
-      "description": "As clínicas privadas em Moçambique vão ser proibidas de exigir cauções ou pagamentos antecipados para prestar assistência imediata em situações de urgência, segundo um novo regulamento que estabelece multas e outras sanções para os infratores.",
+      "publishedAt": "2026-12-29T15:53:37Z",
+      "description": "O Presidente cabo-verdiano considerou hoje que a abertura de uma investigação da Procuradoria-Geral da República (PGR) ao primeiro-ministro não constitui uma crise institucional, defendendo que a instituição cumpriu o seu dever.",
       "image": "https://cdn-images.rtp.pt/noticias/images/default_rtpnoticias.png?w=350&q=50&auto=format"
+    },
+    {
+      "title": "Sonhava chegar à Europa, acabou a combater pela Rússia na Ucrânia",
+      "url": "https://www.rtp.pt/noticias/mundo/sonhava-chegar-a-europa-acabou-a-combater-pela-russia-na-ucrania_v1788390",
+      "source": "RTP Notícias",
+      "publishedAt": "2026-12-29T15:28:49Z",
+      "description": "Num campo de prisioneiros de guerra no oeste ucraniano, vários homens aguardam por liberdade.<br />O cidadão zimbabueano Daniel Pomo é um deles.",
+      "image": "https://cdn-images.rtp.pt/icm/images/9f/9fd855966a313cfd3eb1af94b3155aa7_N.jpg?"
+    },
+    {
+      "title": "Rei de Espanha propõe Feijóo como candidato a primeiro-ministro",
+      "url": "https://www.rtp.pt/noticias/mundo/rei-de-espanha-propoe-feijoo-como-candidato-a-primeiro-ministro_n1788380",
+      "source": "RTP Notícias",
+      "publishedAt": "2026-12-29T14:06:49Z",
+      "description": "O Rei de Espanha indigitou, esta terça-feira, o líder do Partido Popular (PP), Alberto Núñez Feijóo, a primeiro-ministro, um mês depois das eleições. Felipe VI esteve reunido com os líderes dos partidos com representação parlamentar antes de anunciar a decisão.",
+      "image": "https://cdn-images.rtp.pt/icm/noticias/images/88/88bf3d69f975e4b8e0c06ccca11a49f4.jpg?w=350&q=50&auto=format"
     }
   ]
 }
