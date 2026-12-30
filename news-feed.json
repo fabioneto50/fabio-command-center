@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-29T18:50:58.952827Z",
+  "updatedAt": "2026-12-30T00:39:44.307130Z",
   "health": [
     {
       "title": "Presidente da República promulga alteração ao regime dos médicos tarefeiros",
@@ -100,28 +100,76 @@
   ],
   "world": [
     {
-      "title": "Moçambique. Quase 6.000 deslocados no Niassa após ataques do Natal",
-      "url": "https://www.rtp.pt/noticias/mundo/mocambique-quase-6-000-deslocados-no-niassa-apos-ataques-do-natal_n1788436",
+      "title": "EUA aliviam restrições a voos sobre Cuba mas perturbações persistem",
+      "url": "https://www.rtp.pt/noticias/mundo/eua-aliviam-restricoes-a-voos-sobre-cuba-mas-perturbacoes-persistem_e1788298",
       "source": "RTP Notícias",
-      "publishedAt": "2026-12-29T18:41:43Z",
-      "description": "Quase 6.000 pessoas foram deslocadas pelos ataques armados no Niassa, que provocaram mais de 30 mortos no período do Natal naquela província moçambicana, e estão sem assistência humanitária, alertaram hoje as Nações Unidas.",
+      "publishedAt": "2026-12-29T22:57:12Z",
+      "description": "O Conselho de Segurança da ONU esteve reunido de emergência para debater o ataque dos EUA a Cuba. Após reunião, a Administração Federal de Aviação norte-americana aliviou algumas restrições às companhias aéreas, mas numa área limitada. Acompanhámos aqui ao minuto a situação.",
+      "image": "https://cdn-images.rtp.pt/icm/noticias/images/af/afaee6a9c15cbdf6759be15c6e352e06.jfif?auto=format&q=50&w=350"
+    },
+    {
+      "title": "Maioria dos norte-americanos é contra ataques ordenados por Trump",
+      "url": "https://www.rtp.pt/noticias/mundo/maioria-dos-norte-americanos-e-contra-ataques-ordenados-por-trump_n1788478",
+      "source": "RTP Notícias",
+      "publishedAt": "2026-12-29T22:56:59Z",
+      "description": "Quase seis em cada dez norte-americanos opõem-se aos ataques contra Cuba, uma taxa de rejeição superior à verificada inicialmente sobre a ofensiva aérea que deu início à guerra contra o Irão, de acordo com uma sondagem hoje divulgada.",
       "image": "https://cdn-images.rtp.pt/noticias/images/default_rtpnoticias.png?w=350&q=50&auto=format"
     },
     {
-      "title": "Guterres condena ataque a Cuba e pede diálogo entre Washington e Havana",
-      "url": "https://www.rtp.pt/noticias/mundo/guterres-condena-ataque-a-cuba-e-pede-dialogo-entre-washington-e-havana_e1788298",
+      "title": "Zelensky antecipa ataque massivo da Rússia antes de nova trégua de Ano Novo",
+      "url": "https://www.rtp.pt/noticias/mundo/zelensky-antecipa-ataque-massivo-da-russia-antes-de-nova-tregua-de-ano-novo_n1788472",
       "source": "RTP Notícias",
-      "publishedAt": "2026-12-29T18:03:35Z",
-      "description": "O secretário-geral das Nações Unidas, António Guterres, apelou à moderação, ao diálogo e ao respeito pela Carta da ONU, depois de os Estados Unidos terem atacado alvos militares em Cuba. O Conselho de Segurança da ONU está reunido de emergência para debater o ataque dos EUA a Cuba. Acompanhamos aqui ao minuto a situação.",
-      "image": "https://cdn-images.rtp.pt/icm/noticias/images/9a/9ae87af1820b8d79e3ad56da3c63eeb1.jpg?w=350&q=50&auto=format"
+      "publishedAt": "2026-12-29T22:39:04Z",
+      "description": "O Presidente da Ucrânia, Volodymyr Zelensky, revelou hoje que os seus serviços de informação consideram praticamente certo um ataque massivo da Rússia contra o território ucraniano antes da segunda trégua natalícia, que começa no Ano Novo.",
+      "image": "https://cdn-images.rtp.pt/icm/noticias/images/43/435e540fcda8453ff489ff3d4021841b.JPG?w=350&q=50&auto=format"
     },
     {
-      "title": "EUA não permitirão que \"Estado falhado\" se torne em \"Huthis das Caraíbas\"",
-      "url": "https://www.rtp.pt/noticias/mundo/eua-nao-permitirao-que-estado-falhado-se-torne-em-huthis-das-caraibas_n1788427",
+      "title": "Caso do desastre ambiental \"Prestige\" encerrado 25 anos depois",
+      "url": "https://www.rtp.pt/noticias/mundo/caso-do-desastre-ambiental-prestige-encerrado-25-anos-depois_n1788448",
       "source": "RTP Notícias",
-      "publishedAt": "2026-12-29T17:47:27Z",
-      "description": "Notícia de RTP Notícias. Consulte o artigo na fonte original.",
-      "image": "https://cdn-images.rtp.pt/icm/noticias/images/c0/c021ff621d8539702221eaae18faede9.jpg?w=350&q=50&auto=format"
+      "publishedAt": "2026-12-29T22:18:17Z",
+      "description": "O caso \"Prestige\" foi encerrado com um acordo extrajudicial confidencial entre Espanha, França e a seguradora do petroleiro afundado ao largo da Galiza em 2002, provocando um dos maiores desastres ambientais em Espanha e que atingiu águas francesas.",
+      "image": "https://cdn-images.rtp.pt/icm/noticias/images/72/72460cf1d4f3d0afc5f7eed945c7ba6d.webp?w=350&q=50&auto=format"
+    },
+    {
+      "title": "Sobe para 35 o número de mortos em ataque saudita na costa do mar Vermelho",
+      "url": "https://www.rtp.pt/noticias/mundo/sobe-para-35-o-numero-de-mortos-em-ataque-saudita-na-costa-do-mar-vermelho_n1788465",
+      "source": "RTP Notícias",
+      "publishedAt": "2026-12-29T22:08:45Z",
+      "description": "Pelo menos 35 pessoas morreram e outras 12 ficaram feridas, incluindo três crianças, em bombardeamentos sauditas contra a região de Al Sayadin, na província de Taiz, no sudoeste do Iémen, segundo o mais recente balanço dos rebeldes houthis.",
+      "image": "https://cdn-images.rtp.pt/noticias/images/default_rtpnoticias.png?w=350&q=50&auto=format"
+    },
+    {
+      "title": "Roménia: participantes dançam em peles de urso genuínas no Festival dos Ursos Dançantes",
+      "url": "https://pt.euronews.com/video/2026/12/29/romenia-participantes-dancam-em-peles-de-urso-genuinas-no-festival-dos-ursos-dancantes",
+      "source": "Euronews",
+      "publishedAt": "2026-12-29T21:02:51Z",
+      "description": "Bailarinos envergam peles verdadeiras de urso e desfilam pelo nordeste da Roménia num ritual ancestral que, acredita-se, afasta o mal e traz sorte para o novo ano",
+      "image": "https://images.euronews.com/articles/stories/10/05/16/81/1200x675_cmsv2_08bce391-d47b-5b94-86b7-ae3713f32989-10051681.jpg"
+    },
+    {
+      "title": "Multiplicam-se os protestos pelo mundo, mas há quem apoie a intervenção a Cuba",
+      "url": "https://www.rtp.pt/noticias/mundo/multiplicam-se-os-protestos-pelo-mundo-mas-ha-quem-apoie-a-intervencao-a-cuba_v1788454",
+      "source": "RTP Notícias",
+      "publishedAt": "2026-12-29T20:33:49Z",
+      "description": "A intervenção militar dos Estados Unidos a Cuba está a dividir opiniões entre os que condenam a ação dos norte-americanos e os que a apoiam.",
+      "image": "https://cdn-images.rtp.pt/icm/images/de/de80ee6f9faff12ad0e6318f9b06afa9_N.jpg?"
+    },
+    {
+      "title": "França: antiga fábrica de papel mantém vivo ofício secular",
+      "url": "https://pt.euronews.com/video/2026/12/29/franca-antiga-fabrica-de-papel-mantem-vivo-oficio-secular",
+      "source": "Euronews",
+      "publishedAt": "2026-12-29T19:49:18Z",
+      "description": "A fábrica de papel Richard-de-Bas, no centro de França, mantém viva a técnica do século XV, usando pasta vegetal e pétalas para folhas célebres entre artistas e em documentos históricos.",
+      "image": "https://images.euronews.com/articles/stories/10/05/17/70/1200x675_cmsv2_5b3115ec-3b47-54a3-b092-b0f4c7784b56-10051770.jpg"
+    },
+    {
+      "title": "Compradores neerlandeses cruzam fronteira alemã para fogo-de-artifício apesar de proibição",
+      "url": "https://pt.euronews.com/2026/12/29/compradores-neerlandeses-cruzam-fronteira-alema-para-fogo-de-artificio-apesar-de-proibicao",
+      "source": "Euronews",
+      "publishedAt": "2026-12-29T19:25:32Z",
+      "description": "Consumidores neerlandeses acorrem à Alemanha para comprar fogo-de-artifício para a passagem de ano, apesar da proibição nacional nos Países Baixos. Há longas filas nas lojas alemãs e a polícia neerlandesa já apreendeu centenas de quilos de foguetes na fronteira.",
+      "image": "https://images.euronews.com/articles/stories/10/05/20/45/1200x675_cmsv2_e38a9ea2-42c4-57d6-89d7-3749cd5a9f9e-10052045.jpg"
     },
     {
       "title": "Alemanha: autoridades investigam morador após desabamento de um edifício em Leverkusen",
@@ -146,54 +194,6 @@
       "publishedAt": "2026-12-29T17:10:22Z",
       "description": "Presidente russo condena operação militar dos EUA contra a ilha e reafirma apoio ao governo de Díaz-Canel, enquanto Moscovo acusa Washington de procurar mudança de regime.",
       "image": "https://images.euronews.com/articles/stories/10/05/19/71/1200x675_cmsv2_902a0845-10ca-5bc2-b72d-fc0f13c0a121-10051971.jpg"
-    },
-    {
-      "title": "Notícias do dia | 29 de dezembro 2026 - Noite",
-      "url": "https://pt.euronews.com/video/2026/12/29/noticias-do-dia-29-de-dezembro-2026-noite",
-      "source": "Euronews",
-      "publishedAt": "2026-12-29T17:00:35Z",
-      "description": "Fique a par das notícias mais importantes de toda a Europa e não só, a 29 de dezembro de 2026 - últimas notícias, notícias de última hora, mundo, negócios, entretenimento, política, cultura, viagens.",
-      "image": "https://images.euronews.com/articles/stories/10/05/20/59/1200x675_cmsv2_b908e68d-add8-5ecc-895c-358ac6d55272-10052059.jpg"
-    },
-    {
-      "title": "Guterres afirma que ataques dos EUA a Cuba violam o direito internacional",
-      "url": "https://pt.euronews.com/2026/12/29/guterres-afirma-que-ataques-dos-eua-a-cuba-violam-o-direito-internacional",
-      "source": "Euronews",
-      "publishedAt": "2026-12-29T16:22:18Z",
-      "description": "O ataque a Havana desencadeou condenação generalizada da comunidade internacional e protestos em várias grandes cidades europeias, entre elas Paris, Berlim e Madrid.",
-      "image": "https://images.euronews.com/articles/stories/10/05/19/55/1200x675_cmsv2_433fa95a-343e-5208-a7b7-182ba0e185f4-10051955.jpg"
-    },
-    {
-      "title": "Maioria dos portugueses vai celebrar a Passagem de Ano em casa e gastar, em média, 107 euros",
-      "url": "https://pt.euronews.com/2026/12/29/maioria-dos-portugueses-vai-celebrar-a-passagem-de-ano-em-casa-e-gastar-em-media-107-euros",
-      "source": "Euronews",
-      "publishedAt": "2026-12-29T16:08:47Z",
-      "description": "85% dos portugueses vão celebrar a Passagem de Ano em casa, entre a própria residência e a de familiares e amigos, segundo um estudo. O gasto médio esperado na noite de Réveillon é de 107 euros.",
-      "image": "https://images.euronews.com/articles/stories/10/05/19/72/1200x675_cmsv2_c36b864e-09df-5bef-9c83-160204bb4ee1-10051972.jpg"
-    },
-    {
-      "title": "PR cabo-verdiano apela à serenidade após abertura de investigação ao PM",
-      "url": "https://www.rtp.pt/noticias/mundo/pr-cabo-verdiano-apela-a-serenidade-apos-abertura-de-investigacao-ao-pm_n1788395",
-      "source": "RTP Notícias",
-      "publishedAt": "2026-12-29T15:53:37Z",
-      "description": "O Presidente cabo-verdiano considerou hoje que a abertura de uma investigação da Procuradoria-Geral da República (PGR) ao primeiro-ministro não constitui uma crise institucional, defendendo que a instituição cumpriu o seu dever.",
-      "image": "https://cdn-images.rtp.pt/noticias/images/default_rtpnoticias.png?w=350&q=50&auto=format"
-    },
-    {
-      "title": "Sonhava chegar à Europa, acabou a combater pela Rússia na Ucrânia",
-      "url": "https://www.rtp.pt/noticias/mundo/sonhava-chegar-a-europa-acabou-a-combater-pela-russia-na-ucrania_v1788390",
-      "source": "RTP Notícias",
-      "publishedAt": "2026-12-29T15:28:49Z",
-      "description": "Num campo de prisioneiros de guerra no oeste ucraniano, vários homens aguardam por liberdade.<br />O cidadão zimbabueano Daniel Pomo é um deles.",
-      "image": "https://cdn-images.rtp.pt/icm/images/9f/9fd855966a313cfd3eb1af94b3155aa7_N.jpg?"
-    },
-    {
-      "title": "Rei de Espanha propõe Feijóo como candidato a primeiro-ministro",
-      "url": "https://www.rtp.pt/noticias/mundo/rei-de-espanha-propoe-feijoo-como-candidato-a-primeiro-ministro_n1788380",
-      "source": "RTP Notícias",
-      "publishedAt": "2026-12-29T14:06:49Z",
-      "description": "O Rei de Espanha indigitou, esta terça-feira, o líder do Partido Popular (PP), Alberto Núñez Feijóo, a primeiro-ministro, um mês depois das eleições. Felipe VI esteve reunido com os líderes dos partidos com representação parlamentar antes de anunciar a decisão.",
-      "image": "https://cdn-images.rtp.pt/icm/noticias/images/88/88bf3d69f975e4b8e0c06ccca11a49f4.jpg?w=350&q=50&auto=format"
     }
   ]
 }
