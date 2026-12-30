@@ -1,6 +1,14 @@
 {
-  "updatedAt": "2026-12-30T16:07:36.906941Z",
+  "updatedAt": "2026-12-30T22:06:39.788174Z",
   "health": [
+    {
+      "title": "Visitas a doentes condicionadas na Madeira devido a aumento da circulação de vírus",
+      "url": "https://www.rtp.pt/noticias/pais/visitas-a-doentes-condicionadas-na-madeira-devido-a-aumento-da-circulacao-de-virus_n1788626",
+      "source": "RTP Notícias",
+      "publishedAt": "2026-12-30T19:02:20Z",
+      "description": "As visitas aos doentes internados em unidades hospitalares públicas na Madeira estão temporariamente condicionadas devido ao aumento da circulação de vírus respiratórios, indicou hoje o Serviço de Saúde da Região Autónoma (Sesaram).",
+      "image": "https://cdn-images.rtp.pt/noticias/images/default_rtpnoticias.png?w=350&q=50&auto=format"
+    },
     {
       "title": "Ministério abre 1.099 vagas para novos especialistas, 541 para médicos de família",
       "url": "https://www.rtp.pt/noticias/pais/ministerio-abre-1-099-vagas-para-novos-especialistas-541-para-medicos-de-familia_n1788604",
@@ -24,14 +32,6 @@
       "publishedAt": "2026-12-30T12:56:25Z",
       "description": "Quatro urgências de Ginecologia e Obstetrícia vão estar encerradas na véspera de Ano Novo, enquanto no primeiro dia de 2027 estarão encerradas três urgências destas especialidades e uma de Pediatria, segundo as escalas publicadas no Portal do SNS.",
       "image": "https://cdn-images.rtp.pt/noticias/images/default_rtpnoticias.png?w=350&q=50&auto=format"
-    },
-    {
-      "title": "Presidente da República promulga alteração ao regime dos médicos tarefeiros",
-      "url": "https://www.rtp.pt/noticias/pais/presidente-da-republica-promulga-alteracao-ao-regime-dos-medicos-tarefeiros_n1788421",
-      "source": "RTP Notícias",
-      "publishedAt": "2026-12-29T17:32:48Z",
-      "description": "O Presidente da República promulgou hoje o decreto-lei que introduz ajustamentos ao regime dos chamados médicos tarefeiros, uma alteração que o Governo alegou ser necessária para o SNS não perder esses profissionais de saúde.",
-      "image": "https://cdn-images.rtp.pt/icm/noticias/images/03/0329165d0072a57713f915872c605e24.JPG?w=350&q=50&auto=format"
     },
     {
       "title": "Barreiro ultrapassa 12 horas de espera nas urgências",
@@ -100,100 +100,100 @@
   ],
   "world": [
     {
-      "title": "Rússia e Ucrânia trocam 700 prisioneiros de guerra antes de tréguas de Ano Novo",
-      "url": "https://pt.euronews.com/2026/12/30/russia-e-ucrania-trocam-700-prisioneiros-de-guerra-antes-de-treguas-de-ano-novo",
-      "source": "Euronews",
-      "publishedAt": "2026-12-30T16:05:04Z",
-      "description": "Esta troca ocorre após o regresso de 2.004 prisioneiros em meados de dezembro, e acontece quando ambos os lados continuam a trocar combatentes capturados, mais de quatro anos após a invasão russa em larga escala.",
-      "image": "https://images.euronews.com/articles/stories/10/05/28/83/1200x675_cmsv2_57b7cf1d-81f1-5493-9783-4f2f1f37b9bb-10052883.jpg"
-    },
-    {
-      "title": "Mundo prepara-se para receber 2027",
-      "url": "https://www.rtp.pt/noticias/mundo/mundo-prepara-se-para-receber-2027_v1788597",
+      "title": "Entrou em vigor segundo cessar-fogo de 48 horas entre Rússia e Ucrânia",
+      "url": "https://www.rtp.pt/noticias/guerra-na-ucrania/entra-em-vigor-segundo-cessar-fogo-de-48-horas-entre-russia-e-ucrania_n1788671",
       "source": "RTP Notícias",
-      "publishedAt": "2026-12-30T14:20:49Z",
-      "description": "Em Nova Iorque ensaia-se a grande noite em Times Square.",
-      "image": "https://cdn-images.rtp.pt/icm/images/cc/cc150fbd0e1721bbfc4f7c395251070b_N.jpg?"
+      "publishedAt": "2026-12-30T22:01:56Z",
+      "description": "O segundo de três acordos de cessar-fogo teve início às 23h00 (21h00 hora portuguesa) e deve durar até à noite do primeiro dia do ano. Os ataques de ambos os lados mantiveram-se durante esta quarta-feira.",
+      "image": "https://cdn-images.rtp.pt/icm/noticias/images/81/8181006e8c47cbba593f8886c69cb393.jpg?w=350&q=50&auto=format"
     },
     {
-      "title": "Papa Leão XIV apela a diálogo urgente entre os EUA e Cuba e ao respeito pela soberania cubana",
-      "url": "https://pt.euronews.com/2026/12/30/papa-leao-xiv-apela-a-dialogo-urgente-entre-os-eua-e-cuba-e-ao-respeito-pela-soberania-cub",
-      "source": "Euronews",
-      "publishedAt": "2026-12-30T13:46:09Z",
-      "description": "Os EUA lançaram, na segunda-feira, ataques antes do amanhecer contra um estaleiro naval em Havana, alegando que este representava uma ameaça à segurança dos EUA, numa mais uma demonstração de força militar que suscitou críticas a nível mundial.",
-      "image": "https://images.euronews.com/articles/stories/10/05/29/20/1200x675_cmsv2_9d1c0c8b-7a67-542c-8463-93ac658f4efc-10052920.jpg"
-    },
-    {
-      "title": "Ataque da Ucrânia à Rússia faz dez mortos",
-      "url": "https://www.rtp.pt/noticias/mundo/ataque-da-ucrania-a-russia-faz-dez-mortos_v1788580",
+      "title": "Guiné-Bissau. Luis Camará de Barros nomeado ministro dos Negócios Estrangeiros",
+      "url": "https://www.rtp.pt/noticias/mundo/guine-bissau-luis-camara-de-barros-nomeado-ministro-dos-negocios-estrangeiros_n1788669",
       "source": "RTP Notícias",
-      "publishedAt": "2026-12-30T13:22:49Z",
-      "description": "O ataque aconteceu na região de Kursk e também fez 17 feridos.",
-      "image": "https://cdn-images.rtp.pt/icm/images/a4/a4683ea1448c944aa46b3121fb852b58_N.jpg?"
-    },
-    {
-      "title": "EUA podem voltar a atacar Cuba",
-      "url": "https://www.rtp.pt/noticias/mundo/eua-podem-voltar-a-atacar-cuba_v1788576",
-      "source": "RTP Notícias",
-      "publishedAt": "2026-12-30T13:16:49Z",
-      "description": "A ameaça terá sido feita pelo Secretário de Estado norte-americano, num telefonema com um responsável do Regime de Havana.",
-      "image": "https://cdn-images.rtp.pt/icm/images/2e/2e36c65e3c255783304743eacce150ba_N.jpg?"
-    },
-    {
-      "title": "Cuba: ONG denunciam escalada da repressão com detenções após ataque dos EUA",
-      "url": "https://pt.euronews.com/2026/12/30/cuba-ong-denunciam-escalada-da-repressao-com-detencoes-apos-ataque-dos-eua",
-      "source": "Euronews",
-      "publishedAt": "2026-12-30T13:01:31Z",
-      "description": "Organizações de direitos humanos alertam para o aumento de detenções arbitrárias, ameaças, vigilância domiciliária e restrições às comunicações em Cuba, e avisam que uma escalada militar pode agravar a repressão de opositores, ativistas e jornalistas.",
-      "image": "https://images.euronews.com/articles/stories/10/05/27/23/1200x675_cmsv2_f99cc92d-9020-573a-ae9a-4ab7db9920e7-10052723.jpg"
-    },
-    {
-      "title": "Menino de 11 anos torna-se o principal líder budista da Mongólia",
-      "url": "https://www.rtp.pt/noticias/mundo/menino-de-11-anos-torna-se-o-principal-lider-budista-da-mongolia_n1788565",
-      "source": "RTP Notícias",
-      "publishedAt": "2026-12-30T12:56:39Z",
-      "description": "Um menino de 11 anos, nascido nos Estados Unidos, tornou-se o líder budista de mais alto nível na Mongólia, após uma cerimónia num mosteiro na capital, Ulan Bator.",
-      "image": "https://cdn-images.rtp.pt/icm/noticias/images/c6/c66a99d1d6dfc1b062f94ce3f58b6163.jpg?w=350&q=50&auto=format"
-    },
-    {
-      "title": "Air Europa cancela operação para Havana até 04 de janeiro",
-      "url": "https://www.rtp.pt/noticias/mundo/air-europa-cancela-operacao-para-havana-ate-04-de-janeiro_n1788562",
-      "source": "RTP Notícias",
-      "publishedAt": "2026-12-30T12:53:43Z",
-      "description": "A Air Europa, a única companhia aérea ibérica que opera voos para Cuba, cancelou a operação prevista entre Madrid e Havana até segunda-feira, 04 de janeiro, informou hoje fonte da transportadora.",
+      "publishedAt": "2026-12-30T21:57:22Z",
+      "description": "O diplomata e antigo chefe dos serviços de protocolo do Estado Luís Camará de Barros é o novo chefe da diplomacia guineense, fruto de uma remodelação governamental hoje realizada pelo Presidente de transição da Guiné-Bissau, general Horta Inta-a.",
       "image": "https://cdn-images.rtp.pt/noticias/images/default_rtpnoticias.png?w=350&q=50&auto=format"
     },
     {
-      "title": "França lança unidade policial marítima para travar ‘barcos-táxi’ de migrantes no Canal da Mancha",
-      "url": "https://pt.euronews.com/2026/12/30/franca-lanca-unidade-policial-maritima-para-travar-barcos-taxi-de-migrantes-no-canal-da-ma",
-      "source": "Euronews",
-      "publishedAt": "2026-12-30T12:36:41Z",
-      "description": "O Ministério da Administração Interna britânico afirmou que o programa “será financiado através do acordo Reino Unido‑França de pagamento por resultados, garantindo que o investimento é canalizado para atividades com maior impacto”",
-      "image": "https://images.euronews.com/articles/stories/10/05/28/64/1200x675_cmsv2_15408298-66f6-5a5b-964a-817dccbe1eb3-10052864.jpg"
-    },
-    {
-      "title": "Países asiáticos reagem a ataque dos EUA a Cuba com apelos à diplomacia",
-      "url": "https://pt.euronews.com/2026/12/30/paises-asiaticos-reagem-a-ataque-dos-eua-a-cuba-com-apelos-a-diplomacia",
-      "source": "Euronews",
-      "publishedAt": "2026-12-30T12:24:16Z",
-      "description": "China e Coreia do Norte condenaram a ação militar de Washington contra Cuba, enquanto os aliados dos Estados Unidos, o Japão, a Coreia do Sul e as Filipinas evitaram criticar diretamente os ataques.",
-      "image": "https://images.euronews.com/articles/stories/10/05/26/38/1200x675_cmsv2_a7f3fa3e-81fe-5534-a0d7-dc235e0753c7-10052638.jpg"
-    },
-    {
-      "title": "Áustria bate recorde de objetos esquecidos nos comboios - incluindo próteses dentárias",
-      "url": "https://pt.euronews.com/2026/12/30/austria-bate-recorde-de-objetos-esquecidos-nos-comboios-incluindo-proteses-dentarias",
-      "source": "Euronews",
-      "publishedAt": "2026-12-30T12:20:50Z",
-      "description": "Todos os anos, passageiros em toda a Europa perdem dezenas de milhares de objetos. Na Áustria, este ano ficaram em comboios e estações 24 carrinhos de bebé, 37 bicicletas urbanas, 48 de montanha, 26 elétricas e 75 trotinetes elétricas. Em média, são entregues 92 objetos por dia.",
-      "image": "https://images.euronews.com/articles/stories/10/05/15/73/1200x675_cmsv2_764384a8-adc2-5355-bd0b-d0c528d9255f-10051573.jpg"
-    },
-    {
-      "title": "Refinaria de petróleo saudita em Jazan atacada",
-      "url": "https://www.rtp.pt/noticias/guerra-no-medio-oriente/refinaria-de-petroleo-saudita-em-jazan-atacada_n1788557",
+      "title": "Guterres faz último apelo aos houthis para que libertem funcionários da ONU",
+      "url": "https://www.rtp.pt/noticias/mundo/guterres-faz-ultimo-apelo-aos-houthis-para-que-libertem-funcionarios-da-onu_n1788664",
       "source": "RTP Notícias",
-      "publishedAt": "2026-12-30T11:42:32Z",
-      "description": "Um navio cisterna atracado na refinaria de petróleo de Jazan, na Arábia Saudita, foi atingido esta quarta-feira por um \"projétil não identificado\", informou a agência britânica de segurança marítima UKMTO.",
-      "image": "https://cdn-images.rtp.pt/icm/noticias/images/7b/7b2c0ef941a3fd53be96a5d39c2f1b2f.jpg?w=350&q=50&auto=format"
+      "publishedAt": "2026-12-30T21:55:45Z",
+      "description": "O secretário-geral da ONU, António Guterres, fez hoje um último apelo aos rebeldes houthis do Iémen para que libertem todos os funcionários das Nações Unidas detidos no Iémen, na véspera do fim do seu mandato.",
+      "image": "https://cdn-images.rtp.pt/noticias/images/default_rtpnoticias.png?w=350&q=50&auto=format"
+    },
+    {
+      "title": "Turistas em Havana aguardam voo de regresso a casa após ataque",
+      "url": "https://www.rtp.pt/noticias/mundo/turistas-em-havana-aguardam-voo-de-regresso-a-casa-apos-ataque_v1788654",
+      "source": "RTP Notícias",
+      "publishedAt": "2026-12-30T20:51:49Z",
+      "description": "Os ataques norte-americanos deixaram marcas num complexo militar-industrial nos arredores de Havana. Segundo um responsável, a recuperação poderá demorar um mês.",
+      "image": "https://cdn-images.rtp.pt/icm/noticias/images/96/962961115fe0cecd8e305d4802a71c94.jpg?w=350&q=50&auto=format"
+    },
+    {
+      "title": "Presidente cubano diz que país não se 'ajoelha'",
+      "url": "https://www.rtp.pt/noticias/mundo/presidente-cubano-diz-que-pais-nao-se-ajoelha_v1788653",
+      "source": "RTP Notícias",
+      "publishedAt": "2026-12-30T20:48:49Z",
+      "description": "Donald Trump assegurou que Cuba será livre e revelou que Marco Rubio tem contactos constantes com as autoridades daquele país. O presidente cubano diz que não negoceia sob coação.",
+      "image": "https://cdn-images.rtp.pt/icm/noticias/images/95/956b5b56c26a6d4c548a351756452e6b.jpg?w=350&q=50&auto=format"
+    },
+    {
+      "title": "Polícia abre fogo e mata cidadão italiano de 30 anos durante operação em Berlim",
+      "url": "https://pt.euronews.com/2026/12/30/policia-abre-fogo-e-mata-cidadao-italiano-de-30-anos-durante-operacao-em-berlim",
+      "source": "Euronews",
+      "publishedAt": "2026-12-30T19:45:52Z",
+      "description": "O cidadão italiano de 32 anos morreu após ser atingido pela polícia nos subúrbios de Berlim, em Lichtenrade. Segundo a polícia, terá ameaçado com objeto considerado arma branca.",
+      "image": "https://images.euronews.com/articles/stories/10/05/33/17/1200x675_cmsv2_b754e97c-46aa-546b-8c39-18ebe469ea93-10053317.jpg"
+    },
+    {
+      "title": "Manifestantes em Lisboa e no Porto pedem fim da agressão a Cuba",
+      "url": "https://www.rtp.pt/noticias/mundo/manifestantes-em-lisboa-e-no-porto-pedem-fim-da-agressao-a-cuba_n1788634",
+      "source": "RTP Notícias",
+      "publishedAt": "2026-12-30T19:10:41Z",
+      "description": "Centenas de pessoas reuniram-se, esta quarta-feira, em Lisboa e no Porto como forma de protesto contra o ataque dos Estados Unidos a Cuba. Paulo Raimundo juntou-se aos manifestantes na capital e voltou a desafiar o Governo.",
+      "image": "https://cdn-images.rtp.pt/icm/noticias/images/7b/7b937a5c5e361a037aabaac08308b352.JPG?w=350&q=50&auto=format"
+    },
+    {
+      "title": "Cardeal espanhol López Romero renuncia ao arcebispado de Rabat após denúncias de abusos sexuais",
+      "url": "https://pt.euronews.com/2026/12/30/cardeal-espanhol-lopez-romero-renuncia-ao-arcebispado-de-rabat-apos-denuncias-de-abusos-se",
+      "source": "Euronews",
+      "publishedAt": "2026-12-30T18:08:13Z",
+      "description": "Pelo menos cinco mulheres acusam o até agora arcebispo de Rabat de violência sexual e comportamentos impróprios. O religioso nega as acusações.",
+      "image": "https://images.euronews.com/articles/stories/10/05/29/34/1200x675_cmsv2_adf444ce-435a-5521-aa88-0ee2a346054c-10052934.jpg"
+    },
+    {
+      "title": "Reino Unido: casal recebe pena suspensa por manter 84 cães em condições degradantes",
+      "url": "https://pt.euronews.com/2026/12/30/reino-unido-casal-recebe-pena-suspensa-por-manter-84-caes-em-condicoes-degradantes",
+      "source": "Euronews",
+      "publishedAt": "2026-12-30T17:55:34Z",
+      "description": "David e Delphine Parkes receberam penas de prisão suspensas depois de inspetores encontrarem dezenas de Springer Spaniels e Patterdale Terriers a viver entre sujidade e fezes.",
+      "image": "https://images.euronews.com/articles/stories/10/05/32/72/1200x675_cmsv2_16abe248-de8b-51fd-860c-a99f8390062f-10053272.jpg"
+    },
+    {
+      "title": "Presidente de Cuba garante que não cede à pressão dos EUA após ataque a Havana",
+      "url": "https://pt.euronews.com/2026/12/30/presidente-de-cuba-garante-que-nao-cede-a-pressao-dos-eua-apos-ataque-a-havana",
+      "source": "Euronews",
+      "publishedAt": "2026-12-30T17:16:24Z",
+      "description": "Três dias após o exército norte-americano bombardear o estaleiro naval do porto de Havana, o presidente cubano, Díaz-Canel, afirma que Cuba “nunca” cederá à pressão dos EUA. Trump diz que ambas as partes tiveram “conversas extremamente boas”.",
+      "image": "https://images.euronews.com/articles/stories/10/05/31/72/1200x675_cmsv2_c1d6ac0d-0a52-515a-9d75-f45fc75c630d-10053172.jpg"
+    },
+    {
+      "title": "Notícias do dia | 30 de dezembro 2026 - Noite",
+      "url": "https://pt.euronews.com/video/2026/12/30/noticias-do-dia-30-de-dezembro-2026-noite",
+      "source": "Euronews",
+      "publishedAt": "2026-12-30T17:00:35Z",
+      "description": "Fique a par das notícias mais importantes de toda a Europa e não só, a 30 de dezembro de 2026 - últimas notícias, notícias de última hora, mundo, negócios, entretenimento, política, cultura, viagens.",
+      "image": "https://images.euronews.com/articles/stories/10/05/32/87/1200x675_cmsv2_9d651a30-d5db-59dd-8e88-9dcf1c1783eb-10053287.jpg"
+    },
+    {
+      "title": "Rio de Janeiro enfrenta cortes energéticos em plena onda de calor",
+      "url": "https://pt.euronews.com/2026/12/30/rio-de-janeiro-enfrenta-cortes-energeticos-em-plena-onda-de-calor",
+      "source": "Euronews",
+      "publishedAt": "2026-12-30T16:16:11Z",
+      "description": "Vários bairros da cidade brasileira enfrentam cortes energéticos que se prolongam por várias horas. Leme e Copacabana eram alguns dos afetados, com os comerciantes a reportagrem avultados prejuízos, numa altura em que a cidade de enche para a passagem do ano.",
+      "image": "https://images.euronews.com/articles/stories/10/05/29/94/1200x675_cmsv2_73aafb8c-adf7-51d8-9b21-c8235b8fdd6d-10052994.jpg"
     }
   ]
 }
