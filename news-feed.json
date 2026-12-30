@@ -1,6 +1,22 @@
 {
-  "updatedAt": "2026-12-30T00:39:44.307130Z",
+  "updatedAt": "2026-12-30T07:55:35.650541Z",
   "health": [
+    {
+      "title": "Universidade de Macau identifica como antimalárico atua contra cancro da pele",
+      "url": "https://www.rtp.pt/noticias/mundo/universidade-de-macau-identifica-como-antimalarico-atua-contra-cancro-da-pele_n1788507",
+      "source": "RTP Notícias",
+      "publishedAt": "2026-12-30T07:49:16Z",
+      "description": "Uma investigação da Universidade de Macau (UM) identificou o mecanismo através do qual um medicamento contra a malária pode travar o crescimento e a propagação do melanoma, um tipo agressivo de cancro da pele, anunciou a instituição.",
+      "image": "https://cdn-images.rtp.pt/icm/noticias/images/db/dbc538ad1aa3b1a608e4611153a0166c?w=350&q=50&rect=0,0,686,376&auto=format"
+    },
+    {
+      "title": "UE reforça segurança do abastecimento e disponibilidade de medicamentos críticos",
+      "url": "https://www.rtp.pt/noticias/mundo/ue-reforca-seguranca-do-abastecimento-e-disponibilidade-de-medicamentos-criticos_n1788503",
+      "source": "RTP Notícias",
+      "publishedAt": "2026-12-30T07:34:22Z",
+      "description": "O novo Regulamento Europeu dos Medicamentos Críticos entra em vigor em 18 de janeiro de 2027 para permitir aos Estados-membros reforçar a segurança do abastecimento e a disponibilidade de fármacos considerados essenciais aos cidadãos.",
+      "image": "https://cdn-images.rtp.pt/icm/noticias/images/2d/2d9e075930e610801b4bbf8769f7d835?w=350&q=50&rect=0,71,1200,658&auto=format"
+    },
     {
       "title": "Presidente da República promulga alteração ao regime dos médicos tarefeiros",
       "url": "https://www.rtp.pt/noticias/pais/presidente-da-republica-promulga-alteracao-ao-regime-dos-medicos-tarefeiros_n1788421",
@@ -18,70 +34,6 @@
       "image": "https://cdn-images.rtp.pt/icm/images/a7/a7fcc1bf9c6e37521f8ce064b103a948_N.jpg?"
     },
     {
-      "title": "Barreiro ultrapassa 12 horas de espera nas urgências",
-      "url": "https://healthnews.pt/2026/12/29/barreiro-ultrapassa-12-horas-de-espera-nas-urgencias/",
-      "source": "HealthNews",
-      "publishedAt": "2026-12-29T11:28:17Z",
-      "description": "O Hospital Nossa Senhora do Rosário, no Barreiro, chegou a mais de 12 horas de espera para a primeira observação médica de doentes com pulseira amarela, numa manhã em que Lisboa e Vale do Tejo concentrava a maior pressão do país e algumas unidades já ativaram o nível amarelo dos planos de contingência",
-      "image": ""
-    },
-    {
-      "title": "Cabo Verde deteta serotipo 2 da dengue na Praia e reforça vigilância",
-      "url": "https://healthnews.pt/2026/12/29/cabo-verde-deteta-serotipo-2-da-dengue-na-praia-e-reforca-vigilancia/",
-      "source": "HealthNews",
-      "publishedAt": "2026-12-29T11:23:32Z",
-      "description": "As autoridades sanitárias cabo-verdianas confirmaram quatro casos de dengue na cidade da Praia, dois dos quais do serotipo 2, até agora ausente do arquipélago. A diretora nacional da Saúde, Ana Paula Santos, garantiu que a situação está controlada e apelou à prevenção",
-      "image": ""
-    },
-    {
-      "title": "Lilly coloca à disposição nas farmácias portuguesas nova terapêutica oral para controlo de peso e diabetes tipo 2",
-      "url": "https://healthnews.pt/2026/12/29/lilly-coloca-a-disposicao-nas-farmacias-portuguesas-nova-terapeutica-oral-para-controlo-de-peso-e-diabetes-tipo-2/",
-      "source": "HealthNews",
-      "publishedAt": "2026-12-29T11:13:59Z",
-      "description": "Artigo acessível apenas a profissionais de saúde. Registe-se",
-      "image": ""
-    },
-    {
-      "title": "Pacto para a Saúde: não pode haver consenso para deixar portugueses sem cuidados",
-      "url": "https://healthnews.pt/2026/12/29/contributo-para-o-debate-publico/",
-      "source": "HealthNews",
-      "publishedAt": "2026-12-29T10:39:44Z",
-      "description": "António Alvim, Médico de Família, Presidente da APMF",
-      "image": ""
-    },
-    {
-      "title": "As “velhas coisas novas” do apoio sanitário",
-      "url": "https://healthnews.pt/2026/12/29/as-velhas-coisas-novas-do-apoio-sanitario/",
-      "source": "HealthNews",
-      "publishedAt": "2026-12-29T09:38:40Z",
-      "description": "Tenente Maria João Carvalho",
-      "image": ""
-    },
-    {
-      "title": "Hipotermia e malnutrição levam doentes às urgências",
-      "url": "https://healthnews.pt/2026/12/29/hipotermia-e-malnutricao-levam-doentes-as-urgencias/",
-      "source": "HealthNews",
-      "publishedAt": "2026-12-29T09:28:58Z",
-      "description": "A ministra da Saúde, Ana Paula Martins, alertou, esta segunda-feira, para o impacto da vulnerabilidade social e da pobreza energética na pressão sobre os serviços de urgência hospitalar, denunciando situações de abandono de utentes durante a época festiva e a chegada de doentes com hipotermia e malnutrição.",
-      "image": ""
-    },
-    {
-      "title": "Pressão nas urgências poderá obrigar à suspensão de cirurgias",
-      "url": "https://healthnews.pt/2026/12/29/pressao-nas-urgencias-podera-obrigar-a-suspensao-de-cirurgias/",
-      "source": "HealthNews",
-      "publishedAt": "2026-12-29T09:26:08Z",
-      "description": "Algumas Unidades Locais de Saúde (ULS) já ativaram o nível amarelo dos planos de contingência, podendo vir a suspender a atividade cirúrgica programada para libertar camas de internamento, caso o agravamento da pressão sobre os serviços de urgência obrigue à adoção de medidas mais restritivas, admitiu, esta segunda-feira, a ministra da Saúde.",
-      "image": ""
-    },
-    {
-      "title": "Consultas em Paço dos Negros deverão ser retomadas no início de janeiro",
-      "url": "https://healthnews.pt/2026/12/29/consultas-em-paco-dos-negros-deverao-ser-retomadas-no-inicio-de-janeiro/",
-      "source": "HealthNews",
-      "publishedAt": "2026-12-29T09:23:29Z",
-      "description": "A Unidade Local de Saúde (ULS) da Lezíria prevê retomar, no início de janeiro de 2027, as consultas na extensão de saúde de Paço dos Negros, no concelho de Almeirim, onde são acompanhados cerca de 600 utentes. A atividade assistencial encontra-se condicionada desde a segunda quinzena de dezembro devido a constrangimentos de recursos humanos.",
-      "image": ""
-    },
-    {
       "title": "Portugal registou mais de 63 mil novos casos de cancro em 2023",
       "url": "https://www.rtp.pt/noticias/pais/portugal-registou-mais-de-63-mil-novos-casos-de-cancro-em-2023_n1788321",
       "source": "RTP Notícias",
@@ -96,104 +48,128 @@
       "publishedAt": "2026-12-29T08:23:21Z",
       "description": "São as urgências de Portimão, Portalegre e Santarém. Nas urgências gerais, na manhã desta terça-feira, mais de 500 pessoas aguardavam primeira observação.",
       "image": "https://cdn-images.rtp.pt/icm/noticias/images/cf/cf169613e1baf5bd7f3cc3cb974e028c.jpg?w=350&q=50&auto=format"
+    },
+    {
+      "title": "Bombeiros e Cruz Vermelha reforçam emergência pré-hospitalar em acordos com INEM",
+      "url": "https://www.rtp.pt/noticias/pais/bombeiros-e-cruz-vermelha-reforcam-emergencia-pre-hospitalar-em-acordos-com-inem_n1788187",
+      "source": "RTP Notícias",
+      "publishedAt": "2026-12-28T18:34:14Z",
+      "description": "A Liga dos Bombeiros Portugueses e a Cruz Vermelha Portuguesa defenderam hoje que os acordos assinados com o INEM permitirão reforçar a profissionalização das equipas da emergência pré-hospitalar, melhorar o funcionamento das ambulâncias e uniformizar os cuidados aos doentes.",
+      "image": "https://cdn-images.rtp.pt/icm/noticias/images/26/26edeb5b05cb76671068b287141292a5.jpg?w=350&q=50&auto=format"
+    },
+    {
+      "title": "Ministra da Saúde alerta para utentes que ficam nas urgências porque \"ninguém os vai buscar\"",
+      "url": "https://www.rtp.pt/noticias/pais/ministra-da-saude-alerta-para-utentes-que-ficam-nas-urgencias-porque-ninguem-os-vai-buscar_n1788168",
+      "source": "RTP Notícias",
+      "publishedAt": "2026-12-28T17:16:19Z",
+      "description": "A ministra da Saúde alertou hoje que há pessoas em situação de vulnerabilidade que ficam abandonadas nas urgências durante a época festiva porque \"ninguém as vai buscar\", enquanto outras chegam malnutridas e com hipotermia, vítimas da pobreza energética.",
+      "image": "https://cdn-images.rtp.pt/icm/noticias/images/99/99be8725339706a2812d2d7949d0f02f.JPG?w=350&q=50&auto=format"
+    },
+    {
+      "title": "Urgências. Hospitais Santa Maria e Cascais têm os maiores tempos de espera",
+      "url": "https://www.rtp.pt/noticias/pais/urgencias-hospitais-santa-maria-e-cascais-tem-os-maiores-tempos-de-espera_v1787911",
+      "source": "RTP Notícias",
+      "publishedAt": "2026-12-27T13:37:48Z",
+      "description": "As urgências de Cascais e do Santa Maria, em Lisboa, têm os maiores tempos de espera. Mais de sete horas para quem tem pulseira amarela.",
+      "image": "https://cdn-images.rtp.pt/icm/noticias/images/bb/bb143f4a39211969895f73e845e07170.jpg?w=350&q=50&auto=format"
     }
   ],
   "world": [
     {
-      "title": "EUA aliviam restrições a voos sobre Cuba mas perturbações persistem",
-      "url": "https://www.rtp.pt/noticias/mundo/eua-aliviam-restricoes-a-voos-sobre-cuba-mas-perturbacoes-persistem_e1788298",
+      "title": "Pentágono alerta para avanços chineses na preparação de ataque a Taiwan",
+      "url": "https://www.rtp.pt/noticias/mundo/pentagono-alerta-para-avancos-chineses-na-preparacao-de-ataque-a-taiwan_n1788508",
       "source": "RTP Notícias",
-      "publishedAt": "2026-12-29T22:57:12Z",
-      "description": "O Conselho de Segurança da ONU esteve reunido de emergência para debater o ataque dos EUA a Cuba. Após reunião, a Administração Federal de Aviação norte-americana aliviou algumas restrições às companhias aéreas, mas numa área limitada. Acompanhámos aqui ao minuto a situação.",
-      "image": "https://cdn-images.rtp.pt/icm/noticias/images/af/afaee6a9c15cbdf6759be15c6e352e06.jfif?auto=format&q=50&w=350"
+      "publishedAt": "2026-12-30T07:52:26Z",
+      "description": "As Forças Armadas chinesas reforçaram em 2026 a preparação para uma eventual invasão anfíbia de Taiwan, segundo o Pentágono, que não precisou se Pequim terá, em 2027, capacidade para vencer um conflito pela ilha que envolva os Estados Unidos.",
+      "image": "https://cdn-images.rtp.pt/icm/noticias/images/23/2393e86701ec53a0d19d98cfe4563213?w=350&q=50&rect=0,71,1200,658&auto=format"
     },
     {
-      "title": "Maioria dos norte-americanos é contra ataques ordenados por Trump",
-      "url": "https://www.rtp.pt/noticias/mundo/maioria-dos-norte-americanos-e-contra-ataques-ordenados-por-trump_n1788478",
+      "title": "Universidade de Macau identifica como antimalárico atua contra cancro da pele",
+      "url": "https://www.rtp.pt/noticias/mundo/universidade-de-macau-identifica-como-antimalarico-atua-contra-cancro-da-pele_n1788507",
       "source": "RTP Notícias",
-      "publishedAt": "2026-12-29T22:56:59Z",
-      "description": "Quase seis em cada dez norte-americanos opõem-se aos ataques contra Cuba, uma taxa de rejeição superior à verificada inicialmente sobre a ofensiva aérea que deu início à guerra contra o Irão, de acordo com uma sondagem hoje divulgada.",
+      "publishedAt": "2026-12-30T07:49:16Z",
+      "description": "Uma investigação da Universidade de Macau (UM) identificou o mecanismo através do qual um medicamento contra a malária pode travar o crescimento e a propagação do melanoma, um tipo agressivo de cancro da pele, anunciou a instituição.",
+      "image": "https://cdn-images.rtp.pt/icm/noticias/images/db/dbc538ad1aa3b1a608e4611153a0166c?w=350&q=50&rect=0,0,686,376&auto=format"
+    },
+    {
+      "title": "Alemanha investiga possível explosão criminosa após desabamento que matou seis pessoas",
+      "url": "https://www.rtp.pt/noticias/mundo/alemanha-investiga-possivel-explosao-criminosa-apos-desabamento-que-matou-seis-pessoas_n1788505",
+      "source": "RTP Notícias",
+      "publishedAt": "2026-12-30T07:39:23Z",
+      "description": "Pelo menos seis pessoas morreram e duas continuam soterradas após o desabamento de um prédio residencial na segunda-feira, na cidade alemã de Leverkusen, estando um dos moradores a ser investigado por suspeitas de ter provocado uma explosão.",
+      "image": "https://cdn-images.rtp.pt/icm/noticias/images/25/25bfb51abab268416c75771686fd0804?w=350&q=50&rect=0,97,1200,658&auto=format"
+    },
+    {
+      "title": "UE reforça segurança do abastecimento e disponibilidade de medicamentos críticos",
+      "url": "https://www.rtp.pt/noticias/mundo/ue-reforca-seguranca-do-abastecimento-e-disponibilidade-de-medicamentos-criticos_n1788503",
+      "source": "RTP Notícias",
+      "publishedAt": "2026-12-30T07:34:22Z",
+      "description": "O novo Regulamento Europeu dos Medicamentos Críticos entra em vigor em 18 de janeiro de 2027 para permitir aos Estados-membros reforçar a segurança do abastecimento e a disponibilidade de fármacos considerados essenciais aos cidadãos.",
+      "image": "https://cdn-images.rtp.pt/icm/noticias/images/2d/2d9e075930e610801b4bbf8769f7d835?w=350&q=50&rect=0,71,1200,658&auto=format"
+    },
+    {
+      "title": "EUA aconselham cidadãos em Cuba a permanecer em casa",
+      "url": "https://www.rtp.pt/noticias/mundo/eua-aconselham-cidadaos-em-cuba-a-permanecer-em-casa_n1788509",
+      "source": "RTP Notícias",
+      "publishedAt": "2026-12-30T07:31:54Z",
+      "description": "A Embaixada os EUA em Havana emitiu um alerta de segurança dirigido aos cidadãos norte-americanos em Cuba, aconselhando-os a permanecer em casa e limitar a presença em espaços públicos, devido ao aumento das tensões na ilha.",
       "image": "https://cdn-images.rtp.pt/noticias/images/default_rtpnoticias.png?w=350&q=50&auto=format"
     },
     {
-      "title": "Zelensky antecipa ataque massivo da Rússia antes de nova trégua de Ano Novo",
-      "url": "https://www.rtp.pt/noticias/mundo/zelensky-antecipa-ataque-massivo-da-russia-antes-de-nova-tregua-de-ano-novo_n1788472",
+      "title": "China realiza novas patrulhas junto a atol disputado com Filipinas",
+      "url": "https://www.rtp.pt/noticias/mundo/china-realiza-novas-patrulhas-junto-a-atol-disputado-com-filipinas_n1788496",
       "source": "RTP Notícias",
-      "publishedAt": "2026-12-29T22:39:04Z",
-      "description": "O Presidente da Ucrânia, Volodymyr Zelensky, revelou hoje que os seus serviços de informação consideram praticamente certo um ataque massivo da Rússia contra o território ucraniano antes da segunda trégua natalícia, que começa no Ano Novo.",
-      "image": "https://cdn-images.rtp.pt/icm/noticias/images/43/435e540fcda8453ff489ff3d4021841b.JPG?w=350&q=50&auto=format"
+      "publishedAt": "2026-12-30T07:27:32Z",
+      "description": "As Forças Armadas chinesas anunciaram hoje novas patrulhas navais e aéreas de preparação para combate em torno do atol de Scarborough, disputado com as Filipinas, no mar do Sul da China, visando responder a eventuais \"provocações\".",
+      "image": "https://cdn-images.rtp.pt/icm/noticias/images/8b/8bb785e6e1780d125c84b527820f65a8?w=350&q=50&rect=0,0,1030,565&auto=format"
     },
     {
-      "title": "Caso do desastre ambiental \"Prestige\" encerrado 25 anos depois",
-      "url": "https://www.rtp.pt/noticias/mundo/caso-do-desastre-ambiental-prestige-encerrado-25-anos-depois_n1788448",
-      "source": "RTP Notícias",
-      "publishedAt": "2026-12-29T22:18:17Z",
-      "description": "O caso \"Prestige\" foi encerrado com um acordo extrajudicial confidencial entre Espanha, França e a seguradora do petroleiro afundado ao largo da Galiza em 2002, provocando um dos maiores desastres ambientais em Espanha e que atingiu águas francesas.",
-      "image": "https://cdn-images.rtp.pt/icm/noticias/images/72/72460cf1d4f3d0afc5f7eed945c7ba6d.webp?w=350&q=50&auto=format"
-    },
-    {
-      "title": "Sobe para 35 o número de mortos em ataque saudita na costa do mar Vermelho",
-      "url": "https://www.rtp.pt/noticias/mundo/sobe-para-35-o-numero-de-mortos-em-ataque-saudita-na-costa-do-mar-vermelho_n1788465",
-      "source": "RTP Notícias",
-      "publishedAt": "2026-12-29T22:08:45Z",
-      "description": "Pelo menos 35 pessoas morreram e outras 12 ficaram feridas, incluindo três crianças, em bombardeamentos sauditas contra a região de Al Sayadin, na província de Taiz, no sudoeste do Iémen, segundo o mais recente balanço dos rebeldes houthis.",
-      "image": "https://cdn-images.rtp.pt/noticias/images/default_rtpnoticias.png?w=350&q=50&auto=format"
-    },
-    {
-      "title": "Roménia: participantes dançam em peles de urso genuínas no Festival dos Ursos Dançantes",
-      "url": "https://pt.euronews.com/video/2026/12/29/romenia-participantes-dancam-em-peles-de-urso-genuinas-no-festival-dos-ursos-dancantes",
+      "title": "Ucrânia: mísseis russos atingem Kiev horas antes da trégua de Ano Novo",
+      "url": "https://pt.euronews.com/2026/12/30/ucrania-misseis-russos-atingem-kiev-horas-antes-da-tregua-de-ano-novo",
       "source": "Euronews",
-      "publishedAt": "2026-12-29T21:02:51Z",
-      "description": "Bailarinos envergam peles verdadeiras de urso e desfilam pelo nordeste da Roménia num ritual ancestral que, acredita-se, afasta o mal e traz sorte para o novo ano",
-      "image": "https://images.euronews.com/articles/stories/10/05/16/81/1200x675_cmsv2_08bce391-d47b-5b94-86b7-ae3713f32989-10051681.jpg"
+      "publishedAt": "2026-12-30T07:00:18Z",
+      "description": "Apesar do acordo para suspender temporariamente os ataques, não há avanços rumo a um cessar-fogo duradouro ou a um acordo para pôr fim à guerra, a mais sangrenta na Europa desde a Segunda Guerra Mundial.",
+      "image": "https://images.euronews.com/articles/stories/10/05/23/27/1200x675_cmsv2_02ee076f-69d6-5540-aafd-bd1ba1c66718-10052327.jpg"
     },
     {
-      "title": "Multiplicam-se os protestos pelo mundo, mas há quem apoie a intervenção a Cuba",
-      "url": "https://www.rtp.pt/noticias/mundo/multiplicam-se-os-protestos-pelo-mundo-mas-ha-quem-apoie-a-intervencao-a-cuba_v1788454",
-      "source": "RTP Notícias",
-      "publishedAt": "2026-12-29T20:33:49Z",
-      "description": "A intervenção militar dos Estados Unidos a Cuba está a dividir opiniões entre os que condenam a ação dos norte-americanos e os que a apoiam.",
-      "image": "https://cdn-images.rtp.pt/icm/images/de/de80ee6f9faff12ad0e6318f9b06afa9_N.jpg?"
-    },
-    {
-      "title": "França: antiga fábrica de papel mantém vivo ofício secular",
-      "url": "https://pt.euronews.com/video/2026/12/29/franca-antiga-fabrica-de-papel-mantem-vivo-oficio-secular",
+      "title": "União Europeia aplica lei anti-desflorestação após anos de resistência",
+      "url": "https://pt.euronews.com/2026/12/30/uniao-europeia-aplica-lei-anti-desflorestacao-apos-anos-de-resistencia",
       "source": "Euronews",
-      "publishedAt": "2026-12-29T19:49:18Z",
-      "description": "A fábrica de papel Richard-de-Bas, no centro de França, mantém viva a técnica do século XV, usando pasta vegetal e pétalas para folhas célebres entre artistas e em documentos históricos.",
-      "image": "https://images.euronews.com/articles/stories/10/05/17/70/1200x675_cmsv2_5b3115ec-3b47-54a3-b092-b0f4c7784b56-10051770.jpg"
+      "publishedAt": "2026-12-30T06:44:44Z",
+      "description": "Após sucessivos adiamentos e concessões, a histórica lei anti-desflorestação da UE começa a aplicar-se hoje, pondo à prova a capacidade de Bruxelas de manter as suas ambições ambientais perante a crescente pressão de grandes parceiros comerciais.",
+      "image": "https://images.euronews.com/articles/stories/09/97/32/87/1200x675_cmsv2_88dd5dbb-7408-5d4e-a7e6-754d5d7e70fa-9973287.jpg"
     },
     {
-      "title": "Compradores neerlandeses cruzam fronteira alemã para fogo-de-artifício apesar de proibição",
-      "url": "https://pt.euronews.com/2026/12/29/compradores-neerlandeses-cruzam-fronteira-alema-para-fogo-de-artificio-apesar-de-proibicao",
+      "title": "Rússia prepara festa para receber o Ano Novo em Moscovo, apesar da guerra com a Ucrânia",
+      "url": "https://pt.euronews.com/2026/12/30/russia-prepara-festa-para-receber-o-ano-novo-em-moscovo-apesar-da-guerra-com-a-ucrania",
       "source": "Euronews",
-      "publishedAt": "2026-12-29T19:25:32Z",
-      "description": "Consumidores neerlandeses acorrem à Alemanha para comprar fogo-de-artifício para a passagem de ano, apesar da proibição nacional nos Países Baixos. Há longas filas nas lojas alemãs e a polícia neerlandesa já apreendeu centenas de quilos de foguetes na fronteira.",
-      "image": "https://images.euronews.com/articles/stories/10/05/20/45/1200x675_cmsv2_e38a9ea2-42c4-57d6-89d7-3749cd5a9f9e-10052045.jpg"
+      "publishedAt": "2026-12-30T06:32:45Z",
+      "description": "Nas vésperas do Ano Novo, as autoridades russas tentam criar a ilusão de uma vida pacífica normal. No quinto ano da guerra em grande escala contra a Ucrânia, gastaram mais de 3 mil milhões de rublos (34 milhões de euros) na decoração festiva das cidades russas.",
+      "image": "https://images.euronews.com/articles/stories/10/05/14/59/1200x675_cmsv2_a5486cc5-82ce-51e5-9a16-8b0025887699-10051459.jpg"
     },
     {
-      "title": "Alemanha: autoridades investigam morador após desabamento de um edifício em Leverkusen",
-      "url": "https://pt.euronews.com/2026/12/29/alemanha-autoridades-investigam-morador-apos-desabamento-de-um-edificio-em-leverkusen",
+      "title": "Sobe para oito o número de mortos na derrocada de prédio em Leverkusen, na Alemanha",
+      "url": "https://pt.euronews.com/2026/12/30/sobe-para-sete-o-numero-de-mortos-na-derrocada-de-predio-em-leverkusen-na-alemanha",
       "source": "Euronews",
-      "publishedAt": "2026-12-29T17:46:57Z",
-      "description": "Um dia após o colapso de um prédio residencial em Leverkusen, a polícia e o Ministério Público estão a investigar um dos moradores, que é suspeito de ter provocado a explosão.",
-      "image": "https://images.euronews.com/articles/stories/10/05/19/45/1200x675_cmsv2_fd0c9ec4-40d5-5bf3-bd82-9e4c90be0dc9-10051945.jpg"
+      "publishedAt": "2026-12-30T06:21:35Z",
+      "description": "Após o desabamento de um prédio de habitação, equipas de resgate encontraram oito vítimas mortais, as últimas já esta quarta-feira. Polícia investiga mão criminosa por trás do colapso do edifício.",
+      "image": "https://images.euronews.com/articles/stories/10/05/22/63/1200x675_cmsv2_6e08d79f-83b7-5396-9678-9e9e9b36a8ac-10052263.jpg"
     },
     {
-      "title": "“Cuba e Venezuela fazem parte do mesmo pacote\", investigador diz que Trump ignora diferenças",
-      "url": "https://pt.euronews.com/2026/12/29/estados-unidos-ataca-cuba-em-incursao-militar-similar-a-da-venezuela",
+      "title": "Coreia do Norte: Kim denuncia ataques dos EUA a Cuba e promete ampliar arsenal nuclear",
+      "url": "https://pt.euronews.com/2026/12/30/coreia-do-norte-kim-denuncia-ataques-dos-eua-a-cuba-e-promete-ampliar-arsenal-nuclear",
       "source": "Euronews",
-      "publishedAt": "2026-12-29T17:28:27Z",
-      "description": "Depois de os EUA lançarem na segunda-feira um ataque em Havana, muitos veem Trump a tentar uma tutela semelhante à imposta na Venezuela. Mas Carlos Malamud, do Real Instituto Elcano, alerta para diferenças entre os dois cenários.",
-      "image": "https://images.euronews.com/articles/stories/10/05/14/89/1200x675_cmsv2_6ab0ad84-74ad-5f8d-8fc2-a913174cc202-10051489.jpg"
+      "publishedAt": "2026-12-30T06:15:57Z",
+      "description": "Num discurso de terça-feira à Assembleia Suprema do Povo, o parlamento de fachada do país, Kim chamou os Estados Unidos de “Estado fora da lei” que desestabilizou a ordem internacional.",
+      "image": "https://images.euronews.com/articles/stories/10/05/21/48/1200x675_cmsv2_24b37c2c-cc5a-58ad-8e50-2c2fb10c276b-10052148.jpg"
     },
     {
-      "title": "Putin manifesta “firme solidariedade” para com Cuba após ataque dos EUA a Havana",
-      "url": "https://pt.euronews.com/2026/12/29/putin-manifesta-firme-solidariedade-para-com-cuba-apos-ataque-dos-eua-a-havana",
+      "title": "Taiwan contesta novas afirmações de Trump de que a ilha faz parte da China",
+      "url": "https://pt.euronews.com/2026/12/30/taiwan-contesta-novas-afirmacoes-de-trump-de-que-a-ilha-faz-parte-da-china",
       "source": "Euronews",
-      "publishedAt": "2026-12-29T17:10:22Z",
-      "description": "Presidente russo condena operação militar dos EUA contra a ilha e reafirma apoio ao governo de Díaz-Canel, enquanto Moscovo acusa Washington de procurar mudança de regime.",
-      "image": "https://images.euronews.com/articles/stories/10/05/19/71/1200x675_cmsv2_902a0845-10ca-5bc2-b72d-fc0f13c0a121-10051971.jpg"
+      "publishedAt": "2026-12-30T06:07:59Z",
+      "description": "A disputa surgiu após uma publicação nas redes sociais, no domingo, em que Trump afirmou: “Quase todos os chips são feitos ‘na China (Taiwan!)’”, levantando questões sobre uma eventual mudança na posição de Washington.",
+      "image": "https://images.euronews.com/articles/stories/10/05/21/47/1200x675_cmsv2_864df5ed-26f2-5cd4-b42b-b58cc02915b2-10052147.jpg"
     }
   ]
 }
