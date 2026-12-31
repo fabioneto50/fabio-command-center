@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-30T22:06:39.788174Z",
+  "updatedAt": "2026-12-31T02:44:07.918032Z",
   "health": [
     {
       "title": "Visitas a doentes condicionadas na Madeira devido a aumento da circulação de vírus",
@@ -100,8 +100,56 @@
   ],
   "world": [
     {
+      "title": "Alemanha: equipas removem escombros após derrocada de prédio em Leverkusen fazer oito mortos",
+      "url": "https://pt.euronews.com/video/2026/12/31/alemanha-equipas-removem-escombros-apos-derrocada-de-predio-em-leverkusen-fazer-oito-morto",
+      "source": "Euronews",
+      "publishedAt": "2026-12-30T23:14:59Z",
+      "description": "Equipas de socorro retiram destroços de um prédio de apartamentos desabado, onde oito pessoas morreram, em Leverkusen, na Alemanha, a 30 de dezembro de 2026",
+      "image": "https://images.euronews.com/articles/stories/10/05/29/51/1200x675_cmsv2_c563dae3-53c5-5723-a754-b11b248e6569-10052951.jpg"
+    },
+    {
+      "title": "Supremo brasileiro rejeita redução da pena de Bolsonaro por tentativa de golpe de Estado",
+      "url": "https://www.rtp.pt/noticias/mundo/supremo-brasileiro-rejeita-reducao-da-pena-de-bolsonaro-por-tentativa-de-golpe-de-estado_n1788636",
+      "source": "RTP Notícias",
+      "publishedAt": "2026-12-30T23:05:46Z",
+      "description": "O juiz Alexandre de Moraes, do Supremo Tribunal Federal (STF) brasileiro, rejeitou hoje o pedido da defesa de Jair Bolsonaro para reduzir a pena do ex-presidente.",
+      "image": "https://cdn-images.rtp.pt/noticias/images/default_rtpnoticias.png?w=350&q=50&auto=format"
+    },
+    {
+      "title": "Presidente de Israel denuncia ataques \"repugnantes\" contra minoria árabe",
+      "url": "https://www.rtp.pt/noticias/mundo/presidente-de-israel-denuncia-ataques-repugnantes-contra-minoria-arabe_n1788645",
+      "source": "RTP Notícias",
+      "publishedAt": "2026-12-30T23:04:12Z",
+      "description": "O presidente israelita Isaac Herzog denunciou hoje os ataques \"repugnantes\" que se multiplicaram nas últimas semanas contra os membros da minoria árabe israelita, apelando às autoridades para uma \"tolerância zero\".",
+      "image": "https://cdn-images.rtp.pt/noticias/images/default_rtpnoticias.png?w=350&q=50&auto=format"
+    },
+    {
+      "title": "Trump envia carta ao Congresso para notificar sobre ataque a Cuba",
+      "url": "https://www.rtp.pt/noticias/mundo/trump-envia-carta-ao-congresso-para-notificar-sobre-ataque-a-cuba_n1788646",
+      "source": "RTP Notícias",
+      "publishedAt": "2026-12-30T23:03:45Z",
+      "description": "O Presidente norte-americano, Donald Trump, notificou formalmente o Congresso sobre o ataque de segunda-feira a Cuba, através de uma carta enviada terça-feira ao senador republicano e presidente interino do Senado, Chuck Grassley.",
+      "image": "https://cdn-images.rtp.pt/noticias/images/default_rtpnoticias.png?w=350&q=50&auto=format"
+    },
+    {
+      "title": "Zelensky afirma que Rússia lançou mísseis norte-coreanos contra território ucraniano",
+      "url": "https://www.rtp.pt/noticias/mundo/zelensky-afirma-que-russia-lancou-misseis-norte-coreanos-contra-territorio-ucraniano_n1788651",
+      "source": "RTP Notícias",
+      "publishedAt": "2026-12-30T23:02:55Z",
+      "description": "O presidente da Ucrânia, Volodimir Zelensky, disse que a Rússia lançou mísseis norte-coreanos contra o seu país nos ataques massivos de hoje a várias regiões ucranianas.",
+      "image": "https://cdn-images.rtp.pt/noticias/images/default_rtpnoticias.png?w=350&q=50&auto=format"
+    },
+    {
+      "title": "Estados Unidos: forte tempestade de inverno provoca cheias no norte da Califórnia",
+      "url": "https://pt.euronews.com/video/2026/12/30/estados-unidos-forte-tempestade-de-inverno-provoca-cheias-no-norte-da-california",
+      "source": "Euronews",
+      "publishedAt": "2026-12-30T22:13:39Z",
+      "description": "Uma poderosa tempestade de inverno inundou localidades do norte da Califórnia, deixou carros encalhados, danificou negócios e levou a novos alertas de cheias e derrocadas.",
+      "image": "https://images.euronews.com/articles/stories/10/05/29/22/1200x675_cmsv2_e3a4673b-3ad7-5870-b524-b6a4f518aa38-10052922.jpg"
+    },
+    {
       "title": "Entrou em vigor segundo cessar-fogo de 48 horas entre Rússia e Ucrânia",
-      "url": "https://www.rtp.pt/noticias/guerra-na-ucrania/entra-em-vigor-segundo-cessar-fogo-de-48-horas-entre-russia-e-ucrania_n1788671",
+      "url": "https://www.rtp.pt/noticias/mundo/entrou-em-vigor-segundo-cessar-fogo-de-48-horas-entre-russia-e-ucrania_n1788671",
       "source": "RTP Notícias",
       "publishedAt": "2026-12-30T22:01:56Z",
       "description": "O segundo de três acordos de cessar-fogo teve início às 23h00 (21h00 hora portuguesa) e deve durar até à noite do primeiro dia do ano. Os ataques de ambos os lados mantiveram-se durante esta quarta-feira.",
@@ -116,44 +164,12 @@
       "image": "https://cdn-images.rtp.pt/noticias/images/default_rtpnoticias.png?w=350&q=50&auto=format"
     },
     {
-      "title": "Guterres faz último apelo aos houthis para que libertem funcionários da ONU",
-      "url": "https://www.rtp.pt/noticias/mundo/guterres-faz-ultimo-apelo-aos-houthis-para-que-libertem-funcionarios-da-onu_n1788664",
-      "source": "RTP Notícias",
-      "publishedAt": "2026-12-30T21:55:45Z",
-      "description": "O secretário-geral da ONU, António Guterres, fez hoje um último apelo aos rebeldes houthis do Iémen para que libertem todos os funcionários das Nações Unidas detidos no Iémen, na véspera do fim do seu mandato.",
-      "image": "https://cdn-images.rtp.pt/noticias/images/default_rtpnoticias.png?w=350&q=50&auto=format"
-    },
-    {
-      "title": "Turistas em Havana aguardam voo de regresso a casa após ataque",
-      "url": "https://www.rtp.pt/noticias/mundo/turistas-em-havana-aguardam-voo-de-regresso-a-casa-apos-ataque_v1788654",
-      "source": "RTP Notícias",
-      "publishedAt": "2026-12-30T20:51:49Z",
-      "description": "Os ataques norte-americanos deixaram marcas num complexo militar-industrial nos arredores de Havana. Segundo um responsável, a recuperação poderá demorar um mês.",
-      "image": "https://cdn-images.rtp.pt/icm/noticias/images/96/962961115fe0cecd8e305d4802a71c94.jpg?w=350&q=50&auto=format"
-    },
-    {
-      "title": "Presidente cubano diz que país não se 'ajoelha'",
-      "url": "https://www.rtp.pt/noticias/mundo/presidente-cubano-diz-que-pais-nao-se-ajoelha_v1788653",
-      "source": "RTP Notícias",
-      "publishedAt": "2026-12-30T20:48:49Z",
-      "description": "Donald Trump assegurou que Cuba será livre e revelou que Marco Rubio tem contactos constantes com as autoridades daquele país. O presidente cubano diz que não negoceia sob coação.",
-      "image": "https://cdn-images.rtp.pt/icm/noticias/images/95/956b5b56c26a6d4c548a351756452e6b.jpg?w=350&q=50&auto=format"
-    },
-    {
       "title": "Polícia abre fogo e mata cidadão italiano de 30 anos durante operação em Berlim",
       "url": "https://pt.euronews.com/2026/12/30/policia-abre-fogo-e-mata-cidadao-italiano-de-30-anos-durante-operacao-em-berlim",
       "source": "Euronews",
       "publishedAt": "2026-12-30T19:45:52Z",
       "description": "O cidadão italiano de 32 anos morreu após ser atingido pela polícia nos subúrbios de Berlim, em Lichtenrade. Segundo a polícia, terá ameaçado com objeto considerado arma branca.",
       "image": "https://images.euronews.com/articles/stories/10/05/33/17/1200x675_cmsv2_b754e97c-46aa-546b-8c39-18ebe469ea93-10053317.jpg"
-    },
-    {
-      "title": "Manifestantes em Lisboa e no Porto pedem fim da agressão a Cuba",
-      "url": "https://www.rtp.pt/noticias/mundo/manifestantes-em-lisboa-e-no-porto-pedem-fim-da-agressao-a-cuba_n1788634",
-      "source": "RTP Notícias",
-      "publishedAt": "2026-12-30T19:10:41Z",
-      "description": "Centenas de pessoas reuniram-se, esta quarta-feira, em Lisboa e no Porto como forma de protesto contra o ataque dos Estados Unidos a Cuba. Paulo Raimundo juntou-se aos manifestantes na capital e voltou a desafiar o Governo.",
-      "image": "https://cdn-images.rtp.pt/icm/noticias/images/7b/7b937a5c5e361a037aabaac08308b352.JPG?w=350&q=50&auto=format"
     },
     {
       "title": "Cardeal espanhol López Romero renuncia ao arcebispado de Rabat após denúncias de abusos sexuais",
@@ -178,22 +194,6 @@
       "publishedAt": "2026-12-30T17:16:24Z",
       "description": "Três dias após o exército norte-americano bombardear o estaleiro naval do porto de Havana, o presidente cubano, Díaz-Canel, afirma que Cuba “nunca” cederá à pressão dos EUA. Trump diz que ambas as partes tiveram “conversas extremamente boas”.",
       "image": "https://images.euronews.com/articles/stories/10/05/31/72/1200x675_cmsv2_c1d6ac0d-0a52-515a-9d75-f45fc75c630d-10053172.jpg"
-    },
-    {
-      "title": "Notícias do dia | 30 de dezembro 2026 - Noite",
-      "url": "https://pt.euronews.com/video/2026/12/30/noticias-do-dia-30-de-dezembro-2026-noite",
-      "source": "Euronews",
-      "publishedAt": "2026-12-30T17:00:35Z",
-      "description": "Fique a par das notícias mais importantes de toda a Europa e não só, a 30 de dezembro de 2026 - últimas notícias, notícias de última hora, mundo, negócios, entretenimento, política, cultura, viagens.",
-      "image": "https://images.euronews.com/articles/stories/10/05/32/87/1200x675_cmsv2_9d651a30-d5db-59dd-8e88-9dcf1c1783eb-10053287.jpg"
-    },
-    {
-      "title": "Rio de Janeiro enfrenta cortes energéticos em plena onda de calor",
-      "url": "https://pt.euronews.com/2026/12/30/rio-de-janeiro-enfrenta-cortes-energeticos-em-plena-onda-de-calor",
-      "source": "Euronews",
-      "publishedAt": "2026-12-30T16:16:11Z",
-      "description": "Vários bairros da cidade brasileira enfrentam cortes energéticos que se prolongam por várias horas. Leme e Copacabana eram alguns dos afetados, com os comerciantes a reportagrem avultados prejuízos, numa altura em que a cidade de enche para a passagem do ano.",
-      "image": "https://images.euronews.com/articles/stories/10/05/29/94/1200x675_cmsv2_73aafb8c-adf7-51d8-9b21-c8235b8fdd6d-10052994.jpg"
     }
   ]
 }
