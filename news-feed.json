@@ -1,6 +1,70 @@
 {
-  "updatedAt": "2026-12-31T02:44:07.918032Z",
+  "updatedAt": "2026-12-31T10:58:58.474923Z",
   "health": [
+    {
+      "title": "Trabalhadores da saúde mantêm greve às horas extraordinárias em 2027",
+      "url": "https://healthnews.pt/2026/12/31/trabalhadores-da-saude-mantem-greve-as-horas-extraordinarias-em-2027/",
+      "source": "HealthNews",
+      "publishedAt": "2026-12-31T09:20:23Z",
+      "description": "A greve dos trabalhadores da saúde ao trabalho extraordinário vai prolongar-se durante todo o ano de 2027, anunciou esta quinta-feira o Sindicato Nacional dos Trabalhadores dos Serviços e de Entidades com Fins Públicos (STTS), que aponta a escassez de profissionais e a sobrecarga laboral entre os principais motivos da paralisação.",
+      "image": ""
+    },
+    {
+      "title": "Três famílias, cinco crianças e um gene: o mistério genético que liga Israel e Síria",
+      "url": "https://healthnews.pt/2026/12/31/tres-familias-cinco-criancas-e-um-gene-o-misterio-genetico-que-liga-israel-e-siria/",
+      "source": "HealthNews",
+      "publishedAt": "2026-12-31T07:17:04Z",
+      "description": "Investigadores de Bar-Ilan e do Galilee Medical Center identificaram variantes no gene SPOUT1 em cinco crianças de três famílias sem qualquer ligação conhecida. O quadro é raro: epilepsia grave, atraso profundo do desenvolvimento e, em quatro casos, microcefalia",
+      "image": ""
+    },
+    {
+      "title": "Macrófagos senescentes: o elo esquecido entre o envelhecimento e a sepse",
+      "url": "https://healthnews.pt/2026/12/31/macrofagos-senescentes-o-elo-esquecido-entre-o-envelhecimento-e-a-sepse/",
+      "source": "HealthNews",
+      "publishedAt": "2026-12-31T07:16:43Z",
+      "description": "Um artigo de revisão assinado por Jing Yan, do Hospital de Zhejiang, sustenta que os macrófagos senescentes podem explicar por que os idosos morrem mais de sepse. A disfunção celular amplifica a inflamação e lesa órgãos como cérebro, pulmões, coração, rins e fígado",
+      "image": ""
+    },
+    {
+      "title": "Criatividade científica sob pressão: o que dizem os alunos chineses",
+      "url": "https://healthnews.pt/2026/12/31/criatividade-cientifica-sob-pressao-o-que-dizem-os-alunos-chineses/",
+      "source": "HealthNews",
+      "publishedAt": "2026-12-31T07:15:53Z",
+      "description": "Um estudo com 18 estudantes do ensino secundário de Taiyuan revela como a criatividade científica é entendida e vivida em ambiente de exames de alta pressão. Os jovens associam-na à resolução de problemas escolares e apontam a carga académica e o medo de errar como principais obstáculos",
+      "image": ""
+    },
+    {
+      "title": "Visitas a doentes condicionadas na Madeira devido a aumento da circulação de vírus",
+      "url": "https://healthnews.pt/2026/12/31/visitas-a-doentes-condicionadas-na-madeira-devido-a-aumento-da-circulacao-de-virus/",
+      "source": "HealthNews",
+      "publishedAt": "2026-12-31T07:14:47Z",
+      "description": "As visitas aos doentes internados em unidades hospitalares públicas na Madeira estão temporariamente condicionadas devido ao aumento da circulação de vírus respiratórios, indicou hoje o Serviço de Saúde da Região Autónoma (Sesaram)",
+      "image": ""
+    },
+    {
+      "title": "Açores reforçam enfermagem com 264 profissionais desde 2019",
+      "url": "https://healthnews.pt/2026/12/31/acores-reforcam-enfermagem-com-264-profissionais-desde-2019/",
+      "source": "HealthNews",
+      "publishedAt": "2026-12-31T07:13:43Z",
+      "description": "O Serviço Regional de Saúde dos Açores contava em setembro com 1.950 enfermeiros, mais 264 do que em 2019, um crescimento de 15,7%. Nos três hospitais, o aumento foi de 12,5%, passando de 1.127 para 1.268 profissionais. O Governo Regional destaca o investimento, mas admite desafios na gestão de recursos humanos",
+      "image": ""
+    },
+    {
+      "title": "Cirurgia cardiotorácica consolida-se em Braga com 183 operações no primeiro ano",
+      "url": "https://healthnews.pt/2026/12/31/cirurgia-cardiotoracica-consolida-se-em-braga-com-183-operacoes-no-primeiro-ano/",
+      "source": "HealthNews",
+      "publishedAt": "2026-12-31T07:12:01Z",
+      "description": "A ULS de Braga realizou 183 cirurgias cardiotorácicas no arranque da valência, que começou no final de dezembro de 2025 com um bypass coronário e a substituição de uma válvula aórtica. O projeto, discutido durante mais de duas décadas, foi aprovado em 2023 e prevê um dos dois novos centros cardíacos do país no Minho",
+      "image": ""
+    },
+    {
+      "title": "Governo abre 1.099 vagas para médicos mas deixa urgências críticas sem resposta",
+      "url": "https://healthnews.pt/2026/12/31/governo-abre-1-099-vagas-para-medicos-mas-deixa-urgencias-criticas-sem-resposta/",
+      "source": "HealthNews",
+      "publishedAt": "2026-12-31T07:11:57Z",
+      "description": "O Despacho n.º 15485-H/2026 abre 1.099 vagas de médicos em todo o país, mas o Sindicato dos Médicos da Zona Sul denuncia que a distribuição não chega às ULS onde as urgências de obstetrícia encerraram no Natal e onde mais de metade dos utentes continua sem médico de família",
+      "image": ""
+    },
     {
       "title": "Visitas a doentes condicionadas na Madeira devido a aumento da circulação de vírus",
       "url": "https://www.rtp.pt/noticias/pais/visitas-a-doentes-condicionadas-na-madeira-devido-a-aumento-da-circulacao-de-virus_n1788626",
@@ -32,168 +96,104 @@
       "publishedAt": "2026-12-30T12:56:25Z",
       "description": "Quatro urgências de Ginecologia e Obstetrícia vão estar encerradas na véspera de Ano Novo, enquanto no primeiro dia de 2027 estarão encerradas três urgências destas especialidades e uma de Pediatria, segundo as escalas publicadas no Portal do SNS.",
       "image": "https://cdn-images.rtp.pt/noticias/images/default_rtpnoticias.png?w=350&q=50&auto=format"
-    },
-    {
-      "title": "Barreiro ultrapassa 12 horas de espera nas urgências",
-      "url": "https://healthnews.pt/2026/12/29/barreiro-ultrapassa-12-horas-de-espera-nas-urgencias/",
-      "source": "HealthNews",
-      "publishedAt": "2026-12-29T11:28:17Z",
-      "description": "O Hospital Nossa Senhora do Rosário, no Barreiro, chegou a mais de 12 horas de espera para a primeira observação médica de doentes com pulseira amarela, numa manhã em que Lisboa e Vale do Tejo concentrava a maior pressão do país e algumas unidades já ativaram o nível amarelo dos planos de contingência",
-      "image": ""
-    },
-    {
-      "title": "Cabo Verde deteta serotipo 2 da dengue na Praia e reforça vigilância",
-      "url": "https://healthnews.pt/2026/12/29/cabo-verde-deteta-serotipo-2-da-dengue-na-praia-e-reforca-vigilancia/",
-      "source": "HealthNews",
-      "publishedAt": "2026-12-29T11:23:32Z",
-      "description": "As autoridades sanitárias cabo-verdianas confirmaram quatro casos de dengue na cidade da Praia, dois dos quais do serotipo 2, até agora ausente do arquipélago. A diretora nacional da Saúde, Ana Paula Santos, garantiu que a situação está controlada e apelou à prevenção",
-      "image": ""
-    },
-    {
-      "title": "Lilly coloca à disposição nas farmácias portuguesas nova terapêutica oral para controlo de peso e diabetes tipo 2",
-      "url": "https://healthnews.pt/2026/12/29/lilly-coloca-a-disposicao-nas-farmacias-portuguesas-nova-terapeutica-oral-para-controlo-de-peso-e-diabetes-tipo-2/",
-      "source": "HealthNews",
-      "publishedAt": "2026-12-29T11:13:59Z",
-      "description": "Artigo acessível apenas a profissionais de saúde. Registe-se",
-      "image": ""
-    },
-    {
-      "title": "Pacto para a Saúde: não pode haver consenso para deixar portugueses sem cuidados",
-      "url": "https://healthnews.pt/2026/12/29/contributo-para-o-debate-publico/",
-      "source": "HealthNews",
-      "publishedAt": "2026-12-29T10:39:44Z",
-      "description": "António Alvim, Médico de Família, Presidente da APMF",
-      "image": ""
-    },
-    {
-      "title": "As “velhas coisas novas” do apoio sanitário",
-      "url": "https://healthnews.pt/2026/12/29/as-velhas-coisas-novas-do-apoio-sanitario/",
-      "source": "HealthNews",
-      "publishedAt": "2026-12-29T09:38:40Z",
-      "description": "Tenente Maria João Carvalho",
-      "image": ""
-    },
-    {
-      "title": "Hipotermia e malnutrição levam doentes às urgências",
-      "url": "https://healthnews.pt/2026/12/29/hipotermia-e-malnutricao-levam-doentes-as-urgencias/",
-      "source": "HealthNews",
-      "publishedAt": "2026-12-29T09:28:58Z",
-      "description": "A ministra da Saúde, Ana Paula Martins, alertou, esta segunda-feira, para o impacto da vulnerabilidade social e da pobreza energética na pressão sobre os serviços de urgência hospitalar, denunciando situações de abandono de utentes durante a época festiva e a chegada de doentes com hipotermia e malnutrição.",
-      "image": ""
-    },
-    {
-      "title": "Pressão nas urgências poderá obrigar à suspensão de cirurgias",
-      "url": "https://healthnews.pt/2026/12/29/pressao-nas-urgencias-podera-obrigar-a-suspensao-de-cirurgias/",
-      "source": "HealthNews",
-      "publishedAt": "2026-12-29T09:26:08Z",
-      "description": "Algumas Unidades Locais de Saúde (ULS) já ativaram o nível amarelo dos planos de contingência, podendo vir a suspender a atividade cirúrgica programada para libertar camas de internamento, caso o agravamento da pressão sobre os serviços de urgência obrigue à adoção de medidas mais restritivas, admitiu, esta segunda-feira, a ministra da Saúde.",
-      "image": ""
-    },
-    {
-      "title": "Consultas em Paço dos Negros deverão ser retomadas no início de janeiro",
-      "url": "https://healthnews.pt/2026/12/29/consultas-em-paco-dos-negros-deverao-ser-retomadas-no-inicio-de-janeiro/",
-      "source": "HealthNews",
-      "publishedAt": "2026-12-29T09:23:29Z",
-      "description": "A Unidade Local de Saúde (ULS) da Lezíria prevê retomar, no início de janeiro de 2027, as consultas na extensão de saúde de Paço dos Negros, no concelho de Almeirim, onde são acompanhados cerca de 600 utentes. A atividade assistencial encontra-se condicionada desde a segunda quinzena de dezembro devido a constrangimentos de recursos humanos.",
-      "image": ""
     }
   ],
   "world": [
     {
-      "title": "Alemanha: equipas removem escombros após derrocada de prédio em Leverkusen fazer oito mortos",
-      "url": "https://pt.euronews.com/video/2026/12/31/alemanha-equipas-removem-escombros-apos-derrocada-de-predio-em-leverkusen-fazer-oito-morto",
+      "title": "Chefe da diplomacia russa diz que Kremlin quer a NATO nas fronteiras de 1997",
+      "url": "https://pt.euronews.com/2026/12/31/chefe-da-diplomacia-russa-diz-que-kremlin-quer-a-nato-nas-fronteiras-de-1997",
       "source": "Euronews",
-      "publishedAt": "2026-12-30T23:14:59Z",
-      "description": "Equipas de socorro retiram destroços de um prédio de apartamentos desabado, onde oito pessoas morreram, em Leverkusen, na Alemanha, a 30 de dezembro de 2026",
-      "image": "https://images.euronews.com/articles/stories/10/05/29/51/1200x675_cmsv2_c563dae3-53c5-5723-a754-b11b248e6569-10052951.jpg"
+      "publishedAt": "2026-12-31T10:53:55Z",
+      "description": "Chefe da diplomacia russa, Serguei Lavrov, recordou que o Kremlin exige que a NATO volte às fronteiras de 1997, sem a Polónia. O ministro polaco dos Negócios Estrangeiros sugeriu que seja a Rússia a regressar a 1994 e devolver à Ucrânia as suas ogivas nucleares.",
+      "image": "https://images.euronews.com/articles/stories/10/05/36/51/1200x675_cmsv2_3c658d3e-8b9d-568b-a9e9-07d12c60223b-10053651.jpg"
     },
     {
-      "title": "Supremo brasileiro rejeita redução da pena de Bolsonaro por tentativa de golpe de Estado",
-      "url": "https://www.rtp.pt/noticias/mundo/supremo-brasileiro-rejeita-reducao-da-pena-de-bolsonaro-por-tentativa-de-golpe-de-estado_n1788636",
-      "source": "RTP Notícias",
-      "publishedAt": "2026-12-30T23:05:46Z",
-      "description": "O juiz Alexandre de Moraes, do Supremo Tribunal Federal (STF) brasileiro, rejeitou hoje o pedido da defesa de Jair Bolsonaro para reduzir a pena do ex-presidente.",
-      "image": "https://cdn-images.rtp.pt/noticias/images/default_rtpnoticias.png?w=350&q=50&auto=format"
-    },
-    {
-      "title": "Presidente de Israel denuncia ataques \"repugnantes\" contra minoria árabe",
-      "url": "https://www.rtp.pt/noticias/mundo/presidente-de-israel-denuncia-ataques-repugnantes-contra-minoria-arabe_n1788645",
-      "source": "RTP Notícias",
-      "publishedAt": "2026-12-30T23:04:12Z",
-      "description": "O presidente israelita Isaac Herzog denunciou hoje os ataques \"repugnantes\" que se multiplicaram nas últimas semanas contra os membros da minoria árabe israelita, apelando às autoridades para uma \"tolerância zero\".",
-      "image": "https://cdn-images.rtp.pt/noticias/images/default_rtpnoticias.png?w=350&q=50&auto=format"
-    },
-    {
-      "title": "Trump envia carta ao Congresso para notificar sobre ataque a Cuba",
-      "url": "https://www.rtp.pt/noticias/mundo/trump-envia-carta-ao-congresso-para-notificar-sobre-ataque-a-cuba_n1788646",
-      "source": "RTP Notícias",
-      "publishedAt": "2026-12-30T23:03:45Z",
-      "description": "O Presidente norte-americano, Donald Trump, notificou formalmente o Congresso sobre o ataque de segunda-feira a Cuba, através de uma carta enviada terça-feira ao senador republicano e presidente interino do Senado, Chuck Grassley.",
-      "image": "https://cdn-images.rtp.pt/noticias/images/default_rtpnoticias.png?w=350&q=50&auto=format"
-    },
-    {
-      "title": "Zelensky afirma que Rússia lançou mísseis norte-coreanos contra território ucraniano",
-      "url": "https://www.rtp.pt/noticias/mundo/zelensky-afirma-que-russia-lancou-misseis-norte-coreanos-contra-territorio-ucraniano_n1788651",
-      "source": "RTP Notícias",
-      "publishedAt": "2026-12-30T23:02:55Z",
-      "description": "O presidente da Ucrânia, Volodimir Zelensky, disse que a Rússia lançou mísseis norte-coreanos contra o seu país nos ataques massivos de hoje a várias regiões ucranianas.",
-      "image": "https://cdn-images.rtp.pt/noticias/images/default_rtpnoticias.png?w=350&q=50&auto=format"
-    },
-    {
-      "title": "Estados Unidos: forte tempestade de inverno provoca cheias no norte da Califórnia",
-      "url": "https://pt.euronews.com/video/2026/12/30/estados-unidos-forte-tempestade-de-inverno-provoca-cheias-no-norte-da-california",
+      "title": "Trump estará a ponderar nova vaga de ataques ao Irão",
+      "url": "https://pt.euronews.com/2026/12/31/trump-estara-a-ponderar-nova-vaga-de-ataques-ao-irao",
       "source": "Euronews",
-      "publishedAt": "2026-12-30T22:13:39Z",
-      "description": "Uma poderosa tempestade de inverno inundou localidades do norte da Califórnia, deixou carros encalhados, danificou negócios e levou a novos alertas de cheias e derrocadas.",
-      "image": "https://images.euronews.com/articles/stories/10/05/29/22/1200x675_cmsv2_e3a4673b-3ad7-5870-b524-b6a4f518aa38-10052922.jpg"
+      "publishedAt": "2026-12-31T09:56:21Z",
+      "description": "Embora as principais operações de combate contra o Irão estejam suspensas há vários meses, registaram‑se vários incidentes recentes na região, incluindo um petroleiro atracado numa refinaria saudita atingido por dois drones.",
+      "image": "https://images.euronews.com/articles/stories/10/05/37/37/1200x675_cmsv2_0c0eb5a4-8e23-511f-8d90-476489de5c59-10053737.jpg"
     },
     {
-      "title": "Entrou em vigor segundo cessar-fogo de 48 horas entre Rússia e Ucrânia",
-      "url": "https://www.rtp.pt/noticias/mundo/entrou-em-vigor-segundo-cessar-fogo-de-48-horas-entre-russia-e-ucrania_n1788671",
+      "title": "Irão diz estar \"preparado\" para eventual regresso da guerra pelos Estados Unidos",
+      "url": "https://www.rtp.pt/noticias/mundo/irao-diz-estar-preparado-para-eventual-regresso-da-guerra-pelos-estados-unidos_n1788732",
       "source": "RTP Notícias",
-      "publishedAt": "2026-12-30T22:01:56Z",
-      "description": "O segundo de três acordos de cessar-fogo teve início às 23h00 (21h00 hora portuguesa) e deve durar até à noite do primeiro dia do ano. Os ataques de ambos os lados mantiveram-se durante esta quarta-feira.",
-      "image": "https://cdn-images.rtp.pt/icm/noticias/images/81/8181006e8c47cbba593f8886c69cb393.jpg?w=350&q=50&auto=format"
+      "publishedAt": "2026-12-31T09:43:25Z",
+      "description": "O ministro das Relações Exteriores do Irão, Abbas Araghchi, declarou na quinta-feira que o país está \"preparado\" para uma retomada da guerra pelos Estados Unidos, depois de notícias que dão conta da intenção de Donald Trump de lançar novos ataques.",
+      "image": "https://cdn-images.rtp.pt/icm/noticias/images/2a/2a79e24c22fbb64e74bf632bc7beb1c1.JPG?w=350&q=50&auto=format"
     },
     {
-      "title": "Guiné-Bissau. Luis Camará de Barros nomeado ministro dos Negócios Estrangeiros",
-      "url": "https://www.rtp.pt/noticias/mundo/guine-bissau-luis-camara-de-barros-nomeado-ministro-dos-negocios-estrangeiros_n1788669",
+      "title": "Passagem de Ano fria, mas seca. Fim de semana já terá chuva e vento fortes com chegada da depressão Eric",
+      "url": "https://pt.euronews.com/2026/12/31/passagem-de-ano-fria-mas-seca-fim-de-semana-ja-tera-chuva-e-vento-fortes-com-chegada-da-de",
+      "source": "Euronews",
+      "publishedAt": "2026-12-31T09:13:18Z",
+      "description": "Réveillon escapa à precipitação, apesar da intensa agitação marítima na sexta-feira que levou Espinho a cancelar o primeiro banho do ano. IPMA prevê para sábado períodos de chuva mais intensos no litoral norte, com possibilidade de queda de neve na Serra da Estrela, por efeito da depressão Eric.",
+      "image": "https://images.euronews.com/articles/stories/10/05/35/59/1200x675_cmsv2_6b96dd10-9310-5df6-8352-c13ca1eee86f-10053559.jpg"
+    },
+    {
+      "title": "Alemanha: chanceler Friedrich Merz apela à confiança na mensagem de Ano Novo",
+      "url": "https://pt.euronews.com/2026/12/31/alemanha-chanceler-friedrich-merz-apela-a-confianca-na-mensagem-de-ano-novo",
+      "source": "Euronews",
+      "publishedAt": "2026-12-31T09:03:26Z",
+      "description": "Apesar de crises, maus resultados nas sondagens e crescente descontentamento, o chanceler mantém o curso e, na mensagem de Ano Novo, Merz apela à confiança, esperança e paciência e alerta para a divisão da sociedade.",
+      "image": "https://images.euronews.com/articles/stories/10/05/35/15/1200x675_cmsv2_5391518d-9bc2-5a22-8a48-fa5e4031b752-10053515.jpg"
+    },
+    {
+      "title": "Homem mata criança de nove anos na Hungria, primeiro-ministro regressa de urgência ao país",
+      "url": "https://pt.euronews.com/2026/12/31/homem-mata-crianca-de-nove-anos-na-hungria-primeiro-ministro-regressa-de-urgencia-ao-pais",
+      "source": "Euronews",
+      "publishedAt": "2026-12-31T08:52:03Z",
+      "description": "Ataque mortal ocorreu em Zalaszentbalázs, na Hungria: homem de 56 anos, com caçadeira sem licença, matou uma menina de nove anos de etnia cigana, informou o primeiro-ministro Péter Magyar no Facebook.",
+      "image": "https://images.euronews.com/articles/stories/10/05/35/70/1200x675_cmsv2_f3001185-c305-5d93-85af-8b8c168b8fa0-10053570.jpg"
+    },
+    {
+      "title": "Pelo menos 60 pessoas terão morrido numa avalanche na Índia",
+      "url": "https://pt.euronews.com/2026/12/31/pelo-menos-60-pessoas-terao-morrido-numa-avalanche-na-india",
+      "source": "Euronews",
+      "publishedAt": "2026-12-31T08:47:29Z",
+      "description": "Índia e Paquistão, rivais com armamento nuclear, administram cada uma parte da região himalaica da Caxemira, mas ambas reivindicam todo o território.",
+      "image": "https://images.euronews.com/articles/stories/10/05/36/68/1200x675_cmsv2_61d6f8da-dff2-5182-88e4-1a5c61c8bbbe-10053668.jpg"
+    },
+    {
+      "title": "2026. O ano em que o mundo não descansou",
+      "url": "https://www.rtp.pt/noticias/mundo/2026-o-ano-em-que-o-mundo-nao-descansou_v1788722",
       "source": "RTP Notícias",
-      "publishedAt": "2026-12-30T21:57:22Z",
-      "description": "O diplomata e antigo chefe dos serviços de protocolo do Estado Luís Camará de Barros é o novo chefe da diplomacia guineense, fruto de uma remodelação governamental hoje realizada pelo Presidente de transição da Guiné-Bissau, general Horta Inta-a.",
-      "image": "https://cdn-images.rtp.pt/noticias/images/default_rtpnoticias.png?w=350&q=50&auto=format"
+      "publishedAt": "2026-12-31T08:19:50Z",
+      "description": "2026 ficou marcado pela tensão no tabuleiro internacional.",
+      "image": "https://cdn-images.rtp.pt/icm/images/54/5432a9967be3809aede27b36d3bd2b74_N.jpg?"
     },
     {
-      "title": "Polícia abre fogo e mata cidadão italiano de 30 anos durante operação em Berlim",
-      "url": "https://pt.euronews.com/2026/12/30/policia-abre-fogo-e-mata-cidadao-italiano-de-30-anos-durante-operacao-em-berlim",
-      "source": "Euronews",
-      "publishedAt": "2026-12-30T19:45:52Z",
-      "description": "O cidadão italiano de 32 anos morreu após ser atingido pela polícia nos subúrbios de Berlim, em Lichtenrade. Segundo a polícia, terá ameaçado com objeto considerado arma branca.",
-      "image": "https://images.euronews.com/articles/stories/10/05/33/17/1200x675_cmsv2_b754e97c-46aa-546b-8c39-18ebe469ea93-10053317.jpg"
+      "title": "Dezenas de pessoas podem estar soterradas por avalanche na Índia",
+      "url": "https://www.rtp.pt/noticias/mundo/dezenas-de-pessoas-podem-estar-soterradas-por-avalanche-na-india_n1788721",
+      "source": "RTP Notícias",
+      "publishedAt": "2026-12-31T08:19:03Z",
+      "description": "Pelo menos 60 pessoas podem estar soterradas debaixo de neve, na sequência de uma avalanche no norte da Índia. A informação é avançada pela agência Reuters, que cita uma fonte oficial.",
+      "image": "https://cdn-images.rtp.pt/icm/noticias/images/7c/7ceb5a0b7bbcf1bc8bc15c4cd7847117.JPG?w=350&q=50&auto=format"
     },
     {
-      "title": "Cardeal espanhol López Romero renuncia ao arcebispado de Rabat após denúncias de abusos sexuais",
-      "url": "https://pt.euronews.com/2026/12/30/cardeal-espanhol-lopez-romero-renuncia-ao-arcebispado-de-rabat-apos-denuncias-de-abusos-se",
-      "source": "Euronews",
-      "publishedAt": "2026-12-30T18:08:13Z",
-      "description": "Pelo menos cinco mulheres acusam o até agora arcebispo de Rabat de violência sexual e comportamentos impróprios. O religioso nega as acusações.",
-      "image": "https://images.euronews.com/articles/stories/10/05/29/34/1200x675_cmsv2_adf444ce-435a-5521-aa88-0ee2a346054c-10052934.jpg"
+      "title": "Guterres despede-se da equipa da ONU antes da transição na liderança",
+      "url": "https://www.rtp.pt/noticias/mundo/guterres-despede-se-da-equipa-da-onu-antes-da-transicao-na-lideranca_v1788720",
+      "source": "RTP Notícias",
+      "publishedAt": "2026-12-31T08:15:48Z",
+      "description": "António Guterres despede-se das funções de secretário-geral das Nações Unidas, encerrando um ciclo de dez anos à frente da organização.",
+      "image": "https://cdn-images.rtp.pt/icm/images/6e/6ecb5b9088c56e957b3ce2206318f823_N.jpg?"
     },
     {
-      "title": "Reino Unido: casal recebe pena suspensa por manter 84 cães em condições degradantes",
-      "url": "https://pt.euronews.com/2026/12/30/reino-unido-casal-recebe-pena-suspensa-por-manter-84-caes-em-condicoes-degradantes",
-      "source": "Euronews",
-      "publishedAt": "2026-12-30T17:55:34Z",
-      "description": "David e Delphine Parkes receberam penas de prisão suspensas depois de inspetores encontrarem dezenas de Springer Spaniels e Patterdale Terriers a viver entre sujidade e fezes.",
-      "image": "https://images.euronews.com/articles/stories/10/05/32/72/1200x675_cmsv2_16abe248-de8b-51fd-860c-a99f8390062f-10053272.jpg"
+      "title": "António Guterres despediu-se da ONU sob ovação",
+      "url": "https://www.rtp.pt/noticias/mundo/antonio-guterres-despediu-se-da-onu-sob-ovacao_n1788719",
+      "source": "RTP Notícias",
+      "publishedAt": "2026-12-31T08:05:02Z",
+      "description": "António Guterres termina hoje uma década à frente das Nações Unidas. O secretário-geral português despediu-se ontem da sede da organização - em Nova Iorque com muitos aplausos dos funcionários e dos diplomatas.",
+      "image": "https://cdn-images.rtp.pt/icm/noticias/images/0b/0b1a7da1ade7138f66d7c3264fa45a34.JPG?w=350&q=50&auto=format"
     },
     {
-      "title": "Presidente de Cuba garante que não cede à pressão dos EUA após ataque a Havana",
-      "url": "https://pt.euronews.com/2026/12/30/presidente-de-cuba-garante-que-nao-cede-a-pressao-dos-eua-apos-ataque-a-havana",
-      "source": "Euronews",
-      "publishedAt": "2026-12-30T17:16:24Z",
-      "description": "Três dias após o exército norte-americano bombardear o estaleiro naval do porto de Havana, o presidente cubano, Díaz-Canel, afirma que Cuba “nunca” cederá à pressão dos EUA. Trump diz que ambas as partes tiveram “conversas extremamente boas”.",
-      "image": "https://images.euronews.com/articles/stories/10/05/31/72/1200x675_cmsv2_c1d6ac0d-0a52-515a-9d75-f45fc75c630d-10053172.jpg"
+      "title": "Despiste de autocarro na Turquia provoca 23 mortos",
+      "url": "https://www.rtp.pt/noticias/mundo/despiste-de-autocarro-na-turquia-provoca-23-mortos_n1788707",
+      "source": "RTP Notícias",
+      "publishedAt": "2026-12-31T07:42:13Z",
+      "description": "Um autocarro despistou-se e caiu numa vala numa estrada no nordeste da Turquia, a poucas horas de viagem da Geórgia, provocando 23 mortos e 25 feridos, anunciou hoje o ministro do Interior turco.",
+      "image": "https://cdn-images.rtp.pt/icm/noticias/images/b2/b2ce2b97a84d20449722dc1a7cd0796a.JPG?w=350&q=50&auto=format"
     }
   ]
 }
