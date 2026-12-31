@@ -1,6 +1,22 @@
 {
-  "updatedAt": "2026-12-31T10:58:58.474923Z",
+  "updatedAt": "2026-12-31T18:47:44.697975Z",
   "health": [
+    {
+      "title": "Venda de fármaco para tensão arterial alta suspensa a partir de início do ano",
+      "url": "https://www.rtp.pt/noticias/pais/venda-de-farmaco-para-tensao-arterial-alta-suspensa-a-partir-de-inicio-do-ano_v1788779",
+      "source": "RTP Notícias",
+      "publishedAt": "2026-12-31T13:41:49Z",
+      "description": "Doentes com tensão arterial alta podem não ter acesso, durante o mês de janeiro, ao medicamento que costumam utilizar para tratar a doença. A venda do Edarbi está suspensa, a partir de amanhã.",
+      "image": "https://cdn-images.rtp.pt/icm/images/8b/8b60add617619deef32c2feaf9dee39b_N.jpg?"
+    },
+    {
+      "title": "Mais 10 médicos dirigentes subscrevem carta aberta à ministra contra demissão na ULS do Algarve",
+      "url": "https://www.rtp.pt/noticias/pais/mais-10-medicos-dirigentes-subscrevem-carta-aberta-a-ministra-contra-demissao-na-uls-do-algarve_n1788739",
+      "source": "RTP Notícias",
+      "publishedAt": "2026-12-31T11:29:28Z",
+      "description": "Um novo grupo de 10 médicos dirigentes de serviços dos hospitais de Faro, Portimão e Lagos subscreveram a carta aberta à ministra da Saúde, contestando a exoneração do presidente da ULS do Algarve, foi hoje anunciado.",
+      "image": "https://cdn-images.rtp.pt/noticias/images/default_rtpnoticias.png?w=350&q=50&auto=format"
+    },
     {
       "title": "Trabalhadores da saúde mantêm greve às horas extraordinárias em 2027",
       "url": "https://healthnews.pt/2026/12/31/trabalhadores-da-saude-mantem-greve-as-horas-extraordinarias-em-2027/",
@@ -80,120 +96,104 @@
       "publishedAt": "2026-12-30T16:05:54Z",
       "description": "O Ministério da Saúde abriu 1.099 vagas para novos especialistas, das quais 541 para médicos de família e 536 destinadas a médicos para os hospitais públicos, indica um despacho publicado em Diário da República.",
       "image": "https://cdn-images.rtp.pt/icm/noticias/images/78/78eb1a98d48f9d02f2768042251ee5e5.jpg?w=350&q=50&auto=format"
-    },
-    {
-      "title": "Duplicou venda de medicamentos injetáveis para perda de peso",
-      "url": "https://www.rtp.pt/noticias/pais/duplicou-venda-de-medicamentos-injetaveis-para-perda-de-peso_v1788587",
-      "source": "RTP Notícias",
-      "publishedAt": "2026-12-30T13:43:49Z",
-      "description": "Em 11 meses, foram dispensadas mais de um milhão de embalagens de medicamentos injetáveis com indicação para o tratamento da obesidade.",
-      "image": "https://cdn-images.rtp.pt/icm/images/40/40c54c64ed11fec569d244d53b985a98_N.jpg?"
-    },
-    {
-      "title": "Quatro urgências de Ginecologia e Obstetrícia encerradas na véspera de Ano Novo",
-      "url": "https://www.rtp.pt/noticias/pais/quatro-urgencias-de-ginecologia-e-obstetricia-encerradas-na-vespera-de-ano-novo_n1788561",
-      "source": "RTP Notícias",
-      "publishedAt": "2026-12-30T12:56:25Z",
-      "description": "Quatro urgências de Ginecologia e Obstetrícia vão estar encerradas na véspera de Ano Novo, enquanto no primeiro dia de 2027 estarão encerradas três urgências destas especialidades e uma de Pediatria, segundo as escalas publicadas no Portal do SNS.",
-      "image": "https://cdn-images.rtp.pt/noticias/images/default_rtpnoticias.png?w=350&q=50&auto=format"
     }
   ],
   "world": [
     {
-      "title": "Chefe da diplomacia russa diz que Kremlin quer a NATO nas fronteiras de 1997",
-      "url": "https://pt.euronews.com/2026/12/31/chefe-da-diplomacia-russa-diz-que-kremlin-quer-a-nato-nas-fronteiras-de-1997",
+      "title": "Itália: cripta capuchinha em Roma transforma ossos humanos em arte religiosa",
+      "url": "https://pt.euronews.com/video/2026/12/31/italia-cripta-capuchinha-em-roma-transforma-ossos-humanos-em-arte-religiosa",
       "source": "Euronews",
-      "publishedAt": "2026-12-31T10:53:55Z",
-      "description": "Chefe da diplomacia russa, Serguei Lavrov, recordou que o Kremlin exige que a NATO volte às fronteiras de 1997, sem a Polónia. O ministro polaco dos Negócios Estrangeiros sugeriu que seja a Rússia a regressar a 1994 e devolver à Ucrânia as suas ogivas nucleares.",
-      "image": "https://images.euronews.com/articles/stories/10/05/36/51/1200x675_cmsv2_3c658d3e-8b9d-568b-a9e9-07d12c60223b-10053651.jpg"
+      "publishedAt": "2026-12-31T18:30:51Z",
+      "description": "Construída a partir de 1626, a cripta dos Capuchinhos exibe arte com ossos que reflete crenças franciscanas sobre morte e ressurreição, mas a humidade e as vibrações do metro ameaçam este património",
+      "image": "https://images.euronews.com/articles/stories/10/05/38/74/1200x675_cmsv2_44aa4e8b-d398-5b75-a2e6-39cf5ebc7a9b-10053874.jpg"
     },
     {
-      "title": "Trump estará a ponderar nova vaga de ataques ao Irão",
-      "url": "https://pt.euronews.com/2026/12/31/trump-estara-a-ponderar-nova-vaga-de-ataques-ao-irao",
+      "title": "Japão recebe 2027 com sinos de templos budistas e rituais ancestrais",
+      "url": "https://pt.euronews.com/video/2026/12/31/japao-recebe-2027-com-sinos-de-templos-budistas-e-rituais-ancestrais",
       "source": "Euronews",
-      "publishedAt": "2026-12-31T09:56:21Z",
-      "description": "Embora as principais operações de combate contra o Irão estejam suspensas há vários meses, registaram‑se vários incidentes recentes na região, incluindo um petroleiro atracado numa refinaria saudita atingido por dois drones.",
-      "image": "https://images.euronews.com/articles/stories/10/05/37/37/1200x675_cmsv2_0c0eb5a4-8e23-511f-8d90-476489de5c59-10053737.jpg"
+      "publishedAt": "2026-12-31T18:28:13Z",
+      "description": "Monges em Quioto e multidões em Tóquio tocaram 108 vezes os sinos dos templos no Joya no Kane, buscando purificação, e depois fizeram o Hatsumode para rezar por um 2027 de sorte",
+      "image": "https://images.euronews.com/articles/stories/10/05/42/49/1200x675_cmsv2_3993a54b-e38d-5831-9214-adbc18bffe34-10054249.jpg"
     },
     {
-      "title": "Irão diz estar \"preparado\" para eventual regresso da guerra pelos Estados Unidos",
-      "url": "https://www.rtp.pt/noticias/mundo/irao-diz-estar-preparado-para-eventual-regresso-da-guerra-pelos-estados-unidos_n1788732",
-      "source": "RTP Notícias",
-      "publishedAt": "2026-12-31T09:43:25Z",
-      "description": "O ministro das Relações Exteriores do Irão, Abbas Araghchi, declarou na quinta-feira que o país está \"preparado\" para uma retomada da guerra pelos Estados Unidos, depois de notícias que dão conta da intenção de Donald Trump de lançar novos ataques.",
-      "image": "https://cdn-images.rtp.pt/icm/noticias/images/2a/2a79e24c22fbb64e74bf632bc7beb1c1.JPG?w=350&q=50&auto=format"
-    },
-    {
-      "title": "Passagem de Ano fria, mas seca. Fim de semana já terá chuva e vento fortes com chegada da depressão Eric",
-      "url": "https://pt.euronews.com/2026/12/31/passagem-de-ano-fria-mas-seca-fim-de-semana-ja-tera-chuva-e-vento-fortes-com-chegada-da-de",
+      "title": "Notícias do dia | 31 de dezembro 2026 - Noite",
+      "url": "https://pt.euronews.com/video/2026/12/31/noticias-do-dia-31-de-dezembro-2026-noite",
       "source": "Euronews",
-      "publishedAt": "2026-12-31T09:13:18Z",
-      "description": "Réveillon escapa à precipitação, apesar da intensa agitação marítima na sexta-feira que levou Espinho a cancelar o primeiro banho do ano. IPMA prevê para sábado períodos de chuva mais intensos no litoral norte, com possibilidade de queda de neve na Serra da Estrela, por efeito da depressão Eric.",
-      "image": "https://images.euronews.com/articles/stories/10/05/35/59/1200x675_cmsv2_6b96dd10-9310-5df6-8352-c13ca1eee86f-10053559.jpg"
+      "publishedAt": "2026-12-31T17:00:35Z",
+      "description": "Fique a par das notícias mais importantes de toda a Europa e não só, a 31 de dezembro de 2026 - últimas notícias, notícias de última hora, mundo, negócios, entretenimento, política, cultura, viagens.",
+      "image": "https://images.euronews.com/articles/stories/10/05/43/29/1200x675_cmsv2_4bedd3ae-d3e4-58ec-ad33-85a6021d63f4-10054329.jpg"
     },
     {
-      "title": "Alemanha: chanceler Friedrich Merz apela à confiança na mensagem de Ano Novo",
-      "url": "https://pt.euronews.com/2026/12/31/alemanha-chanceler-friedrich-merz-apela-a-confianca-na-mensagem-de-ano-novo",
+      "title": "Suíça emite alertas máximos: tempestade Eric traz ventos até 160 km/h no Ano Novo",
+      "url": "https://pt.euronews.com/2026/12/31/suica-emite-alertas-maximos-tempestade-eric-traz-ventos-ate-160-kmh-no-ano-novo",
       "source": "Euronews",
-      "publishedAt": "2026-12-31T09:03:26Z",
-      "description": "Apesar de crises, maus resultados nas sondagens e crescente descontentamento, o chanceler mantém o curso e, na mensagem de Ano Novo, Merz apela à confiança, esperança e paciência e alerta para a divisão da sociedade.",
-      "image": "https://images.euronews.com/articles/stories/10/05/35/15/1200x675_cmsv2_5391518d-9bc2-5a22-8a48-fa5e4031b752-10053515.jpg"
+      "publishedAt": "2026-12-31T16:38:02Z",
+      "description": "Neste 31 de dezembro, o sol ainda brilhava em Innsbruck. Mas a depressão tempestosa Eric dirige-se à Áustria, Suíça e Alemanha e pode já no dia 1 de janeiro de 2027 provocar grande caos.",
+      "image": "https://images.euronews.com/articles/stories/10/05/41/46/1200x675_cmsv2_46aed10f-6cef-57f2-ae0b-5670b3972d33-10054146.jpg"
     },
     {
-      "title": "Homem mata criança de nove anos na Hungria, primeiro-ministro regressa de urgência ao país",
-      "url": "https://pt.euronews.com/2026/12/31/homem-mata-crianca-de-nove-anos-na-hungria-primeiro-ministro-regressa-de-urgencia-ao-pais",
+      "title": "Espanha: Salvamento Marítimo resgata 155 migrantes ao largo de El Hierro",
+      "url": "https://pt.euronews.com/2026/12/31/espanha-salvamento-maritimo-resgata-155-migrantes-ao-largo-de-el-hierro",
       "source": "Euronews",
-      "publishedAt": "2026-12-31T08:52:03Z",
-      "description": "Ataque mortal ocorreu em Zalaszentbalázs, na Hungria: homem de 56 anos, com caçadeira sem licença, matou uma menina de nove anos de etnia cigana, informou o primeiro-ministro Péter Magyar no Facebook.",
-      "image": "https://images.euronews.com/articles/stories/10/05/35/70/1200x675_cmsv2_f3001185-c305-5d93-85af-8b8c168b8fa0-10053570.jpg"
+      "publishedAt": "2026-12-31T16:34:36Z",
+      "description": "A embarcação, com 137 homens, 14 mulheres e quatro menores a bordo, encontrava-se à deriva e sem combustível a 12 milhas náuticas a sul da ilha. As chegadas irregulares a Canárias aumentaram 73 % nos primeiros 11 meses de 2026.",
+      "image": "https://images.euronews.com/articles/stories/10/05/42/36/1200x675_cmsv2_deb8f593-0781-5320-8f91-4d6ef658ae10-10054236.jpg"
     },
     {
-      "title": "Pelo menos 60 pessoas terão morrido numa avalanche na Índia",
-      "url": "https://pt.euronews.com/2026/12/31/pelo-menos-60-pessoas-terao-morrido-numa-avalanche-na-india",
+      "title": "Marinha portuguesa vigiou 416 navios russos da “frota fantasma” este ano",
+      "url": "https://pt.euronews.com/2026/12/31/marinha-portuguesa-vigiou-416-navios-russos-da-frota-fantasma-este-ano",
       "source": "Euronews",
-      "publishedAt": "2026-12-31T08:47:29Z",
-      "description": "Índia e Paquistão, rivais com armamento nuclear, administram cada uma parte da região himalaica da Caxemira, mas ambas reivindicam todo o território.",
-      "image": "https://images.euronews.com/articles/stories/10/05/36/68/1200x675_cmsv2_61d6f8da-dff2-5182-88e4-1a5c61c8bbbe-10053668.jpg"
+      "publishedAt": "2026-12-31T15:15:46Z",
+      "description": "As Forças Armadas portuguesas informaram, esta quinta-feira, que monitorizaram 416 navios da chamada \"frota fantasma\" russa durante o ano de 2026.",
+      "image": "https://images.euronews.com/articles/stories/10/05/41/25/1200x675_cmsv2_8fc1ec89-fcbc-5364-bf45-3953c4162e9e-10054125.jpg"
     },
     {
-      "title": "2026. O ano em que o mundo não descansou",
-      "url": "https://www.rtp.pt/noticias/mundo/2026-o-ano-em-que-o-mundo-nao-descansou_v1788722",
+      "title": "Está em vigor o cessar-fogo entre a Rússia e a Ucrânia",
+      "url": "https://www.rtp.pt/noticias/mundo/esta-em-vigor-o-cessar-fogo-entre-a-russia-e-a-ucrania_v1788782",
       "source": "RTP Notícias",
-      "publishedAt": "2026-12-31T08:19:50Z",
-      "description": "2026 ficou marcado pela tensão no tabuleiro internacional.",
-      "image": "https://cdn-images.rtp.pt/icm/images/54/5432a9967be3809aede27b36d3bd2b74_N.jpg?"
+      "publishedAt": "2026-12-31T13:44:48Z",
+      "description": "Kiev e Moscovo suspenderam os ataques no Ano Novo. Nas ruas da capital ucraniana, os desejos são de que 2027 traga a paz.",
+      "image": "https://cdn-images.rtp.pt/icm/noticias/images/8f/8f7df071ba02bdfdfd931985264b025b.JPG?w=350&q=50&auto=format"
     },
     {
-      "title": "Dezenas de pessoas podem estar soterradas por avalanche na Índia",
-      "url": "https://www.rtp.pt/noticias/mundo/dezenas-de-pessoas-podem-estar-soterradas-por-avalanche-na-india_n1788721",
+      "title": "Moscovo e Kiev efetuam segunda troca de 350 prisioneiros de guerra",
+      "url": "https://www.rtp.pt/noticias/mundo/moscovo-e-kiev-efetuam-segunda-troca-de-350-prisioneiros-de-guerra_n1788768",
       "source": "RTP Notícias",
-      "publishedAt": "2026-12-31T08:19:03Z",
-      "description": "Pelo menos 60 pessoas podem estar soterradas debaixo de neve, na sequência de uma avalanche no norte da Índia. A informação é avançada pela agência Reuters, que cita uma fonte oficial.",
-      "image": "https://cdn-images.rtp.pt/icm/noticias/images/7c/7ceb5a0b7bbcf1bc8bc15c4cd7847117.JPG?w=350&q=50&auto=format"
+      "publishedAt": "2026-12-31T13:12:44Z",
+      "description": "A Rússia e a Ucrânia levaram hoje a cabo a segunda troca de prisioneiros de guerra do ano, com cada um dos lados a receber 350 soldados, informou o Ministério da Defesa russo.",
+      "image": "https://cdn-images.rtp.pt/icm/noticias/images/6b/6bf3c644b50408835866f8530c68b894.JPG?w=350&q=50&auto=format"
     },
     {
-      "title": "Guterres despede-se da equipa da ONU antes da transição na liderança",
-      "url": "https://www.rtp.pt/noticias/mundo/guterres-despede-se-da-equipa-da-onu-antes-da-transicao-na-lideranca_v1788720",
+      "title": "Montenegro manifesta \"profundo reconhecimento\" pelo legado de Guterres nas Nações Unidas",
+      "url": "https://www.rtp.pt/noticias/mundo/montenegro-manifesta-profundo-reconhecimento-pelo-legado-de-guterres-nas-nacoes-unidas_n1788758",
       "source": "RTP Notícias",
-      "publishedAt": "2026-12-31T08:15:48Z",
-      "description": "António Guterres despede-se das funções de secretário-geral das Nações Unidas, encerrando um ciclo de dez anos à frente da organização.",
-      "image": "https://cdn-images.rtp.pt/icm/images/6e/6ecb5b9088c56e957b3ce2206318f823_N.jpg?"
+      "publishedAt": "2026-12-31T13:11:08Z",
+      "description": "O primeiro-ministro, Luís Montenegro, manifestou hoje \"profundo reconhecimento\" pelo serviço e legado de António Guterres nas Nações Unidas, elogiando a sua \"voz intransigente na defesa dos mais vulneráveis, da paz e do direito internacional\".",
+      "image": "https://cdn-images.rtp.pt/icm/noticias/images/c5/c533d73bcaf30e380da250b9358c1065.JPG?w=350&q=50&auto=format"
     },
     {
-      "title": "António Guterres despediu-se da ONU sob ovação",
-      "url": "https://www.rtp.pt/noticias/mundo/antonio-guterres-despediu-se-da-onu-sob-ovacao_n1788719",
+      "title": "Revista do Ano",
+      "url": "https://www.rtp.pt/noticias/mundo/revista-do-ano_i1788743",
       "source": "RTP Notícias",
-      "publishedAt": "2026-12-31T08:05:02Z",
-      "description": "António Guterres termina hoje uma década à frente das Nações Unidas. O secretário-geral português despediu-se ontem da sede da organização - em Nova Iorque com muitos aplausos dos funcionários e dos diplomatas.",
-      "image": "https://cdn-images.rtp.pt/icm/noticias/images/0b/0b1a7da1ade7138f66d7c3264fa45a34.JPG?w=350&q=50&auto=format"
+      "publishedAt": "2026-12-31T12:28:29Z",
+      "description": "Notícia de RTP Notícias. Consulte o artigo na fonte original.",
+      "image": "https://cdn-images.rtp.pt/icm/noticias/images/e5/e503f250807e543aa19ba25b71b1f9c3.jpg?w=350&q=50&auto=format"
     },
     {
-      "title": "Despiste de autocarro na Turquia provoca 23 mortos",
-      "url": "https://www.rtp.pt/noticias/mundo/despiste-de-autocarro-na-turquia-provoca-23-mortos_n1788707",
+      "title": "Xi Jinping diz que em 2026 China se afirmou com parceiro essencial",
+      "url": "https://www.rtp.pt/noticias/mundo/xi-jinping-diz-que-em-2026-china-se-afirmou-com-parceiro-essencial_n1788761",
       "source": "RTP Notícias",
-      "publishedAt": "2026-12-31T07:42:13Z",
-      "description": "Um autocarro despistou-se e caiu numa vala numa estrada no nordeste da Turquia, a poucas horas de viagem da Geórgia, provocando 23 mortos e 25 feridos, anunciou hoje o ministro do Interior turco.",
-      "image": "https://cdn-images.rtp.pt/icm/noticias/images/b2/b2ce2b97a84d20449722dc1a7cd0796a.JPG?w=350&q=50&auto=format"
+      "publishedAt": "2026-12-31T12:17:42Z",
+      "description": "O presidente chinês afirma que em 2026 a China se afirmou como um parceiro essencial na ordem global.",
+      "image": "https://cdn-images.rtp.pt/icm/noticias/images/01/016b4f62d82f66c37fe19d57adb36199.JPG?w=350&q=50&auto=format"
+    },
+    {
+      "title": "Seguro agradece a Guterres e elogia empenho em \"revitalizar e fortalecer as Nações Unidas\"",
+      "url": "https://www.rtp.pt/noticias/mundo/seguro-agradece-a-guterres-e-elogia-empenho-em-revitalizar-e-fortalecer-as-nacoes-unidas_n1788748",
+      "source": "RTP Notícias",
+      "publishedAt": "2026-12-31T11:40:52Z",
+      "description": "O Presidente da República, António José Seguro, agradeceu hoje a António Guterres a \"plena dedicação às Nações Unidas\" e elogiou o seu \"notável empenho\" em revitalizar e fortalecer esta organização, considerando que com a sua liderança prestigiou também Portugal.",
+      "image": "https://cdn-images.rtp.pt/icm/noticias/images/b8/b80f806f7fe655d75c2e80601dabe4a1.jpg?w=350&q=50&auto=format"
     }
   ]
 }
