@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2027-01-01T00:38:28.129223Z",
+  "updatedAt": "2027-01-01T08:23:06.655560Z",
   "health": [
     {
       "title": "Morreu o médico e neurologista António Damásio",
@@ -100,6 +100,38 @@
   ],
   "world": [
     {
+      "title": "Explosão durante festejos de Ano Novo em França faz mais de 20 feridos",
+      "url": "https://www.rtp.pt/noticias/mundo/explosao-durante-festejos-de-ano-novo-em-franca-faz-mais-de-20-feridos_n1788858",
+      "source": "RTP Notícias",
+      "publishedAt": "2027-01-01T07:38:31Z",
+      "description": "Mais de 20 pessoas ficaram feridas numa explosão ocorrida durante o acendimento de uma fogueira de Ano Novo em Montataire, uma cidade a norte de Paris, segundo as autoridades francesas.",
+      "image": "https://cdn-images.rtp.pt/icm/noticias/images/b2/b29cc1944ffc3d15dfb8c2f8894eb29a.JPG?w=350&q=50&auto=format"
+    },
+    {
+      "title": "Estados Unidos: comissão aprova campo de golfe de Trump em Washington apesar de oposição",
+      "url": "https://pt.euronews.com/2027/01/01/estados-unidos-comissao-aprova-campo-de-golfe-de-trump-em-washington-apesar-de-oposicao",
+      "source": "Euronews",
+      "publishedAt": "2027-01-01T07:26:30Z",
+      "description": "Os esforços de Trump para marcar pessoalmente Washington enfrentam vários desafios legais, e o início das obras do arco triunfal de 76 metros foi temporariamente suspenso por dois juízes federais.",
+      "image": "https://images.euronews.com/articles/stories/10/05/46/20/1200x675_cmsv2_3ef2feae-06c2-5558-a63d-5b544bd51a18-10054620.jpg"
+    },
+    {
+      "title": "Ucrânia: dados do ISW mostram avanços mínimos da Rússia em 2026",
+      "url": "https://pt.euronews.com/2027/01/01/ucrania-dados-do-isw-mostram-avancos-minimos-da-russia-em-2026",
+      "source": "Euronews",
+      "publishedAt": "2027-01-01T07:23:01Z",
+      "description": "As forças ucranianas recuperaram cerca de 150 km² aos russos desde o início de setembro, incluindo 60 km² em dezembro, após avanços de Moscovo no verão.",
+      "image": "https://images.euronews.com/articles/stories/10/05/45/87/1200x675_cmsv2_c9f28b8e-3eec-55a0-8c81-6e7d6ed889dc-10054587.jpg"
+    },
+    {
+      "title": "Notícias do dia | 1 de janeiro 2027 - Manhã",
+      "url": "https://pt.euronews.com/video/2027/01/01/noticias-do-dia-1-de-janeiro-2027-manha",
+      "source": "Euronews",
+      "publishedAt": "2027-01-01T06:00:20Z",
+      "description": "Fique a par das notícias mais importantes de toda a Europa e não só, a 1 de janeiro de 2027 - últimas notícias, notícias de última hora, mundo, negócios, entretenimento, política, cultura, viagens.",
+      "image": "https://images.euronews.com/articles/stories/10/05/45/90/1200x675_cmsv2_f08c0627-1978-593b-b4e4-58f77f965e8d-10054590.jpg"
+    },
+    {
       "title": "Ataque russo durante trégua de Ano Novo mata uma criança na Ucrânia",
       "url": "https://www.rtp.pt/noticias/mundo/ataque-russo-durante-tregua-de-ano-novo-mata-uma-crianca-na-ucrania_v1788823",
       "source": "RTP Notícias",
@@ -148,30 +180,6 @@
       "image": "https://images.euronews.com/articles/stories/10/05/42/21/1200x675_cmsv2_a6242523-10bd-5c39-bb9d-57f061adf3fd-10054221.jpg"
     },
     {
-      "title": "Papa celebra fim de ano na Basílica de São Pedro e faz apelo pelos pobres, jovens e crianças",
-      "url": "https://pt.euronews.com/2026/12/31/papa-celebra-fim-de-ano-na-basilica-de-sao-pedro-e-faz-apelo-pelos-pobres-jovens-e-crianca",
-      "source": "Euronews",
-      "publishedAt": "2026-12-31T18:49:41Z",
-      "description": "O Pontífice celebrou o \"Te Deum\" de fim de ano na Basílica de São Pedro e convidou a Igreja a ver o mundo a partir dos mais frágeis. Leão XVI apelou a Roma pela educação dos jovens e pela solidariedade. Depois da cerimónia visitou o presépio na praça de São Pedro com os fiéis.",
-      "image": "https://images.euronews.com/articles/stories/10/05/43/40/1200x675_cmsv2_525dba76-ae4b-539e-8291-b1e6d17938d1-10054340.jpg"
-    },
-    {
-      "title": "Itália: cripta capuchinha em Roma transforma ossos humanos em arte religiosa",
-      "url": "https://pt.euronews.com/video/2026/12/31/italia-cripta-capuchinha-em-roma-transforma-ossos-humanos-em-arte-religiosa",
-      "source": "Euronews",
-      "publishedAt": "2026-12-31T18:30:51Z",
-      "description": "Construída a partir de 1626, a cripta dos Capuchinhos exibe arte com ossos que reflete crenças franciscanas sobre morte e ressurreição, mas a humidade e as vibrações do metro ameaçam este património",
-      "image": "https://images.euronews.com/articles/stories/10/05/38/74/1200x675_cmsv2_44aa4e8b-d398-5b75-a2e6-39cf5ebc7a9b-10053874.jpg"
-    },
-    {
-      "title": "Japão recebe 2027 com sinos de templos budistas e rituais ancestrais",
-      "url": "https://pt.euronews.com/video/2026/12/31/japao-recebe-2027-com-sinos-de-templos-budistas-e-rituais-ancestrais",
-      "source": "Euronews",
-      "publishedAt": "2026-12-31T18:28:13Z",
-      "description": "Monges em Quioto e multidões em Tóquio tocaram 108 vezes os sinos dos templos no Joya no Kane, buscando purificação, e depois fizeram o Hatsumode para rezar por um 2027 de sorte",
-      "image": "https://images.euronews.com/articles/stories/10/05/42/49/1200x675_cmsv2_3993a54b-e38d-5831-9214-adbc18bffe34-10054249.jpg"
-    },
-    {
       "title": "Está em vigor o cessar-fogo entre a Rússia e a Ucrânia",
       "url": "https://www.rtp.pt/noticias/mundo/esta-em-vigor-o-cessar-fogo-entre-a-russia-e-a-ucrania_v1788782",
       "source": "RTP Notícias",
@@ -186,14 +194,6 @@
       "publishedAt": "2026-12-31T13:12:44Z",
       "description": "A Rússia e a Ucrânia levaram hoje a cabo a segunda troca de prisioneiros de guerra do ano, com cada um dos lados a receber 350 soldados, informou o Ministério da Defesa russo.",
       "image": "https://cdn-images.rtp.pt/icm/noticias/images/6b/6bf3c644b50408835866f8530c68b894.JPG?w=350&q=50&auto=format"
-    },
-    {
-      "title": "Montenegro manifesta \"profundo reconhecimento\" pelo legado de Guterres nas Nações Unidas",
-      "url": "https://www.rtp.pt/noticias/mundo/montenegro-manifesta-profundo-reconhecimento-pelo-legado-de-guterres-nas-nacoes-unidas_n1788758",
-      "source": "RTP Notícias",
-      "publishedAt": "2026-12-31T13:11:08Z",
-      "description": "O primeiro-ministro, Luís Montenegro, manifestou hoje \"profundo reconhecimento\" pelo serviço e legado de António Guterres nas Nações Unidas, elogiando a sua \"voz intransigente na defesa dos mais vulneráveis, da paz e do direito internacional\".",
-      "image": "https://cdn-images.rtp.pt/icm/noticias/images/c5/c533d73bcaf30e380da250b9358c1065.JPG?w=350&q=50&auto=format"
     }
   ]
 }
