@@ -1,6 +1,30 @@
 {
-  "updatedAt": "2026-12-31T18:47:44.697975Z",
+  "updatedAt": "2027-01-01T00:38:28.129223Z",
   "health": [
+    {
+      "title": "Morreu o médico e neurologista António Damásio",
+      "url": "https://www.rtp.pt/noticias/pais/morreu-o-medico-e-neurologista-antonio-damasio_n1788827",
+      "source": "RTP Notícias",
+      "publishedAt": "2026-12-31T22:14:40Z",
+      "description": "Natural de Lisboa, destacou-se pelo estudo do cérebro humano e da relação entre razão e emoção.",
+      "image": "https://cdn-images.rtp.pt/icm/noticias/images/fd/fd847e1468e2e669ed62f755898ddfa3.jpg?w=350&q=50&auto=format"
+    },
+    {
+      "title": "Sindicato alerta para \"grave situação\" de falta de anestesiologistas nas urgências em São José",
+      "url": "https://www.rtp.pt/noticias/pais/sindicato-alerta-para-grave-situacao-de-falta-de-anestesiologistas-nas-urgencias-em-sao-jose_n1788799",
+      "source": "RTP Notícias",
+      "publishedAt": "2026-12-31T19:42:27Z",
+      "description": "O Sindicato Independente dos Médicos (SIM) alertou hoje para a \"grave situação\" nas urgências de Anestesiologia da Unidade Local de Saúde de São José, em Lisboa, com as equipas a funcionar em número inferior aos mínimos de segurança.",
+      "image": "https://cdn-images.rtp.pt/noticias/images/default_rtpnoticias.png?w=350&q=50&auto=format"
+    },
+    {
+      "title": "Ministra da Saúde promete profunda transformação dos serviços de urgência em todo o país",
+      "url": "https://www.rtp.pt/noticias/pais/ministra-da-saude-promete-profunda-transformacao-dos-servicos-de-urgencia-em-todo-o-pais_n1788810",
+      "source": "RTP Notícias",
+      "publishedAt": "2026-12-31T18:57:13Z",
+      "description": "A ministra da Saúde garante que o próximo ano será marcado por uma profunda transformação dos serviços de urgência em todo o país.",
+      "image": "https://cdn-images.rtp.pt/icm/noticias/images/2d/2d8731b7c771438ade7dec556348f8db.jpg?w=350&q=50&auto=format"
+    },
     {
       "title": "Venda de fármaco para tensão arterial alta suspensa a partir de início do ano",
       "url": "https://www.rtp.pt/noticias/pais/venda-de-farmaco-para-tensao-arterial-alta-suspensa-a-partir-de-inicio-do-ano_v1788779",
@@ -8,14 +32,6 @@
       "publishedAt": "2026-12-31T13:41:49Z",
       "description": "Doentes com tensão arterial alta podem não ter acesso, durante o mês de janeiro, ao medicamento que costumam utilizar para tratar a doença. A venda do Edarbi está suspensa, a partir de amanhã.",
       "image": "https://cdn-images.rtp.pt/icm/images/8b/8b60add617619deef32c2feaf9dee39b_N.jpg?"
-    },
-    {
-      "title": "Mais 10 médicos dirigentes subscrevem carta aberta à ministra contra demissão na ULS do Algarve",
-      "url": "https://www.rtp.pt/noticias/pais/mais-10-medicos-dirigentes-subscrevem-carta-aberta-a-ministra-contra-demissao-na-uls-do-algarve_n1788739",
-      "source": "RTP Notícias",
-      "publishedAt": "2026-12-31T11:29:28Z",
-      "description": "Um novo grupo de 10 médicos dirigentes de serviços dos hospitais de Faro, Portimão e Lagos subscreveram a carta aberta à ministra da Saúde, contestando a exoneração do presidente da ULS do Algarve, foi hoje anunciado.",
-      "image": "https://cdn-images.rtp.pt/noticias/images/default_rtpnoticias.png?w=350&q=50&auto=format"
     },
     {
       "title": "Trabalhadores da saúde mantêm greve às horas extraordinárias em 2027",
@@ -80,25 +96,65 @@
       "publishedAt": "2026-12-31T07:11:57Z",
       "description": "O Despacho n.º 15485-H/2026 abre 1.099 vagas de médicos em todo o país, mas o Sindicato dos Médicos da Zona Sul denuncia que a distribuição não chega às ULS onde as urgências de obstetrícia encerraram no Natal e onde mais de metade dos utentes continua sem médico de família",
       "image": ""
-    },
-    {
-      "title": "Visitas a doentes condicionadas na Madeira devido a aumento da circulação de vírus",
-      "url": "https://www.rtp.pt/noticias/pais/visitas-a-doentes-condicionadas-na-madeira-devido-a-aumento-da-circulacao-de-virus_n1788626",
-      "source": "RTP Notícias",
-      "publishedAt": "2026-12-30T19:02:20Z",
-      "description": "As visitas aos doentes internados em unidades hospitalares públicas na Madeira estão temporariamente condicionadas devido ao aumento da circulação de vírus respiratórios, indicou hoje o Serviço de Saúde da Região Autónoma (Sesaram).",
-      "image": "https://cdn-images.rtp.pt/noticias/images/default_rtpnoticias.png?w=350&q=50&auto=format"
-    },
-    {
-      "title": "Ministério abre 1.099 vagas para novos especialistas, 541 para médicos de família",
-      "url": "https://www.rtp.pt/noticias/pais/ministerio-abre-1-099-vagas-para-novos-especialistas-541-para-medicos-de-familia_n1788604",
-      "source": "RTP Notícias",
-      "publishedAt": "2026-12-30T16:05:54Z",
-      "description": "O Ministério da Saúde abriu 1.099 vagas para novos especialistas, das quais 541 para médicos de família e 536 destinadas a médicos para os hospitais públicos, indica um despacho publicado em Diário da República.",
-      "image": "https://cdn-images.rtp.pt/icm/noticias/images/78/78eb1a98d48f9d02f2768042251ee5e5.jpg?w=350&q=50&auto=format"
     }
   ],
   "world": [
+    {
+      "title": "Ataque russo durante trégua de Ano Novo mata uma criança na Ucrânia",
+      "url": "https://www.rtp.pt/noticias/mundo/ataque-russo-durante-tregua-de-ano-novo-mata-uma-crianca-na-ucrania_v1788823",
+      "source": "RTP Notícias",
+      "publishedAt": "2026-12-31T20:47:49Z",
+      "description": "O primeiro dia de tréguas de Ano Novo entre Moscovo e Kiev foi marcado por um ataque de drones russos contra Kharkiv.",
+      "image": "https://cdn-images.rtp.pt/icm/images/83/83f5a173833f2bf2b2853e777ba4809e_N.jpg?"
+    },
+    {
+      "title": "O adeus à ONU. Guterres deixa cargo de secretário-geral",
+      "url": "https://www.rtp.pt/noticias/mundo/o-adeus-a-onu-guterres-deixa-cargo-de-secretario-geral_v1788822",
+      "source": "RTP Notícias",
+      "publishedAt": "2026-12-31T20:45:49Z",
+      "description": "António Guterres deixa esta noite de ser o secretário-geral das Nações Unidas.",
+      "image": "https://cdn-images.rtp.pt/icm/noticias/images/cf/cf6bed5117abdedd3d83344ab1db6c9b.jpg?w=350&q=50&auto=format"
+    },
+    {
+      "title": "Hong Kong recebe 2027 com o maior e mais longo fogo de artifício de sempre",
+      "url": "https://pt.euronews.com/2026/12/31/hong-kong-recebe-2027-com-o-maior-e-mais-longo-fogo-de-artificio-de-sempre",
+      "source": "Euronews",
+      "publishedAt": "2026-12-31T20:04:16Z",
+      "description": "Mais de 400 mil pessoas assistiram ao espetáculo deslumbrante, observando-o a partir de ambos os lados de Victoria Harbour.",
+      "image": "https://images.euronews.com/articles/stories/10/05/41/88/1200x675_cmsv2_6e7406f8-5526-5fd9-9309-f37a050ac6ae-10054188.jpg"
+    },
+    {
+      "title": "Hong Kong celebra 2027 com o maior fogo-de-artifício de Ano Novo, segundo organizadores",
+      "url": "https://pt.euronews.com/video/2026/12/31/hong-kong-celebra-2027-com-o-maior-fogo-de-artificio-de-ano-novo-segundo-organizadores",
+      "source": "Euronews",
+      "publishedAt": "2026-12-31T20:00:33Z",
+      "description": "Hong Kong recebeu 2027 com mais de 50 mil fogos de artifício sobre o Victoria Harbour, naquele que os organizadores disseram ser o maior espetáculo de passagem de ano da cidade",
+      "image": "https://images.euronews.com/articles/stories/10/05/40/36/1200x675_cmsv2_9e996d2f-e2c6-502f-a5ce-512ffa2d7841-10054036.jpg"
+    },
+    {
+      "title": "Guterres despede-se da ONU sem \"ilusões sobre o estado do mundo\"",
+      "url": "https://www.rtp.pt/noticias/mundo/guterres-despede-se-da-onu-sem-ilusoes-sobre-o-estado-do-mundo_n1788804",
+      "source": "RTP Notícias",
+      "publishedAt": "2026-12-31T19:30:56Z",
+      "description": "António Guterres despediu-se hoje do cargo de secretário-geral das Nações Unidas com uma mensagem na rede social X, na qual diz não ter ilusões sobre o estado do mundo, com cada vez mais conflitos e desigualdades.",
+      "image": "https://cdn-images.rtp.pt/icm/noticias/images/e0/e097963aa1acdbd5f5fa7566cd1e5072.jpg?w=350&q=50&auto=format"
+    },
+    {
+      "title": "Cuba encara ano novo após ataque dos EUA enquanto nega negociar com Washington",
+      "url": "https://pt.euronews.com/2026/12/31/cuba-encara-ano-novo-apos-ataque-dos-eua-enquanto-nega-negociar-com-washington",
+      "source": "Euronews",
+      "publishedAt": "2026-12-31T19:15:46Z",
+      "description": "O presidente cubano apelou à unidade nacional na mensagem de Ano Novo, após bombardeamento norte-americano contra Havana. Governo cubano nega existir negociações com Washington, mas admite contactos entre as duas partes.",
+      "image": "https://images.euronews.com/articles/stories/10/05/42/21/1200x675_cmsv2_a6242523-10bd-5c39-bb9d-57f061adf3fd-10054221.jpg"
+    },
+    {
+      "title": "Papa celebra fim de ano na Basílica de São Pedro e faz apelo pelos pobres, jovens e crianças",
+      "url": "https://pt.euronews.com/2026/12/31/papa-celebra-fim-de-ano-na-basilica-de-sao-pedro-e-faz-apelo-pelos-pobres-jovens-e-crianca",
+      "source": "Euronews",
+      "publishedAt": "2026-12-31T18:49:41Z",
+      "description": "O Pontífice celebrou o \"Te Deum\" de fim de ano na Basílica de São Pedro e convidou a Igreja a ver o mundo a partir dos mais frágeis. Leão XVI apelou a Roma pela educação dos jovens e pela solidariedade. Depois da cerimónia visitou o presépio na praça de São Pedro com os fiéis.",
+      "image": "https://images.euronews.com/articles/stories/10/05/43/40/1200x675_cmsv2_525dba76-ae4b-539e-8291-b1e6d17938d1-10054340.jpg"
+    },
     {
       "title": "Itália: cripta capuchinha em Roma transforma ossos humanos em arte religiosa",
       "url": "https://pt.euronews.com/video/2026/12/31/italia-cripta-capuchinha-em-roma-transforma-ossos-humanos-em-arte-religiosa",
@@ -114,38 +170,6 @@
       "publishedAt": "2026-12-31T18:28:13Z",
       "description": "Monges em Quioto e multidões em Tóquio tocaram 108 vezes os sinos dos templos no Joya no Kane, buscando purificação, e depois fizeram o Hatsumode para rezar por um 2027 de sorte",
       "image": "https://images.euronews.com/articles/stories/10/05/42/49/1200x675_cmsv2_3993a54b-e38d-5831-9214-adbc18bffe34-10054249.jpg"
-    },
-    {
-      "title": "Notícias do dia | 31 de dezembro 2026 - Noite",
-      "url": "https://pt.euronews.com/video/2026/12/31/noticias-do-dia-31-de-dezembro-2026-noite",
-      "source": "Euronews",
-      "publishedAt": "2026-12-31T17:00:35Z",
-      "description": "Fique a par das notícias mais importantes de toda a Europa e não só, a 31 de dezembro de 2026 - últimas notícias, notícias de última hora, mundo, negócios, entretenimento, política, cultura, viagens.",
-      "image": "https://images.euronews.com/articles/stories/10/05/43/29/1200x675_cmsv2_4bedd3ae-d3e4-58ec-ad33-85a6021d63f4-10054329.jpg"
-    },
-    {
-      "title": "Suíça emite alertas máximos: tempestade Eric traz ventos até 160 km/h no Ano Novo",
-      "url": "https://pt.euronews.com/2026/12/31/suica-emite-alertas-maximos-tempestade-eric-traz-ventos-ate-160-kmh-no-ano-novo",
-      "source": "Euronews",
-      "publishedAt": "2026-12-31T16:38:02Z",
-      "description": "Neste 31 de dezembro, o sol ainda brilhava em Innsbruck. Mas a depressão tempestosa Eric dirige-se à Áustria, Suíça e Alemanha e pode já no dia 1 de janeiro de 2027 provocar grande caos.",
-      "image": "https://images.euronews.com/articles/stories/10/05/41/46/1200x675_cmsv2_46aed10f-6cef-57f2-ae0b-5670b3972d33-10054146.jpg"
-    },
-    {
-      "title": "Espanha: Salvamento Marítimo resgata 155 migrantes ao largo de El Hierro",
-      "url": "https://pt.euronews.com/2026/12/31/espanha-salvamento-maritimo-resgata-155-migrantes-ao-largo-de-el-hierro",
-      "source": "Euronews",
-      "publishedAt": "2026-12-31T16:34:36Z",
-      "description": "A embarcação, com 137 homens, 14 mulheres e quatro menores a bordo, encontrava-se à deriva e sem combustível a 12 milhas náuticas a sul da ilha. As chegadas irregulares a Canárias aumentaram 73 % nos primeiros 11 meses de 2026.",
-      "image": "https://images.euronews.com/articles/stories/10/05/42/36/1200x675_cmsv2_deb8f593-0781-5320-8f91-4d6ef658ae10-10054236.jpg"
-    },
-    {
-      "title": "Marinha portuguesa vigiou 416 navios russos da “frota fantasma” este ano",
-      "url": "https://pt.euronews.com/2026/12/31/marinha-portuguesa-vigiou-416-navios-russos-da-frota-fantasma-este-ano",
-      "source": "Euronews",
-      "publishedAt": "2026-12-31T15:15:46Z",
-      "description": "As Forças Armadas portuguesas informaram, esta quinta-feira, que monitorizaram 416 navios da chamada \"frota fantasma\" russa durante o ano de 2026.",
-      "image": "https://images.euronews.com/articles/stories/10/05/41/25/1200x675_cmsv2_8fc1ec89-fcbc-5364-bf45-3953c4162e9e-10054125.jpg"
     },
     {
       "title": "Está em vigor o cessar-fogo entre a Rússia e a Ucrânia",
@@ -170,30 +194,6 @@
       "publishedAt": "2026-12-31T13:11:08Z",
       "description": "O primeiro-ministro, Luís Montenegro, manifestou hoje \"profundo reconhecimento\" pelo serviço e legado de António Guterres nas Nações Unidas, elogiando a sua \"voz intransigente na defesa dos mais vulneráveis, da paz e do direito internacional\".",
       "image": "https://cdn-images.rtp.pt/icm/noticias/images/c5/c533d73bcaf30e380da250b9358c1065.JPG?w=350&q=50&auto=format"
-    },
-    {
-      "title": "Revista do Ano",
-      "url": "https://www.rtp.pt/noticias/mundo/revista-do-ano_i1788743",
-      "source": "RTP Notícias",
-      "publishedAt": "2026-12-31T12:28:29Z",
-      "description": "Notícia de RTP Notícias. Consulte o artigo na fonte original.",
-      "image": "https://cdn-images.rtp.pt/icm/noticias/images/e5/e503f250807e543aa19ba25b71b1f9c3.jpg?w=350&q=50&auto=format"
-    },
-    {
-      "title": "Xi Jinping diz que em 2026 China se afirmou com parceiro essencial",
-      "url": "https://www.rtp.pt/noticias/mundo/xi-jinping-diz-que-em-2026-china-se-afirmou-com-parceiro-essencial_n1788761",
-      "source": "RTP Notícias",
-      "publishedAt": "2026-12-31T12:17:42Z",
-      "description": "O presidente chinês afirma que em 2026 a China se afirmou como um parceiro essencial na ordem global.",
-      "image": "https://cdn-images.rtp.pt/icm/noticias/images/01/016b4f62d82f66c37fe19d57adb36199.JPG?w=350&q=50&auto=format"
-    },
-    {
-      "title": "Seguro agradece a Guterres e elogia empenho em \"revitalizar e fortalecer as Nações Unidas\"",
-      "url": "https://www.rtp.pt/noticias/mundo/seguro-agradece-a-guterres-e-elogia-empenho-em-revitalizar-e-fortalecer-as-nacoes-unidas_n1788748",
-      "source": "RTP Notícias",
-      "publishedAt": "2026-12-31T11:40:52Z",
-      "description": "O Presidente da República, António José Seguro, agradeceu hoje a António Guterres a \"plena dedicação às Nações Unidas\" e elogiou o seu \"notável empenho\" em revitalizar e fortalecer esta organização, considerando que com a sua liderança prestigiou também Portugal.",
-      "image": "https://cdn-images.rtp.pt/icm/noticias/images/b8/b80f806f7fe655d75c2e80601dabe4a1.jpg?w=350&q=50&auto=format"
     }
   ]
 }
