@@ -1,21 +1,29 @@
 {
-  "updatedAt": "2027-01-01T17:27:32.493668Z",
+  "updatedAt": "2027-01-01T23:40:42.410334Z",
   "health": [
     {
-      "title": "Primeiro-ministro elege saúde e habitação como principais testes do Governo em 2027",
-      "url": "https://www.rtp.pt/noticias/politica/primeiro-ministro-elege-saude-e-habitacao-como-principais-testes-do-governo-em-2027_a1788870",
+      "title": "23h Saúde, habitação: PR quer soluções já",
+      "url": "https://www.rtp.pt/noticias/noticiario-antena1/23h-saude-habitacao-pr-quer-solucoes-ja_a1_1788970",
       "source": "RTP Notícias",
-      "publishedAt": "2027-01-01T08:14:51Z",
-      "description": "Luís Montenegro Recebeu o Jornal de Notícias em casa, em Espinho, e olhou para 2027. Definiu quais os desafios do país e do Governo.",
-      "image": "https://cdn-images.rtp.pt/icm/noticias/images/f5/f51658526a10b13902364d2fa2b761a6.JPG?w=350&q=50&auto=format"
-    },
-    {
-      "title": "6h Saúde e Habitação: os grandes desafios de 2027, diz Montenegro",
-      "url": "https://www.rtp.pt/noticias/noticiario-antena1/6h-saude-e-habitacao-os-grandes-desafios-de-2027-diz-montenegro_a1_1788857",
-      "source": "RTP Notícias",
-      "publishedAt": "2027-01-01T06:40:02Z",
+      "publishedAt": "2027-01-01T23:23:02Z",
       "description": "Notícia de RTP Notícias. Consulte o artigo na fonte original.",
       "image": "https://cdn-images.rtp.pt/noticias/images/antena1_default.png?w=350&q=50&auto=format"
+    },
+    {
+      "title": "21h PR: Saúde e Habitação não podem esperar",
+      "url": "https://www.rtp.pt/noticias/noticiario-antena1/21h-pr-saude-e-habitacao-nao-podem-esperar_a1_1788948",
+      "source": "RTP Notícias",
+      "publishedAt": "2027-01-01T21:41:03Z",
+      "description": "Notícia de RTP Notícias. Consulte o artigo na fonte original.",
+      "image": "https://cdn-images.rtp.pt/noticias/images/antena1_default.png?w=350&q=50&auto=format"
+    },
+    {
+      "title": "Uganda. Drones ao serviço da Saúde",
+      "url": "https://www.rtp.pt/noticias/mundo/uganda-drones-ao-servico-da-saude_v1788936",
+      "source": "RTP Notícias",
+      "publishedAt": "2027-01-01T19:39:49Z",
+      "description": "O Uganda está a testar drones para levar análises clínicas e medicamentos a comunidades isoladas nas ilhas do Lago Vitória, na África Oriental. <br />Partilhado pelo Uganda, Quénia e Tanzânia, é o maior lago do continente africano, com cerca de 68 mil quilómetros quadrados de superfície. <br />Entre as ilhas ugandesas está Kalangala, no arquipélago de Ssese, um dos destinos…",
+      "image": "https://cdn-images.rtp.pt/icm/images/80/8098ce6f513acad4a729dd32229d2d99_N.jpg?"
     },
     {
       "title": "Morreu o médico e neurologista António Damásio",
@@ -72,25 +80,97 @@
       "publishedAt": "2026-12-30T16:05:54Z",
       "description": "O Ministério da Saúde abriu 1.099 vagas para novos especialistas, das quais 541 para médicos de família e 536 destinadas a médicos para os hospitais públicos, indica um despacho publicado em Diário da República.",
       "image": "https://cdn-images.rtp.pt/icm/noticias/images/78/78eb1a98d48f9d02f2768042251ee5e5.jpg?w=350&q=50&auto=format"
-    },
-    {
-      "title": "Duplicou venda de medicamentos injetáveis para perda de peso",
-      "url": "https://www.rtp.pt/noticias/pais/duplicou-venda-de-medicamentos-injetaveis-para-perda-de-peso_v1788587",
-      "source": "RTP Notícias",
-      "publishedAt": "2026-12-30T13:43:49Z",
-      "description": "Em 11 meses, foram dispensadas mais de um milhão de embalagens de medicamentos injetáveis com indicação para o tratamento da obesidade.",
-      "image": "https://cdn-images.rtp.pt/icm/images/40/40c54c64ed11fec569d244d53b985a98_N.jpg?"
-    },
-    {
-      "title": "Quatro urgências de Ginecologia e Obstetrícia encerradas na véspera de Ano Novo",
-      "url": "https://www.rtp.pt/noticias/pais/quatro-urgencias-de-ginecologia-e-obstetricia-encerradas-na-vespera-de-ano-novo_n1788561",
-      "source": "RTP Notícias",
-      "publishedAt": "2026-12-30T12:56:25Z",
-      "description": "Quatro urgências de Ginecologia e Obstetrícia vão estar encerradas na véspera de Ano Novo, enquanto no primeiro dia de 2027 estarão encerradas três urgências destas especialidades e uma de Pediatria, segundo as escalas publicadas no Portal do SNS.",
-      "image": "https://cdn-images.rtp.pt/noticias/images/default_rtpnoticias.png?w=350&q=50&auto=format"
     }
   ],
   "world": [
+    {
+      "title": "EUA e Israel retomam ataques contra o Irão",
+      "url": "https://www.rtp.pt/noticias/mundo/eua-e-israel-retomam-ataques-contra-o-irao_n1788967",
+      "source": "RTP Notícias",
+      "publishedAt": "2027-01-01T23:06:23Z",
+      "description": "Várias explosões abalaram a capital iraniana, Teerão, e outras cidades na noite desta sexta-feira, num aparente recomeço dos ataques dos EUA, após meses de impasse no conflito.",
+      "image": "https://cdn-images.rtp.pt/icm/noticias/images/32/32499727f25bd2c3e7710bd4cd4e354a.jpg?w=350&q=50&auto=format"
+    },
+    {
+      "title": "Kiev reporta seis mortos durante as tréguas de Ano Novo",
+      "url": "https://www.rtp.pt/noticias/mundo/kiev-reporta-seis-mortos-durante-as-treguas-de-ano-novo_v1788946",
+      "source": "RTP Notícias",
+      "publishedAt": "2027-01-01T21:31:48Z",
+      "description": "Ucrânia e Rússia acusaram-se reciprocamente de mais de quatro mil violações das tréguas.",
+      "image": "https://cdn-images.rtp.pt/icm/images/af/afa6ee056171f33b7700fdbb86e13fe2_N.jpg?"
+    },
+    {
+      "title": "Cuba admite que estavam a ser construidos drones nas instalações atacadas",
+      "url": "https://www.rtp.pt/noticias/mundo/cuba-admite-que-estavam-a-ser-construidos-drones-nas-instalacoes-atacadas_v1788941",
+      "source": "RTP Notícias",
+      "publishedAt": "2027-01-01T21:25:49Z",
+      "description": "No entanto, o regime cubano garante que esses drones não tinham capacidade ofensiva.",
+      "image": "https://cdn-images.rtp.pt/icm/images/b5/b595bdc0c898c6dc0fe8f0ba8d4c285a_N.jpg?"
+    },
+    {
+      "title": "Israel: bombardeamentos em Gaza matam 18 palestinianos, incluindo criança, no primeiro dia do ano",
+      "url": "https://pt.euronews.com/2027/01/01/israel-bombardeamentos-em-gaza-matam-18-palestinianos-incluindo-crianca-no-primeiro-dia-do",
+      "source": "Euronews",
+      "publishedAt": "2027-01-01T20:24:02Z",
+      "description": "O Dia de Ano Novo foi o dia mais mortífero em Gaza desde que o primeiro-ministro Gadi Eisenkot sucedeu Benjamin Netanyahu. A sua coligação, apoiada pela Lista Árabe Unida de Israel, prometeu responsabilizar quem fez campanha com base em promessas de pôr fim à violência no exclave.",
+      "image": "https://images.euronews.com/articles/stories/10/05/51/56/1200x675_cmsv2_4333c594-c6ce-5544-b10c-9e707e5525e6-10055156.jpg"
+    },
+    {
+      "title": "Michelin vítima de ciberataque que pode afetar serviços",
+      "url": "https://www.rtp.pt/noticias/mundo/michelin-vitima-de-ciberataque-que-pode-afetar-servicos_n1788937",
+      "source": "RTP Notícias",
+      "publishedAt": "2027-01-01T19:55:12Z",
+      "description": "Uma parte dos sistemas informáticos do fabricante de pneus Michelin foi afetada por um ciberataque, podendo haver impacto nos serviços, informou hoje o grupo francês.",
+      "image": "https://cdn-images.rtp.pt/icm/noticias/images/16/16b902ba596eb993d97126129c82a4c4.jpg?w=350&q=50&auto=format"
+    },
+    {
+      "title": "Uganda. Drones ao serviço da Saúde",
+      "url": "https://www.rtp.pt/noticias/mundo/uganda-drones-ao-servico-da-saude_v1788936",
+      "source": "RTP Notícias",
+      "publishedAt": "2027-01-01T19:39:49Z",
+      "description": "O Uganda está a testar drones para levar análises clínicas e medicamentos a comunidades isoladas nas ilhas do Lago Vitória, na África Oriental. <br />Partilhado pelo Uganda, Quénia e Tanzânia, é o maior lago do continente africano, com cerca de 68 mil quilómetros quadrados de superfície. <br />Entre as ilhas ugandesas está Kalangala, no arquipélago de Ssese, um dos destinos…",
+      "image": "https://cdn-images.rtp.pt/icm/images/80/8098ce6f513acad4a729dd32229d2d99_N.jpg?"
+    },
+    {
+      "title": "Tempestade deixa mais de meio milhão de casas sem eletricidade em França",
+      "url": "https://www.rtp.pt/noticias/mundo/tempestade-deixa-mais-de-meio-milhao-de-casas-sem-eletricidade-em-franca_n1788934",
+      "source": "RTP Notícias",
+      "publishedAt": "2027-01-01T19:37:28Z",
+      "description": "Mais de 500 mil casas em França estão sem eletricidade devido à passagem da tempestade Eric, com chuva, ventos fortes e queda de neve nas regiões montanhosas.",
+      "image": "https://cdn-images.rtp.pt/icm/noticias/images/23/2389469039faa74ae50b4c44dc4125a5.jpg?w=350&q=50&auto=format"
+    },
+    {
+      "title": "União Europeia proíbe gás natural liquefeito russo, mas contas continuam altas",
+      "url": "https://pt.euronews.com/2027/01/01/uniao-europeia-proibe-gas-natural-liquefeito-russo-mas-contas-continuam-altas",
+      "source": "Euronews",
+      "publishedAt": "2027-01-01T18:42:31Z",
+      "description": "A proibição da UE às importações de gás natural liquefeito russo entra plenamente em vigor a 1 de janeiro, acabando com um negócio lucrativo que persistiu apesar da guerra na Ucrânia. Ainda assim, os consumidores europeus não devem esperar contas de energia mais baixas",
+      "image": "https://images.euronews.com/articles/stories/10/01/86/77/1200x675_cmsv2_a7164864-2255-5ff7-bf7e-dcf018e4d26d-10018677.jpg"
+    },
+    {
+      "title": "Polónia: termina em Łódź encontro europeu de jovens Taizé",
+      "url": "https://pt.euronews.com/2027/01/01/polonia-termina-em-lodz-encontro-europeu-de-jovens-taize",
+      "source": "Euronews",
+      "publishedAt": "2027-01-01T18:22:32Z",
+      "description": "Quase 10 mil jovens de mais de 50 países despediram-se do ano velho em Łódź, no 49.º Encontro Europeu de Jovens de Taizé. No próximo ano reencontram-se no Porto",
+      "image": "https://images.euronews.com/articles/stories/10/05/51/08/1200x675_cmsv2_42d939de-4845-5659-861f-7fe52f990a21-10055108.jpg"
+    },
+    {
+      "title": "França: tempestade Éric deixa 52.000 casas sem eletricidade e 60 regiões em alerta laranja",
+      "url": "https://pt.euronews.com/2027/01/01/franca-tempestade-eric-deixa-52000-casas-sem-eletricidade-e-60-regioes-em-alerta-laranja",
+      "source": "Euronews",
+      "publishedAt": "2027-01-01T17:41:25Z",
+      "description": "Tempestade Éric atravessa França esta sexta-feira, 1 de janeiro, com rajadas fortes, chuva intensa e ondas de grande altura na costa atlântica. Primeiros problemas já surgem no Oeste",
+      "image": "https://images.euronews.com/articles/stories/10/05/48/90/1200x675_cmsv2_4803cb9e-2228-5add-8c2d-3862dd72e96d-10054890.jpg"
+    },
+    {
+      "title": "Notícias do dia | 1 de janeiro 2027 - Noite",
+      "url": "https://pt.euronews.com/video/2027/01/01/noticias-do-dia-1-de-janeiro-2027-noite",
+      "source": "Euronews",
+      "publishedAt": "2027-01-01T17:00:35Z",
+      "description": "Fique a par das notícias mais importantes de toda a Europa e não só, a 1 de janeiro de 2027 - últimas notícias, notícias de última hora, mundo, negócios, entretenimento, política, cultura, viagens.",
+      "image": "https://images.euronews.com/articles/stories/10/05/51/64/1200x675_cmsv2_3216a9e8-eacc-5ca4-aec2-70a3562ddb5b-10055164.jpg"
+    },
     {
       "title": "Presidente da Suíça garante justiça a vítimas de incêndio em Crans-Montana no ano passado",
       "url": "https://pt.euronews.com/2027/01/01/presidente-da-suica-garante-justica-a-vitimas-de-incendio-em-crans-montana-no-ano-passado",
@@ -98,94 +178,6 @@
       "publishedAt": "2027-01-01T15:56:41Z",
       "description": "O incêndio no bar Le Constellation deflagrou nas primeiras horas de 1 de janeiro de 2026, quando festejavam o Ano Novo, sobretudo adolescentes e jovens adultos.",
       "image": "https://images.euronews.com/articles/stories/10/05/48/11/1200x675_cmsv2_3a0a3c5f-f45b-5571-ba1b-592c312c4315-10054811.jpg"
-    },
-    {
-      "title": "Países Baixos: cerca de 10 mil pessoas fazem mergulho gelado de Ano Novo",
-      "url": "https://pt.euronews.com/video/2027/01/01/paises-baixos-cerca-de-10-mil-pessoas-fazem-mergulho-gelado-de-ano-novo",
-      "source": "Euronews",
-      "publishedAt": "2027-01-01T15:02:59Z",
-      "description": "Milhares celebraram 2027 com o tradicional mergulho gelado na praia de Scheveningen, em Haia, na maior Natação de Ano Novo do país, que regressou",
-      "image": "https://images.euronews.com/articles/stories/10/05/50/12/1200x675_cmsv2_2fb2be3a-30c1-5939-97cf-c385da5f9095-10055012.jpg"
-    },
-    {
-      "title": "Portugal é a partir de hoje membro não-permanente do Conselho de Segurança das Nações Unidas",
-      "url": "https://www.rtp.pt/noticias/mundo/portugal-e-a-partir-de-hoje-membro-nao-permanente-do-conselho-de-seguranca-das-nacoes-unidas_v1788914",
-      "source": "RTP Notícias",
-      "publishedAt": "2027-01-01T14:11:49Z",
-      "description": "Portugal vai assumir, por dois anos, o cargo que já ocupou no passado, num organismo onde se discutem os principais conflitos internacionais, e onde terá que tomar posição sobre o ataque dos Estados Unidos a Cuba.",
-      "image": "https://cdn-images.rtp.pt/icm/images/29/2940ef2e552b4b34f330ad512ad82dd2_N.jpg?"
-    },
-    {
-      "title": "Suécia: pequena cidade de Skövde torna-se potência dos videojogos",
-      "url": "https://pt.euronews.com/2027/01/01/suecia-pequena-cidade-de-skovde-torna-se-potencia-dos-videojogos",
-      "source": "Euronews",
-      "publishedAt": "2027-01-01T14:00:52Z",
-      "description": "Uma combinação lúdica de trabalho árduo, criatividade artística, saber técnico, cumplicidade académica, compromisso político, visão empresarial e sentido de comunidade fez de Skövde uma referência mundial na indústria dos videojogos. Que podem aprender outras pequenas cidades da UE?",
-      "image": "https://images.euronews.com/articles/stories/10/04/49/27/1200x675_cmsv2_531b4c77-d64d-5221-90e0-3ea7d280dc68-10044927.jpg"
-    },
-    {
-      "title": "Peru: xamãs andinos revelam previsões para 2027 num ritual em Lima",
-      "url": "https://pt.euronews.com/video/2027/01/01/peru-xamas-andinos-revelam-previsoes-para-2027-num-ritual-em-lima",
-      "source": "Euronews",
-      "publishedAt": "2027-01-01T14:00:17Z",
-      "description": "Numa colina de Lima, xamãs peruanos recebem 2027 com oferendas, música e uma pomba branca, pedem paz e antecipam diálogo entre os EUA e Cuba",
-      "image": "https://images.euronews.com/articles/stories/10/05/40/34/1200x675_cmsv2_c7810a1e-a331-581c-884f-9df7047fcaf3-10054034.jpg"
-    },
-    {
-      "title": "Cuba admite dialogar diretamente com os Estados Unidos",
-      "url": "https://www.rtp.pt/noticias/mundo/cuba-admite-dialogar-diretamente-com-os-estados-unidos_v1788911",
-      "source": "RTP Notícias",
-      "publishedAt": "2027-01-01T13:56:49Z",
-      "description": "Notícia de RTP Notícias. Consulte o artigo na fonte original.",
-      "image": "https://cdn-images.rtp.pt/icm/images/f5/f56cca82c31799365b5f4731412ea95c_N.jpg?"
-    },
-    {
-      "title": "Trump afirma que não havia \"nada de iminente\" planeado contra o Irão",
-      "url": "https://www.rtp.pt/noticias/mundo/trump-afirma-que-nao-havia-nada-de-iminente-planeado-contra-o-irao_v1788910",
-      "source": "RTP Notícias",
-      "publishedAt": "2027-01-01T13:55:49Z",
-      "description": "A declaração é feita numa altura em que Estados Unidos e Israel avaliam os próximos passos no conflito e em que Teerão mostra abertura para conversações diplomáticas com potências regionais.",
-      "image": "https://cdn-images.rtp.pt/icm/images/5f/5fe808c442fe8ec6db6fa0775e0e48d9_N.jpg?"
-    },
-    {
-      "title": "Morreu António Damásio, o neurocientista que desafiou a afirmação “Penso, logo existo” de Descartes",
-      "url": "https://pt.euronews.com/2027/01/01/morreu-antonio-damasio-o-neurocientista-que-desafiou-a-afirmacao-penso-logo-existo-de-desc",
-      "source": "Euronews",
-      "publishedAt": "2027-01-01T13:55:26Z",
-      "description": "O neurocientista português radicado nos EUA, António Damásio, morreu na quinta-feira, véspera de Ano Novo. Foi um dos cientistas mais citados do mundo na área das neurociências. Tinha 82 anos.",
-      "image": "https://images.euronews.com/articles/stories/10/05/49/38/1200x675_cmsv2_48cc794e-af48-55a5-ab83-932f44fb0f0f-10054938.jpg"
-    },
-    {
-      "title": "Rússia e Ucrânia trocam acusações de violação de cessar-fogo",
-      "url": "https://www.rtp.pt/noticias/mundo/russia-e-ucrania-trocam-acusacoes-de-violacao-de-cessar-fogo_v1788909",
-      "source": "RTP Notícias",
-      "publishedAt": "2027-01-01T13:54:49Z",
-      "description": "O cessar-fogo entre a Rússia e a Ucrânia termina esta sexta-feira, com acusações de parte a parte de violação da trégua.",
-      "image": "https://cdn-images.rtp.pt/icm/images/be/be6e79110fb94eddcf0c9ffe0d2779dc_N.jpg?"
-    },
-    {
-      "title": "Estados Unidos: tempestades de inverno inundam Los Angeles e cobrem Sierra Nevada de neve",
-      "url": "https://pt.euronews.com/video/2027/01/01/estados-unidos-tempestades-de-inverno-inundam-los-angeles-e-cobrem-sierra-nevada-de-neve",
-      "source": "Euronews",
-      "publishedAt": "2027-01-01T13:52:02Z",
-      "description": "Poderosas tempestades de inverno atingem a Califórnia, inundam Los Angeles, adiam o Desfile das Rosas e soterram cidades da Sierra Nevada sob neve intensa",
-      "image": "https://images.euronews.com/articles/stories/10/05/49/53/1200x675_cmsv2_e424be15-17c0-5c44-8c36-5b15a230f1ea-10054953.jpg"
-    },
-    {
-      "title": "Papa pede respeito pela vida e pela liberdade religiosa em Moçambique",
-      "url": "https://www.rtp.pt/noticias/mundo/papa-pede-respeito-pela-vida-e-pela-liberdade-religiosa-em-mocambique_n1788900",
-      "source": "RTP Notícias",
-      "publishedAt": "2027-01-01T13:20:06Z",
-      "description": "O Papa manifestou hoje dor pelos ataques a comunidades cristãs em Moçambique e pediu que se proteja o direito à vida e à liberdade religiosa, durante a oração do ângelus, na praça de São Pedro.",
-      "image": "https://cdn-images.rtp.pt/icm/noticias/images/c7/c7361ff51ef74cc1e23247f97cad1ec1.JPG?w=350&q=50&auto=format"
-    },
-    {
-      "title": "Papa diz que culto ao poder não vai salvar o mundo",
-      "url": "https://www.rtp.pt/noticias/mundo/papa-diz-que-culto-ao-poder-nao-vai-salvar-o-mundo_n1788892",
-      "source": "RTP Notícias",
-      "publishedAt": "2027-01-01T11:23:57Z",
-      "description": "O Papa Leão XIV afirmou hoje que existe no mundo \"uma grande necessidade de salvação\", mas que o \"culto ao poder\" e a aceleração tecnológica não a podem garantir \"de modo algum\".",
-      "image": "https://cdn-images.rtp.pt/icm/noticias/images/c7/c7361ff51ef74cc1e23247f97cad1ec1.JPG?w=350&q=50&auto=format"
     }
   ]
 }
