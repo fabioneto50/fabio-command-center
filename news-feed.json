@@ -1,6 +1,22 @@
 {
-  "updatedAt": "2027-01-01T08:23:06.655560Z",
+  "updatedAt": "2027-01-01T17:27:32.493668Z",
   "health": [
+    {
+      "title": "Primeiro-ministro elege saúde e habitação como principais testes do Governo em 2027",
+      "url": "https://www.rtp.pt/noticias/politica/primeiro-ministro-elege-saude-e-habitacao-como-principais-testes-do-governo-em-2027_a1788870",
+      "source": "RTP Notícias",
+      "publishedAt": "2027-01-01T08:14:51Z",
+      "description": "Luís Montenegro Recebeu o Jornal de Notícias em casa, em Espinho, e olhou para 2027. Definiu quais os desafios do país e do Governo.",
+      "image": "https://cdn-images.rtp.pt/icm/noticias/images/f5/f51658526a10b13902364d2fa2b761a6.JPG?w=350&q=50&auto=format"
+    },
+    {
+      "title": "6h Saúde e Habitação: os grandes desafios de 2027, diz Montenegro",
+      "url": "https://www.rtp.pt/noticias/noticiario-antena1/6h-saude-e-habitacao-os-grandes-desafios-de-2027-diz-montenegro_a1_1788857",
+      "source": "RTP Notícias",
+      "publishedAt": "2027-01-01T06:40:02Z",
+      "description": "Notícia de RTP Notícias. Consulte o artigo na fonte original.",
+      "image": "https://cdn-images.rtp.pt/noticias/images/antena1_default.png?w=350&q=50&auto=format"
+    },
     {
       "title": "Morreu o médico e neurologista António Damásio",
       "url": "https://www.rtp.pt/noticias/pais/morreu-o-medico-e-neurologista-antonio-damasio_n1788827",
@@ -34,166 +50,142 @@
       "image": "https://cdn-images.rtp.pt/icm/images/8b/8b60add617619deef32c2feaf9dee39b_N.jpg?"
     },
     {
-      "title": "Trabalhadores da saúde mantêm greve às horas extraordinárias em 2027",
-      "url": "https://healthnews.pt/2026/12/31/trabalhadores-da-saude-mantem-greve-as-horas-extraordinarias-em-2027/",
-      "source": "HealthNews",
-      "publishedAt": "2026-12-31T09:20:23Z",
-      "description": "A greve dos trabalhadores da saúde ao trabalho extraordinário vai prolongar-se durante todo o ano de 2027, anunciou esta quinta-feira o Sindicato Nacional dos Trabalhadores dos Serviços e de Entidades com Fins Públicos (STTS), que aponta a escassez de profissionais e a sobrecarga laboral entre os principais motivos da paralisação.",
-      "image": ""
-    },
-    {
-      "title": "Três famílias, cinco crianças e um gene: o mistério genético que liga Israel e Síria",
-      "url": "https://healthnews.pt/2026/12/31/tres-familias-cinco-criancas-e-um-gene-o-misterio-genetico-que-liga-israel-e-siria/",
-      "source": "HealthNews",
-      "publishedAt": "2026-12-31T07:17:04Z",
-      "description": "Investigadores de Bar-Ilan e do Galilee Medical Center identificaram variantes no gene SPOUT1 em cinco crianças de três famílias sem qualquer ligação conhecida. O quadro é raro: epilepsia grave, atraso profundo do desenvolvimento e, em quatro casos, microcefalia",
-      "image": ""
-    },
-    {
-      "title": "Macrófagos senescentes: o elo esquecido entre o envelhecimento e a sepse",
-      "url": "https://healthnews.pt/2026/12/31/macrofagos-senescentes-o-elo-esquecido-entre-o-envelhecimento-e-a-sepse/",
-      "source": "HealthNews",
-      "publishedAt": "2026-12-31T07:16:43Z",
-      "description": "Um artigo de revisão assinado por Jing Yan, do Hospital de Zhejiang, sustenta que os macrófagos senescentes podem explicar por que os idosos morrem mais de sepse. A disfunção celular amplifica a inflamação e lesa órgãos como cérebro, pulmões, coração, rins e fígado",
-      "image": ""
-    },
-    {
-      "title": "Criatividade científica sob pressão: o que dizem os alunos chineses",
-      "url": "https://healthnews.pt/2026/12/31/criatividade-cientifica-sob-pressao-o-que-dizem-os-alunos-chineses/",
-      "source": "HealthNews",
-      "publishedAt": "2026-12-31T07:15:53Z",
-      "description": "Um estudo com 18 estudantes do ensino secundário de Taiyuan revela como a criatividade científica é entendida e vivida em ambiente de exames de alta pressão. Os jovens associam-na à resolução de problemas escolares e apontam a carga académica e o medo de errar como principais obstáculos",
-      "image": ""
+      "title": "Mais 10 médicos dirigentes subscrevem carta aberta à ministra contra demissão na ULS do Algarve",
+      "url": "https://www.rtp.pt/noticias/pais/mais-10-medicos-dirigentes-subscrevem-carta-aberta-a-ministra-contra-demissao-na-uls-do-algarve_n1788739",
+      "source": "RTP Notícias",
+      "publishedAt": "2026-12-31T11:29:28Z",
+      "description": "Um novo grupo de 10 médicos dirigentes de serviços dos hospitais de Faro, Portimão e Lagos subscreveram a carta aberta à ministra da Saúde, contestando a exoneração do presidente da ULS do Algarve, foi hoje anunciado.",
+      "image": "https://cdn-images.rtp.pt/noticias/images/default_rtpnoticias.png?w=350&q=50&auto=format"
     },
     {
       "title": "Visitas a doentes condicionadas na Madeira devido a aumento da circulação de vírus",
-      "url": "https://healthnews.pt/2026/12/31/visitas-a-doentes-condicionadas-na-madeira-devido-a-aumento-da-circulacao-de-virus/",
-      "source": "HealthNews",
-      "publishedAt": "2026-12-31T07:14:47Z",
-      "description": "As visitas aos doentes internados em unidades hospitalares públicas na Madeira estão temporariamente condicionadas devido ao aumento da circulação de vírus respiratórios, indicou hoje o Serviço de Saúde da Região Autónoma (Sesaram)",
-      "image": ""
+      "url": "https://www.rtp.pt/noticias/pais/visitas-a-doentes-condicionadas-na-madeira-devido-a-aumento-da-circulacao-de-virus_n1788626",
+      "source": "RTP Notícias",
+      "publishedAt": "2026-12-30T19:02:20Z",
+      "description": "As visitas aos doentes internados em unidades hospitalares públicas na Madeira estão temporariamente condicionadas devido ao aumento da circulação de vírus respiratórios, indicou hoje o Serviço de Saúde da Região Autónoma (Sesaram).",
+      "image": "https://cdn-images.rtp.pt/noticias/images/default_rtpnoticias.png?w=350&q=50&auto=format"
     },
     {
-      "title": "Açores reforçam enfermagem com 264 profissionais desde 2019",
-      "url": "https://healthnews.pt/2026/12/31/acores-reforcam-enfermagem-com-264-profissionais-desde-2019/",
-      "source": "HealthNews",
-      "publishedAt": "2026-12-31T07:13:43Z",
-      "description": "O Serviço Regional de Saúde dos Açores contava em setembro com 1.950 enfermeiros, mais 264 do que em 2019, um crescimento de 15,7%. Nos três hospitais, o aumento foi de 12,5%, passando de 1.127 para 1.268 profissionais. O Governo Regional destaca o investimento, mas admite desafios na gestão de recursos humanos",
-      "image": ""
+      "title": "Ministério abre 1.099 vagas para novos especialistas, 541 para médicos de família",
+      "url": "https://www.rtp.pt/noticias/pais/ministerio-abre-1-099-vagas-para-novos-especialistas-541-para-medicos-de-familia_n1788604",
+      "source": "RTP Notícias",
+      "publishedAt": "2026-12-30T16:05:54Z",
+      "description": "O Ministério da Saúde abriu 1.099 vagas para novos especialistas, das quais 541 para médicos de família e 536 destinadas a médicos para os hospitais públicos, indica um despacho publicado em Diário da República.",
+      "image": "https://cdn-images.rtp.pt/icm/noticias/images/78/78eb1a98d48f9d02f2768042251ee5e5.jpg?w=350&q=50&auto=format"
     },
     {
-      "title": "Cirurgia cardiotorácica consolida-se em Braga com 183 operações no primeiro ano",
-      "url": "https://healthnews.pt/2026/12/31/cirurgia-cardiotoracica-consolida-se-em-braga-com-183-operacoes-no-primeiro-ano/",
-      "source": "HealthNews",
-      "publishedAt": "2026-12-31T07:12:01Z",
-      "description": "A ULS de Braga realizou 183 cirurgias cardiotorácicas no arranque da valência, que começou no final de dezembro de 2025 com um bypass coronário e a substituição de uma válvula aórtica. O projeto, discutido durante mais de duas décadas, foi aprovado em 2023 e prevê um dos dois novos centros cardíacos do país no Minho",
-      "image": ""
+      "title": "Duplicou venda de medicamentos injetáveis para perda de peso",
+      "url": "https://www.rtp.pt/noticias/pais/duplicou-venda-de-medicamentos-injetaveis-para-perda-de-peso_v1788587",
+      "source": "RTP Notícias",
+      "publishedAt": "2026-12-30T13:43:49Z",
+      "description": "Em 11 meses, foram dispensadas mais de um milhão de embalagens de medicamentos injetáveis com indicação para o tratamento da obesidade.",
+      "image": "https://cdn-images.rtp.pt/icm/images/40/40c54c64ed11fec569d244d53b985a98_N.jpg?"
     },
     {
-      "title": "Governo abre 1.099 vagas para médicos mas deixa urgências críticas sem resposta",
-      "url": "https://healthnews.pt/2026/12/31/governo-abre-1-099-vagas-para-medicos-mas-deixa-urgencias-criticas-sem-resposta/",
-      "source": "HealthNews",
-      "publishedAt": "2026-12-31T07:11:57Z",
-      "description": "O Despacho n.º 15485-H/2026 abre 1.099 vagas de médicos em todo o país, mas o Sindicato dos Médicos da Zona Sul denuncia que a distribuição não chega às ULS onde as urgências de obstetrícia encerraram no Natal e onde mais de metade dos utentes continua sem médico de família",
-      "image": ""
+      "title": "Quatro urgências de Ginecologia e Obstetrícia encerradas na véspera de Ano Novo",
+      "url": "https://www.rtp.pt/noticias/pais/quatro-urgencias-de-ginecologia-e-obstetricia-encerradas-na-vespera-de-ano-novo_n1788561",
+      "source": "RTP Notícias",
+      "publishedAt": "2026-12-30T12:56:25Z",
+      "description": "Quatro urgências de Ginecologia e Obstetrícia vão estar encerradas na véspera de Ano Novo, enquanto no primeiro dia de 2027 estarão encerradas três urgências destas especialidades e uma de Pediatria, segundo as escalas publicadas no Portal do SNS.",
+      "image": "https://cdn-images.rtp.pt/noticias/images/default_rtpnoticias.png?w=350&q=50&auto=format"
     }
   ],
   "world": [
     {
-      "title": "Explosão durante festejos de Ano Novo em França faz mais de 20 feridos",
-      "url": "https://www.rtp.pt/noticias/mundo/explosao-durante-festejos-de-ano-novo-em-franca-faz-mais-de-20-feridos_n1788858",
-      "source": "RTP Notícias",
-      "publishedAt": "2027-01-01T07:38:31Z",
-      "description": "Mais de 20 pessoas ficaram feridas numa explosão ocorrida durante o acendimento de uma fogueira de Ano Novo em Montataire, uma cidade a norte de Paris, segundo as autoridades francesas.",
-      "image": "https://cdn-images.rtp.pt/icm/noticias/images/b2/b29cc1944ffc3d15dfb8c2f8894eb29a.JPG?w=350&q=50&auto=format"
-    },
-    {
-      "title": "Estados Unidos: comissão aprova campo de golfe de Trump em Washington apesar de oposição",
-      "url": "https://pt.euronews.com/2027/01/01/estados-unidos-comissao-aprova-campo-de-golfe-de-trump-em-washington-apesar-de-oposicao",
+      "title": "Presidente da Suíça garante justiça a vítimas de incêndio em Crans-Montana no ano passado",
+      "url": "https://pt.euronews.com/2027/01/01/presidente-da-suica-garante-justica-a-vitimas-de-incendio-em-crans-montana-no-ano-passado",
       "source": "Euronews",
-      "publishedAt": "2027-01-01T07:26:30Z",
-      "description": "Os esforços de Trump para marcar pessoalmente Washington enfrentam vários desafios legais, e o início das obras do arco triunfal de 76 metros foi temporariamente suspenso por dois juízes federais.",
-      "image": "https://images.euronews.com/articles/stories/10/05/46/20/1200x675_cmsv2_3ef2feae-06c2-5558-a63d-5b544bd51a18-10054620.jpg"
+      "publishedAt": "2027-01-01T15:56:41Z",
+      "description": "O incêndio no bar Le Constellation deflagrou nas primeiras horas de 1 de janeiro de 2026, quando festejavam o Ano Novo, sobretudo adolescentes e jovens adultos.",
+      "image": "https://images.euronews.com/articles/stories/10/05/48/11/1200x675_cmsv2_3a0a3c5f-f45b-5571-ba1b-592c312c4315-10054811.jpg"
     },
     {
-      "title": "Ucrânia: dados do ISW mostram avanços mínimos da Rússia em 2026",
-      "url": "https://pt.euronews.com/2027/01/01/ucrania-dados-do-isw-mostram-avancos-minimos-da-russia-em-2026",
+      "title": "Países Baixos: cerca de 10 mil pessoas fazem mergulho gelado de Ano Novo",
+      "url": "https://pt.euronews.com/video/2027/01/01/paises-baixos-cerca-de-10-mil-pessoas-fazem-mergulho-gelado-de-ano-novo",
       "source": "Euronews",
-      "publishedAt": "2027-01-01T07:23:01Z",
-      "description": "As forças ucranianas recuperaram cerca de 150 km² aos russos desde o início de setembro, incluindo 60 km² em dezembro, após avanços de Moscovo no verão.",
-      "image": "https://images.euronews.com/articles/stories/10/05/45/87/1200x675_cmsv2_c9f28b8e-3eec-55a0-8c81-6e7d6ed889dc-10054587.jpg"
+      "publishedAt": "2027-01-01T15:02:59Z",
+      "description": "Milhares celebraram 2027 com o tradicional mergulho gelado na praia de Scheveningen, em Haia, na maior Natação de Ano Novo do país, que regressou",
+      "image": "https://images.euronews.com/articles/stories/10/05/50/12/1200x675_cmsv2_2fb2be3a-30c1-5939-97cf-c385da5f9095-10055012.jpg"
     },
     {
-      "title": "Notícias do dia | 1 de janeiro 2027 - Manhã",
-      "url": "https://pt.euronews.com/video/2027/01/01/noticias-do-dia-1-de-janeiro-2027-manha",
+      "title": "Portugal é a partir de hoje membro não-permanente do Conselho de Segurança das Nações Unidas",
+      "url": "https://www.rtp.pt/noticias/mundo/portugal-e-a-partir-de-hoje-membro-nao-permanente-do-conselho-de-seguranca-das-nacoes-unidas_v1788914",
+      "source": "RTP Notícias",
+      "publishedAt": "2027-01-01T14:11:49Z",
+      "description": "Portugal vai assumir, por dois anos, o cargo que já ocupou no passado, num organismo onde se discutem os principais conflitos internacionais, e onde terá que tomar posição sobre o ataque dos Estados Unidos a Cuba.",
+      "image": "https://cdn-images.rtp.pt/icm/images/29/2940ef2e552b4b34f330ad512ad82dd2_N.jpg?"
+    },
+    {
+      "title": "Suécia: pequena cidade de Skövde torna-se potência dos videojogos",
+      "url": "https://pt.euronews.com/2027/01/01/suecia-pequena-cidade-de-skovde-torna-se-potencia-dos-videojogos",
       "source": "Euronews",
-      "publishedAt": "2027-01-01T06:00:20Z",
-      "description": "Fique a par das notícias mais importantes de toda a Europa e não só, a 1 de janeiro de 2027 - últimas notícias, notícias de última hora, mundo, negócios, entretenimento, política, cultura, viagens.",
-      "image": "https://images.euronews.com/articles/stories/10/05/45/90/1200x675_cmsv2_f08c0627-1978-593b-b4e4-58f77f965e8d-10054590.jpg"
+      "publishedAt": "2027-01-01T14:00:52Z",
+      "description": "Uma combinação lúdica de trabalho árduo, criatividade artística, saber técnico, cumplicidade académica, compromisso político, visão empresarial e sentido de comunidade fez de Skövde uma referência mundial na indústria dos videojogos. Que podem aprender outras pequenas cidades da UE?",
+      "image": "https://images.euronews.com/articles/stories/10/04/49/27/1200x675_cmsv2_531b4c77-d64d-5221-90e0-3ea7d280dc68-10044927.jpg"
     },
     {
-      "title": "Ataque russo durante trégua de Ano Novo mata uma criança na Ucrânia",
-      "url": "https://www.rtp.pt/noticias/mundo/ataque-russo-durante-tregua-de-ano-novo-mata-uma-crianca-na-ucrania_v1788823",
-      "source": "RTP Notícias",
-      "publishedAt": "2026-12-31T20:47:49Z",
-      "description": "O primeiro dia de tréguas de Ano Novo entre Moscovo e Kiev foi marcado por um ataque de drones russos contra Kharkiv.",
-      "image": "https://cdn-images.rtp.pt/icm/images/83/83f5a173833f2bf2b2853e777ba4809e_N.jpg?"
-    },
-    {
-      "title": "O adeus à ONU. Guterres deixa cargo de secretário-geral",
-      "url": "https://www.rtp.pt/noticias/mundo/o-adeus-a-onu-guterres-deixa-cargo-de-secretario-geral_v1788822",
-      "source": "RTP Notícias",
-      "publishedAt": "2026-12-31T20:45:49Z",
-      "description": "António Guterres deixa esta noite de ser o secretário-geral das Nações Unidas.",
-      "image": "https://cdn-images.rtp.pt/icm/noticias/images/cf/cf6bed5117abdedd3d83344ab1db6c9b.jpg?w=350&q=50&auto=format"
-    },
-    {
-      "title": "Hong Kong recebe 2027 com o maior e mais longo fogo de artifício de sempre",
-      "url": "https://pt.euronews.com/2026/12/31/hong-kong-recebe-2027-com-o-maior-e-mais-longo-fogo-de-artificio-de-sempre",
+      "title": "Peru: xamãs andinos revelam previsões para 2027 num ritual em Lima",
+      "url": "https://pt.euronews.com/video/2027/01/01/peru-xamas-andinos-revelam-previsoes-para-2027-num-ritual-em-lima",
       "source": "Euronews",
-      "publishedAt": "2026-12-31T20:04:16Z",
-      "description": "Mais de 400 mil pessoas assistiram ao espetáculo deslumbrante, observando-o a partir de ambos os lados de Victoria Harbour.",
-      "image": "https://images.euronews.com/articles/stories/10/05/41/88/1200x675_cmsv2_6e7406f8-5526-5fd9-9309-f37a050ac6ae-10054188.jpg"
+      "publishedAt": "2027-01-01T14:00:17Z",
+      "description": "Numa colina de Lima, xamãs peruanos recebem 2027 com oferendas, música e uma pomba branca, pedem paz e antecipam diálogo entre os EUA e Cuba",
+      "image": "https://images.euronews.com/articles/stories/10/05/40/34/1200x675_cmsv2_c7810a1e-a331-581c-884f-9df7047fcaf3-10054034.jpg"
     },
     {
-      "title": "Hong Kong celebra 2027 com o maior fogo-de-artifício de Ano Novo, segundo organizadores",
-      "url": "https://pt.euronews.com/video/2026/12/31/hong-kong-celebra-2027-com-o-maior-fogo-de-artificio-de-ano-novo-segundo-organizadores",
+      "title": "Cuba admite dialogar diretamente com os Estados Unidos",
+      "url": "https://www.rtp.pt/noticias/mundo/cuba-admite-dialogar-diretamente-com-os-estados-unidos_v1788911",
+      "source": "RTP Notícias",
+      "publishedAt": "2027-01-01T13:56:49Z",
+      "description": "Notícia de RTP Notícias. Consulte o artigo na fonte original.",
+      "image": "https://cdn-images.rtp.pt/icm/images/f5/f56cca82c31799365b5f4731412ea95c_N.jpg?"
+    },
+    {
+      "title": "Trump afirma que não havia \"nada de iminente\" planeado contra o Irão",
+      "url": "https://www.rtp.pt/noticias/mundo/trump-afirma-que-nao-havia-nada-de-iminente-planeado-contra-o-irao_v1788910",
+      "source": "RTP Notícias",
+      "publishedAt": "2027-01-01T13:55:49Z",
+      "description": "A declaração é feita numa altura em que Estados Unidos e Israel avaliam os próximos passos no conflito e em que Teerão mostra abertura para conversações diplomáticas com potências regionais.",
+      "image": "https://cdn-images.rtp.pt/icm/images/5f/5fe808c442fe8ec6db6fa0775e0e48d9_N.jpg?"
+    },
+    {
+      "title": "Morreu António Damásio, o neurocientista que desafiou a afirmação “Penso, logo existo” de Descartes",
+      "url": "https://pt.euronews.com/2027/01/01/morreu-antonio-damasio-o-neurocientista-que-desafiou-a-afirmacao-penso-logo-existo-de-desc",
       "source": "Euronews",
-      "publishedAt": "2026-12-31T20:00:33Z",
-      "description": "Hong Kong recebeu 2027 com mais de 50 mil fogos de artifício sobre o Victoria Harbour, naquele que os organizadores disseram ser o maior espetáculo de passagem de ano da cidade",
-      "image": "https://images.euronews.com/articles/stories/10/05/40/36/1200x675_cmsv2_9e996d2f-e2c6-502f-a5ce-512ffa2d7841-10054036.jpg"
+      "publishedAt": "2027-01-01T13:55:26Z",
+      "description": "O neurocientista português radicado nos EUA, António Damásio, morreu na quinta-feira, véspera de Ano Novo. Foi um dos cientistas mais citados do mundo na área das neurociências. Tinha 82 anos.",
+      "image": "https://images.euronews.com/articles/stories/10/05/49/38/1200x675_cmsv2_48cc794e-af48-55a5-ab83-932f44fb0f0f-10054938.jpg"
     },
     {
-      "title": "Guterres despede-se da ONU sem \"ilusões sobre o estado do mundo\"",
-      "url": "https://www.rtp.pt/noticias/mundo/guterres-despede-se-da-onu-sem-ilusoes-sobre-o-estado-do-mundo_n1788804",
+      "title": "Rússia e Ucrânia trocam acusações de violação de cessar-fogo",
+      "url": "https://www.rtp.pt/noticias/mundo/russia-e-ucrania-trocam-acusacoes-de-violacao-de-cessar-fogo_v1788909",
       "source": "RTP Notícias",
-      "publishedAt": "2026-12-31T19:30:56Z",
-      "description": "António Guterres despediu-se hoje do cargo de secretário-geral das Nações Unidas com uma mensagem na rede social X, na qual diz não ter ilusões sobre o estado do mundo, com cada vez mais conflitos e desigualdades.",
-      "image": "https://cdn-images.rtp.pt/icm/noticias/images/e0/e097963aa1acdbd5f5fa7566cd1e5072.jpg?w=350&q=50&auto=format"
+      "publishedAt": "2027-01-01T13:54:49Z",
+      "description": "O cessar-fogo entre a Rússia e a Ucrânia termina esta sexta-feira, com acusações de parte a parte de violação da trégua.",
+      "image": "https://cdn-images.rtp.pt/icm/images/be/be6e79110fb94eddcf0c9ffe0d2779dc_N.jpg?"
     },
     {
-      "title": "Cuba encara ano novo após ataque dos EUA enquanto nega negociar com Washington",
-      "url": "https://pt.euronews.com/2026/12/31/cuba-encara-ano-novo-apos-ataque-dos-eua-enquanto-nega-negociar-com-washington",
+      "title": "Estados Unidos: tempestades de inverno inundam Los Angeles e cobrem Sierra Nevada de neve",
+      "url": "https://pt.euronews.com/video/2027/01/01/estados-unidos-tempestades-de-inverno-inundam-los-angeles-e-cobrem-sierra-nevada-de-neve",
       "source": "Euronews",
-      "publishedAt": "2026-12-31T19:15:46Z",
-      "description": "O presidente cubano apelou à unidade nacional na mensagem de Ano Novo, após bombardeamento norte-americano contra Havana. Governo cubano nega existir negociações com Washington, mas admite contactos entre as duas partes.",
-      "image": "https://images.euronews.com/articles/stories/10/05/42/21/1200x675_cmsv2_a6242523-10bd-5c39-bb9d-57f061adf3fd-10054221.jpg"
+      "publishedAt": "2027-01-01T13:52:02Z",
+      "description": "Poderosas tempestades de inverno atingem a Califórnia, inundam Los Angeles, adiam o Desfile das Rosas e soterram cidades da Sierra Nevada sob neve intensa",
+      "image": "https://images.euronews.com/articles/stories/10/05/49/53/1200x675_cmsv2_e424be15-17c0-5c44-8c36-5b15a230f1ea-10054953.jpg"
     },
     {
-      "title": "Está em vigor o cessar-fogo entre a Rússia e a Ucrânia",
-      "url": "https://www.rtp.pt/noticias/mundo/esta-em-vigor-o-cessar-fogo-entre-a-russia-e-a-ucrania_v1788782",
+      "title": "Papa pede respeito pela vida e pela liberdade religiosa em Moçambique",
+      "url": "https://www.rtp.pt/noticias/mundo/papa-pede-respeito-pela-vida-e-pela-liberdade-religiosa-em-mocambique_n1788900",
       "source": "RTP Notícias",
-      "publishedAt": "2026-12-31T13:44:48Z",
-      "description": "Kiev e Moscovo suspenderam os ataques no Ano Novo. Nas ruas da capital ucraniana, os desejos são de que 2027 traga a paz.",
-      "image": "https://cdn-images.rtp.pt/icm/noticias/images/8f/8f7df071ba02bdfdfd931985264b025b.JPG?w=350&q=50&auto=format"
+      "publishedAt": "2027-01-01T13:20:06Z",
+      "description": "O Papa manifestou hoje dor pelos ataques a comunidades cristãs em Moçambique e pediu que se proteja o direito à vida e à liberdade religiosa, durante a oração do ângelus, na praça de São Pedro.",
+      "image": "https://cdn-images.rtp.pt/icm/noticias/images/c7/c7361ff51ef74cc1e23247f97cad1ec1.JPG?w=350&q=50&auto=format"
     },
     {
-      "title": "Moscovo e Kiev efetuam segunda troca de 350 prisioneiros de guerra",
-      "url": "https://www.rtp.pt/noticias/mundo/moscovo-e-kiev-efetuam-segunda-troca-de-350-prisioneiros-de-guerra_n1788768",
+      "title": "Papa diz que culto ao poder não vai salvar o mundo",
+      "url": "https://www.rtp.pt/noticias/mundo/papa-diz-que-culto-ao-poder-nao-vai-salvar-o-mundo_n1788892",
       "source": "RTP Notícias",
-      "publishedAt": "2026-12-31T13:12:44Z",
-      "description": "A Rússia e a Ucrânia levaram hoje a cabo a segunda troca de prisioneiros de guerra do ano, com cada um dos lados a receber 350 soldados, informou o Ministério da Defesa russo.",
-      "image": "https://cdn-images.rtp.pt/icm/noticias/images/6b/6bf3c644b50408835866f8530c68b894.JPG?w=350&q=50&auto=format"
+      "publishedAt": "2027-01-01T11:23:57Z",
+      "description": "O Papa Leão XIV afirmou hoje que existe no mundo \"uma grande necessidade de salvação\", mas que o \"culto ao poder\" e a aceleração tecnológica não a podem garantir \"de modo algum\".",
+      "image": "https://cdn-images.rtp.pt/icm/noticias/images/c7/c7361ff51ef74cc1e23247f97cad1ec1.JPG?w=350&q=50&auto=format"
     }
   ]
 }
