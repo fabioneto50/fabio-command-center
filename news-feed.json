@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2027-01-02T14:30:22.941860Z",
+  "updatedAt": "2027-01-02T20:01:05.311038Z",
   "health": [
     {
       "title": "Greve na higiene urbana de Lisboa com adesão de 92% dos motoristas",
@@ -100,12 +100,92 @@
   ],
   "world": [
     {
-      "title": "EUA e Israel voltam a atacar Irão. Khamenei era alvo dos ataques",
-      "url": "https://www.rtp.pt/noticias/mundo/eua-e-israel-voltam-a-atacar-irao-khamenei-era-alvo-dos-ataques_e1789034",
+      "title": "\"Vitória colossal\". Trump anuncia a morte do líder supremo do Irão",
+      "url": "https://www.rtp.pt/noticias/guerra-no-medio-oriente/vitoria-colossal-trump-anuncia-a-morte-do-lider-supremo-do-irao_e1789034",
       "source": "RTP Notícias",
-      "publishedAt": "2027-01-02T14:23:39Z",
-      "description": "Os EUA e Israel retomaram, esta noite, os ataques contra o Irão. Várias explosões abalaram a capital iraniana, Teerão, e outras cidades. Um dos alvos do ataque foi Mojtaba Khamenei. O líder supremo iraniano pode estar morto.Teerão prometeu uma \"resposta esmagadora e decisiva\". Acompanhamos aqui todos os desenvolvimentos da situação.",
-      "image": "https://cdn-images.rtp.pt/icm/noticias/images/50/508e89ab3a6641641d72268c00252485.jpg?w=350&q=50&auto=format"
+      "publishedAt": "2027-01-02T19:56:27Z",
+      "description": "Os EUA e Israel confirmaram a morte do líder supremo iraniano, Motjaba Khamenei, nos ataques deste sábado contra o Irão. O presidente norte-americano, Donald Trump, referiu-se à morte de Khamenei como uma \"vitória colossal\". Acompanhamos aqui todos os desenvolvimentos da situação.",
+      "image": "https://cdn-images.rtp.pt/icm/noticias/images/b7/b7e87abf171fba6487866a26a6258ed7.jpg?w=350&q=50&auto=format"
+    },
+    {
+      "title": "Primeiro-ministro de Israel diz que morte de Khamenei é do interesse do mundo inteiro",
+      "url": "https://www.rtp.pt/noticias/mundo/primeiro-ministro-de-israel-diz-que-morte-de-khamenei-e-do-interesse-do-mundo-inteiro_n1789205",
+      "source": "RTP Notícias",
+      "publishedAt": "2027-01-02T19:56:10Z",
+      "description": "O primeiro-ministro israelita, Gadi Eisenkot, afirmou hoje que a morte do líder supremo iraniano, o ayatollah Mojtaba Khamenei, anunciada por Israel e por Donald Trump, representa um avanço para o \"mundo inteiro\".",
+      "image": "https://cdn-images.rtp.pt/noticias/images/default_rtpnoticias.png?w=350&q=50&auto=format"
+    },
+    {
+      "title": "Paris, Londres e Berlim pedem moderação e regresso às negociações",
+      "url": "https://www.rtp.pt/noticias/mundo/paris-londres-e-berlim-pedem-moderacao-e-regresso-as-negociacoes_n1789207",
+      "source": "RTP Notícias",
+      "publishedAt": "2027-01-02T19:33:53Z",
+      "description": "França, Alemanha e Reino Unido apelaram hoje a \"todas as partes\" envolvidas nos ataques contra o Irão e na resposta que se seguiu para que \"exerçam moderação\" e \"regressem às negociações diplomáticas\".",
+      "image": "https://cdn-images.rtp.pt/noticias/images/default_rtpnoticias.png?w=350&q=50&auto=format"
+    },
+    {
+      "title": "Itália e França enviam navios militares para reforçar defesa de Chipre",
+      "url": "https://pt.euronews.com/2027/01/02/italia-e-franca-enviam-navios-militares-para-reforcar-defesa-de-chipre",
+      "source": "Euronews",
+      "publishedAt": "2027-01-02T18:33:15Z",
+      "description": "Na sequência da escalada na região, as autoridades italianas e francesas ordenaram o envio de navios militares ao largo de Chipre para garantir a segurança da ilha e de toda a Europa. Três mísseis foram intercetados na manhã de sábado nas imediações da base da RAF em Akrotiri.",
+      "image": "https://images.euronews.com/articles/stories/10/05/58/76/1200x675_cmsv2_ecb367b5-f9dc-5952-a14a-46e208b030a0-10055876.jpg"
+    },
+    {
+      "title": "Notícias do dia | 2 de janeiro 2027 - Noite",
+      "url": "https://pt.euronews.com/video/2027/01/02/noticias-do-dia-2-de-janeiro-2027-noite",
+      "source": "Euronews",
+      "publishedAt": "2027-01-02T17:00:35Z",
+      "description": "Fique a par das notícias mais importantes de toda a Europa e não só, a 2 de janeiro de 2027 - últimas notícias, notícias de última hora, mundo, negócios, entretenimento, política, cultura, viagens.",
+      "image": "https://images.euronews.com/articles/stories/10/05/59/24/1200x675_cmsv2_a44dd104-8352-5103-9a09-e40d81aafc9a-10055924.jpg"
+    },
+    {
+      "title": "O que é a “mãe de todas as bombas”, usada pelos EUA no Irão?",
+      "url": "https://pt.euronews.com/2027/01/02/o-que-e-a-mae-de-todas-as-bombas-usada-pelos-eua-no-irao",
+      "source": "Euronews",
+      "publishedAt": "2027-01-02T16:45:34Z",
+      "description": "Kelly Grieco, investigadora em assuntos militares e drones no centro de estudos Stimson, estimou à agência Associated Press que Washington possui cerca de dez bombas deste tipo.",
+      "image": "https://images.euronews.com/articles/stories/10/05/55/28/1200x675_cmsv2_8b4955f6-2608-5f83-9808-7f8d8d402fe6-10055528.jpg"
+    },
+    {
+      "title": "Líderes europeus criticam escalada do conflito no Médio Oriente",
+      "url": "https://www.rtp.pt/noticias/mundo/lideres-europeus-criticam-escalada-do-conflito-no-medio-oriente_n1789180",
+      "source": "RTP Notícias",
+      "publishedAt": "2027-01-02T16:29:49Z",
+      "description": "Os líderes europeus criticam a escalada do conflito entre os EUA, Israel e o Irão, mas defendem que Teerão não deve possuir uma arma nuclear.",
+      "image": "https://cdn-images.rtp.pt/icm/noticias/images/cf/cf3942bd88e35cae840d98be171820e1.jpg?w=350&q=50&auto=format"
+    },
+    {
+      "title": "Donald Trump e Israel confirmam morte do Líder Supremo iraniano Mojtaba Khamenei",
+      "url": "https://pt.euronews.com/2027/01/02/irao-entra-em-guerra-regional-apos-ofensiva-dos-eua-e-israel-e-promete-resposta-esmagadora",
+      "source": "Euronews",
+      "publishedAt": "2027-01-02T16:22:01Z",
+      "description": "A guerra no Irão alastra-se rapidamente pela região após os EUA e Israel terem lançado grandes operações militares, visando a liderança e deixando o destino do aiatola Khamenei em intensa especulação. Os EUA lançaram pela primeira vez “a mãe de todas as bombas”.",
+      "image": "https://images.euronews.com/articles/stories/10/05/56/41/1200x675_cmsv2_72a4ceef-b172-5e7e-afb8-418a6e6614ca-10055641.jpg"
+    },
+    {
+      "title": "Israel retoma guerra com o Irão: porque Gadi Eisenkot decidiu avançar",
+      "url": "https://pt.euronews.com/2027/01/02/israel-retoma-guerra-com-o-irao-porque-gadi-eisenkot-decidiu-avancar",
+      "source": "Euronews",
+      "publishedAt": "2027-01-02T16:00:16Z",
+      "description": "Menos de um mês após assumir o cargo de primeiro-ministro, Gadi Eisenkot juntou-se a Donald Trump para relançar operações militares contra o Irão. A decisão contraria a ideia de que Benjamin Netanyahu era o principal motor do envolvimento de Washington na guerra.",
+      "image": "https://images.euronews.com/articles/stories/10/05/57/60/1200x675_cmsv2_bf7e2809-4d18-5f09-b3b5-41fa53bb47d6-10055760.jpg"
+    },
+    {
+      "title": "Estados Unidos mantêm guerra com o Irão até “vitória total”, diz Trump",
+      "url": "https://pt.euronews.com/2027/01/02/estados-unidos-mantem-guerra-com-o-irao-ate-vitoria-total-diz-trump",
+      "source": "Euronews",
+      "publishedAt": "2027-01-02T15:46:04Z",
+      "description": "Trump aproveitou a primeira conferência de imprensa desde os ataques mais recentes para defender a campanha militar, atacar os democratas e repetir alegações infundadas sobre ameaças iranianas.",
+      "image": "https://images.euronews.com/articles/stories/10/05/58/24/1200x675_cmsv2_73167e4c-8aee-5f84-bf31-55595e253200-10055824.jpg"
+    },
+    {
+      "title": "Gadi Eisenkot diz que ataques fazem parte de \"campanha limitada\"",
+      "url": "https://www.rtp.pt/noticias/mundo/gadi-eisenkot-diz-que-ataques-fazem-parte-de-campanha-limitada_n1789139",
+      "source": "RTP Notícias",
+      "publishedAt": "2027-01-02T14:53:53Z",
+      "description": "O primeiro-ministro de Israel, Gadi Eisenkot, disse hoje que a primeira vaga de ataques ao Irão foi \"coroada de êxito\", e que esta é \"uma campanha muito específica, limitada no seu escopo, mas que pode evoluir\".",
+      "image": "https://cdn-images.rtp.pt/noticias/images/default_rtpnoticias.png?w=350&q=50&auto=format"
     },
     {
       "title": "2026 foi um ano em que a ciência voltou a surpreender",
@@ -114,86 +194,6 @@
       "publishedAt": "2027-01-02T14:13:48Z",
       "description": "A inteligência artificial resolveu enigmas com mais de um século, a medicina abriu novas portas e a humanidade voltou a viajar até à Lua.",
       "image": "https://cdn-images.rtp.pt/icm/images/f1/f1a5455ec0cde28a69ca085386f4b338_N.jpg?"
-    },
-    {
-      "title": "Entram nas casas, abrem frigoríficos e deixam tudo destruído. Os ataques dos babuínos na África do Sul",
-      "url": "https://www.rtp.pt/noticias/mundo/entram-nas-casas-abrem-frigorificos-e-deixam-tudo-destruido-os-ataques-dos-babuinos-na-africa-do-sul_v1789136",
-      "source": "RTP Notícias",
-      "publishedAt": "2027-01-02T14:12:49Z",
-      "description": "Entram nas casas, abrem frigoríficos e deixam tudo destruído. Em Simon's Town, uma vila costeira perto da Cidade do Cabo, na África do Sul, quem assalta as casas são babuínos. O destino destes animais está a dividir os sul-africanos.",
-      "image": "https://cdn-images.rtp.pt/icm/images/96/967c4397a11f0bbdd597a26ed1030bd0_N.jpg?"
-    },
-    {
-      "title": "Cuba admite que estavam a ser contruídos drones nas instalações atacadas pelos EUA",
-      "url": "https://www.rtp.pt/noticias/mundo/cuba-admite-que-estavam-a-ser-contruidos-drones-nas-instalacoes-atacadas-pelos-eua_v1789135",
-      "source": "RTP Notícias",
-      "publishedAt": "2027-01-02T14:08:49Z",
-      "description": "O regime cubano nega que representem qualquer ameaça para Washington. Responsáveis da CIA informaram o Congresso dos Estados Unidos que Cuba estava a desenvolver drones há um ano com ajuda da China e da Rússia.",
-      "image": "https://cdn-images.rtp.pt/icm/images/17/17d78557966db554087cb7d4c6daa112_N.jpg?"
-    },
-    {
-      "title": "Turquia oferece apoio para reiniciar processo diplomático",
-      "url": "https://www.rtp.pt/noticias/mundo/turquia-oferece-apoio-para-reiniciar-processo-diplomatico_n1789126",
-      "source": "RTP Notícias",
-      "publishedAt": "2027-01-02T13:29:16Z",
-      "description": "Notícia de RTP Notícias. Consulte o artigo na fonte original.",
-      "image": "https://cdn-images.rtp.pt/noticias/images/default_rtpnoticias.png?w=350&q=50&auto=format"
-    },
-    {
-      "title": "EUA usaram a \"mãe de todas as bombas\", a maior bomba não nuclear do arsenal",
-      "url": "https://www.rtp.pt/noticias/mundo/eua-usaram-a-mae-de-todas-as-bombas-a-maior-bomba-nao-nuclear-do-arsenal_v1789122",
-      "source": "RTP Notícias",
-      "publishedAt": "2027-01-02T13:20:48Z",
-      "description": "Nos ataques ao Irão, os Estados Unidos usaram a \"mãe de todas as bombas\" é a maior bomba não nuclear do arsenal americano. Só tinha sido usada uma vez, há 10 anos, contra os Túneis do Estado Islâmico, no Afeganistão.",
-      "image": "https://cdn-images.rtp.pt/icm/images/a2/a2b6d1bf4453365fb3d19f6faf2e5c2f_N.jpg?"
-    },
-    {
-      "title": "Iraque contabiliza 15 mortos após ataques atribuídos a EUA e Israel em Karbala",
-      "url": "https://pt.euronews.com/video/2027/01/02/iraque-contabiliza-15-mortos-apos-ataques-atribuidos-a-eua-e-israel-em-karbala",
-      "source": "Euronews",
-      "publishedAt": "2027-01-02T12:02:36Z",
-      "description": "Em 2 de janeiro de 2027, equipas de resgate removeram escombros de edifícios danificados e de um centro xiita destruído em Karbala, após ataques ligados a novas ofensivas EUA-Israel contra o Irão. No Iraque, os ataques mataram ao menos 28 pessoas e feriram cerca de 120, segundo as autoridades.",
-      "image": "https://images.euronews.com/articles/stories/10/05/56/60/1200x675_cmsv2_739bbd57-f00a-5986-8540-476440fcc026-10055660.jpg"
-    },
-    {
-      "title": "\"Operação Natal e Ano Novo\" da PSP e GNR conta já 21 mortos nas estradas portuguesas",
-      "url": "https://pt.euronews.com/2027/01/02/operacao-natal-e-ano-novo-da-psp-e-gnr-conta-ja-21-mortos-nas-estradas-portuguesas",
-      "source": "Euronews",
-      "publishedAt": "2027-01-02T11:46:10Z",
-      "description": "Além de um grande número de detenções pelas duas forças, motivadas sobretudo pela condução sob o efeito do álcool ou drogas ou pela condução sem habilitação legal, foram também apreendidas armas de fogo e armas brancas.",
-      "image": "https://images.euronews.com/articles/stories/10/05/55/50/1200x675_cmsv2_248c127e-a3c5-50fe-b749-17e244f9a157-10055550.jpg"
-    },
-    {
-      "title": "Irão sofre ataques dos EUA e de Israel com pelo menos 58 mortos",
-      "url": "https://pt.euronews.com/video/2027/01/02/irao-sofre-ataques-dos-eua-e-de-israel-com-pelo-menos-58-mortos",
-      "source": "Euronews",
-      "publishedAt": "2027-01-02T11:44:35Z",
-      "description": "Fumo espesso e negro ergueu-se sobre edifícios na cidade de Mashhad, no nordeste, após novos ataques EUA-Israel. Equipas de resgate revistaram edifícios danificados, enquanto pairava incerteza quanto ao destino do líder supremo Mojtaba Khamenei.",
-      "image": "https://images.euronews.com/articles/stories/10/05/56/04/1200x675_cmsv2_6e93a64a-89f7-5182-ace6-d306ebe19bcc-10055604.jpg"
-    },
-    {
-      "title": "Estados Unidos divulgam imagens de ataque com “mãe de todas as bombas” a ilha iraniana",
-      "url": "https://pt.euronews.com/2027/01/02/estados-unidos-divulgam-imagens-de-ataque-com-mae-de-todas-as-bombas-a-ilha-iraniana",
-      "source": "Euronews",
-      "publishedAt": "2027-01-02T11:23:56Z",
-      "description": "O Comando Central dos EUA divulgou imagens de uma bomba GBU-43, conhecida como “mãe de todas as bombas”, lançada sobre uma ilha iraniana que afirmou ser usada pelos Guardas da Revolução",
-      "image": "https://images.euronews.com/articles/stories/10/05/56/42/1200x675_cmsv2_339d75ba-e914-500a-af2a-ddb2c4a499b3-10055642.jpg"
-    },
-    {
-      "title": "Notícias do dia | 2 de janeiro 2027 - Tarde",
-      "url": "https://pt.euronews.com/video/2027/01/02/noticias-do-dia-2-de-janeiro-2027-tarde",
-      "source": "Euronews",
-      "publishedAt": "2027-01-02T11:00:08Z",
-      "description": "Fique a par das notícias mais importantes de toda a Europa e não só, a 2 de janeiro de 2027 - últimas notícias, notícias de última hora, mundo, negócios, entretenimento, política, cultura, viagens.",
-      "image": "https://images.euronews.com/articles/stories/10/05/56/81/1200x675_cmsv2_dd8dc18b-79b2-525d-a64a-3d1817ae613c-10055681.jpg"
-    },
-    {
-      "title": "Khamenei \"em parte incerta\" após novos ataques dos EUA contra o Irão",
-      "url": "https://pt.euronews.com/2027/01/02/estados-unidos-e-israel-retomam-grandes-operacoes-de-combate-contra-o-irao-com-guerra-a-al",
-      "source": "Euronews",
-      "publishedAt": "2027-01-02T10:25:43Z",
-      "description": "Irão relata explosões em todo o país com os EUA e Israel a lançar a \"Operação Verdadeira Aliança\" visando dirigentes iranianos. Irão dispara mísseis contra Israel. Arábia Saudita, Kuwait, Jordânia e Iraque denunciam ataques.",
-      "image": "https://images.euronews.com/articles/stories/10/05/52/64/1200x675_cmsv2_6b0db994-29f1-5b2b-956c-f350e4c32c05-10055264.jpg"
     }
   ]
 }
