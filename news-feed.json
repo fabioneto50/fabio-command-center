@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2027-01-01T23:40:42.410334Z",
+  "updatedAt": "2027-01-02T06:22:10.477588Z",
   "health": [
     {
       "title": "23h Saúde, habitação: PR quer soluções já",
@@ -84,6 +84,14 @@
   ],
   "world": [
     {
+      "title": "EUA e Israel retomam ataques contra o Irão. Teerão aciona \"resposta esmagadora e decisiva\"",
+      "url": "https://www.rtp.pt/noticias/mundo/eua-e-israel-retomam-ataques-contra-o-irao-teerao-aciona-resposta-esmagadora-e-decisiva_e1788973",
+      "source": "RTP Notícias",
+      "publishedAt": "2027-01-02T01:53:32Z",
+      "description": "Os EUA e Israel retomaram, esta noite, os ataques contra o Irão. Várias explosões abalaram a capital iraniana, Teerão, e outras cidades. Teerão prometeu uma \"resposta esmagadora e decisiva\". Acompanhámos aqui todos os desenvolvimentos.",
+      "image": "https://cdn-images.rtp.pt/icm/noticias/images/89/89a4c664154615cc7fe4ab88841e3360.jpg?w=350&q=50&auto=format"
+    },
+    {
       "title": "EUA e Israel retomam ataques contra o Irão",
       "url": "https://www.rtp.pt/noticias/mundo/eua-e-israel-retomam-ataques-contra-o-irao_n1788967",
       "source": "RTP Notícias",
@@ -130,14 +138,6 @@
       "publishedAt": "2027-01-01T19:39:49Z",
       "description": "O Uganda está a testar drones para levar análises clínicas e medicamentos a comunidades isoladas nas ilhas do Lago Vitória, na África Oriental. <br />Partilhado pelo Uganda, Quénia e Tanzânia, é o maior lago do continente africano, com cerca de 68 mil quilómetros quadrados de superfície. <br />Entre as ilhas ugandesas está Kalangala, no arquipélago de Ssese, um dos destinos…",
       "image": "https://cdn-images.rtp.pt/icm/images/80/8098ce6f513acad4a729dd32229d2d99_N.jpg?"
-    },
-    {
-      "title": "Tempestade deixa mais de meio milhão de casas sem eletricidade em França",
-      "url": "https://www.rtp.pt/noticias/mundo/tempestade-deixa-mais-de-meio-milhao-de-casas-sem-eletricidade-em-franca_n1788934",
-      "source": "RTP Notícias",
-      "publishedAt": "2027-01-01T19:37:28Z",
-      "description": "Mais de 500 mil casas em França estão sem eletricidade devido à passagem da tempestade Eric, com chuva, ventos fortes e queda de neve nas regiões montanhosas.",
-      "image": "https://cdn-images.rtp.pt/icm/noticias/images/23/2389469039faa74ae50b4c44dc4125a5.jpg?w=350&q=50&auto=format"
     },
     {
       "title": "União Europeia proíbe gás natural liquefeito russo, mas contas continuam altas",
